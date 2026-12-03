@@ -1,45 +1,31 @@
-# 长任务Skill：四报告复核与防跑偏独立调研
+# 长任务 Skill：PLAN-R4 审核材料
 
-输入版本：**EXT-DRIFT-GH-02**；整理日期：2026-12-03（Asia/Shanghai）。
+当前送审轮次：**EXT-R4-01**；GitHub投递版：**EXT-R4-01-GH-01**。
 
-这是只读审查材料仓库。请从[00_START_HERE.md](00_START_HERE.md)开始，再按[完整审查提示词](01_统一审查提示词.md)执行。新增问题见[用户问题与任务边界](02_用户新增问题与任务边界.md)；原件路径、字节数和SHA-256见[输入地图](03_INPUT_MAP.md)及[MANIFEST.json](MANIFEST.json)。
+## 从这里开始
 
-## 本轮任务
+**[PLAN-R4当前审核入口](reviews/PLAN-R4/00_START_HERE.md)**
 
-1. 综合复核四份原报告，回查需求、原统一方案、两项Skill源码与证据，提出自己的裁定和改进建议。
-2. 自主调研长任务执行中偏离有效目标、支线挤占主任务的问题，设计预防、发现和纠正办法，与复核结果合成自己的方案。
+- [发给Opus的完整GitHub审核提示词](reviews/PLAN-R4/01_OPUS_GITHUB_PROMPT.txt)
+- [当前完整PLAN-R4](reviews/PLAN-R4/input/01_CURRENT/统一升级方案_作者修订稿_PLAN-R4_20261203.md)
+- [完整输入文件地图](reviews/PLAN-R4/input/02_FILE_MAP.md)
+- [本轮输入MANIFEST](reviews/PLAN-R4/input/MANIFEST.json)
 
-具体方法与案例由复核者自主选择。这里不提供当前作者本轮的新综合结论、后续方案修订、防偏专项分析、新调研或新探针结果。历史基线及原四报告保留，不能声称完全无先验盲审。
+本轮审核完整PLAN-R4及其整合依据，检查真实缺陷、需求覆盖、复杂度和更优路线。原作者会话继续担任作者与唯一协调者。正式continue-long-tasks仍1.0，真实任务/经验仍v1；本仓库材料不构成实施或发布授权。
 
-## 文件组成
+## 当前与历史分开读取
 
-| 位置 | 内容 | 文件数 |
-| --- | --- | ---: |
-| [original_reports](original_reports/) | 四份原报告：Opus max、Opus medium、Codex、Gemini | 4 |
-| [根目录原九文档](00_README_材料说明与校验清单.md) | 原审查材料00—08 | 9 |
-| [baseline/source_snapshots](baseline/source_snapshots/) | continue-long-tasks 8文件、advance-with-evidence 9文件 | 17 |
-| [baseline/07_USER_REQUIREMENTS.md](baseline/07_USER_REQUIREMENTS.md) | 可见历史用户要求摘录 | 1 |
-| README.md、00_START_HERE.md及三个新入口文件 | 中性任务入口及材料地图 | 5 |
-| MANIFEST.json | 其余36文件的字节数和SHA-256 | 1 |
-| 合计 | 31个原始输入＋5个入口＋清单 | **37** |
+| 位置 | 地位 |
+| --- | --- |
+| reviews/PLAN-R4/ | 当前审核接收说明及完整输入；默认从此进入 |
+| reviews/PLAN-R4/input/ | 同版268文件，原字节保留；本轮范围由其MANIFEST界定 |
+| 根目录原00—08资料、baseline/、original_reports/ | 上一轮GH02基线，保留追溯 |
+| 根目录01_统一审查提示词.md、03_INPUT_MAP.md | 旧任务提示与旧地图，退出当前任务入口 |
+| archive/EXT-DRIFT-GH-02/ | 被更新的旧README、旧00入口和旧MANIFEST原件及恢复地图 |
+| 根MANIFEST.json | 本次仓库候选整体快照的清单；与input清单范围不同 |
 
-原第04文档已经内嵌17源码；独立文件是同源读取形式，不是额外17份证据。原第05是历史调研，不是当前作者本次防偏研究，也不能替代复核者自己的新检索。原第06—08属于更早历史报告和证据。
+当前R4原件63,815字节，SHA-256：28cd40382b156614231e32f0b47f3c5d4e88766f68304f2c77a98b3dd4119334。
 
-## 当前边界
+原37文件的历史基线提交为[3306eac3f703dd2edaaae2fe81f42d61407f4d24](https://github.com/mabolong-spec/long-time/tree/3306eac3f703dd2edaaae2fe81f42d61407f4d24)。原件可按[历史恢复地图](archive/EXT-DRIFT-GH-02/00_ARCHIVE_MAP.md)定位。新目录按轮次保存完整一份审核材料，不把同字节副本当作额外证据，也不要求重复阅读同一源码。
 
-正式continue-long-tasks仍为1.0；1.1候选和状态/经验schema v2尚未实施。本轮只审查、调研和出报告，不升级、安装、迁移真实数据或发布；不在本仓库写入或开启自动化。已有作者协调会话负责最终比较。
-
-原件中的旧绝对路径、工具句柄、授权和状态是历史材料。使用本仓库相对路径，遵守本轮任务。仓库可访问或文件已同步不等于已逐字读完；未读、未计算、未运行和缺失的原始资产如实记录。
-
-## 和原中性输入包的关系
-
-31个原始输入与EXT-DRIFT-01一致，保留原始字节。仅移除分批上传用的14个重复副本，增加本README，调整入口提示词以适配GitHub。审查范围、独立调研要求和评价标准不变。仓库外的作者操作指南不属于审查结论。
-
-
-## 现有long-time仓库的复用方式
-
-指定仓库：[mabolong-spec/long-time](https://github.com/mabolong-spec/long-time)。原00—08九文档保留在根目录，不移动、不改写，也不在baseline下另存重复副本。其余28文件为本轮新增的报告、同源源码读取形式、历史要求摘录和入口；补齐后总计37文件。
-
-`00_README_材料说明与校验清单.md`是原审查包的历史说明，其“双模型审查”等旧任务描述不覆盖本轮。新的执行入口是`00_START_HERE.md`，完整任务是`01_统一审查提示词.md`，不是同样以01开头的原方案。原第06、07历史报告不能充当original_reports目录里的四份待复核报告。
-
-本仓库只提供MANIFEST列出的审查输入。不要搜索仓库历史、其他分支或作者其他仓库以获取未提供的本轮新结论。
+审查者只读、核验、分析和交付报告；不执行附件脚本、不安装、不迁移、不提交仓库或触发自动化。来源与未取得的原始实验资产见[已知缺口与历史边界](reviews/PLAN-R4/input/05_KNOWN_LIMITS_AND_HISTORY.md)。

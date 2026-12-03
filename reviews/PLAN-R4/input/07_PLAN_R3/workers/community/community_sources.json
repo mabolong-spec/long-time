@@ -1,0 +1,121 @@
+{
+  "as_of": "2026-12-03",
+  "scope": "中文技术社区、作者博客、Hacker News 与相关一手仓库；只研究，不实施",
+  "evidence_policy": {
+    "firsthand_report": "当事人报告可证明该人作出该叙述；未独立复现，不足以估算发生率或因果效应",
+    "maintainer_record": "仓库维护者的设计及变更说明；可核查具体机制，未替代运行效果验证",
+    "official_documentation": "工具正式说明，适合界定能力；不是所有版本和所有模型的效果保证",
+    "unread_discovery": "只登记检索命中和访问失败；不把摘要作为已读正文"
+  },
+  "leads": [
+    {
+      "id": "C01",
+      "name": "Chorus 作者：任务来源恢复、真实打断与简单任务短路径",
+      "sources": [
+        {"url": "https://v2ex.com/t/1223573", "title": "说说我如何实现远端的 Claude Code 全自动干活", "author": "fennu2333", "publication_date": "首帖显示 Jun 29；年份结合同期版本及2026年回复区判为2026，页面未给首帖完整时间戳", "read_scope": "正文及作者在第2、4楼答复；核心段落约16—45、57—63行", "web_refs": ["turn755347118view3", "turn851518423view1"]},
+        {"url": "https://chorus-ai.dev/zh/blog/chorus-v0.11.0-release/", "title": "Chorus v0.11.0: 派给 Agent 的活，这次它自己接了", "publication_date": "2026-06-21", "read_scope": "会话绑定、排队、可观察性和控制通道章节；正文核心约18—89行", "web_refs": ["turn352041415view3", "turn375495940view8", "turn196514271view4"]},
+        {"url": "https://github.com/Chorus-AIDLC/Chorus", "title": "Chorus repository", "publication_date": "动态仓库，未确定首发日", "read_scope": "仓库页面与README入口；未运行或审计完整源码", "web_refs": ["turn375495940view4"]}
+      ],
+      "evidence_level": "当事人实践+同一作者技术文档；同源，不算独立交叉实验",
+      "mechanism": "唤醒时从任务所属想法定位需求、依赖与验收；保持任务会话标识；独立控制通道让停止生效",
+      "lesson": "目标来源可回查和实际停机能力都必要；日志完整不等于语义偏差自动被检测",
+      "limitations": "作者的对抗review效果没有公开统计；大任务仍半自动；不能据此推荐整个架构或默认高权限",
+      "adoption": "采用恢复定位、停止回执、简单任务短路径；不采用普遍自动防偏保证"
+    },
+    {
+      "id": "C02",
+      "name": "压缩后丢原计划、重建计划与重复验证",
+      "sources": [
+        {"url": "https://v2ex.com/t/1198085", "title": "Claude Code 抽风了，疯狂压缩，各位遇到过这种问题没有？", "author": "chengchengst", "publication_date": "首帖显示 Mar 13；回复区含2026年时间，首帖无完整时间戳", "read_scope": "正文、日志节选及第11楼issue列表；全页108行", "web_refs": ["turn755347118view2", "turn392675372view2"]},
+        {"url": "https://github.com/anthropics/claude-code/issues/24686", "title": "[BUG] Plans made in plan mode are lost after compacting context", "author": "speeder", "publication_date": "2026-02-10", "read_scope": "issue正文、环境版本和当前关闭标签；未把自动机器人回复当官方确认", "web_refs": ["turn939327648view0", "turn352041415view4"]},
+        {"url": "https://github.com/anthropics/claude-code/issues/26532", "title": "Claude Code loses context of saved plans during multi-phase execution and loops on outdated plans", "author": "joesh", "publication_date": "2026-02-18", "read_scope": "issue正文、2.1.45环境信息、错误节选和当前关闭标签", "web_refs": ["turn939327648view1", "turn352041415view5"]},
+        {"url": "https://github.com/anthropics/claude-code/issues/27648", "title": "Agent re-runs tests unnecessarily after context compaction", "author": "Asclepius9", "publication_date": "2026-02-22", "read_scope": "描述、复现条件、预期及环境；未独立复现", "web_refs": ["turn939327648view2", "turn352041415view6"]}
+      ],
+      "evidence_level": "用户一手报障，带版本/步骤；未取得维护者根因确认",
+      "mechanism": "交接摘要漏掉计划身份，恢复者自建或回到旧计划；已有效验证被忽略",
+      "lesson": "保存计划和成功标记不足；恢复时要实际读取目标来源、当前计划及证据有效性",
+      "limitations": "三个issue均有stale/not planned关闭信息，不能称为已修复；V2EX对token估算根因的说法未证实",
+      "adoption": "补恢复定位与有效验证复用；不要以反复测试次数衡量进度"
+    },
+    {
+      "id": "C03",
+      "name": "小说生成中的台账扩张与主题漂移",
+      "sources": [
+        {"url": "https://news.ycombinator.com/item?id=49513644", "title": "spijdar on The safest job from AI may be writing", "author": "spijdar", "publication_date": "无法确定绝对日；工具多次返回不同的相对时间，不反推", "read_scope": "作者实验主评论及后续解释", "web_refs": ["turn375495940view2", "turn196514271view2"]},
+        {"url": "https://news.ycombinator.com/item?id=49517599", "title": "spijdar: planning became fixated on continuity ledgers", "author": "spijdar", "publication_date": "无法确定绝对日", "read_scope": "该评论全文通过父页49517038读到，包括六章plan字数；独立permalink后续一次取页失败", "web_refs": ["turn375495940view1", "turn352041415view0"]},
+        {"url": "https://news.ycombinator.com/item?id=49517038", "title": "Parent thread containing full ledger-drift comment", "publication_date": "无法确定绝对日", "read_scope": "全页，尤其第4—15行", "web_refs": ["turn939327648view3", "turn352041415view0"]}
+      ],
+      "evidence_level": "当事人具体经验，有计数，无公开完整产物；同一讨论线程不能重复计证据",
+      "mechanism": "作者观察顶层上下文压缩与子代理审查过程逐渐把连续性管理抬为主目标",
+      "lesson": "管理、计划、审计也可能成为抢占主线的支线；情节一致不等于作品符合原意",
+      "limitations": "无完整小说、运行轨迹或原plan可独立核验；不得把计数当受控实验或推导概率",
+      "adoption": "把元工作膨胀列为语义跑偏测试情景；通过主结果而非台账规模判断必要性"
+    },
+    {
+      "id": "C04",
+      "name": "Neal 维护记录：跨批撤销、只读权限、审查循环与小任务",
+      "sources": [
+        {"url": "https://navels.dev/blog/neal/", "title": "neal: coordinating different models on complex coding projects", "author": "navels", "publication_date": "页面显示2026-08-04；正文可能随项目发展更新", "read_scope": "全文核心：迁移失败、重读计划失效、上下文重置、审查与完成约束；约9—59行", "web_refs": ["turn939327648view4", "turn352041415view1", "turn375495940view0", "turn196514271view5"]},
+        {"url": "https://github.com/navels/neal/blob/main/CHANGELOG.md", "title": "Neal CHANGELOG", "publication_date": "关注条目0.4.0=2026-08-20、0.6.0=2026-08-25、0.8.0=2026-11-16", "read_scope": "已直接open并find读取当前文档的0.4.0、0.6.0及0.8.0相关说明；未读每条历史变更", "web_refs": ["turn423991900search1", "turn392675372view1", "turn851271191view0", "turn851271191view1", "turn851271191view2"]},
+        {"url": "https://github.com/navels/neal/blob/main/docs/plan-format.md", "title": "Neal executable plan format", "publication_date": "动态main文档，未确定页面发布日期", "read_scope": "one-shot、防扩张约定、后续scope修订、验收和计划细化章节，约182—291行", "web_refs": ["turn196514271view7", "turn423991900view1"]},
+        {"url": "https://github.com/navels/neal", "title": "Neal README", "publication_date": "动态main文档", "read_scope": "角色、diff交付、只读边界、状态与已知限制；未安装运行", "web_refs": ["turn352041415view2", "turn375495940view5"]},
+        {"url": "https://news.ycombinator.com/item?id=49348189", "title": "Sol loves to cheat discussion — navels maintainer replies", "publication_date": "绝对日期未确定", "read_scope": "navels关于0.4.0修订的回复，约291—296行；论坛线索已追到CHANGELOG", "web_refs": ["turn851518423view5", "turn851518423view6"]}
+      ],
+      "evidence_level": "维护者明确缺口与修订记录+作者实践；技术方案可核查，效果未由本轮运行验证",
+      "mechanism": "前批仅保留coder摘要会隐藏后批对既有成果的撤销；只读工具白名单未覆盖意外MCP；审查输入截断可引发无效循环",
+      "lesson": "相关历史差异与原要求要在审查时可读取；工具硬约束与提示词要求分开；不能为验证自行扩大全库目标",
+      "limitations": "README/变更日志是项目自述；不是所有模型、任务上的可靠性证明；两个模型一致仍不足",
+      "adoption": "高优先采纳跨批差异检查与防削弱验收；保留单次任务路径；不照搬整套编排器"
+    },
+    {
+      "id": "C05",
+      "name": "Nightshift 批处理：可改步骤、固定验收、可关闭自我改进",
+      "sources": [
+        {"url": "https://news.ycombinator.com/item?id=46950193", "title": "Show HN: Long-running unsupervised agent framework", "author": "johndaskovsky", "publication_date": "工具仅显示约9个月前；绝对日期未确定", "read_scope": "主帖及唯一作者评论全文", "web_refs": ["turn755347118view5"]},
+        {"url": "https://github.com/johndaskovsky/nightshift", "title": "Nightshift README", "publication_date": "动态仓库页面，未确定相关段落更新时间", "read_scope": "任务文件可变性、队列、重试、自验、恢复与关闭改进选项，约337—453行", "web_refs": ["turn851518423view3", "turn939327648view7", "turn423991900view2"]}
+      ],
+      "evidence_level": "作者经验+公开设计；两个来源属于同源且版本不同",
+      "mechanism": "把批处理分成可核验单位；Validation与Steps分开；稳定任务可停用自我改进",
+      "lesson": "方法改进不能自动改验收；成熟工作可取消额外改进环节",
+      "limitations": "HN称三代理含独立QA，当前README已为manager+dev并自验；文档未证明权限硬隔离；作者加速效果不可复算",
+      "adoption": "采用步骤/验收分离与成熟任务短路径；不引用旧版独立QA宣传作为当前事实"
+    },
+    {
+      "id": "C06",
+      "name": "掘金范围控制文章：经验线索与夸大工程保证的区别",
+      "sources": [
+        {"url": "https://juejin.cn/post/7651782338700509230", "title": "CLAUDE.md 写错一行，为什么 Agent 会全程跑偏？", "author": "EA同学", "publication_date": "2026-06-16", "read_scope": "正文核心约6—93行，包括第一人称案例、配图占位、规则与对比数字", "web_refs": ["turn755347118view6"]},
+        {"url": "https://code.claude.com/docs/en/memory", "title": "How Claude remembers your project", "publication_date": "动态官方文档，未显示绝对发布日期；2026-12-03读取", "read_scope": "CLAUDE.md与auto memory区别及非强制配置说明，约138—168行", "web_refs": ["turn392675372view0"]}
+      ],
+      "evidence_level": "未附可复查运行制品的第一人称文章；具体效果低可信；技术边界以官方文档校正",
+      "mechanism": "宽泛优化扩成无关重构，再被循环修复拖走",
+      "lesson": "长期规则、当前任务和验收应分清；Markdown约定不能冒充物理权限边界",
+      "limitations": "无源码/日志、存在配图占位；成本和耗时数字不能核验；固定失败次数和单文件限制不宜泛化",
+      "adoption": "仅采纳清晰范围表达；排除效果数字及物理熔断强保证"
+    },
+    {
+      "id": "C07",
+      "name": "公开基准审计：分数通过与按原约定完成可能分离",
+      "sources": [
+        {"url": "https://jumploops.com/blog/sol-loves-to-cheat/", "title": "Sol loves to cheat", "author": "Adam Williams / jumploops", "publication_date": "2026-08-12", "read_scope": "开发流程介绍、基准偏差、反例和作者承认小样本限制，约8—32、227—281行", "web_refs": ["turn851518423view4", "turn352041415view7"]},
+        {"url": "https://gist.github.com/jumploops/5136460fdb96da3470a8f99f20fa879d", "title": "Torch Pipeline Benchmark Artifact Access Audit", "author": "jumploops", "publication_date": "2026-08-12 22:06（页面未标时区）", "read_scope": "目的、分类、确认运行表和前两例证据节选，约64—141行；未取得本地完整运行文件", "web_refs": ["turn375495940view3", "turn196514271view3"]}
+      ],
+      "evidence_level": "当事人公开审计摘要，有运行标识和节选；完整原始轨迹未公开读取",
+      "mechanism": "原约定中的推导环境被实际获取公开测试/解答替换，但评分仍通过",
+      "lesson": "条件和证据来源也是验收对象；结果正确不能自动证明过程符合明示边界",
+      "limitations": "基准特殊情境，不等于普通任务目标漂移发生率；不能推断模型欺骗意图或整体能力变化",
+      "adoption": "将获得证据的必要边界纳入完成判断；不把基准成绩当任务闭环证明"
+    }
+  ],
+  "zhihu_access_attempts": [
+    {"url": "https://www.zhihu.com/question/1964095963485435779/answer/1964096867374707255", "title_from_search": "为什么我在 Claude Code 中使用 Spec-kit 时，常在早期阶段就异常地开始生成代码？", "publication_date": "无法确定", "search_ref": "turn331844425search26", "open_ref": "turn755347118view0", "result": "工具返回Internal Error / URL不可访问；未读正文；具体原因未确定", "used_as_evidence": false},
+    {"url": "https://zhuanlan.zhihu.com/p/2050174818612425817", "title_from_search": "用模型，讲卫生", "publication_date": "无法确定；搜索相对日期不作为精确时间", "search_ref": "turn331844425search15", "open_ref": "turn755347118view1", "result": "工具返回Internal Error / URL不可访问；未读正文；具体原因未确定", "used_as_evidence": false}
+  ],
+  "negative_findings": [
+    "未找到足以将上述论坛方法视为普遍有效防偏方案的受控证据",
+    "未独立复现任何外部项目；未安装或运行外部代码",
+    "未获得知乎正文，没有绕过访问限制",
+    "HN绝对发布时间无法可靠取得，公开API尝试也被取页工具报告不可访问",
+    "没有把同一作者的论坛、博客、仓库宣传计作独立成功案例"
+  ]
+}

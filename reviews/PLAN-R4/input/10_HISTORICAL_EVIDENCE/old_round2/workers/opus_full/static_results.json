@@ -1,0 +1,289 @@
+{
+  "report": {
+    "path": "/workspace/scratch/3d7661f5293b/upload/09_Claude第二轮独立设计审查报告_完整版.md",
+    "bytes": 110112,
+    "lines": 1379,
+    "sha256": "3d49576625813f6d74d22761378b1cb39620e54905a6d9d745172bd459a21d41"
+  },
+  "identity_rows": [
+    {
+      "path": "/workspace/scratch/3d7661f5293b/long_task_handoff_20261203/review_materials/00_README_材料说明与校验清单.md",
+      "bytes": 2733,
+      "expected_bytes": 2733,
+      "sha256": "0438c3a6156e19ebf86dd8170ea512c153667374964754879108093f4530bbb0",
+      "expected_sha256": "0438c3a6156e19ebf86dd8170ea512c153667374964754879108093f4530bbb0",
+      "match": true
+    },
+    {
+      "path": "/workspace/scratch/3d7661f5293b/long_task_handoff_20261203/review_materials/审查材料/01_统一升级方案_核心审查对象.md",
+      "bytes": 52404,
+      "expected_bytes": 52404,
+      "sha256": "a135e437c04fa5e2629edcf7dfd2327ddfcf214a297a1fe98b554bde962d9253",
+      "expected_sha256": "a135e437c04fa5e2629edcf7dfd2327ddfcf214a297a1fe98b554bde962d9253",
+      "match": true
+    },
+    {
+      "path": "/workspace/scratch/3d7661f5293b/long_task_handoff_20261203/review_materials/审查材料/02_统一方案复核证据_可复跑.md",
+      "bytes": 192440,
+      "expected_bytes": 192440,
+      "sha256": "0d8e43e1febfa7e260c9863a459e342e10e9e3e4e12dff63c8583b07e8f04fcb",
+      "expected_sha256": "0d8e43e1febfa7e260c9863a459e342e10e9e3e4e12dff63c8583b07e8f04fcb",
+      "match": true
+    },
+    {
+      "path": "/workspace/scratch/3d7661f5293b/long_task_handoff_20261203/review_materials/审查材料/03_原始需求与1.0源码审查材料.md",
+      "bytes": 81415,
+      "expected_bytes": 81415,
+      "sha256": "a1e052eb67bf58265e954f54752b129f07d6e115f2f5e88a078f8d0cf242c6dc",
+      "expected_sha256": "a1e052eb67bf58265e954f54752b129f07d6e115f2f5e88a078f8d0cf242c6dc",
+      "match": true
+    },
+    {
+      "path": "/workspace/scratch/3d7661f5293b/long_task_handoff_20261203/review_materials/审查材料/04_两套Skill完整17文件源码快照.md",
+      "bytes": 154802,
+      "expected_bytes": 154802,
+      "sha256": "52d26e7172d28fc1c34fccf56698afca5a3e78c67f2e87d6ea34bc91fd16069a",
+      "expected_sha256": "52d26e7172d28fc1c34fccf56698afca5a3e78c67f2e87d6ea34bc91fd16069a",
+      "match": true
+    },
+    {
+      "path": "/workspace/scratch/3d7661f5293b/long_task_handoff_20261203/review_materials/审查材料/05_同类方案调研报告.md",
+      "bytes": 37542,
+      "expected_bytes": 37542,
+      "sha256": "75205d8fd3958ccc3b9bc5a81c817771367b911580e1eb6dae3a92da343a33b2",
+      "expected_sha256": "75205d8fd3958ccc3b9bc5a81c817771367b911580e1eb6dae3a92da343a33b2",
+      "match": true
+    },
+    {
+      "path": "/workspace/scratch/3d7661f5293b/long_task_handoff_20261203/review_materials/审查材料/06_Claude第一轮审查报告_历史参考.md",
+      "bytes": 40248,
+      "expected_bytes": 40248,
+      "sha256": "32f4df0a553688effb976b1c7a2a1809e57f666fe80d5985334e42e2480d6079",
+      "expected_sha256": "32f4df0a553688effb976b1c7a2a1809e57f666fe80d5985334e42e2480d6079",
+      "match": true
+    },
+    {
+      "path": "/workspace/scratch/3d7661f5293b/long_task_handoff_20261203/review_materials/审查材料/07_GPT第一轮审查报告_历史参考.md",
+      "bytes": 42435,
+      "expected_bytes": 42435,
+      "sha256": "95c12ae0cc986d93a7a45660f0cd533d968aa21c45affe3379b6020ab84df308",
+      "expected_sha256": "95c12ae0cc986d93a7a45660f0cd533d968aa21c45affe3379b6020ab84df308",
+      "match": true
+    },
+    {
+      "path": "/workspace/scratch/3d7661f5293b/long_task_handoff_20261203/review_materials/审查材料/08_GPT第一轮核查证据_历史参考.md",
+      "bytes": 72044,
+      "expected_bytes": 72044,
+      "sha256": "3cde32ce75fb0298a4856ec26f7c3f328d963d7a1aef1218ad76655c6c8b3fa0",
+      "expected_sha256": "3cde32ce75fb0298a4856ec26f7c3f328d963d7a1aef1218ad76655c6c8b3fa0",
+      "match": true
+    },
+    {
+      "path": "/workspace/scratch/3d7661f5293b/long_task_handoff_20261203/source_snapshots/continue-long-tasks/SKILL.md",
+      "bytes": 8786,
+      "expected_bytes": 8786,
+      "sha256": "d3a050c1d8bad0fed67dae455136a7876edf91afabf64e0c13b380709b10455f",
+      "expected_sha256": "d3a050c1d8bad0fed67dae455136a7876edf91afabf64e0c13b380709b10455f",
+      "match": true
+    },
+    {
+      "path": "/workspace/scratch/3d7661f5293b/long_task_handoff_20261203/source_snapshots/continue-long-tasks/agents/openai.yaml",
+      "bytes": 464,
+      "expected_bytes": 464,
+      "sha256": "df2707aaec92989b9df2fe732939c175848746f4613f269f55f154930ea36b94",
+      "expected_sha256": "df2707aaec92989b9df2fe732939c175848746f4613f269f55f154930ea36b94",
+      "match": true
+    },
+    {
+      "path": "/workspace/scratch/3d7661f5293b/long_task_handoff_20261203/source_snapshots/continue-long-tasks/assets/icon.svg",
+      "bytes": 2922,
+      "expected_bytes": 2922,
+      "sha256": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
+      "expected_sha256": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
+      "match": true
+    },
+    {
+      "path": "/workspace/scratch/3d7661f5293b/long_task_handoff_20261203/source_snapshots/continue-long-tasks/memory/experience.json",
+      "bytes": 2089,
+      "expected_bytes": 2089,
+      "sha256": "20d4b0f1173e411e5a3d1ccaa77461870a26d38a336a51820cbd632a9353097a",
+      "expected_sha256": "20d4b0f1173e411e5a3d1ccaa77461870a26d38a336a51820cbd632a9353097a",
+      "match": true
+    },
+    {
+      "path": "/workspace/scratch/3d7661f5293b/long_task_handoff_20261203/source_snapshots/continue-long-tasks/references/learning.md",
+      "bytes": 6175,
+      "expected_bytes": 6175,
+      "sha256": "828ad3c104739c0c99723aa5b367fc3bc465fcdf881483b660bebe553bc645ab",
+      "expected_sha256": "828ad3c104739c0c99723aa5b367fc3bc465fcdf881483b660bebe553bc645ab",
+      "match": true
+    },
+    {
+      "path": "/workspace/scratch/3d7661f5293b/long_task_handoff_20261203/source_snapshots/continue-long-tasks/references/operation.md",
+      "bytes": 6821,
+      "expected_bytes": 6821,
+      "sha256": "baed029574ee117565c911abaa29367bdbac65948ad48bb16c120e4c52e8012c",
+      "expected_sha256": "baed029574ee117565c911abaa29367bdbac65948ad48bb16c120e4c52e8012c",
+      "match": true
+    },
+    {
+      "path": "/workspace/scratch/3d7661f5293b/long_task_handoff_20261203/source_snapshots/continue-long-tasks/scripts/experience.py",
+      "bytes": 13085,
+      "expected_bytes": 13085,
+      "sha256": "790919f4f1be1718b13567dd32c4ceada3f495c0667830733d548f45b80bf974",
+      "expected_sha256": "790919f4f1be1718b13567dd32c4ceada3f495c0667830733d548f45b80bf974",
+      "match": true
+    },
+    {
+      "path": "/workspace/scratch/3d7661f5293b/long_task_handoff_20261203/source_snapshots/continue-long-tasks/scripts/task_state.py",
+      "bytes": 19231,
+      "expected_bytes": 19231,
+      "sha256": "4df596e54c1f1ba3291547f757a9c2528cf57242e8cc4d6610490bfa5c6692e2",
+      "expected_sha256": "4df596e54c1f1ba3291547f757a9c2528cf57242e8cc4d6610490bfa5c6692e2",
+      "match": true
+    },
+    {
+      "path": "/workspace/scratch/3d7661f5293b/long_task_handoff_20261203/source_snapshots/advance-with-evidence/SKILL.md",
+      "bytes": 23210,
+      "expected_bytes": 23210,
+      "sha256": "52a6ea248887a2e3f5ab925bf97208aa025c0900f070746073fcb38eec99a573",
+      "expected_sha256": "52a6ea248887a2e3f5ab925bf97208aa025c0900f070746073fcb38eec99a573",
+      "match": true
+    },
+    {
+      "path": "/workspace/scratch/3d7661f5293b/long_task_handoff_20261203/source_snapshots/advance-with-evidence/agents/openai.yaml",
+      "bytes": 490,
+      "expected_bytes": 490,
+      "sha256": "f8fdbeafa5a3de8dba920fb62749f941dec57723c8a16f9085d416e46d6e7e22",
+      "expected_sha256": "f8fdbeafa5a3de8dba920fb62749f941dec57723c8a16f9085d416e46d6e7e22",
+      "match": true
+    },
+    {
+      "path": "/workspace/scratch/3d7661f5293b/long_task_handoff_20261203/source_snapshots/advance-with-evidence/assets/icon.svg",
+      "bytes": 667,
+      "expected_bytes": 667,
+      "sha256": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91",
+      "expected_sha256": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91",
+      "match": true
+    },
+    {
+      "path": "/workspace/scratch/3d7661f5293b/long_task_handoff_20261203/source_snapshots/advance-with-evidence/references/codex-compatibility.md",
+      "bytes": 3491,
+      "expected_bytes": 3491,
+      "sha256": "517bce60e4a0ce41f0d58f4d7d3430dac1f82f81b0635a755938228da3b4c1e6",
+      "expected_sha256": "517bce60e4a0ce41f0d58f4d7d3430dac1f82f81b0635a755938228da3b4c1e6",
+      "match": true
+    },
+    {
+      "path": "/workspace/scratch/3d7661f5293b/long_task_handoff_20261203/source_snapshots/advance-with-evidence/references/codex-openai.yaml",
+      "bytes": 452,
+      "expected_bytes": 452,
+      "sha256": "4bc878ddfef8670400ce0908677615529960dd7d5f5e766c334fa4b1c3c4d5e5",
+      "expected_sha256": "4bc878ddfef8670400ce0908677615529960dd7d5f5e766c334fa4b1c3c4d5e5",
+      "match": true
+    },
+    {
+      "path": "/workspace/scratch/3d7661f5293b/long_task_handoff_20261203/source_snapshots/advance-with-evidence/references/cross-domain.md",
+      "bytes": 6572,
+      "expected_bytes": 6572,
+      "sha256": "e66e4f7219d8b9a4bf18795298bcf092f77c15d3eb95b97e88342179e0656dd1",
+      "expected_sha256": "e66e4f7219d8b9a4bf18795298bcf092f77c15d3eb95b97e88342179e0656dd1",
+      "match": true
+    },
+    {
+      "path": "/workspace/scratch/3d7661f5293b/long_task_handoff_20261203/source_snapshots/advance-with-evidence/references/examples.md",
+      "bytes": 12345,
+      "expected_bytes": 12345,
+      "sha256": "98572b3fc0c274f0e3db1f5b14013b4e26175735fdf0f2f59e4cbf74cf55ad1a",
+      "expected_sha256": "98572b3fc0c274f0e3db1f5b14013b4e26175735fdf0f2f59e4cbf74cf55ad1a",
+      "match": true
+    },
+    {
+      "path": "/workspace/scratch/3d7661f5293b/long_task_handoff_20261203/source_snapshots/advance-with-evidence/references/goal-execution.md",
+      "bytes": 11827,
+      "expected_bytes": 11827,
+      "sha256": "324ace9f4274a1da4c0dc68826d190eb810813edabce35045a7a75b9f20bb766",
+      "expected_sha256": "324ace9f4274a1da4c0dc68826d190eb810813edabce35045a7a75b9f20bb766",
+      "match": true
+    },
+    {
+      "path": "/workspace/scratch/3d7661f5293b/long_task_handoff_20261203/source_snapshots/advance-with-evidence/references/method-catalog.md",
+      "bytes": 7925,
+      "expected_bytes": 7925,
+      "sha256": "b7a11d964fc56900bc087239b08224a0029afc44f8af01b2aea32d4c96056fb5",
+      "expected_sha256": "b7a11d964fc56900bc087239b08224a0029afc44f8af01b2aea32d4c96056fb5",
+      "match": true
+    }
+  ],
+  "all_identity_rows_match": true,
+  "identity_row_count": 26,
+  "attachment_code_blocks": [
+    {
+      "index": 1,
+      "syntax_parsed": true,
+      "sha256_without_final_newline": "d8a1fd0df3511260fd9b300e64139b2a368433f832be120e5104424b946db56b",
+      "sha256_with_final_newline": "2e03c02fc0eca0a8b9258a2b0987b019ec8d41a6cad8a4e9846d51ee7f0a5936",
+      "executed": false
+    },
+    {
+      "index": 2,
+      "syntax_parsed": true,
+      "sha256_without_final_newline": "ad842618a49b5a6be743c1f169f461dc36eb08e252219854fd765d9ba6e24a8a",
+      "sha256_with_final_newline": "a285f9539eb5ddce70613609b05142daf18d3ea12901501d1f11f18b000fd6bb",
+      "executed": false
+    }
+  ],
+  "coverage_ids": {
+    "F": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22"
+    ],
+    "DP": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "X": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ]
+  },
+  "scope": "Only hashing, JSON reading and Python AST parsing. No reviewed code/probe executed; no host capability tested."
+}

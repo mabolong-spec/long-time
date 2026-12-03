@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "record_id": "long-conditions",
+      "issue_key": "issue",
+      "task_kind": "research",
+      "environment": "env-a",
+      "symptom": "合成案例：金额不一致",
+      "evidence": [
+        "fixture://observation"
+      ],
+      "cause": {
+        "status": "hypothesis",
+        "text": "合成原因假设"
+      },
+      "action": "合成本地动作",
+      "outcome": "合成结果",
+      "applicability": "只限合成环境。检查输入与版本。检查输入与版本。检查输入与版本。检查输入与版本。检查输入与版本。检查输入与版本。检查输入与版本。检查输入与版本。检查输入与版本。检查输入与版本。关键排除：回执未知时不得重放原动作。",
+      "exclusions": "只限合成环境。检查输入与版本。检查输入与版本。检查输入与版本。检查输入与版本。检查输入与版本。检查输入与版本。检查输入与版本。检查输入与版本。检查输入与版本。检查输入与版本。关键排除：回执未知时不得重放原动作。",
+      "proposal": "",
+      "validation": {
+        "status": "supported",
+        "evidence": [
+          "fixture://validation"
+        ]
+      },
+      "core_version": "1.0",
+      "tags": [],
+      "corrects": ""
+    }
+  ]
+}

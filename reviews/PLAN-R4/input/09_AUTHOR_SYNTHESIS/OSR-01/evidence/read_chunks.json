@@ -1,0 +1,44 @@
+{
+  "source_report_lines": 925,
+  "read_ranges": [
+    [
+      1,
+      96
+    ],
+    [
+      97,
+      178
+    ],
+    [
+      179,
+      255
+    ],
+    [
+      256,
+      374
+    ],
+    [
+      375,
+      453
+    ],
+    [
+      454,
+      557
+    ],
+    [
+      558,
+      690
+    ],
+    [
+      691,
+      821
+    ],
+    [
+      822,
+      925
+    ]
+  ],
+  "unread_report_lines": [],
+  "all_report_sections_and_appendices_read": true,
+  "report_reads_untruncated": true
+}

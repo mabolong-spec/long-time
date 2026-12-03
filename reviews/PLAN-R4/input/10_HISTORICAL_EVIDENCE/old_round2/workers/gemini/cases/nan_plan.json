@@ -1,0 +1,36 @@
+{
+  "task_id": "G-confirm",
+  "goal": "中文目标与输出",
+  "core_version": "1.0",
+  "plan_ref": "isolated fixture",
+  "constraints": [
+    "只写隔离目录"
+  ],
+  "authorization": [
+    "仅本轮隔离记录测试"
+  ],
+  "runtime": {
+    "mode": "fixture",
+    "unused_value": NaN
+  },
+  "budgets": {
+    "max_attempts_per_batch": 3
+  },
+  "batches": [
+    {
+      "id": "B1",
+      "objective": "记录转换测试",
+      "inputs": [],
+      "outputs": [
+        "fixture.txt"
+      ],
+      "depends_on": [],
+      "criteria": [
+        {
+          "id": "C1",
+          "text": "结构检查"
+        }
+      ]
+    }
+  ]
+}

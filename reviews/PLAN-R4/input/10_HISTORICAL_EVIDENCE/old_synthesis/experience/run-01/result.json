@@ -1,0 +1,171 @@
+{
+  "python": "3.12.14",
+  "system": "Linux",
+  "script_sha256_before_and_after": "790919f4f1be1718b13567dd32c4ceada3f495c0667830733d548f45b80bf974",
+  "commands_executed": 35,
+  "case_count": 11,
+  "all_expected_observations": true,
+  "observations": [
+    {
+      "case": "E01",
+      "matched_groups": {
+        "no_tags": 1,
+        "two_existing": 1,
+        "one_missing": 0,
+        "case_variant": 0
+      },
+      "missing_task_kind_rc": 2,
+      "missing_task_kind_error": "usage: experience.py query [-h] --store STORE --task-kind TASK_KIND\n                           --environment ENVIRONMENT [--tags TAGS]\n                           [--limit {1,2,3,4,5}]\nexperience.py query: error: the following arguments are required: --task-kind",
+      "expected_behavior_observed": true
+    },
+    {
+      "case": "E02",
+      "default_issues": [
+        "aaa-format",
+        "bbb-style",
+        "ccc-spelling"
+      ],
+      "omitted_groups": 1,
+      "omitted_group_names_present": false,
+      "chinese_exact_tag_issues": [
+        "zzz-amount"
+      ],
+      "issue_option_rc": 2,
+      "text_option_rc": 2,
+      "expected_behavior_observed": true
+    },
+    {
+      "case": "E03",
+      "source_utf8_bytes": 315,
+      "excerpt_utf8_bytes": 180,
+      "excerpt": "只限合成环境。检查输入与版本。检查输入与版本。检查输入与版本。检查输入与版本。检查输入与版本。检查输入与版本。检查输入…",
+      "critical_tail_in_summary": false,
+      "get_preserves_conditions": true,
+      "explicit_truncation_flag": false,
+      "expected_behavior_observed": true
+    },
+    {
+      "case": "E04",
+      "selected": [
+        [
+          "r01",
+          "supported"
+        ],
+        [
+          "r02",
+          "supported"
+        ]
+      ],
+      "has_other_conclusions": true,
+      "omitted_record_ids": [
+        "r03"
+      ],
+      "distinct_conclusion_count": 3,
+      "expected_behavior_observed": true
+    },
+    {
+      "case": "E05",
+      "rejections": {
+        "environment": {
+          "rc": 2,
+          "error": "error: changed-environment: correction must keep issue_key and scope",
+          "store_unchanged": true
+        },
+        "task_kind": {
+          "rc": 2,
+          "error": "error: changed-task_kind: correction must keep issue_key and scope",
+          "store_unchanged": true
+        },
+        "issue_key": {
+          "rc": 2,
+          "error": "error: changed-issue_key: correction must keep issue_key and scope",
+          "store_unchanged": true
+        }
+      },
+      "normal_correction_rc": 0,
+      "active_id": "corrected",
+      "old_corrected_by": "corrected",
+      "expected_behavior_observed": true
+    },
+    {
+      "case": "E06",
+      "tagged_tombstone_accepted_rc": 0,
+      "old_reader_matched_groups": 1,
+      "old_reader_selected": [
+        "retracted-old"
+      ],
+      "old_plaintext_still_readable": true,
+      "summary_exposes_retracted_tag": false,
+      "expected_behavior_observed": true
+    },
+    {
+      "case": "E07",
+      "first": {
+        "status": "updated",
+        "added": 1,
+        "records": 1
+      },
+      "repeat_same_id": {
+        "status": "unchanged",
+        "added": 0,
+        "records": 1
+      },
+      "same_id_no_rewrite": true,
+      "new_id": {
+        "status": "updated",
+        "added": 1,
+        "records": 2
+      },
+      "issue_groups": 1,
+      "active_record_count": 2,
+      "scope_active_records": 2,
+      "expected_behavior_observed": true
+    },
+    {
+      "case": "E08",
+      "graph_rejections": {
+        "missing": {
+          "rc": 2,
+          "error": "error: new: corrects missing record missing"
+        },
+        "branch": {
+          "rc": 2,
+          "error": "error: correction branch conflict at old"
+        },
+        "cycle": {
+          "rc": 2,
+          "error": "error: correction cycle at a"
+        }
+      },
+      "expected_behavior_observed": true
+    },
+    {
+      "case": "E09",
+      "record_rc": 0,
+      "text_preserved": true,
+      "marker_created": false,
+      "llm_injection_immunity_tested": false,
+      "expected_behavior_observed": true
+    },
+    {
+      "case": "E10",
+      "returncode": 2,
+      "error": "error: store locked: /workspace/scratch/1cdcacfb484b/synthesis_experience/run-01/E10/experience.json.lock; inspect the owner before manual recovery",
+      "lock_preserved": true,
+      "store_unchanged": true,
+      "expected_behavior_observed": true
+    },
+    {
+      "case": "E11",
+      "real_record_count": 1,
+      "declared_scope_matched": 1,
+      "other_task_scope_matched": 0,
+      "full_applicability_utf8_bytes": 217,
+      "excerpt_utf8_bytes": 178,
+      "excerpt": "同一 collaboration 运行环境在 Skill 制作或验证中明确返回名额用满，且这次派发没有被接受。等待已有执行者结束后可再尝试；其他任…",
+      "other_task_qualification_in_summary": false,
+      "expected_behavior_observed": true
+    }
+  ],
+  "limits": "v1 local CLI probes only; no proposed v2 implementation, persistence service, real task outcome, or LLM-safety validation"
+}

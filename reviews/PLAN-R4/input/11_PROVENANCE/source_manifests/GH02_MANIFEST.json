@@ -1,0 +1,211 @@
+{
+  "manifest_format": "EXT-DRIFT-GH-02",
+  "date": "2026-12-03",
+  "delivery": "GitHub repository with extracted files; read-only review",
+  "base_input_version": "EXT-DRIFT-01",
+  "formal_skill_version": "1.0",
+  "implementation_authorized": false,
+  "current_author_research_included": false,
+  "historical_research_document_05_included": true,
+  "strict_prior_free_blind_review_claimed": false,
+  "original_reports": 4,
+  "original_review_documents": 9,
+  "source_snapshot_files": 17,
+  "historical_user_excerpt_files": 1,
+  "unique_original_input_files": 31,
+  "original_bytes_unchanged": true,
+  "flat_upload_files": 0,
+  "omitted_duplicate_flat_files": 14,
+  "new_neutral_entry_files": 5,
+  "payload_files": 36,
+  "files_including_manifest": 37,
+  "repository_url": "https://github.com/mabolong-spec/long-time",
+  "path_layout": "Original nine review documents retained at repository root; other inputs in baseline and original_reports.",
+  "existing_materials_verified_at_commit": "d97cbfc292c5eaec710f59f59d27b8543b42fe08",
+  "existing_materials_commit_note": "This identifies the pre-addition nine-document baseline, not a claim about the future commit containing this manifest.",
+  "reused_existing_files": 9,
+  "new_files_to_add": 28,
+  "remote_files_at_verification": 9,
+  "files": [
+    {
+      "path": "00_README_材料说明与校验清单.md",
+      "bytes": 2733,
+      "sha256": "0438c3a6156e19ebf86dd8170ea512c153667374964754879108093f4530bbb0"
+    },
+    {
+      "path": "00_START_HERE.md",
+      "bytes": 3917,
+      "sha256": "6b5a6b84acc601ae0c1cda887b859a38f318c877b81f6cd011c187e730d0fbc4"
+    },
+    {
+      "path": "01_统一升级方案_核心审查对象.md",
+      "bytes": 52404,
+      "sha256": "a135e437c04fa5e2629edcf7dfd2327ddfcf214a297a1fe98b554bde962d9253"
+    },
+    {
+      "path": "01_统一审查提示词.md",
+      "bytes": 20047,
+      "sha256": "9f8002adc5a7c4e1877fa66383adbd1ddb61b317ee34907de64e5c2290ac76f3"
+    },
+    {
+      "path": "02_用户新增问题与任务边界.md",
+      "bytes": 2054,
+      "sha256": "8051eefdf4513d8267966ce33a8bebdce77ea8dbde2d502613702ba1aef93fa4"
+    },
+    {
+      "path": "02_统一方案复核证据_可复跑.md",
+      "bytes": 192440,
+      "sha256": "0d8e43e1febfa7e260c9863a459e342e10e9e3e4e12dff63c8583b07e8f04fcb"
+    },
+    {
+      "path": "03_INPUT_MAP.md",
+      "bytes": 6198,
+      "sha256": "fd81283f855eeeb4712aa9e224444b4e8eda3c815f3b57fd2240952e328b1553"
+    },
+    {
+      "path": "03_原始需求与1.0源码审查材料.md",
+      "bytes": 81415,
+      "sha256": "a1e052eb67bf58265e954f54752b129f07d6e115f2f5e88a078f8d0cf242c6dc"
+    },
+    {
+      "path": "04_两套Skill完整17文件源码快照.md",
+      "bytes": 154802,
+      "sha256": "52d26e7172d28fc1c34fccf56698afca5a3e78c67f2e87d6ea34bc91fd16069a"
+    },
+    {
+      "path": "05_同类方案调研报告.md",
+      "bytes": 37542,
+      "sha256": "75205d8fd3958ccc3b9bc5a81c817771367b911580e1eb6dae3a92da343a33b2"
+    },
+    {
+      "path": "06_Claude第一轮审查报告_历史参考.md",
+      "bytes": 40248,
+      "sha256": "32f4df0a553688effb976b1c7a2a1809e57f666fe80d5985334e42e2480d6079"
+    },
+    {
+      "path": "07_GPT第一轮审查报告_历史参考.md",
+      "bytes": 42435,
+      "sha256": "95c12ae0cc986d93a7a45660f0cd533d968aa21c45affe3379b6020ab84df308"
+    },
+    {
+      "path": "08_GPT第一轮核查证据_历史参考.md",
+      "bytes": 72044,
+      "sha256": "3cde32ce75fb0298a4856ec26f7c3f328d963d7a1aef1218ad76655c6c8b3fa0"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3770,
+      "sha256": "e70cfc441d5bd8a5b886a571fff54dd23a20d56f18c66afb7952ab33671517f1"
+    },
+    {
+      "path": "baseline/07_USER_REQUIREMENTS.md",
+      "bytes": 5502,
+      "sha256": "d2fdaaa0f86f76a8fe61b85f3dafcda4d1ea21c844efb40793578dff1af81fd8"
+    },
+    {
+      "path": "baseline/source_snapshots/advance-with-evidence/SKILL.md",
+      "bytes": 23210,
+      "sha256": "52a6ea248887a2e3f5ab925bf97208aa025c0900f070746073fcb38eec99a573"
+    },
+    {
+      "path": "baseline/source_snapshots/advance-with-evidence/agents/openai.yaml",
+      "bytes": 490,
+      "sha256": "f8fdbeafa5a3de8dba920fb62749f941dec57723c8a16f9085d416e46d6e7e22"
+    },
+    {
+      "path": "baseline/source_snapshots/advance-with-evidence/assets/icon.svg",
+      "bytes": 667,
+      "sha256": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91"
+    },
+    {
+      "path": "baseline/source_snapshots/advance-with-evidence/references/codex-compatibility.md",
+      "bytes": 3491,
+      "sha256": "517bce60e4a0ce41f0d58f4d7d3430dac1f82f81b0635a755938228da3b4c1e6"
+    },
+    {
+      "path": "baseline/source_snapshots/advance-with-evidence/references/codex-openai.yaml",
+      "bytes": 452,
+      "sha256": "4bc878ddfef8670400ce0908677615529960dd7d5f5e766c334fa4b1c3c4d5e5"
+    },
+    {
+      "path": "baseline/source_snapshots/advance-with-evidence/references/cross-domain.md",
+      "bytes": 6572,
+      "sha256": "e66e4f7219d8b9a4bf18795298bcf092f77c15d3eb95b97e88342179e0656dd1"
+    },
+    {
+      "path": "baseline/source_snapshots/advance-with-evidence/references/examples.md",
+      "bytes": 12345,
+      "sha256": "98572b3fc0c274f0e3db1f5b14013b4e26175735fdf0f2f59e4cbf74cf55ad1a"
+    },
+    {
+      "path": "baseline/source_snapshots/advance-with-evidence/references/goal-execution.md",
+      "bytes": 11827,
+      "sha256": "324ace9f4274a1da4c0dc68826d190eb810813edabce35045a7a75b9f20bb766"
+    },
+    {
+      "path": "baseline/source_snapshots/advance-with-evidence/references/method-catalog.md",
+      "bytes": 7925,
+      "sha256": "b7a11d964fc56900bc087239b08224a0029afc44f8af01b2aea32d4c96056fb5"
+    },
+    {
+      "path": "baseline/source_snapshots/continue-long-tasks/SKILL.md",
+      "bytes": 8786,
+      "sha256": "d3a050c1d8bad0fed67dae455136a7876edf91afabf64e0c13b380709b10455f"
+    },
+    {
+      "path": "baseline/source_snapshots/continue-long-tasks/agents/openai.yaml",
+      "bytes": 464,
+      "sha256": "df2707aaec92989b9df2fe732939c175848746f4613f269f55f154930ea36b94"
+    },
+    {
+      "path": "baseline/source_snapshots/continue-long-tasks/assets/icon.svg",
+      "bytes": 2922,
+      "sha256": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4"
+    },
+    {
+      "path": "baseline/source_snapshots/continue-long-tasks/memory/experience.json",
+      "bytes": 2089,
+      "sha256": "20d4b0f1173e411e5a3d1ccaa77461870a26d38a336a51820cbd632a9353097a"
+    },
+    {
+      "path": "baseline/source_snapshots/continue-long-tasks/references/learning.md",
+      "bytes": 6175,
+      "sha256": "828ad3c104739c0c99723aa5b367fc3bc465fcdf881483b660bebe553bc645ab"
+    },
+    {
+      "path": "baseline/source_snapshots/continue-long-tasks/references/operation.md",
+      "bytes": 6821,
+      "sha256": "baed029574ee117565c911abaa29367bdbac65948ad48bb16c120e4c52e8012c"
+    },
+    {
+      "path": "baseline/source_snapshots/continue-long-tasks/scripts/experience.py",
+      "bytes": 13085,
+      "sha256": "790919f4f1be1718b13567dd32c4ceada3f495c0667830733d548f45b80bf974"
+    },
+    {
+      "path": "baseline/source_snapshots/continue-long-tasks/scripts/task_state.py",
+      "bytes": 19231,
+      "sha256": "4df596e54c1f1ba3291547f757a9c2528cf57242e8cc4d6610490bfa5c6692e2"
+    },
+    {
+      "path": "original_reports/09_Claude第二轮独立设计审查报告_完整版.md",
+      "bytes": 110112,
+      "sha256": "3d49576625813f6d74d22761378b1cb39620e54905a6d9d745172bd459a21d41"
+    },
+    {
+      "path": "original_reports/long_task_1.1_independent_design_review.md",
+      "bytes": 97420,
+      "sha256": "f259bd2a3d22374398fad544c60ebd5985b744e5ce8f04d2b2a5a5b4274d46a2"
+    },
+    {
+      "path": "original_reports/长任务持续推进1.1_实施前设计审查报告_20261202.md",
+      "bytes": 42504,
+      "sha256": "621773e8c57dac70b54fbba745e754b0616e9273e638875fef39448e3af78b93"
+    },
+    {
+      "path": "original_reports/长任务持续推进_1.1_实施前独立设计审查与实施规格.md",
+      "bytes": 71317,
+      "sha256": "0653a2cbdd52318de40f990e1540daf5ee9966d94d34f0750305a66f7bf1b1ea"
+    }
+  ]
+}

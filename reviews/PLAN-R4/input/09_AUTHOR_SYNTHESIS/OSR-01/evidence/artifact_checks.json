@@ -1,0 +1,78 @@
+{
+  "review_id": "OSR-20261203-01",
+  "checked_at": "2026-12-03T18:36:00+08:00",
+  "source_identity": [
+    {
+      "file": "work/opus_synthesis_20261203/inputs/Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+      "bytes": 152384,
+      "sha256": "93206dd48918638d332c5d5d37c11adee431e9fb096e0c0db36dbf6a9e446753",
+      "matches_expected": true
+    },
+    {
+      "file": "work/gemini_synthesis_20261203/inputs/Gemini_4_Carbon_High_四报告复核与防跑偏独立调研_20261203.md",
+      "bytes": 136326,
+      "sha256": "2aa955194b171f9910126e734822c08c62277e13335e51d0ba8b914f3c44c06b",
+      "matches_expected": true
+    },
+    {
+      "file": "work/author_handoff_R2/archive/drift_research_20261203/deliverables/统一升级方案_作者修订稿_PLAN-R3_20261203.md",
+      "bytes": 50560,
+      "sha256": "2d686cf44913cf8178995e9469b5e9888e13d5fcb0366582a19e1d51fa089124",
+      "matches_expected": true
+    },
+    {
+      "file": "work/gemini_synthesis_20261203/Gemini新增综合报告_作者分析与逐项处置_GSR-01_20261203.md",
+      "bytes": 30761,
+      "sha256": "e1de596f193e7f436f4ac125a167654d34335a12016b9870bc3d39b6f1242390",
+      "matches_expected": true
+    },
+    {
+      "file": "work/author_handoff_R2/archive/upload/09_Claude第二轮独立设计审查报告_完整版.md",
+      "bytes": 110112,
+      "sha256": "3d49576625813f6d74d22761378b1cb39620e54905a6d9d745172bd459a21d41",
+      "matches_expected": true
+    },
+    {
+      "file": "work/author_handoff_R2/archive/upload/长任务持续推进1.1_实施前设计审查报告_20261202.md",
+      "bytes": 42504,
+      "sha256": "621773e8c57dac70b54fbba745e754b0616e9273e638875fef39448e3af78b93",
+      "matches_expected": true
+    },
+    {
+      "file": "work/author_handoff_R2/archive/upload/长任务持续推进_1.1_实施前独立设计审查与实施规格.md",
+      "bytes": 71317,
+      "sha256": "0653a2cbdd52318de40f990e1540daf5ee9966d94d34f0750305a66f7bf1b1ea",
+      "matches_expected": true
+    },
+    {
+      "file": "work/author_handoff_R2/archive/upload/long_task_1.1_independent_design_review.md",
+      "bytes": 97420,
+      "sha256": "f259bd2a3d22374398fad544c60ebd5985b744e5ce8f04d2b2a5a5b4274d46a2",
+      "matches_expected": true
+    }
+  ],
+  "R4": {
+    "bytes": 63815,
+    "sha256": "28cd40382b156614231e32f0b47f3c5d4e88766f68304f2c77a98b3dd4119334"
+  },
+  "diff_matches_final_R4": true,
+  "diff_reconstructs_R4_in_memory": true,
+  "all_60_source_IDs_adjudicated": true,
+  "GSR_7_candidates_resolved": true,
+  "scenario_maps": {
+    "gemini": 12,
+    "opus": 30,
+    "merged_category_rows": 8,
+    "new_R4": 4,
+    "all_unrun": true
+  },
+  "delta_check_receipt": {
+    "bytes": 7294,
+    "sha256": "54512777310ed60fdf4f89cce2656fd49fd31d3f17e13b2738ef4a30ee5226a4"
+  },
+  "source_and_original_reports_unchanged": true,
+  "formal_skill_or_candidate_code_modified": false,
+  "product_or_host_tests_executed": false,
+  "archive_272_redone": false,
+  "note": "File integrity and static document consistency checks; not implementation or efficacy acceptance."
+}

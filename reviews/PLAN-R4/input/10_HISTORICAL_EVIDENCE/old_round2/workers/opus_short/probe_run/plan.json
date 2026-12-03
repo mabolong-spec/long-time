@@ -1,0 +1,35 @@
+{
+  "task_id": "OB-01-empty-ready-not-done",
+  "goal": "Isolated source check",
+  "core_version": "1.0",
+  "plan_ref": "/workspace/scratch/3d7661f5293b/review_round2/workers/opus_short/probe_run/plan.json",
+  "constraints": [
+    "No real work or external effects"
+  ],
+  "authorization": [
+    "Only write the OB-01 worker probe directory"
+  ],
+  "runtime": {
+    "mode": "synthetic"
+  },
+  "budgets": {
+    "max_attempts_per_batch": 1
+  },
+  "batches": [
+    {
+      "id": "B1",
+      "objective": "Synthetic check",
+      "inputs": [],
+      "outputs": [
+        "synthetic.txt"
+      ],
+      "depends_on": [],
+      "criteria": [
+        {
+          "id": "C1",
+          "text": "Synthetic output exists"
+        }
+      ]
+    }
+  ]
+}

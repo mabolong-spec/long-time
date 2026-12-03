@@ -1,0 +1,20 @@
+[
+  {
+    "path": "/home/agent/.codex/skills/remote-skills/skill-6b0e3537dedc8191af6c527c5066787c/scripts/task_state.py",
+    "bytes": 19231,
+    "sha256": "4df596e54c1f1ba3291547f757a9c2528cf57242e8cc4d6610490bfa5c6692e2",
+    "unchanged": true
+  },
+  {
+    "path": "/home/agent/.codex/skills/remote-skills/skill-6b0e3537dedc8191af6c527c5066787c/references/operation.md",
+    "bytes": 6821,
+    "sha256": "baed029574ee117565c911abaa29367bdbac65948ad48bb16c120e4c52e8012c",
+    "unchanged": true
+  },
+  {
+    "path": "/home/agent/.codex/skills/remote-skills/skill-6b0e3537dedc8191af6c527c5066787c/SKILL.md",
+    "bytes": 8786,
+    "sha256": "d3a050c1d8bad0fed67dae455136a7876edf91afabf64e0c13b380709b10455f",
+    "unchanged": true
+  }
+]

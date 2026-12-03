@@ -1,0 +1,11 @@
+{
+  "task_id": "G-confirm",
+  "batch_id": "B1",
+  "attempt_id": "f96196d9-20d3-4d4a-88f7-ed27fa09531f",
+  "status": "uncertain",
+  "summary": "synthetic unknown",
+  "artifacts": [],
+  "checks": [],
+  "side_effects": [],
+  "next_action": "inspect"
+}

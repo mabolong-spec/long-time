@@ -1,0 +1,79 @@
+{
+  "package_id": "GSR-20261203-01",
+  "kind": "incremental_author_analysis_not_full_handoff",
+  "date": "2026-12-03",
+  "payload_count": 14,
+  "manifest_self_excluded": true,
+  "payloads": [
+    {
+      "path": "00_README.md",
+      "bytes": 2379,
+      "sha256": "6c7f3691077111ffc5b04f0d32ce25fb8ac5efb4cb70d8119a456dddc8e9f047"
+    },
+    {
+      "path": "Gemini新增综合报告_作者分析与逐项处置_GSR-01_20261203.md",
+      "bytes": 30761,
+      "sha256": "e1de596f193e7f436f4ac125a167654d34335a12016b9870bc3d39b6f1242390"
+    },
+    {
+      "path": "Gemini新增综合报告_逐项处置_GSR-01_20261203.json",
+      "bytes": 29792,
+      "sha256": "c3308b217f4d4b004cccc0fb009a76063d11c2fa078f62d7647eb3ed64597e4b"
+    },
+    {
+      "path": "baseline/PLAN-R3_有界一致性复核记录.md",
+      "bytes": 2808,
+      "sha256": "5990cd106ed0dd57556546e32c0cac7edde788ed17f6f172375ed811c69deed5"
+    },
+    {
+      "path": "baseline/统一升级方案_作者修订稿_PLAN-R3_20261203.md",
+      "bytes": 50560,
+      "sha256": "2d686cf44913cf8178995e9469b5e9888e13d5fcb0366582a19e1d51fa089124"
+    },
+    {
+      "path": "evidence/artifact_checks.json",
+      "bytes": 808,
+      "sha256": "402da13e8b3d2916cc07c5ca7249d29bf7768858580195113404950891dd20dd"
+    },
+    {
+      "path": "evidence/read_chunks.json",
+      "bytes": 607,
+      "sha256": "4e267788e19e394d31758d6c38a6d4ea982e295e95591bfd04bff95d323def33"
+    },
+    {
+      "path": "evidence/root_source_receipts.json",
+      "bytes": 3531,
+      "sha256": "9f8667f5fb8a01ef3088047e3f5fc1363f3cbcad13c3d757f6245c8c13af7054"
+    },
+    {
+      "path": "inputs/Gemini_4_Carbon_High_四报告复核与防跑偏独立调研_20261203.md",
+      "bytes": 136326,
+      "sha256": "2aa955194b171f9910126e734822c08c62277e13335e51d0ba8b914f3c44c06b"
+    },
+    {
+      "path": "workers/evidence_coverage.md",
+      "bytes": 20354,
+      "sha256": "2e708dc9d535ee8bdc6380395209a9f0cb3582dbbef892d2745aac57c493452d"
+    },
+    {
+      "path": "workers/source_check.md",
+      "bytes": 14871,
+      "sha256": "441ecf89ea44ca1c169d25da7b5b016248a1d25d4974d3e74080a1bebd79c4b9"
+    },
+    {
+      "path": "workers/source_evidence/source_receipts.json",
+      "bytes": 9993,
+      "sha256": "7b4924b81df6a3450ac44a7a10c95b9e2d9e59b74eb88b60d50ccd3d571d16b7"
+    },
+    {
+      "path": "workers/state_review.md",
+      "bytes": 37411,
+      "sha256": "0852400fda0e9cfd0aabf229fc53941d81bb4fe50e9ec535ff0a0045f4f26aa7"
+    },
+    {
+      "path": "拟增补条款_GSR-01_20261203.md",
+      "bytes": 7870,
+      "sha256": "d7980f1ae9856537e45f274645793c1c5eb069de8ec1a6573358946754200faf"
+    }
+  ]
+}

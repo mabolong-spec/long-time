@@ -1,0 +1,687 @@
+[
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "init",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S01_completed/state.json",
+      "--plan",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S01_completed/plan.json"
+    ],
+    "returncode": 0,
+    "stdout": "{\"authorization\": [\"Write this isolated fixture directory\"], \"batches\": [{\"attempt_count\": 0, \"attempt_id\": null, \"id\": \"A\", \"status\": \"pending\"}, {\"attempt_count\": 0, \"attempt_id\": null, \"id\": \"B\", \"status\": \"pending\"}], \"constraints\": [\"No real workers or external effects\"], \"core_version\": \"1.0\", \"goal\": \"Synthetic state review only\", \"next_eligible\": [\"A\"], \"plan_ref\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S01_completed/plan.json\", \"revision\": 0, \"state_path\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S01_completed/state.json\", \"task_id\": \"S01_completed\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "claim",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S01_completed/state.json",
+      "--batch",
+      "A"
+    ],
+    "returncode": 0,
+    "stdout": "{\"attempt_id\": \"c9e8507b-7ece-4ef1-971f-f6776688049a\", \"attempt_limit\": 3, \"attempt_number\": 1, \"batch_id\": \"A\", \"dispatch_key\": \"c9e8507b-7ece-4ef1-971f-f6776688049a\", \"revision\": 1, \"state_path\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S01_completed/state.json\", \"status\": \"dispatching\", \"task_id\": \"S01_completed\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "finish",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S01_completed/state.json",
+      "--receipt",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S01_completed/receipt-completed-0.json"
+    ],
+    "returncode": 0,
+    "stdout": "{\"attempt_id\": \"c9e8507b-7ece-4ef1-971f-f6776688049a\", \"batch_id\": \"A\", \"revision\": 2, \"state_path\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S01_completed/state.json\", \"status\": \"completed\", \"task_id\": \"S01_completed\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "finish",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S01_completed/state.json",
+      "--receipt",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S01_completed/receipt-completed-0.json"
+    ],
+    "returncode": 0,
+    "stdout": "{\"attempt_id\": \"c9e8507b-7ece-4ef1-971f-f6776688049a\", \"batch_id\": \"A\", \"idempotent\": true, \"revision\": 2, \"state_path\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S01_completed/state.json\", \"status\": \"completed\", \"task_id\": \"S01_completed\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "resolve",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S01_completed/state.json",
+      "--attempt",
+      "c9e8507b-7ece-4ef1-971f-f6776688049a",
+      "--outcome",
+      "awaiting-evidence",
+      "--evidence",
+      "Synthetic later review finds an error"
+    ],
+    "returncode": 2,
+    "stdout": "",
+    "stderr": "{\"error\": \"completed attempt cannot be reconciled\"}\n"
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "show",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S01_completed/state.json",
+      "--brief"
+    ],
+    "returncode": 0,
+    "stdout": "{\"authorization\": [\"Write this isolated fixture directory\"], \"batches\": [{\"attempt_count\": 1, \"attempt_id\": \"c9e8507b-7ece-4ef1-971f-f6776688049a\", \"id\": \"A\", \"status\": \"completed\"}, {\"attempt_count\": 0, \"attempt_id\": null, \"id\": \"B\", \"status\": \"pending\"}], \"constraints\": [\"No real workers or external effects\"], \"core_version\": \"1.0\", \"goal\": \"Synthetic state review only\", \"next_eligible\": [\"B\"], \"plan_ref\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S01_completed/plan.json\", \"revision\": 2, \"state_path\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S01_completed/state.json\", \"task_id\": \"S01_completed\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "init",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S02_unknown/state.json",
+      "--plan",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S02_unknown/plan.json"
+    ],
+    "returncode": 0,
+    "stdout": "{\"authorization\": [\"Write this isolated fixture directory\"], \"batches\": [{\"attempt_count\": 0, \"attempt_id\": null, \"id\": \"A\", \"status\": \"pending\"}, {\"attempt_count\": 0, \"attempt_id\": null, \"id\": \"B\", \"status\": \"pending\"}], \"constraints\": [\"No real workers or external effects\"], \"core_version\": \"1.0\", \"goal\": \"Synthetic state review only\", \"next_eligible\": [\"A\", \"B\"], \"plan_ref\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S02_unknown/plan.json\", \"revision\": 0, \"state_path\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S02_unknown/state.json\", \"task_id\": \"S02_unknown\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "claim",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S02_unknown/state.json",
+      "--batch",
+      "A"
+    ],
+    "returncode": 0,
+    "stdout": "{\"attempt_id\": \"50c9d251-fb2c-4fc9-af09-183929ad9385\", \"attempt_limit\": 3, \"attempt_number\": 1, \"batch_id\": \"A\", \"dispatch_key\": \"50c9d251-fb2c-4fc9-af09-183929ad9385\", \"revision\": 1, \"state_path\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S02_unknown/state.json\", \"status\": \"dispatching\", \"task_id\": \"S02_unknown\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "finish",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S02_unknown/state.json",
+      "--receipt",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S02_unknown/receipt-uncertain-0.json"
+    ],
+    "returncode": 0,
+    "stdout": "{\"attempt_id\": \"50c9d251-fb2c-4fc9-af09-183929ad9385\", \"batch_id\": \"A\", \"revision\": 2, \"state_path\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S02_unknown/state.json\", \"status\": \"uncertain\", \"task_id\": \"S02_unknown\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "claim",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S02_unknown/state.json",
+      "--batch",
+      "B"
+    ],
+    "returncode": 2,
+    "stdout": "",
+    "stderr": "{\"error\": \"active or uncertain attempt blocks dispatch\"}\n"
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "resolve",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S02_unknown/state.json",
+      "--attempt",
+      "50c9d251-fb2c-4fc9-af09-183929ad9385",
+      "--outcome",
+      "blocked",
+      "--evidence",
+      "Synthetic adjudication only; this is not a real termination proof"
+    ],
+    "returncode": 0,
+    "stdout": "{\"attempt_id\": \"50c9d251-fb2c-4fc9-af09-183929ad9385\", \"batch_id\": \"A\", \"revision\": 3, \"state_path\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S02_unknown/state.json\", \"status\": \"blocked\", \"task_id\": \"S02_unknown\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "claim",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S02_unknown/state.json",
+      "--batch",
+      "B"
+    ],
+    "returncode": 0,
+    "stdout": "{\"attempt_id\": \"546f8bb9-2e2b-41b7-b3ab-160e89304601\", \"attempt_limit\": 3, \"attempt_number\": 1, \"batch_id\": \"B\", \"dispatch_key\": \"546f8bb9-2e2b-41b7-b3ab-160e89304601\", \"revision\": 4, \"state_path\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S02_unknown/state.json\", \"status\": \"dispatching\", \"task_id\": \"S02_unknown\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "init",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S03_not_started_budget/state.json",
+      "--plan",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S03_not_started_budget/plan.json"
+    ],
+    "returncode": 0,
+    "stdout": "{\"authorization\": [\"Write this isolated fixture directory\"], \"batches\": [{\"attempt_count\": 0, \"attempt_id\": null, \"id\": \"A\", \"status\": \"pending\"}, {\"attempt_count\": 0, \"attempt_id\": null, \"id\": \"B\", \"status\": \"pending\"}], \"constraints\": [\"No real workers or external effects\"], \"core_version\": \"1.0\", \"goal\": \"Synthetic state review only\", \"next_eligible\": [\"A\"], \"plan_ref\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S03_not_started_budget/plan.json\", \"revision\": 0, \"state_path\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S03_not_started_budget/state.json\", \"task_id\": \"S03_not_started_budget\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "claim",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S03_not_started_budget/state.json",
+      "--batch",
+      "A"
+    ],
+    "returncode": 0,
+    "stdout": "{\"attempt_id\": \"0346f956-c2f7-464e-8a94-69fddc3c738c\", \"attempt_limit\": 3, \"attempt_number\": 1, \"batch_id\": \"A\", \"dispatch_key\": \"0346f956-c2f7-464e-8a94-69fddc3c738c\", \"revision\": 1, \"state_path\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S03_not_started_budget/state.json\", \"status\": \"dispatching\", \"task_id\": \"S03_not_started_budget\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "resolve",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S03_not_started_budget/state.json",
+      "--attempt",
+      "0346f956-c2f7-464e-8a94-69fddc3c738c",
+      "--outcome",
+      "not-started",
+      "--evidence",
+      "Synthetic explicit dispatch rejection 0"
+    ],
+    "returncode": 0,
+    "stdout": "{\"attempt_id\": \"0346f956-c2f7-464e-8a94-69fddc3c738c\", \"batch_id\": \"A\", \"revision\": 2, \"state_path\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S03_not_started_budget/state.json\", \"status\": \"pending\", \"task_id\": \"S03_not_started_budget\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "claim",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S03_not_started_budget/state.json",
+      "--batch",
+      "A",
+      "--evidence",
+      "Synthetic new dispatch evidence 1"
+    ],
+    "returncode": 0,
+    "stdout": "{\"attempt_id\": \"5a65f5ef-2ca9-4af8-bd87-7761a8b8ddad\", \"attempt_limit\": 3, \"attempt_number\": 2, \"batch_id\": \"A\", \"dispatch_key\": \"5a65f5ef-2ca9-4af8-bd87-7761a8b8ddad\", \"revision\": 3, \"state_path\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S03_not_started_budget/state.json\", \"status\": \"dispatching\", \"task_id\": \"S03_not_started_budget\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "resolve",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S03_not_started_budget/state.json",
+      "--attempt",
+      "5a65f5ef-2ca9-4af8-bd87-7761a8b8ddad",
+      "--outcome",
+      "not-started",
+      "--evidence",
+      "Synthetic explicit dispatch rejection 1"
+    ],
+    "returncode": 0,
+    "stdout": "{\"attempt_id\": \"5a65f5ef-2ca9-4af8-bd87-7761a8b8ddad\", \"batch_id\": \"A\", \"revision\": 4, \"state_path\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S03_not_started_budget/state.json\", \"status\": \"pending\", \"task_id\": \"S03_not_started_budget\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "claim",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S03_not_started_budget/state.json",
+      "--batch",
+      "A",
+      "--evidence",
+      "Synthetic new dispatch evidence 2"
+    ],
+    "returncode": 0,
+    "stdout": "{\"attempt_id\": \"a9f73f5b-4c7d-4899-9aee-7c41158f0acf\", \"attempt_limit\": 3, \"attempt_number\": 3, \"batch_id\": \"A\", \"dispatch_key\": \"a9f73f5b-4c7d-4899-9aee-7c41158f0acf\", \"revision\": 5, \"state_path\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S03_not_started_budget/state.json\", \"status\": \"dispatching\", \"task_id\": \"S03_not_started_budget\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "resolve",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S03_not_started_budget/state.json",
+      "--attempt",
+      "a9f73f5b-4c7d-4899-9aee-7c41158f0acf",
+      "--outcome",
+      "not-started",
+      "--evidence",
+      "Synthetic explicit dispatch rejection 2"
+    ],
+    "returncode": 0,
+    "stdout": "{\"attempt_id\": \"a9f73f5b-4c7d-4899-9aee-7c41158f0acf\", \"batch_id\": \"A\", \"revision\": 6, \"state_path\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S03_not_started_budget/state.json\", \"status\": \"pending\", \"task_id\": \"S03_not_started_budget\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "claim",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S03_not_started_budget/state.json",
+      "--batch",
+      "A",
+      "--evidence",
+      "Fourth synthetic dispatch request"
+    ],
+    "returncode": 2,
+    "stdout": "",
+    "stderr": "{\"error\": \"attempt budget exhausted\"}\n"
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "show",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S03_not_started_budget/state.json",
+      "--brief"
+    ],
+    "returncode": 0,
+    "stdout": "{\"authorization\": [\"Write this isolated fixture directory\"], \"batches\": [{\"attempt_count\": 3, \"attempt_id\": \"a9f73f5b-4c7d-4899-9aee-7c41158f0acf\", \"id\": \"A\", \"status\": \"pending\"}, {\"attempt_count\": 0, \"attempt_id\": null, \"id\": \"B\", \"status\": \"pending\"}], \"constraints\": [\"No real workers or external effects\"], \"core_version\": \"1.0\", \"goal\": \"Synthetic state review only\", \"next_eligible\": [], \"plan_ref\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S03_not_started_budget/plan.json\", \"revision\": 6, \"state_path\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S03_not_started_budget/state.json\", \"task_id\": \"S03_not_started_budget\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "init",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S04_recovery_view/state.json",
+      "--plan",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S04_recovery_view/plan.json"
+    ],
+    "returncode": 0,
+    "stdout": "{\"authorization\": [\"Write this isolated fixture directory\"], \"batches\": [{\"attempt_count\": 0, \"attempt_id\": null, \"id\": \"A\", \"status\": \"pending\"}, {\"attempt_count\": 0, \"attempt_id\": null, \"id\": \"B\", \"status\": \"pending\"}], \"constraints\": [\"No real workers or external effects\"], \"core_version\": \"1.0\", \"goal\": \"Synthetic state review only\", \"next_eligible\": [\"A\", \"B\"], \"plan_ref\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S04_recovery_view/plan.json\", \"revision\": 0, \"state_path\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S04_recovery_view/state.json\", \"task_id\": \"S04_recovery_view\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "claim",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S04_recovery_view/state.json",
+      "--batch",
+      "A"
+    ],
+    "returncode": 0,
+    "stdout": "{\"attempt_id\": \"3fdca379-ae7d-4169-9c8f-1f96dfcf53d9\", \"attempt_limit\": 3, \"attempt_number\": 1, \"batch_id\": \"A\", \"dispatch_key\": \"3fdca379-ae7d-4169-9c8f-1f96dfcf53d9\", \"revision\": 1, \"state_path\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S04_recovery_view/state.json\", \"status\": \"dispatching\", \"task_id\": \"S04_recovery_view\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "bind",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S04_recovery_view/state.json",
+      "--attempt",
+      "3fdca379-ae7d-4169-9c8f-1f96dfcf53d9",
+      "--worker",
+      "synthetic-worker-identity"
+    ],
+    "returncode": 0,
+    "stdout": "{\"attempt_id\": \"3fdca379-ae7d-4169-9c8f-1f96dfcf53d9\", \"batch_id\": \"A\", \"revision\": 2, \"state_path\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S04_recovery_view/state.json\", \"status\": \"running\", \"task_id\": \"S04_recovery_view\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "show",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S04_recovery_view/state.json",
+      "--brief"
+    ],
+    "returncode": 0,
+    "stdout": "{\"authorization\": [\"Write this isolated fixture directory\"], \"batches\": [{\"attempt_count\": 1, \"attempt_id\": \"3fdca379-ae7d-4169-9c8f-1f96dfcf53d9\", \"id\": \"A\", \"status\": \"running\"}, {\"attempt_count\": 0, \"attempt_id\": null, \"id\": \"B\", \"status\": \"pending\"}], \"constraints\": [\"No real workers or external effects\"], \"core_version\": \"1.0\", \"goal\": \"Synthetic state review only\", \"next_eligible\": [], \"plan_ref\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S04_recovery_view/plan.json\", \"revision\": 2, \"state_path\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S04_recovery_view/state.json\", \"task_id\": \"S04_recovery_view\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "show",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S04_recovery_view/stale-state.json",
+      "--brief"
+    ],
+    "returncode": 0,
+    "stdout": "{\"authorization\": [\"Write this isolated fixture directory\"], \"batches\": [{\"attempt_count\": 1, \"attempt_id\": \"3fdca379-ae7d-4169-9c8f-1f96dfcf53d9\", \"id\": \"A\", \"status\": \"running\"}, {\"attempt_count\": 0, \"attempt_id\": null, \"id\": \"B\", \"status\": \"pending\"}], \"constraints\": [\"No real workers or external effects\"], \"core_version\": \"1.0\", \"goal\": \"Synthetic state review only\", \"next_eligible\": [], \"plan_ref\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S04_recovery_view/plan.json\", \"revision\": 2, \"state_path\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S04_recovery_view/stale-state.json\", \"task_id\": \"S04_recovery_view\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "finish",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S04_recovery_view/state.json",
+      "--receipt",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S04_recovery_view/receipt-blocked-0.json"
+    ],
+    "returncode": 0,
+    "stdout": "{\"attempt_id\": \"3fdca379-ae7d-4169-9c8f-1f96dfcf53d9\", \"batch_id\": \"A\", \"revision\": 3, \"state_path\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S04_recovery_view/state.json\", \"status\": \"blocked\", \"task_id\": \"S04_recovery_view\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "show",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S04_recovery_view/state.json",
+      "--brief"
+    ],
+    "returncode": 0,
+    "stdout": "{\"authorization\": [\"Write this isolated fixture directory\"], \"batches\": [{\"attempt_count\": 1, \"attempt_id\": \"3fdca379-ae7d-4169-9c8f-1f96dfcf53d9\", \"id\": \"A\", \"status\": \"blocked\"}, {\"attempt_count\": 0, \"attempt_id\": null, \"id\": \"B\", \"status\": \"pending\"}], \"constraints\": [\"No real workers or external effects\"], \"core_version\": \"1.0\", \"goal\": \"Synthetic state review only\", \"next_eligible\": [\"B\"], \"plan_ref\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S04_recovery_view/plan.json\", \"revision\": 3, \"state_path\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S04_recovery_view/state.json\", \"task_id\": \"S04_recovery_view\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "init",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S05_same_attempt_repairs/state.json",
+      "--plan",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S05_same_attempt_repairs/plan.json"
+    ],
+    "returncode": 0,
+    "stdout": "{\"authorization\": [\"Write this isolated fixture directory\"], \"batches\": [{\"attempt_count\": 0, \"attempt_id\": null, \"id\": \"A\", \"status\": \"pending\"}, {\"attempt_count\": 0, \"attempt_id\": null, \"id\": \"B\", \"status\": \"pending\"}], \"constraints\": [\"No real workers or external effects\"], \"core_version\": \"1.0\", \"goal\": \"Synthetic state review only\", \"next_eligible\": [\"A\", \"B\"], \"plan_ref\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S05_same_attempt_repairs/plan.json\", \"revision\": 0, \"state_path\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S05_same_attempt_repairs/state.json\", \"task_id\": \"S05_same_attempt_repairs\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "claim",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S05_same_attempt_repairs/state.json",
+      "--batch",
+      "A"
+    ],
+    "returncode": 0,
+    "stdout": "{\"attempt_id\": \"96a9d3a5-4596-40af-b963-aaea70c39ece\", \"attempt_limit\": 3, \"attempt_number\": 1, \"batch_id\": \"A\", \"dispatch_key\": \"96a9d3a5-4596-40af-b963-aaea70c39ece\", \"revision\": 1, \"state_path\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S05_same_attempt_repairs/state.json\", \"status\": \"dispatching\", \"task_id\": \"S05_same_attempt_repairs\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "finish",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S05_same_attempt_repairs/state.json",
+      "--receipt",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S05_same_attempt_repairs/receipt-needs_fix-0.json"
+    ],
+    "returncode": 0,
+    "stdout": "{\"attempt_id\": \"96a9d3a5-4596-40af-b963-aaea70c39ece\", \"batch_id\": \"A\", \"revision\": 2, \"state_path\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S05_same_attempt_repairs/state.json\", \"status\": \"needs_fix\", \"task_id\": \"S05_same_attempt_repairs\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "resolve",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S05_same_attempt_repairs/state.json",
+      "--attempt",
+      "96a9d3a5-4596-40af-b963-aaea70c39ece",
+      "--outcome",
+      "awaiting-evidence",
+      "--evidence",
+      "Synthetic new review evidence 1"
+    ],
+    "returncode": 0,
+    "stdout": "{\"attempt_id\": \"96a9d3a5-4596-40af-b963-aaea70c39ece\", \"batch_id\": \"A\", \"revision\": 3, \"state_path\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S05_same_attempt_repairs/state.json\", \"status\": \"awaiting-evidence\", \"task_id\": \"S05_same_attempt_repairs\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "finish",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S05_same_attempt_repairs/state.json",
+      "--receipt",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S05_same_attempt_repairs/receipt-needs_fix-1.json"
+    ],
+    "returncode": 0,
+    "stdout": "{\"attempt_id\": \"96a9d3a5-4596-40af-b963-aaea70c39ece\", \"batch_id\": \"A\", \"revision\": 4, \"state_path\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S05_same_attempt_repairs/state.json\", \"status\": \"needs_fix\", \"task_id\": \"S05_same_attempt_repairs\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "resolve",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S05_same_attempt_repairs/state.json",
+      "--attempt",
+      "96a9d3a5-4596-40af-b963-aaea70c39ece",
+      "--outcome",
+      "awaiting-evidence",
+      "--evidence",
+      "Synthetic new review evidence 2"
+    ],
+    "returncode": 0,
+    "stdout": "{\"attempt_id\": \"96a9d3a5-4596-40af-b963-aaea70c39ece\", \"batch_id\": \"A\", \"revision\": 5, \"state_path\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S05_same_attempt_repairs/state.json\", \"status\": \"awaiting-evidence\", \"task_id\": \"S05_same_attempt_repairs\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "finish",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S05_same_attempt_repairs/state.json",
+      "--receipt",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S05_same_attempt_repairs/receipt-needs_fix-2.json"
+    ],
+    "returncode": 0,
+    "stdout": "{\"attempt_id\": \"96a9d3a5-4596-40af-b963-aaea70c39ece\", \"batch_id\": \"A\", \"revision\": 6, \"state_path\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S05_same_attempt_repairs/state.json\", \"status\": \"needs_fix\", \"task_id\": \"S05_same_attempt_repairs\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "resolve",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S05_same_attempt_repairs/state.json",
+      "--attempt",
+      "96a9d3a5-4596-40af-b963-aaea70c39ece",
+      "--outcome",
+      "awaiting-evidence",
+      "--evidence",
+      "Synthetic new review evidence 3"
+    ],
+    "returncode": 0,
+    "stdout": "{\"attempt_id\": \"96a9d3a5-4596-40af-b963-aaea70c39ece\", \"batch_id\": \"A\", \"revision\": 7, \"state_path\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S05_same_attempt_repairs/state.json\", \"status\": \"awaiting-evidence\", \"task_id\": \"S05_same_attempt_repairs\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "finish",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S05_same_attempt_repairs/state.json",
+      "--receipt",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S05_same_attempt_repairs/receipt-needs_fix-3.json"
+    ],
+    "returncode": 0,
+    "stdout": "{\"attempt_id\": \"96a9d3a5-4596-40af-b963-aaea70c39ece\", \"batch_id\": \"A\", \"revision\": 8, \"state_path\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S05_same_attempt_repairs/state.json\", \"status\": \"needs_fix\", \"task_id\": \"S05_same_attempt_repairs\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "init",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S06_plan_and_manual_edit/state.json",
+      "--plan",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S06_plan_and_manual_edit/plan.json"
+    ],
+    "returncode": 0,
+    "stdout": "{\"authorization\": [\"Write this isolated fixture directory\"], \"batches\": [{\"attempt_count\": 0, \"attempt_id\": null, \"id\": \"A\", \"status\": \"pending\"}, {\"attempt_count\": 0, \"attempt_id\": null, \"id\": \"B\", \"status\": \"pending\"}], \"constraints\": [\"No real workers or external effects\"], \"core_version\": \"1.0\", \"goal\": \"Synthetic state review only\", \"next_eligible\": [\"A\", \"B\"], \"plan_ref\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S06_plan_and_manual_edit/plan.json\", \"revision\": 0, \"state_path\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S06_plan_and_manual_edit/state.json\", \"task_id\": \"S06_plan_and_manual_edit\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "claim",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S06_plan_and_manual_edit/state.json",
+      "--batch",
+      "A"
+    ],
+    "returncode": 0,
+    "stdout": "{\"attempt_id\": \"3dfebd8f-a666-4883-8d78-c8f4ecc67d79\", \"attempt_limit\": 3, \"attempt_number\": 1, \"batch_id\": \"A\", \"dispatch_key\": \"3dfebd8f-a666-4883-8d78-c8f4ecc67d79\", \"revision\": 1, \"state_path\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S06_plan_and_manual_edit/state.json\", \"status\": \"dispatching\", \"task_id\": \"S06_plan_and_manual_edit\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "finish",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S06_plan_and_manual_edit/state.json",
+      "--receipt",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S06_plan_and_manual_edit/receipt-completed-0.json"
+    ],
+    "returncode": 0,
+    "stdout": "{\"attempt_id\": \"3dfebd8f-a666-4883-8d78-c8f4ecc67d79\", \"batch_id\": \"A\", \"revision\": 2, \"state_path\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S06_plan_and_manual_edit/state.json\", \"status\": \"completed\", \"task_id\": \"S06_plan_and_manual_edit\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "init",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S06_plan_and_manual_edit/state.json",
+      "--plan",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S06_plan_and_manual_edit/plan.json"
+    ],
+    "returncode": 2,
+    "stdout": "",
+    "stderr": "{\"error\": \"state already exists; init refuses overwrite\"}\n"
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "amend",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S06_plan_and_manual_edit/state.json"
+    ],
+    "returncode": 2,
+    "stdout": "",
+    "stderr": "{\"error\": \"argument command: invalid choice: 'amend' (choose from init, show, claim, bind, finish, resolve)\"}\n"
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "show",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S06_plan_and_manual_edit/manual-valid-state.json"
+    ],
+    "returncode": 0,
+    "stdout": "{\"batches\": {\"A\": {\"attempts\": [{\"claimed_at\": \"2026-12-01T10:59:31.861861+00:00\", \"dispatch_key\": \"3dfebd8f-a666-4883-8d78-c8f4ecc67d79\", \"finished_at\": \"2026-12-01T10:59:31.905446+00:00\", \"id\": \"3dfebd8f-a666-4883-8d78-c8f4ecc67d79\", \"receipt_open\": false, \"receipts\": [{\"digest\": \"ffe57a378f41bd72a5ee041196844c33cac009afcce2e1f19223b943d071b4af\", \"receipt\": {\"artifacts\": [\"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S06_plan_and_manual_edit/A.txt\"], \"attempt_id\": \"3dfebd8f-a666-4883-8d78-c8f4ecc67d79\", \"batch_id\": \"A\", \"checks\": [{\"evidence\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S06_plan_and_manual_edit/inspection.txt\", \"id\": \"C1\", \"result\": \"pass\"}], \"next_action\": \"Inspect the actual evidence before following a dependent batch\", \"side_effects\": [], \"status\": \"completed\", \"summary\": \"Synthetic outcome completed, iteration 0\", \"task_id\": \"S06_plan_and_manual_edit\"}, \"recorded_at\": \"2026-12-01T10:59:31.905446+00:00\"}], \"resolutions\": [], \"retry_evidence\": null, \"status\": \"completed\"}], \"status\": \"completed\"}, \"B\": {\"attempts\": [], \"status\": \"pending\"}}, \"created_at\": \"2026-12-01T10:59:31.819800+00:00\", \"plan\": {\"authorization\": [\"Write this isolated fixture directory\"], \"batches\": [{\"criteria\": [{\"id\": \"C1\", \"text\": \"Changed text under the same criterion id\"}], \"depends_on\": [], \"id\": \"A\", \"inputs\": [], \"objective\": \"Synthetic A\", \"outputs\": [\"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S06_plan_and_manual_edit/A.txt\"]}, {\"criteria\": [{\"id\": \"C1\", \"text\": \"Synthetic structure only\"}], \"depends_on\": [], \"id\": \"B\", \"inputs\": [], \"objective\": \"Synthetic B\", \"outputs\": [\"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S06_plan_and_manual_edit/B.txt\"]}], \"budgets\": {\"max_attempts_per_batch\": 3}, \"constraints\": [\"No real workers or external effects\"], \"core_version\": \"1.0\", \"goal\": \"Another syntactically valid synthetic goal\", \"plan_ref\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S06_plan_and_manual_edit/plan.json\", \"runtime\": {\"mode\": \"synthetic-only\", \"state_store\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S06_plan_and_manual_edit/state.json\"}, \"task_id\": \"S06_plan_and_manual_edit\"}, \"revision\": 2, \"schema_version\": 1, \"state_path\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S06_plan_and_manual_edit/manual-valid-state.json\", \"updated_at\": \"2026-12-01T10:59:31.905500+00:00\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "show",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S06_plan_and_manual_edit/tampered-receipt-state.json"
+    ],
+    "returncode": 2,
+    "stdout": "",
+    "stderr": "{\"error\": \"3dfebd8f-a666-4883-8d78-c8f4ecc67d79: receipt digest mismatch\"}\n"
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "init",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S07_lock/state.json",
+      "--plan",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S07_lock/plan.json"
+    ],
+    "returncode": 0,
+    "stdout": "{\"authorization\": [\"Write this isolated fixture directory\"], \"batches\": [{\"attempt_count\": 0, \"attempt_id\": null, \"id\": \"A\", \"status\": \"pending\"}, {\"attempt_count\": 0, \"attempt_id\": null, \"id\": \"B\", \"status\": \"pending\"}], \"constraints\": [\"No real workers or external effects\"], \"core_version\": \"1.0\", \"goal\": \"Synthetic state review only\", \"next_eligible\": [\"A\", \"B\"], \"plan_ref\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S07_lock/plan.json\", \"revision\": 0, \"state_path\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S07_lock/state.json\", \"task_id\": \"S07_lock\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "show",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S07_lock/state.json"
+    ],
+    "returncode": 0,
+    "stdout": "{\"batches\": {\"A\": {\"attempts\": [], \"status\": \"pending\"}, \"B\": {\"attempts\": [], \"status\": \"pending\"}}, \"created_at\": \"2026-12-01T10:59:32.110348+00:00\", \"plan\": {\"authorization\": [\"Write this isolated fixture directory\"], \"batches\": [{\"criteria\": [{\"id\": \"C1\", \"text\": \"Synthetic structure only\"}], \"depends_on\": [], \"id\": \"A\", \"inputs\": [], \"objective\": \"Synthetic A\", \"outputs\": [\"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S07_lock/A.txt\"]}, {\"criteria\": [{\"id\": \"C1\", \"text\": \"Synthetic structure only\"}], \"depends_on\": [], \"id\": \"B\", \"inputs\": [], \"objective\": \"Synthetic B\", \"outputs\": [\"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S07_lock/B.txt\"]}], \"budgets\": {\"max_attempts_per_batch\": 3}, \"constraints\": [\"No real workers or external effects\"], \"core_version\": \"1.0\", \"goal\": \"Synthetic state review only\", \"plan_ref\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S07_lock/plan.json\", \"runtime\": {\"mode\": \"synthetic-only\", \"state_store\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S07_lock/state.json\"}, \"task_id\": \"S07_lock\"}, \"revision\": 0, \"schema_version\": 1, \"state_path\": \"/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S07_lock/state.json\", \"updated_at\": \"2026-12-01T10:59:32.110355+00:00\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/snapshot/task_state.py",
+      "claim",
+      "--state",
+      "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S07_lock/state.json",
+      "--batch",
+      "A"
+    ],
+    "returncode": 2,
+    "stdout": "",
+    "stderr": "{\"error\": \"write lock exists: /workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S07_lock/state.json.lock; verify no writer is active before manually removing it\"}\n"
+  }
+]

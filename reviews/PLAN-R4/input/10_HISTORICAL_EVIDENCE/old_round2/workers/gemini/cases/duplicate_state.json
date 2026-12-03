@@ -1,0 +1,47 @@
+{
+  "batches": {
+    "B1": {
+      "attempts": [],
+      "status": "pending"
+    }
+  },
+  "created_at": "2026-12-02T19:40:54.810719+00:00",
+  "plan": {
+    "authorization": [
+      "仅本轮隔离记录测试"
+    ],
+    "batches": [
+      {
+        "criteria": [
+          {
+            "id": "C1",
+            "text": "结构检查"
+          }
+        ],
+        "depends_on": [],
+        "id": "B1",
+        "inputs": [],
+        "objective": "记录转换测试",
+        "outputs": [
+          "fixture.txt"
+        ]
+      }
+    ],
+    "budgets": {
+      "max_attempts_per_batch": 3
+    },
+    "constraints": [
+      "只写隔离目录"
+    ],
+    "core_version": "1.0",
+    "goal": "后键覆盖",
+    "plan_ref": "isolated fixture",
+    "runtime": {
+      "mode": "fixture"
+    },
+    "task_id": "G-confirm"
+  },
+  "revision": 0,
+  "schema_version": 1,
+  "updated_at": "2026-12-02T19:40:54.810728+00:00"
+}

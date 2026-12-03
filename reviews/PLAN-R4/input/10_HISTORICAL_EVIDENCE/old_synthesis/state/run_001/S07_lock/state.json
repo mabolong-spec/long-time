@@ -1,0 +1,67 @@
+{
+  "batches": {
+    "A": {
+      "attempts": [],
+      "status": "pending"
+    },
+    "B": {
+      "attempts": [],
+      "status": "pending"
+    }
+  },
+  "created_at": "2026-12-01T10:59:32.110348+00:00",
+  "plan": {
+    "authorization": [
+      "Write this isolated fixture directory"
+    ],
+    "batches": [
+      {
+        "criteria": [
+          {
+            "id": "C1",
+            "text": "Synthetic structure only"
+          }
+        ],
+        "depends_on": [],
+        "id": "A",
+        "inputs": [],
+        "objective": "Synthetic A",
+        "outputs": [
+          "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S07_lock/A.txt"
+        ]
+      },
+      {
+        "criteria": [
+          {
+            "id": "C1",
+            "text": "Synthetic structure only"
+          }
+        ],
+        "depends_on": [],
+        "id": "B",
+        "inputs": [],
+        "objective": "Synthetic B",
+        "outputs": [
+          "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S07_lock/B.txt"
+        ]
+      }
+    ],
+    "budgets": {
+      "max_attempts_per_batch": 3
+    },
+    "constraints": [
+      "No real workers or external effects"
+    ],
+    "core_version": "1.0",
+    "goal": "Synthetic state review only",
+    "plan_ref": "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S07_lock/plan.json",
+    "runtime": {
+      "mode": "synthetic-only",
+      "state_store": "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S07_lock/state.json"
+    },
+    "task_id": "S07_lock"
+  },
+  "revision": 0,
+  "schema_version": 1,
+  "updated_at": "2026-12-01T10:59:32.110355+00:00"
+}

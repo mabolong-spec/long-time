@@ -1,0 +1,7 @@
+# Preserve exact review-file bytes across Windows Git line-ending settings.
+/.gitattributes -text
+/README.md -text
+/00_START_HERE.md -text
+/MANIFEST.json -text
+/reviews/PLAN-R4/** -text
+/archive/EXT-DRIFT-GH-02/** -text

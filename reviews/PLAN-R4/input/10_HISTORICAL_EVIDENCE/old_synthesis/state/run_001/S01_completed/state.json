@@ -1,0 +1,105 @@
+{
+  "batches": {
+    "A": {
+      "attempts": [
+        {
+          "claimed_at": "2026-12-01T10:59:30.278555+00:00",
+          "dispatch_key": "c9e8507b-7ece-4ef1-971f-f6776688049a",
+          "finished_at": "2026-12-01T10:59:30.316913+00:00",
+          "id": "c9e8507b-7ece-4ef1-971f-f6776688049a",
+          "receipt_open": false,
+          "receipts": [
+            {
+              "digest": "5193ca24bb4588449065085871e9e18d271166d7438909131c03f49b5ba17930",
+              "receipt": {
+                "artifacts": [
+                  "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S01_completed/A.txt"
+                ],
+                "attempt_id": "c9e8507b-7ece-4ef1-971f-f6776688049a",
+                "batch_id": "A",
+                "checks": [
+                  {
+                    "evidence": "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S01_completed/inspection.txt",
+                    "id": "C1",
+                    "result": "pass"
+                  }
+                ],
+                "next_action": "Inspect the actual evidence before following a dependent batch",
+                "side_effects": [],
+                "status": "completed",
+                "summary": "Synthetic outcome completed, iteration 0",
+                "task_id": "S01_completed"
+              },
+              "recorded_at": "2026-12-01T10:59:30.316913+00:00"
+            }
+          ],
+          "resolutions": [],
+          "retry_evidence": null,
+          "status": "completed"
+        }
+      ],
+      "status": "completed"
+    },
+    "B": {
+      "attempts": [],
+      "status": "pending"
+    }
+  },
+  "created_at": "2026-12-01T10:59:30.214481+00:00",
+  "plan": {
+    "authorization": [
+      "Write this isolated fixture directory"
+    ],
+    "batches": [
+      {
+        "criteria": [
+          {
+            "id": "C1",
+            "text": "Synthetic structure only"
+          }
+        ],
+        "depends_on": [],
+        "id": "A",
+        "inputs": [],
+        "objective": "Synthetic A",
+        "outputs": [
+          "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S01_completed/A.txt"
+        ]
+      },
+      {
+        "criteria": [
+          {
+            "id": "C1",
+            "text": "Synthetic structure only"
+          }
+        ],
+        "depends_on": [
+          "A"
+        ],
+        "id": "B",
+        "inputs": [],
+        "objective": "Synthetic B",
+        "outputs": [
+          "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S01_completed/B.txt"
+        ]
+      }
+    ],
+    "budgets": {
+      "max_attempts_per_batch": 3
+    },
+    "constraints": [
+      "No real workers or external effects"
+    ],
+    "core_version": "1.0",
+    "goal": "Synthetic state review only",
+    "plan_ref": "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S01_completed/plan.json",
+    "runtime": {
+      "mode": "synthetic-only",
+      "state_store": "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S01_completed/state.json"
+    },
+    "task_id": "S01_completed"
+  },
+  "revision": 2,
+  "schema_version": 1,
+  "updated_at": "2026-12-01T10:59:30.316960+00:00"
+}

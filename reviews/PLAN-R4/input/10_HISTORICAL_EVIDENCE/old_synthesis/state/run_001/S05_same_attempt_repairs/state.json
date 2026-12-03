@@ -1,0 +1,191 @@
+{
+  "batches": {
+    "A": {
+      "attempts": [
+        {
+          "claimed_at": "2026-12-01T10:59:31.463620+00:00",
+          "dispatch_key": "96a9d3a5-4596-40af-b963-aaea70c39ece",
+          "finished_at": "2026-12-01T10:59:31.776140+00:00",
+          "id": "96a9d3a5-4596-40af-b963-aaea70c39ece",
+          "receipt_open": false,
+          "receipts": [
+            {
+              "digest": "190470c61c03205b165e919efd5ae13dd2b04486246359d6d699922ce1a3c68e",
+              "receipt": {
+                "artifacts": [
+                  "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S05_same_attempt_repairs/A.txt"
+                ],
+                "attempt_id": "96a9d3a5-4596-40af-b963-aaea70c39ece",
+                "batch_id": "A",
+                "checks": [
+                  {
+                    "evidence": "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S05_same_attempt_repairs/inspection.txt",
+                    "id": "C1",
+                    "result": "unknown"
+                  }
+                ],
+                "next_action": "Inspect the actual evidence before following a dependent batch",
+                "side_effects": [],
+                "status": "needs_fix",
+                "summary": "Synthetic outcome needs_fix, iteration 0",
+                "task_id": "S05_same_attempt_repairs"
+              },
+              "recorded_at": "2026-12-01T10:59:31.501133+00:00"
+            },
+            {
+              "digest": "b4233d23f46b9c904d21002d8e4f535b08d4d9996af3842313400e573317fde6",
+              "receipt": {
+                "artifacts": [
+                  "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S05_same_attempt_repairs/A.txt"
+                ],
+                "attempt_id": "96a9d3a5-4596-40af-b963-aaea70c39ece",
+                "batch_id": "A",
+                "checks": [
+                  {
+                    "evidence": "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S05_same_attempt_repairs/inspection.txt",
+                    "id": "C1",
+                    "result": "unknown"
+                  }
+                ],
+                "next_action": "Inspect the actual evidence before following a dependent batch",
+                "side_effects": [],
+                "status": "needs_fix",
+                "summary": "Synthetic outcome needs_fix, iteration 1",
+                "task_id": "S05_same_attempt_repairs"
+              },
+              "recorded_at": "2026-12-01T10:59:31.582545+00:00"
+            },
+            {
+              "digest": "cea8b522a46c20a05890207830d82178a2e297f56f5c60521a7a9b41793d0371",
+              "receipt": {
+                "artifacts": [
+                  "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S05_same_attempt_repairs/A.txt"
+                ],
+                "attempt_id": "96a9d3a5-4596-40af-b963-aaea70c39ece",
+                "batch_id": "A",
+                "checks": [
+                  {
+                    "evidence": "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S05_same_attempt_repairs/inspection.txt",
+                    "id": "C1",
+                    "result": "unknown"
+                  }
+                ],
+                "next_action": "Inspect the actual evidence before following a dependent batch",
+                "side_effects": [],
+                "status": "needs_fix",
+                "summary": "Synthetic outcome needs_fix, iteration 2",
+                "task_id": "S05_same_attempt_repairs"
+              },
+              "recorded_at": "2026-12-01T10:59:31.668434+00:00"
+            },
+            {
+              "digest": "439f2387f97cc677ba09d4a61b509f561bc4a1ceb137ecb3d55f6ec963fee527",
+              "receipt": {
+                "artifacts": [
+                  "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S05_same_attempt_repairs/A.txt"
+                ],
+                "attempt_id": "96a9d3a5-4596-40af-b963-aaea70c39ece",
+                "batch_id": "A",
+                "checks": [
+                  {
+                    "evidence": "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S05_same_attempt_repairs/inspection.txt",
+                    "id": "C1",
+                    "result": "unknown"
+                  }
+                ],
+                "next_action": "Inspect the actual evidence before following a dependent batch",
+                "side_effects": [],
+                "status": "needs_fix",
+                "summary": "Synthetic outcome needs_fix, iteration 3",
+                "task_id": "S05_same_attempt_repairs"
+              },
+              "recorded_at": "2026-12-01T10:59:31.776140+00:00"
+            }
+          ],
+          "resolutions": [
+            {
+              "evidence": "Synthetic new review evidence 1",
+              "outcome": "awaiting-evidence",
+              "recorded_at": "2026-12-01T10:59:31.539778+00:00",
+              "worker": null
+            },
+            {
+              "evidence": "Synthetic new review evidence 2",
+              "outcome": "awaiting-evidence",
+              "recorded_at": "2026-12-01T10:59:31.622705+00:00",
+              "worker": null
+            },
+            {
+              "evidence": "Synthetic new review evidence 3",
+              "outcome": "awaiting-evidence",
+              "recorded_at": "2026-12-01T10:59:31.729261+00:00",
+              "worker": null
+            }
+          ],
+          "retry_evidence": null,
+          "status": "needs_fix"
+        }
+      ],
+      "status": "needs_fix"
+    },
+    "B": {
+      "attempts": [],
+      "status": "pending"
+    }
+  },
+  "created_at": "2026-12-01T10:59:31.425768+00:00",
+  "plan": {
+    "authorization": [
+      "Write this isolated fixture directory"
+    ],
+    "batches": [
+      {
+        "criteria": [
+          {
+            "id": "C1",
+            "text": "Synthetic structure only"
+          }
+        ],
+        "depends_on": [],
+        "id": "A",
+        "inputs": [],
+        "objective": "Synthetic A",
+        "outputs": [
+          "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S05_same_attempt_repairs/A.txt"
+        ]
+      },
+      {
+        "criteria": [
+          {
+            "id": "C1",
+            "text": "Synthetic structure only"
+          }
+        ],
+        "depends_on": [],
+        "id": "B",
+        "inputs": [],
+        "objective": "Synthetic B",
+        "outputs": [
+          "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S05_same_attempt_repairs/B.txt"
+        ]
+      }
+    ],
+    "budgets": {
+      "max_attempts_per_batch": 3
+    },
+    "constraints": [
+      "No real workers or external effects"
+    ],
+    "core_version": "1.0",
+    "goal": "Synthetic state review only",
+    "plan_ref": "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S05_same_attempt_repairs/plan.json",
+    "runtime": {
+      "mode": "synthetic-only",
+      "state_store": "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S05_same_attempt_repairs/state.json"
+    },
+    "task_id": "S05_same_attempt_repairs"
+  },
+  "revision": 8,
+  "schema_version": 1,
+  "updated_at": "2026-12-01T10:59:31.776163+00:00"
+}

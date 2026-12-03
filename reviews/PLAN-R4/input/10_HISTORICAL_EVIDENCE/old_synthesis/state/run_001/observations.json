@@ -1,0 +1,134 @@
+[
+  {
+    "id": "S01",
+    "completed_reopen_error": {
+      "error": "completed attempt cannot be reconciled"
+    },
+    "dependent_still_eligible": [
+      "B"
+    ],
+    "completed_without_bind": true,
+    "duplicate_is_idempotent": true
+  },
+  {
+    "id": "S02",
+    "uncertain_blocks_independent": {
+      "error": "active or uncertain attempt blocks dispatch"
+    },
+    "explicit_blocked_allows_independent": true,
+    "warning": "Transition success does not prove that reconciliation is factually safe"
+  },
+  {
+    "id": "S03",
+    "fourth_claim_error": {
+      "error": "attempt budget exhausted"
+    },
+    "brief": {
+      "authorization": [
+        "Write this isolated fixture directory"
+      ],
+      "batches": [
+        {
+          "attempt_count": 3,
+          "attempt_id": "a9f73f5b-4c7d-4899-9aee-7c41158f0acf",
+          "id": "A",
+          "status": "pending"
+        },
+        {
+          "attempt_count": 0,
+          "attempt_id": null,
+          "id": "B",
+          "status": "pending"
+        }
+      ],
+      "constraints": [
+        "No real workers or external effects"
+      ],
+      "core_version": "1.0",
+      "goal": "Synthetic state review only",
+      "next_eligible": [],
+      "plan_ref": "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S03_not_started_budget/plan.json",
+      "revision": 6,
+      "state_path": "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S03_not_started_budget/state.json",
+      "task_id": "S03_not_started_budget"
+    }
+  },
+  {
+    "id": "S04",
+    "brief_running": {
+      "authorization": [
+        "Write this isolated fixture directory"
+      ],
+      "batches": [
+        {
+          "attempt_count": 1,
+          "attempt_id": "3fdca379-ae7d-4169-9c8f-1f96dfcf53d9",
+          "id": "A",
+          "status": "running"
+        },
+        {
+          "attempt_count": 0,
+          "attempt_id": null,
+          "id": "B",
+          "status": "pending"
+        }
+      ],
+      "constraints": [
+        "No real workers or external effects"
+      ],
+      "core_version": "1.0",
+      "goal": "Synthetic state review only",
+      "next_eligible": [],
+      "plan_ref": "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S04_recovery_view/plan.json",
+      "revision": 2,
+      "state_path": "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S04_recovery_view/state.json",
+      "task_id": "S04_recovery_view"
+    },
+    "full_attempt_keys": [
+      "bound_at",
+      "claimed_at",
+      "dispatch_key",
+      "id",
+      "receipt_open",
+      "receipts",
+      "resolutions",
+      "retry_evidence",
+      "status",
+      "worker"
+    ],
+    "stale_state_remains": "running",
+    "brief_blocked": {
+      "attempt_count": 1,
+      "attempt_id": "3fdca379-ae7d-4169-9c8f-1f96dfcf53d9",
+      "id": "A",
+      "status": "blocked"
+    },
+    "full_receipt_has_handoff": true
+  },
+  {
+    "id": "S05",
+    "attempt_count": 1,
+    "needs_fix_receipts": 4
+  },
+  {
+    "id": "S06",
+    "existing_init_rejected": {
+      "error": "state already exists; init refuses overwrite"
+    },
+    "unsupported_amend": {
+      "error": "argument command: invalid choice: 'amend' (choose from init, show, claim, bind, finish, resolve)"
+    },
+    "valid_manual_goal_and_criterion_text_change_readable": true,
+    "receipt_digest_tamper_rejected": {
+      "error": "3dfebd8f-a666-4883-8d78-c8f4ecc67d79: receipt digest mismatch"
+    }
+  },
+  {
+    "id": "S07",
+    "lock_blocks_write": {
+      "error": "write lock exists: /workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S07_lock/state.json.lock; verify no writer is active before manually removing it"
+    },
+    "show_works_with_lock": true,
+    "previous_version_present": false
+  }
+]

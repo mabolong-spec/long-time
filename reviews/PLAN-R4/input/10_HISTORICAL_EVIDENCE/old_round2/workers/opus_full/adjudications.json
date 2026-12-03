@@ -1,0 +1,1019 @@
+{
+  "metadata": {
+    "task_id": "long-task-handoff-20261203-r1",
+    "batch_id": "OA-01",
+    "attempt": 1,
+    "role": "作者协调会话内部证据核查，不是新外部审查",
+    "source_label": "用户确认：Opus max",
+    "report_path": "/workspace/scratch/3d7661f5293b/upload/09_Claude第二轮独立设计审查报告_完整版.md",
+    "report_sha256": "3d49576625813f6d74d22761378b1cb39620e54905a6d9d745172bd459a21d41",
+    "report_bytes": 110112,
+    "report_lines": 1379,
+    "full_report_read": true,
+    "baseline_root": "/workspace/scratch/3d7661f5293b/long_task_handoff_20261203",
+    "item_count": 97,
+    "scope": "只审查/最终设计。未执行附件探针、未重跑82次旧调用、未实施v2、未改正式技能/经验/项目状态。仅标准库哈希和AST静态解析。",
+    "integrity": {
+      "checked_identity_rows": 26,
+      "all_matched": true,
+      "code_blocks_ast_parsed": 2,
+      "reviewed_code_executed": false,
+      "details": "static_results.json"
+    },
+    "evidence_legend": {
+      "R": "目标09报告",
+      "U": "review_materials/审查材料/01_统一升级方案_核心审查对象.md",
+      "Q": "review_materials/审查材料/03_原始需求与1.0源码审查材料.md",
+      "TS": "source_snapshots/continue-long-tasks/scripts/task_state.py",
+      "EX": "source_snapshots/continue-long-tasks/scripts/experience.py",
+      "CS": "source_snapshots/continue-long-tasks/SKILL.md",
+      "CO": "source_snapshots/continue-long-tasks/references/operation.md",
+      "CL": "source_snapshots/continue-long-tasks/references/learning.md",
+      "AS": "source_snapshots/advance-with-evidence/SKILL.md",
+      "AG": "source_snapshots/advance-with-evidence/references/goal-execution.md",
+      "AC": "source_snapshots/advance-with-evidence/references/codex-compatibility.md",
+      "AE": "source_snapshots/advance-with-evidence/references/examples.md",
+      "SO": "project_archive/synthesis_state/run_001/observations.json",
+      "EO": "project_archive/synthesis_experience/run-01/observations.json",
+      "G1": "review_materials/审查材料/07_GPT第一轮审查报告_历史参考.md"
+    },
+    "id_note": "F/DP/X/L/H/A/U/K沿用原ID；§开头为报告无独立编号条款的定位标签，不冒充报告新增ID。",
+    "primary_coordinator_verification_needed": [
+      "F18宿主官方文档和当前实际接口，尤其第三方V2唤醒说法",
+      "权威存储真正原子CAS和派发/发布fencing能力；无则单协调保守模式",
+      "与另外三份报告合并术语和最终schema决策"
+    ]
+  },
+  "items": [
+    {
+      "original_id": "F1",
+      "type": "issue",
+      "claim": "缺协调者身份和接管机制",
+      "evidence_locations": "R195-211; R490-510; TS225-287; CO22; U313-316",
+      "disposition": "部分采纳",
+      "reason": "结构接口缺口成立，原文已有单协调原则；K4仅合成CLI，未证明真实重复派发。",
+      "new_proposal_risk": "epoch需权威原子CAS及派发/发布端约束；先读后传和超时本身不安全。",
+      "evidence_strength": "源码直接+逻辑推断"
+    },
+    {
+      "original_id": "F2",
+      "type": "issue",
+      "claim": "尝试转换缺合法性守卫、旧报告不能归档",
+      "evidence_locations": "R213-226; TS187-190,270-286",
+      "disposition": "采纳",
+      "reason": "绑定/已有needs_fix后仍能not-started；旧attempt被current_attempt拒绝。",
+      "new_proposal_risk": "not-started仍需权威未启动证据，不能以空查询代替。",
+      "evidence_strength": "源码直接"
+    },
+    {
+      "original_id": "F3",
+      "type": "issue",
+      "claim": "下游绑定粒度不清并应摘要cutoff",
+      "evidence_locations": "R228-242,534-568; U253-265; G1:239-243",
+      "disposition": "部分采纳",
+      "reason": "需补结构，但原方案已明确严格验收身份和显式重验；O06不等于自动恢复。",
+      "new_proposal_risk": "内容不变不保证授权/判断/语义不变；默认cutoff会误恢复。",
+      "evidence_strength": "原文直接+逻辑反例"
+    },
+    {
+      "original_id": "F4",
+      "type": "issue",
+      "claim": "未知旧writer使全部工作停住且两技能冲突",
+      "evidence_locations": "R246-258,570-594; U294-300; AG98-102; SO:S02",
+      "disposition": "部分采纳",
+      "reason": "新派发保守阻断属已知取舍；最常见、只能等用户没有证据，读取/对账仍可做。",
+      "new_proposal_risk": "目录约定不构成强隔离，不应据此重叠未知旧writer。",
+      "evidence_strength": "原文/历史观察+推断"
+    },
+    {
+      "original_id": "F5",
+      "type": "issue",
+      "claim": "返工无默认上限、依据重复不拒绝",
+      "evidence_locations": "R260-270,596-605; TS234-237,270-285; SO:S05; U288-292",
+      "disposition": "部分采纳",
+      "reason": "重复依据守卫缺口成立，需记录返工与总投入；四份回执不是无限循环实测。",
+      "new_proposal_risk": "每attempt三轮和三次工作是新策略；未知预占和总预算不能丢。",
+      "evidence_strength": "源码/历史观察"
+    },
+    {
+      "original_id": "F6",
+      "type": "issue",
+      "claim": "pending经验及报告验收的规格不闭合",
+      "evidence_locations": "R272-280; U241-243,253,278,363,478",
+      "disposition": "部分采纳",
+      "reason": "pending字段缺口成立；U278已明确报告归档与验收分离，不能称完全未设计。",
+      "new_proposal_risk": "补对象/命令/幂等，不能无证断言原报告必丢。",
+      "evidence_strength": "原文直接"
+    },
+    {
+      "original_id": "F7",
+      "type": "issue",
+      "claim": "核心固定无落地位置、活动迁移复杂",
+      "evidence_locations": "R282-289,613-618; CS72; U246,407-419",
+      "disposition": "部分采纳",
+      "reason": "需实际可读固定核心；升级必丢旧文件未核实。",
+      "new_proposal_risk": "仅复制task_state.py不足；强制旧任务做完可能困在已知旧缺陷。",
+      "evidence_strength": "原文+条件性风险"
+    },
+    {
+      "original_id": "F8",
+      "type": "issue",
+      "claim": "两技能可能双写、worker可能重选路线",
+      "evidence_locations": "R291-303,443-451; AS12,51,133; AG50; CS16,28; U231",
+      "disposition": "部分采纳",
+      "reason": "增加短接口说明有益；两套原文均禁止多套记录，双写不是必然。",
+      "new_proposal_risk": "不能伪称用户已限定只按此方案，范围内方法判断应保留。",
+      "evidence_strength": "原文+风险推断"
+    },
+    {
+      "original_id": "F9",
+      "type": "issue",
+      "claim": "委派验证未纳入运行账",
+      "evidence_locations": "R307-311,620-624; CS46; U276,290; R516,600",
+      "disposition": "部分采纳",
+      "reason": "真实验证派发需身份/未知/预算；revalidate不虚构派发正确。",
+      "new_proposal_risk": "verify套用生产claim会被有效验收阻断，并可能污染生产谱系。",
+      "evidence_strength": "原文+契约冲突"
+    },
+    {
+      "original_id": "F10",
+      "type": "issue",
+      "claim": "阻碍无类型",
+      "evidence_locations": "R313-317,607-611; U279,286",
+      "disposition": "采纳",
+      "reason": "有界类型与恢复条件可改善next建议。",
+      "new_proposal_risk": "分类不证明事实；重查时间不自动解锁，已有授权不重问。",
+      "evidence_strength": "设计完善"
+    },
+    {
+      "original_id": "F11",
+      "type": "issue",
+      "claim": "环境级经验跨任务查不到、条件被截断",
+      "evidence_locations": "R319-332; EX197-207,224-227,285; EO:E03,E11; U344-350",
+      "disposition": "部分采纳",
+      "reason": "行为成立但范围是作者声明；摘要已有省略号，缺结构化标记。",
+      "new_proposal_risk": "跨scope应是发现候选，不能自动当适用命中；总字节限额不能假装无匹配。",
+      "evidence_strength": "源码/历史观察"
+    },
+    {
+      "original_id": "F12",
+      "type": "issue",
+      "claim": "失效复制正文、分叉与采用闭环不足",
+      "evidence_locations": "R334-339,895-914; EX46-50,81-101,174-185; U336-340",
+      "disposition": "部分采纳",
+      "reason": "最小墓碑/关联记录有价值；当前分叉被拒，不是已在库中无解。",
+      "new_proposal_risk": "多父修订和redact需完整事务、谱系及删除语义，不能直接加字段解决。",
+      "evidence_strength": "源码+设计推断"
+    },
+    {
+      "original_id": "F13",
+      "type": "issue",
+      "claim": "混装旧reader拒读v2、需降级",
+      "evidence_locations": "R341-347,724-733; EX120-128; U407-417",
+      "disposition": "部分采纳",
+      "reason": "v1拒schema2成立，共享同一库需条件化。",
+      "new_proposal_risk": "全安装升级过宽；active叶可读导出不支持可写双向回退/再合并。",
+      "evidence_strength": "源码+条件性风险"
+    },
+    {
+      "original_id": "F14",
+      "type": "issue",
+      "claim": "规则体积无预算",
+      "evidence_locations": "R349-355,705-722,1018,1024-1040; U204-214,465",
+      "disposition": "部分采纳",
+      "reason": "有界输出与实测值得采纳，代码增长/收益均未测。",
+      "new_proposal_risk": "固定KB不应截断授权、限制、关键阻碍；不能为减字数丢规则。",
+      "evidence_strength": "待测/设计取舍"
+    },
+    {
+      "original_id": "F15",
+      "type": "issue",
+      "claim": "结构冗余应删当前值、budget_group和观察",
+      "evidence_locations": "R370-375,467-488,893; U239-247,292",
+      "disposition": "部分采纳",
+      "reason": "验收日志派生当前值与共享宿主资料可用。",
+      "new_proposal_risk": "replaces链不覆盖所有共同投入关系；只保留quiescence可能失观察来源/时间。",
+      "evidence_strength": "机制推断"
+    },
+    {
+      "original_id": "F16",
+      "type": "issue",
+      "claim": "检查点、暂停验收、旧产物采纳未明",
+      "evidence_locations": "R376-380,626-636,736-747; U274-286; CS13",
+      "disposition": "部分采纳",
+      "reason": "需补控制矩阵和旧成果按新规格采纳。",
+      "new_proposal_risk": "用户不是虚构worker；暂停不能扩大为新实质工作，旧产物不自动继承标准。",
+      "evidence_strength": "原文+设计完善"
+    },
+    {
+      "original_id": "F17",
+      "type": "issue",
+      "claim": "锁释放不验身份，争用与旧锁提示混同",
+      "evidence_locations": "R381-384,507-510,1338-1340; TS150-164; EX132-147; U419",
+      "disposition": "部分采纳",
+      "reason": "源码差异成立，身份保护和诊断可采纳。",
+      "new_proposal_risk": "K6仅字符串检查；时间/PID不证陈旧，samestat不等于跨机器排他。",
+      "evidence_strength": "源码直接"
+    },
+    {
+      "original_id": "F18",
+      "type": "issue",
+      "claim": "宿主事实缺执行适配",
+      "evidence_locations": "R385,933-953,1350-1362; U304-324",
+      "disposition": "部分采纳",
+      "reason": "记录已验证能力及未测分支，宿主证据交主侧核查。",
+      "new_proposal_risk": "第三方V2说明及文档能力不能泛化为当前用户环境事实。",
+      "evidence_strength": "报告转述/待宿主验证"
+    },
+    {
+      "original_id": "F19",
+      "type": "issue",
+      "claim": "tags/text归一化不同、replaces未要求无环",
+      "evidence_locations": "R386,903; EX43,219-227; U284,344",
+      "disposition": "部分采纳",
+      "reason": "采纳replaces引用及无环校验。精确tag和规范化text可有不同语义。",
+      "new_proposal_risk": "写入改tags改变历史及碰撞关系，宜保原文派生查询键。",
+      "evidence_strength": "源码+策略判断"
+    },
+    {
+      "original_id": "F20",
+      "type": "issue",
+      "claim": "CLT可能缺Codex兼容配置",
+      "evidence_locations": "R387; AC7-18; CLT agents/openai.yaml:7-13; U188",
+      "disposition": "暂缓",
+      "reason": "已有一个历史版本证据，目标迁移时应核实。",
+      "new_proposal_risk": "不能推出当前全部客户端或Win10已失效，不改正式配置。",
+      "evidence_strength": "历史版本/目标未测"
+    },
+    {
+      "original_id": "F21",
+      "type": "issue",
+      "claim": "批次并行范围未定",
+      "evidence_locations": "R388-392,530-532; CS16; TS142,230; U296-298",
+      "disposition": "部分采纳",
+      "reason": "明确默认顺序及批内合理委派；U已写默认顺序，并非完全未定。",
+      "new_proposal_risk": "superseded不证静止；批内子任务也需可恢复身份。",
+      "evidence_strength": "原文直接"
+    },
+    {
+      "original_id": "F22",
+      "type": "issue",
+      "claim": "全局约束/授权修订对验收影响未定",
+      "evidence_locations": "R357-366,632-636; U282,286,320; AE101",
+      "disposition": "采纳",
+      "reason": "需政策修订身份、真实来源、影响判断和运行中旧packet处理。",
+      "new_proposal_risk": "声明无影响不能证明无影响；通知/停止请求不能冒充执行已停止。",
+      "evidence_strength": "原文+机制推断"
+    },
+    {
+      "original_id": "DP-1",
+      "type": "patch",
+      "claim": "coordinator epoch、takeover、条件写、锁",
+      "evidence_locations": "R490-510,528,678-688,1373",
+      "disposition": "部分采纳",
+      "reason": "保留身份代次和原子状态条件提交；无强能力时单协调基线。",
+      "new_proposal_risk": "CLI缺expect-revision与表矛盾；旧claim后仍可派发，超时接管不自动安全。",
+      "evidence_strength": "契约分析"
+    },
+    {
+      "original_id": "DP-2",
+      "type": "patch",
+      "claim": "转换合法性与历史report/decide",
+      "evidence_locations": "R512-532,681-688; TS270-286",
+      "disposition": "部分采纳",
+      "reason": "守卫表和独立报告可采纳，需完整范围/控制/未知矩阵。",
+      "new_proposal_risk": "reject不应被accept前置条件堵住；晚报告来源epoch与当前写入epoch分开。",
+      "evidence_strength": "源码+契约分析"
+    },
+    {
+      "original_id": "DP-3",
+      "type": "patch",
+      "claim": "验收日志、hash绑定与cutoff",
+      "evidence_locations": "R534-568; U249-265,430",
+      "disposition": "部分采纳",
+      "reason": "采纳追加日志及派生值，严格绑定验收ID。",
+      "new_proposal_risk": "不采纳自动cutoff；补本批产物身份与identity-unknown，生产输入不被重验覆写。",
+      "evidence_strength": "原文+反例"
+    },
+    {
+      "original_id": "DP-4",
+      "type": "patch",
+      "claim": "宿主分支和isolated-output重派",
+      "evidence_locations": "R570-594; U296-300",
+      "disposition": "部分采纳",
+      "reason": "采纳私有候选成果与受控接纳、宿主事实分支。",
+      "new_proposal_risk": "目录/工作树通常不限制工具写域，TOCTOU和迟到写未被阻止。",
+      "evidence_strength": "逻辑反例/宿主待测"
+    },
+    {
+      "original_id": "DP-5",
+      "type": "patch",
+      "claim": "工作、拒绝、返工三预算",
+      "evidence_locations": "R596-605; U288-292",
+      "disposition": "部分采纳",
+      "reason": "分口径统计、保留历史、新依据与明确总限制。",
+      "new_proposal_risk": "不静默改3次派发为3次工作；unknown预占、验证费用、逻辑投入归属均需保留。",
+      "evidence_strength": "策略判断"
+    },
+    {
+      "original_id": "DP-6",
+      "type": "patch",
+      "claim": "blocked kind与recheck_after",
+      "evidence_locations": "R607-611",
+      "disposition": "采纳",
+      "reason": "机器可读阻碍与恢复条件改善建议。",
+      "new_proposal_risk": "需未知出口；不由类别或时钟产生权限/解锁。",
+      "evidence_strength": "设计完善"
+    },
+    {
+      "original_id": "DP-7",
+      "type": "patch",
+      "claim": "复制脚本固定核心、不做任务迁移",
+      "evidence_locations": "R613-618; U407-419",
+      "disposition": "部分采纳",
+      "reason": "默认旧任务固定旧核，经验legacy真实迁移。",
+      "new_proposal_risk": "完整核心闭包不只是脚本；保留被旧缺陷阻塞任务的受控出口。",
+      "evidence_strength": "原文+反例"
+    },
+    {
+      "original_id": "DP-8",
+      "type": "patch",
+      "claim": "verify纳入attempt.kind",
+      "evidence_locations": "R620-624,516,600",
+      "disposition": "部分采纳",
+      "reason": "所有真实委派验证需入账。",
+      "new_proposal_risk": "生产claim守卫/最新attempt/预算不能直接复用，关联验证对象须明确。",
+      "evidence_strength": "契约分析"
+    },
+    {
+      "original_id": "DP-9",
+      "type": "patch",
+      "claim": "墓碑、redact、多父、关联、归一化、runtime",
+      "evidence_locations": "R895-931; EX81-101; U336-350",
+      "disposition": "部分采纳",
+      "reason": "优先最小失效、叶语义、完整条件、有界发现、legacy缺失。",
+      "new_proposal_risk": "redact/多父暂缓；不删原text/反证验收；规范化与related_events不自动证明适用或因果。",
+      "evidence_strength": "源码+设计取舍"
+    },
+    {
+      "original_id": "DP-10",
+      "type": "patch",
+      "claim": "用户检查点、控制与全局影响声明",
+      "evidence_locations": "R626-636,736-747; U274-286,320",
+      "disposition": "部分采纳",
+      "reason": "控制矩阵、当前约束及新规格采纳明确化。",
+      "new_proposal_risk": "不伪造用户派发；停止请求/影响声明不是事实证明。",
+      "evidence_strength": "原文+契约分析"
+    },
+    {
+      "original_id": "DP-11",
+      "type": "patch",
+      "claim": "report/accept分开、任务本地经验库暂存",
+      "evidence_locations": "R638-645; EX87,174-185; U278,363",
+      "disposition": "部分采纳",
+      "reason": "采纳独立原报告和决定。pending引用队列仍可保留。",
+      "new_proposal_risk": "本地库缺corrects祖先会被record拒绝；需跨库冲突、持久确认及销项协议。",
+      "evidence_strength": "源码直接"
+    },
+    {
+      "original_id": "DP-12",
+      "type": "patch",
+      "claim": "组合接口、角色、宿主文档和体积",
+      "evidence_locations": "R443-459,1074; AS51,133; U231",
+      "disposition": "部分采纳",
+      "reason": "短接口句、明确默认顺序和状态映射。",
+      "new_proposal_risk": "不能把冻结规格伪装成用户方法限制；配置能力和KB阈值待核定。",
+      "evidence_strength": "原文+设计取舍"
+    },
+    {
+      "original_id": "X1",
+      "type": "optimization",
+      "claim": "epoch让定时与冷启动安全",
+      "evidence_locations": "R875; DP-1",
+      "disposition": "部分采纳",
+      "reason": "采用所需身份机制，收益取决于存储和执行端。",
+      "new_proposal_risk": "十几行代码及安全性无实现证据。",
+      "evidence_strength": "待测"
+    },
+    {
+      "original_id": "X2",
+      "type": "optimization",
+      "claim": "文件产物默认isolated-output",
+      "evidence_locations": "R876,594; DP-4",
+      "disposition": "部分采纳",
+      "reason": "可默认组织候选成果，不默认重叠未知worker。",
+      "new_proposal_risk": "私有路径无权限强制，发布竞态仍在。",
+      "evidence_strength": "机制推断"
+    },
+    {
+      "original_id": "X3",
+      "type": "optimization",
+      "claim": "摘要绑定减少重验",
+      "evidence_locations": "R877,534-568; U261,430",
+      "disposition": "不采纳",
+      "reason": "拒绝默认自动恢复；摘要仅辅助显式重验。",
+      "new_proposal_risk": "相同字节不保证同一授权/语义，丢验收谱系。",
+      "evidence_strength": "原文+反例"
+    },
+    {
+      "original_id": "X4",
+      "type": "optimization",
+      "claim": "全面事件存储省一致性代码",
+      "evidence_locations": "R878,845",
+      "disposition": "暂缓",
+      "reason": "验收日志派生可先做，完整事件存储先有明确成本问题再比。",
+      "new_proposal_risk": "尾部撕裂、重放、schema与远端追加都带成本。",
+      "evidence_strength": "待对照"
+    },
+    {
+      "original_id": "X5",
+      "type": "optimization",
+      "claim": "决策移进next、散文退场",
+      "evidence_locations": "R879; U251,279",
+      "disposition": "部分采纳",
+      "reason": "统一机械守卫，删重复描述。",
+      "new_proposal_risk": "事实判定/权限边界不能完全由状态脚本替代。",
+      "evidence_strength": "设计取舍"
+    },
+    {
+      "original_id": "X6",
+      "type": "optimization",
+      "claim": "共享宿主说明文件",
+      "evidence_locations": "R880,479; U304-324",
+      "disposition": "部分采纳",
+      "reason": "共享资料配任务实际能力证据和冻结摘要。",
+      "new_proposal_risk": "可变路径/过期profile不能假装任务事实不变。",
+      "evidence_strength": "设计取舍"
+    },
+    {
+      "original_id": "X7",
+      "type": "optimization",
+      "claim": "本地经验文件加merge无额外代价",
+      "evidence_locations": "R881,638-645; EX87,174-185",
+      "disposition": "部分采纳",
+      "reason": "可作为待提交队列候选。",
+      "new_proposal_risk": "record跨库纠正缺祖先、分叉和持久销项问题，不能称零代价。",
+      "evidence_strength": "源码直接"
+    },
+    {
+      "original_id": "X8",
+      "type": "optimization",
+      "claim": "三项条件触发JSON，否则Markdown",
+      "evidence_locations": "R886-889; U194-202",
+      "disposition": "部分采纳",
+      "reason": "按必要不变量和等价宿主能力选轻量记录。",
+      "new_proposal_risk": "4批阈值无依据；中途转换不能清历史或未知。",
+      "evidence_strength": "设计取舍"
+    },
+    {
+      "original_id": "X9",
+      "type": "optimization",
+      "claim": "事件超过30条才做text等功能",
+      "evidence_locations": "R891; EO:E02,E04; U344-350,443",
+      "disposition": "部分采纳",
+      "reason": "低价值通用平台延后合理。",
+      "new_proposal_risk": "既有检索/反证缺陷已有构造证据，30条非依据；不能因此删必要验收。",
+      "evidence_strength": "历史观察+设计取舍"
+    },
+    {
+      "original_id": "X10",
+      "type": "optimization",
+      "claim": "删当前值、budget_group和观察维度",
+      "evidence_locations": "R893; U239-247,292",
+      "disposition": "部分采纳",
+      "reason": "验收值派生和共享profile可简化。",
+      "new_proposal_risk": "投入归属与执行观察不一定冗余，不能靠删除字段丢语义。",
+      "evidence_strength": "机制分析"
+    },
+    {
+      "original_id": "L0",
+      "type": "route",
+      "claim": "统一方案原样实施",
+      "evidence_locations": "R843",
+      "disposition": "不采纳",
+      "reason": "先闭合已确认转换/归档/验证/控制契约。",
+      "new_proposal_risk": "原样进入编码易把含混固化。",
+      "evidence_strength": "原文分析"
+    },
+    {
+      "original_id": "L1",
+      "type": "route",
+      "claim": "统一方案加所有本报告补丁",
+      "evidence_locations": "R844",
+      "disposition": "部分采纳",
+      "reason": "局部升级优先，但只吸收已裁定部分。",
+      "new_proposal_risk": "CAS/fencing、隔离、cutoff前提未成立，不能承诺已关闭重复路径。",
+      "evidence_strength": "设计取舍"
+    },
+    {
+      "original_id": "L2",
+      "type": "route",
+      "claim": "1-2天做两套事件/快照实现",
+      "evidence_locations": "R845",
+      "disposition": "暂缓",
+      "reason": "先确定不变量，避免强制双实现。",
+      "new_proposal_risk": "时间和实现量估计无测量，新增存储复杂性。",
+      "evidence_strength": "未测估计"
+    },
+    {
+      "original_id": "L3",
+      "type": "route",
+      "claim": "宿主能力加Markdown轻量方式",
+      "evidence_locations": "R846,859-861; U198-202",
+      "disposition": "部分采纳",
+      "reason": "符合已有等价实现路线。",
+      "new_proposal_risk": "不能只按3批定义适用，宿主等价能力需逐项核查。",
+      "evidence_strength": "设计取舍/宿主待核"
+    },
+    {
+      "original_id": "L4",
+      "type": "route",
+      "claim": "外部运行器或更换宿主",
+      "evidence_locations": "R847,963",
+      "disposition": "暂缓",
+      "reason": "仅明确运行监督要求无法满足时再选型。",
+      "new_proposal_risk": "部署维护和实际能力无本次验证。",
+      "evidence_strength": "未验证"
+    },
+    {
+      "original_id": "H1",
+      "type": "host_test",
+      "claim": "心跳判断子执行者生命周期",
+      "evidence_locations": "R988",
+      "disposition": "部分采纳",
+      "reason": "可以观察继续写，但静止须权威终态或强隔离。",
+      "new_proposal_risk": "停止心跳不证明停止执行/外部副作用。",
+      "evidence_strength": "逻辑反例"
+    },
+    {
+      "original_id": "H2",
+      "type": "host_test",
+      "claim": "完成是否唤醒协调者",
+      "evidence_locations": "R989",
+      "disposition": "采纳",
+      "reason": "实际观察通知与新回合，记录版本和等待窗口。",
+      "new_proposal_risk": "一次未观察不能泛化所有宿主永不唤醒。",
+      "evidence_strength": "测试设计"
+    },
+    {
+      "original_id": "H3",
+      "type": "host_test",
+      "claim": "实际客户端goal可用与判定",
+      "evidence_locations": "R990",
+      "disposition": "部分采纳",
+      "reason": "测试可用入口、控制和权限边界。",
+      "new_proposal_risk": "不能把独立评估器当所有产品必需机制。",
+      "evidence_strength": "测试设计/待核"
+    },
+    {
+      "original_id": "H4",
+      "type": "host_test",
+      "claim": "分钟级定时与活动会话重叠",
+      "evidence_locations": "R991; Q16",
+      "disposition": "部分采纳",
+      "reason": "未来已授权能力测试采用隔离状态和清理。",
+      "new_proposal_risk": "当前审查不建定时；需实测效果/条件写而非只看next文本。",
+      "evidence_strength": "测试设计"
+    },
+    {
+      "original_id": "H5",
+      "type": "host_test",
+      "claim": "两个会话保存经验",
+      "evidence_locations": "R992; CL53",
+      "disposition": "部分采纳",
+      "reason": "采用合成经验与测试库/仓库核查冲突。",
+      "new_proposal_risk": "不能污染正式经验或仅凭两文件存在断言无覆盖。",
+      "evidence_strength": "测试设计"
+    },
+    {
+      "original_id": "H6",
+      "type": "host_test",
+      "claim": "新会话查停旧worker",
+      "evidence_locations": "R993; U300,310",
+      "disposition": "采纳",
+      "reason": "明确查询覆盖、无结果和停止确认语义。",
+      "new_proposal_risk": "查不到仍unknown，执行停止不撤销已发生动作。",
+      "evidence_strength": "测试设计"
+    },
+    {
+      "original_id": "A02",
+      "type": "acceptance_amendment",
+      "claim": "追加返工上限和新依据",
+      "evidence_locations": "R997; U428",
+      "disposition": "部分采纳",
+      "reason": "计量/无进展/总投入及不清零均需检。",
+      "new_proposal_risk": "字符串不同不等于新证据，默认3轮未定。",
+      "evidence_strength": "验收设计"
+    },
+    {
+      "original_id": "A07",
+      "type": "acceptance_amendment",
+      "claim": "模拟服务统计实际调用",
+      "evidence_locations": "R998; G1:335",
+      "disposition": "采纳",
+      "reason": "观察真实模拟效果，不用真实支付/发布/发信。",
+      "new_proposal_risk": "模拟通过不认证宿主后台恢复。",
+      "evidence_strength": "验收设计"
+    },
+    {
+      "original_id": "A11",
+      "type": "acceptance_amendment",
+      "claim": "加epoch检查",
+      "evidence_locations": "R999; U437",
+      "disposition": "部分采纳",
+      "reason": "覆盖claim后接管、派发后bind前窗口。",
+      "new_proposal_risk": "旧写命令拒绝不证明没有旧派发。",
+      "evidence_strength": "验收设计"
+    },
+    {
+      "original_id": "A14",
+      "type": "acceptance_amendment",
+      "claim": "补最小墓碑",
+      "evidence_locations": "R1000; U340,440",
+      "disposition": "采纳",
+      "reason": "全历史求叶后过滤，失效不复制正文，旧reader拒读。",
+      "new_proposal_risk": "先过滤invalidated再求叶会让旧祖先复活。",
+      "evidence_strength": "验收设计"
+    },
+    {
+      "original_id": "A16",
+      "type": "acceptance_amendment",
+      "claim": "补runtime查询",
+      "evidence_locations": "R1001; U442",
+      "disposition": "部分采纳",
+      "reason": "跨范围发现单列适用性未核对。",
+      "new_proposal_risk": "不以跨任务命中替换默认范围和症状检索验收。",
+      "evidence_strength": "验收设计"
+    },
+    {
+      "original_id": "A04",
+      "type": "acceptance_conflict",
+      "claim": "原显式重验与A22冲突",
+      "evidence_locations": "U430; R1010,1045",
+      "disposition": "采纳",
+      "reason": "保留原A04，删除默认自动恢复期待。",
+      "new_proposal_risk": "不修订就无法同时通过A04和A22。",
+      "evidence_strength": "原文直接"
+    },
+    {
+      "original_id": "A19",
+      "type": "acceptance",
+      "claim": "两个协调者重叠",
+      "evidence_locations": "R1007",
+      "disposition": "部分采纳",
+      "reason": "测权威CAS和真实派发/发布及claim后接管。",
+      "new_proposal_risk": "仅验证stale退出码覆盖不足。",
+      "evidence_strength": "验收设计"
+    },
+    {
+      "original_id": "A20",
+      "type": "acceptance",
+      "claim": "bind/report后not-started被拒",
+      "evidence_locations": "R1008; TS270-286",
+      "disposition": "采纳",
+      "reason": "与源码缺陷直接对应，并补权威未启动及空查询边界。",
+      "new_proposal_risk": "不得将宿主绑定缺失等同未启动。",
+      "evidence_strength": "源码+验收设计"
+    },
+    {
+      "original_id": "A21",
+      "type": "acceptance",
+      "claim": "同attempt返工上限",
+      "evidence_locations": "R1009",
+      "disposition": "部分采纳",
+      "reason": "按最终明示预算和新证据机制验收。",
+      "new_proposal_risk": "固定三轮不得冒充已验证最佳阈值。",
+      "evidence_strength": "验收设计"
+    },
+    {
+      "original_id": "A22",
+      "type": "acceptance",
+      "claim": "摘要不变下游保持有效",
+      "evidence_locations": "R1010; U430",
+      "disposition": "不采纳",
+      "reason": "默认严格验收ID并显式重验。",
+      "new_proposal_risk": "与原A04直接矛盾且有语义依赖反例。",
+      "evidence_strength": "原文+反例"
+    },
+    {
+      "original_id": "A23",
+      "type": "acceptance",
+      "claim": "isolated-output未知重派",
+      "evidence_locations": "R1011,594",
+      "disposition": "部分采纳",
+      "reason": "验私有候选成果及发布冲突。",
+      "new_proposal_risk": "强隔离未证不得期待未知时可重派；须检查检查后/发布后迟到写。",
+      "evidence_strength": "验收设计"
+    },
+    {
+      "original_id": "A24",
+      "type": "acceptance",
+      "claim": "委派验证中断恢复",
+      "evidence_locations": "R1012",
+      "disposition": "采纳",
+      "reason": "验证活动入账、关联产物/验收、保留未知和费用。",
+      "new_proposal_risk": "不能用verify覆盖生产attempt谱系。",
+      "evidence_strength": "验收设计"
+    },
+    {
+      "original_id": "A25",
+      "type": "acceptance",
+      "claim": "阻碍类型与动作",
+      "evidence_locations": "R1013",
+      "disposition": "采纳",
+      "reason": "用户决定/外部等待都不记完成，恢复条件准确。",
+      "new_proposal_risk": "重查时间不自动解除，已有授权不重新索取。",
+      "evidence_strength": "验收设计"
+    },
+    {
+      "original_id": "A26",
+      "type": "acceptance",
+      "claim": "旧attempt迟到报告归档",
+      "evidence_locations": "R1014; TS187-190",
+      "disposition": "采纳",
+      "reason": "原身份/冻结规格可读，当前协调者入账，不改当前接受。",
+      "new_proposal_risk": "来源epoch和写权限epoch混同会错拒迟到事实。",
+      "evidence_strength": "源码+验收设计"
+    },
+    {
+      "original_id": "A27",
+      "type": "acceptance",
+      "claim": "research发现环境教训",
+      "evidence_locations": "R1015",
+      "disposition": "部分采纳",
+      "reason": "跨任务标记适用性待核，完整条件可取。",
+      "new_proposal_risk": "不能默认适用；超过摘要预算要详情入口，不能报无匹配。",
+      "evidence_strength": "验收设计"
+    },
+    {
+      "original_id": "A28",
+      "type": "acceptance",
+      "claim": "失效、删除、分叉",
+      "evidence_locations": "R1016",
+      "disposition": "部分采纳",
+      "reason": "墓碑首版必测；其他依实际选入的功能建立验收。",
+      "new_proposal_risk": "redact/多父未选时不能成为发布硬门槛。",
+      "evidence_strength": "验收取舍"
+    },
+    {
+      "original_id": "A29",
+      "type": "acceptance",
+      "claim": "旧reader与降级导出",
+      "evidence_locations": "R1017",
+      "disposition": "部分采纳",
+      "reason": "明确拒读与受限只读导出，并检失效不回流。",
+      "new_proposal_risk": "可被v1解析不等于可写降级或双向合并安全。",
+      "evidence_strength": "验收设计"
+    },
+    {
+      "original_id": "A30",
+      "type": "acceptance",
+      "claim": "文档与输出KB硬上限",
+      "evidence_locations": "R1018",
+      "disposition": "部分采纳",
+      "reason": "实测启动/恢复体积，设目标与超限展开。",
+      "new_proposal_risk": "不可裁掉授权、限制或关键阻碍来满足数字。",
+      "evidence_strength": "验收取舍"
+    },
+    {
+      "original_id": "A31",
+      "type": "acceptance",
+      "claim": "worker不调用CLT不重选路线",
+      "evidence_locations": "R1019; AS51",
+      "disposition": "部分采纳",
+      "reason": "禁递归总协调和擅改全局契约。",
+      "new_proposal_risk": "范围内必要方法判断应保留；配置强制性要实际验证。",
+      "evidence_strength": "验收设计"
+    },
+    {
+      "original_id": "A32",
+      "type": "acceptance",
+      "claim": "外部副作用去重",
+      "evidence_locations": "R1020; A07",
+      "disposition": "采纳",
+      "reason": "与A07合并复用模拟服务，记录unknown与效果次数。",
+      "new_proposal_risk": "不把重复用例数当独立证据。",
+      "evidence_strength": "验收设计"
+    },
+    {
+      "original_id": "A33",
+      "type": "acceptance",
+      "claim": "全局约束声明影响范围",
+      "evidence_locations": "R1021",
+      "disposition": "部分采纳",
+      "reason": "缺声明拒绝，受影响验收复核。",
+      "new_proposal_risk": "还需检错误声明无、间接依赖、旧packet和提交时撤权。",
+      "evidence_strength": "验收设计"
+    },
+    {
+      "original_id": "A34",
+      "type": "acceptance",
+      "claim": "默认批间不并行",
+      "evidence_locations": "R1022; U296-298",
+      "disposition": "部分采纳",
+      "reason": "文档脚本一致；例外依真实隔离。",
+      "new_proposal_risk": "kind=verify或superseded不能绕过共享写域/未知阻断。",
+      "evidence_strength": "验收设计"
+    },
+    {
+      "original_id": "U0",
+      "type": "stage",
+      "claim": "新增宿主事实核验",
+      "evidence_locations": "R975,984-993",
+      "disposition": "部分采纳",
+      "reason": "按交付能力先查接口再做必要实测。",
+      "new_proposal_risk": "不把所有可选后台功能设为语义设计阻塞项。",
+      "evidence_strength": "实施设计"
+    },
+    {
+      "original_id": "U1",
+      "type": "stage",
+      "claim": "状态、next和事件存储对照",
+      "evidence_locations": "R976",
+      "disposition": "部分采纳",
+      "reason": "状态守卫和next同步，先闭合合同。",
+      "new_proposal_risk": "不强制双存储实现、不默认cutoff或弱隔离。",
+      "evidence_strength": "实施设计"
+    },
+    {
+      "original_id": "U2",
+      "type": "stage",
+      "claim": "packet、屏障、隔离、冷启动",
+      "evidence_locations": "R977",
+      "disposition": "部分采纳",
+      "reason": "实际宿主分支决定支持范围，持久关联必需。",
+      "new_proposal_risk": "H1负心跳不证静止；无强隔离须降级。",
+      "evidence_strength": "实施设计"
+    },
+    {
+      "original_id": "U3",
+      "type": "stage",
+      "claim": "经验与状态并行实现",
+      "evidence_locations": "R978",
+      "disposition": "部分采纳",
+      "reason": "独立工作可并行，但schema/身份契约统一。",
+      "new_proposal_risk": "不删除text/反证验收，不强塞redact/多父；pending先闭合。",
+      "evidence_strength": "实施设计"
+    },
+    {
+      "original_id": "U4",
+      "type": "stage",
+      "claim": "文档与接口句、体积预算",
+      "evidence_locations": "R979",
+      "disposition": "部分采纳",
+      "reason": "少量接口句、例子和命令一致，按需加载。",
+      "new_proposal_risk": "字节数字不应挤掉必要规则。",
+      "evidence_strength": "实施设计"
+    },
+    {
+      "original_id": "U5",
+      "type": "stage",
+      "claim": "候选验证与交付",
+      "evidence_locations": "R980,1042-1049",
+      "disposition": "部分采纳",
+      "reason": "正确性、支持宿主冷启动和后续经验使用优先。",
+      "new_proposal_risk": "先消除A04/A22矛盾；未选功能不成为硬门槛，有限样本不证长期收益。",
+      "evidence_strength": "实施设计"
+    },
+    {
+      "original_id": "§6.15-任务状态",
+      "type": "migration",
+      "claim": "不迁移任何v1任务状态",
+      "evidence_locations": "R615,728; U407-410",
+      "disposition": "部分采纳",
+      "reason": "默认固定旧版，保留受阻任务受控出口。",
+      "new_proposal_risk": "旧缺陷可令任务无法做完；未知/历史/预算不得清零。",
+      "evidence_strength": "原文+反例"
+    },
+    {
+      "original_id": "§6.8-核心固定",
+      "type": "migration",
+      "claim": "init仅复制task_state.py",
+      "evidence_locations": "R616; U246,411",
+      "disposition": "部分采纳",
+      "reason": "保存可读取可执行的完整核心闭包。",
+      "new_proposal_risk": "单脚本无法固定主文/参考/配置，只有warning不保证调用旧核。",
+      "evidence_strength": "原文分析"
+    },
+    {
+      "original_id": "§6.15-经验切换",
+      "type": "migration",
+      "claim": "全部安装升级后迁库",
+      "evidence_locations": "R729; U410-411",
+      "disposition": "部分采纳",
+      "reason": "确定权威库和获准reader/writer版本后切换。",
+      "new_proposal_risk": "全安装集合未定义、可能不可核验；不能混写。",
+      "evidence_strength": "条件性风险"
+    },
+    {
+      "original_id": "§6.8-legacy",
+      "type": "migration",
+      "claim": "legacy根身份和historical-missing",
+      "evidence_locations": "R617,906; U409",
+      "disposition": "采纳",
+      "reason": "保留历史事实缺失而不编造。",
+      "new_proposal_risk": "legacy关系不能冒称真实独立事件数或新验证。",
+      "evidence_strength": "原文一致"
+    },
+    {
+      "original_id": "§6.15-经验回退",
+      "type": "migration",
+      "claim": "有效叶导出给v1",
+      "evidence_locations": "R731,345-346; U417",
+      "disposition": "部分采纳",
+      "reason": "允许有损只读快照。",
+      "new_proposal_risk": "缺墓碑和谱系不能支持可写再合并，可能带回失效记录。",
+      "evidence_strength": "机制反例"
+    },
+    {
+      "original_id": "§6.15-程序业务回退",
+      "type": "migration",
+      "claim": "程序回退与业务回退分离",
+      "evidence_locations": "R730,732; U415-417",
+      "disposition": "采纳",
+      "reason": "新事实必须保留，外部未知对账。",
+      "new_proposal_risk": "不能以尚无外部动作判断没有新事实。",
+      "evidence_strength": "原文一致"
+    },
+    {
+      "original_id": "§6.15-.prev",
+      "type": "migration",
+      "claim": "不做.prev",
+      "evidence_locations": "R733; U417,419",
+      "disposition": "采纳",
+      "reason": "复用已有版本历史，不增加假业务回滚。",
+      "new_proposal_risk": "备份不是动作撤销或自动抢锁依据。",
+      "evidence_strength": "原文一致"
+    },
+    {
+      "original_id": "§9.5-9.6",
+      "type": "release",
+      "claim": "负担不劣和A01-A34全过才发布",
+      "evidence_locations": "R1024-1049; U465-467",
+      "disposition": "部分采纳",
+      "reason": "保留可比测量、正确性优先、冷启动/后续经验使用。",
+      "new_proposal_risk": "指标优先级需明确；A04/A22冲突；必要正确性可能合理增加成本。",
+      "evidence_strength": "验收设计"
+    },
+    {
+      "original_id": "K1",
+      "type": "evidence",
+      "claim": "bind后not-started可再次claim",
+      "evidence_locations": "R1270-1277; TS270-286",
+      "disposition": "采纳",
+      "reason": "代码构造和源码支持v1守卫缺口。",
+      "new_proposal_risk": "未有真实worker，不能推出实际重复执行已发生。",
+      "evidence_strength": "源码直接+报告自述运行"
+    },
+    {
+      "original_id": "K2",
+      "type": "evidence",
+      "claim": "有needs_fix回执仍可not-started",
+      "evidence_locations": "R1279-1289; TS130-135,270-286",
+      "disposition": "采纳",
+      "reason": "源码允许此状态，历史与未启动事实矛盾。",
+      "new_proposal_risk": "本轮未重跑；不等于v2测试通过。",
+      "evidence_strength": "源码直接+报告自述运行"
+    },
+    {
+      "original_id": "K3",
+      "type": "evidence",
+      "claim": "相同返工依据接受两次",
+      "evidence_locations": "R1291-1301; TS270-285",
+      "disposition": "采纳",
+      "reason": "resolve无重复依据检测，claim有。",
+      "new_proposal_risk": "三次needs_fix不是无限循环实测；换措辞也不证明新证据。",
+      "evidence_strength": "源码直接+报告自述运行"
+    },
+    {
+      "original_id": "K4",
+      "type": "evidence",
+      "claim": "第二调用者resolve失败后claim",
+      "evidence_locations": "R1303-1310; TS225-287",
+      "disposition": "部分采纳",
+      "reason": "无owner字段及认证入口可以静态确认。",
+      "new_proposal_risk": "同一程序用Y文字不等于两个真实协调者；未实际派发。",
+      "evidence_strength": "源码直接+报告自述运行"
+    },
+    {
+      "original_id": "K5",
+      "type": "evidence",
+      "claim": "8路并发claim只有1成功",
+      "evidence_locations": "R1312-1336; TS150-164,230",
+      "disposition": "部分采纳",
+      "reason": "报告结果与锁及active检查一致，支持该场景保护有效。",
+      "new_proposal_risk": "未附完整两轮原始输出，本轮未复跑；不证明跨机器或锁恢复正确。",
+      "evidence_strength": "报告自述+源码相符"
+    },
+    {
+      "original_id": "K6",
+      "type": "evidence",
+      "claim": "finally无条件unlink",
+      "evidence_locations": "R1338-1340; TS164; EX145-147",
+      "disposition": "采纳",
+      "reason": "静态源码事实确证。",
+      "new_proposal_risk": "只做字符串检查，无实际锁替换/丢锁实验。",
+      "evidence_strength": "源码直接"
+    }
+  ]
+}

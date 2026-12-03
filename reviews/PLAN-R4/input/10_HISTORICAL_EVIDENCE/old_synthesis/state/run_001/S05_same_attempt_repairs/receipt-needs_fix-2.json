@@ -1,0 +1,19 @@
+{
+  "task_id": "S05_same_attempt_repairs",
+  "batch_id": "A",
+  "attempt_id": "96a9d3a5-4596-40af-b963-aaea70c39ece",
+  "status": "needs_fix",
+  "summary": "Synthetic outcome needs_fix, iteration 2",
+  "artifacts": [
+    "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S05_same_attempt_repairs/A.txt"
+  ],
+  "checks": [
+    {
+      "id": "C1",
+      "result": "unknown",
+      "evidence": "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S05_same_attempt_repairs/inspection.txt"
+    }
+  ],
+  "side_effects": [],
+  "next_action": "Inspect the actual evidence before following a dependent batch"
+}

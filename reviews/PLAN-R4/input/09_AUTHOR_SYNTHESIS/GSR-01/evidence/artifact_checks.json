@@ -1,0 +1,27 @@
+{
+  "review_id": "GSR-20261203-01",
+  "checked_at": "2026-12-03T17:29:13+08:00",
+  "checks": {
+    "new_report_bytes_sha256_unchanged": true,
+    "PLAN_R3_bytes_sha256_unchanged": true,
+    "C01_C02_record_bytes_sha256_unchanged": true,
+    "C_theme_rows": 16,
+    "D_candidate_rows": 8,
+    "cross_cutting_notes": 12,
+    "theme_and_candidate_source_lines_complete": true,
+    "unique_trace_ids": 36,
+    "json_parse_valid": true,
+    "worker_receipts_present": true
+  },
+  "not_performed": [
+    "candidate product tests",
+    "Windows experiments",
+    "historical probes",
+    "GD-01 to GD-14",
+    "D-V1 to D-V6",
+    "GSR-V01 to GSR-V12",
+    "formal Skill changes",
+    "real data migration"
+  ],
+  "scope": "Artifact identity and trace coverage only; no claim of runtime or semantic success rate."
+}

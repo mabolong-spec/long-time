@@ -1,0 +1,44 @@
+[
+  {
+    "path": "/home/agent/.codex/skills/remote-skills/skill-6b0e3537dedc8191af6c527c5066787c/scripts/experience.py",
+    "bytes": 13085,
+    "sha256": "790919f4f1be1718b13567dd32c4ceada3f495c0667830733d548f45b80bf974",
+    "unchanged": true
+  },
+  {
+    "path": "/home/agent/.codex/skills/remote-skills/skill-6b0e3537dedc8191af6c527c5066787c/references/learning.md",
+    "bytes": 6175,
+    "sha256": "828ad3c104739c0c99723aa5b367fc3bc465fcdf881483b660bebe553bc645ab",
+    "unchanged": true
+  },
+  {
+    "path": "/home/agent/.codex/skills/remote-skills/skill-6b0e3537dedc8191af6c527c5066787c/SKILL.md",
+    "bytes": 8786,
+    "sha256": "d3a050c1d8bad0fed67dae455136a7876edf91afabf64e0c13b380709b10455f",
+    "unchanged": true
+  },
+  {
+    "path": "/home/agent/.codex/skills/remote-skills/skill-6b0e3537dedc8191af6c527c5066787c/memory/experience.json",
+    "bytes": 2089,
+    "sha256": "20d4b0f1173e411e5a3d1ccaa77461870a26d38a336a51820cbd632a9353097a",
+    "unchanged": true
+  },
+  {
+    "path": "/workspace/scratch/1cdcacfb484b/upload/长任务持续推进_独立审查与具体升级方案_20261201(1).md",
+    "bytes": 42435,
+    "sha256": "95c12ae0cc986d93a7a45660f0cd533d968aa21c45affe3379b6020ab84df308",
+    "unchanged": true
+  },
+  {
+    "path": "/workspace/scratch/1cdcacfb484b/upload/长任务持续推进_本轮核查证据_20261201(1).md",
+    "bytes": 72044,
+    "sha256": "3cde32ce75fb0298a4856ec26f7c3f328d963d7a1aef1218ad76655c6c8b3fa0",
+    "unchanged": true
+  },
+  {
+    "path": "/workspace/scratch/1cdcacfb484b/upload/长任务report.md",
+    "bytes": 40248,
+    "sha256": "32f4df0a553688effb976b1c7a2a1809e57f666fe80d5985334e42e2480d6079",
+    "unchanged": true
+  }
+]

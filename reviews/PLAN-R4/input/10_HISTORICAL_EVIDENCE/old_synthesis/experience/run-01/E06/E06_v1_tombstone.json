@@ -1,0 +1,30 @@
+{
+  "record_id": "retracted-old",
+  "issue_key": "issue",
+  "task_kind": "research",
+  "environment": "any",
+  "symptom": "合成案例：金额不一致",
+  "evidence": [
+    "fixture://observation"
+  ],
+  "cause": {
+    "status": "hypothesis",
+    "text": "合成原因假设"
+  },
+  "action": "本条撤回旧记录，不提供执行建议",
+  "outcome": "误分类，记录已撤回",
+  "applicability": "只适用于明确列出的合成条件",
+  "exclusions": "不适用于真实项目或因果结论",
+  "proposal": "",
+  "validation": {
+    "status": "contradicted",
+    "evidence": [
+      "fixture://retraction"
+    ]
+  },
+  "core_version": "1.0",
+  "tags": [
+    "retracted"
+  ],
+  "corrects": "old"
+}

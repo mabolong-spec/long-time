@@ -1,0 +1,24 @@
+{
+  "review_id": "OSR-20261203-01",
+  "reviewer_candidate_sha256": "7869e1b8b842eddd9ce368aeb7b04dc6e0c748476bf5582d64d132ad87294f76",
+  "final_R4": {
+    "bytes": 63815,
+    "sha256": "28cd40382b156614231e32f0b47f3c5d4e88766f68304f2c77a98b3dd4119334"
+  },
+  "changes_after_delta_receipt": [
+    {
+      "id": "DR-01",
+      "decision": "accepted",
+      "change": "Explicit revalidate still must satisfy evidence conditions; acknowledge Opus explicitly rejected automatic restoration.",
+      "behavior_changed": false
+    },
+    {
+      "id": "DR-02",
+      "decision": "coordinator_reference_wording_correction",
+      "change": "同名逐项JSON changed to 配套逐项JSON to match actual companion filename.",
+      "behavior_changed": false
+    }
+  ],
+  "scope": "Only two wording adjustments after bounded delta review; root checked final diff and preserved behavior clauses.",
+  "not_runtime_tests": true
+}

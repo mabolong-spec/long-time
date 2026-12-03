@@ -1,0 +1,228 @@
+{
+  "package_id": "OSR-20261203-01_PLAN-R4",
+  "created_at": "2026-12-03T18:36:00+08:00",
+  "timezone": "Asia/Shanghai",
+  "purpose": "Completed author review and complete design only; no implementation",
+  "payload_count": 43,
+  "current_author_plan": "PLAN-R4",
+  "formal_skill": "1.0",
+  "task_and_experience_schema": 1,
+  "files": [
+    {
+      "path": "00_README.md",
+      "bytes": 2995,
+      "sha256": "3e1268d3064de2676291eed7fc9becdf89e498238e3648c9e28c692a9c152e43"
+    },
+    {
+      "path": "Opus新增报告与双报告综合复核_作者裁定_OSR-01_20261203.md",
+      "bytes": 21854,
+      "sha256": "37636dee5ce042b37a3dd3a402430be24378690bc20a255603c168327f5d2b94"
+    },
+    {
+      "path": "Opus新增综合报告_逐项处置_OSR-01_20261203.json",
+      "bytes": 55091,
+      "sha256": "7aa64fab8ec6e9642356b3d00a956c7743deeb4a9abacc9a96896d781416b9cd"
+    },
+    {
+      "path": "Opus新增综合报告_逐项处置索引_OSR-01_20261203.md",
+      "bytes": 9410,
+      "sha256": "0729595d1db54666941edb3de12f936e082914bd656a41352bfda5f01506405e"
+    },
+    {
+      "path": "PLAN-R3_to_PLAN-R4_20261203.diff",
+      "bytes": 31778,
+      "sha256": "1e0b467f4a912ad95ee09a4ab6ae0c58d133d2e3bafb56c18d09eb3c847ed8c5"
+    },
+    {
+      "path": "PLAN-R4_本轮具体补充与改动说明_20261203.md",
+      "bytes": 7695,
+      "sha256": "5c8a1fff2b2084b15b1a6b91adc10c4329a83565e705f0d318a707fe8f9642a4"
+    },
+    {
+      "path": "baseline/original_four/09_Claude第二轮独立设计审查报告_完整版.md",
+      "bytes": 110112,
+      "sha256": "3d49576625813f6d74d22761378b1cb39620e54905a6d9d745172bd459a21d41"
+    },
+    {
+      "path": "baseline/original_four/long_task_1.1_independent_design_review.md",
+      "bytes": 97420,
+      "sha256": "f259bd2a3d22374398fad544c60ebd5985b744e5ce8f04d2b2a5a5b4274d46a2"
+    },
+    {
+      "path": "baseline/original_four/长任务持续推进1.1_实施前设计审查报告_20261202.md",
+      "bytes": 42504,
+      "sha256": "621773e8c57dac70b54fbba745e754b0616e9273e638875fef39448e3af78b93"
+    },
+    {
+      "path": "baseline/original_four/长任务持续推进_1.1_实施前独立设计审查与实施规格.md",
+      "bytes": 71317,
+      "sha256": "0653a2cbdd52318de40f990e1540daf5ee9966d94d34f0750305a66f7bf1b1ea"
+    },
+    {
+      "path": "baseline/r3/PLAN-R3_有界一致性复核记录.md",
+      "bytes": 2808,
+      "sha256": "5990cd106ed0dd57556546e32c0cac7edde788ed17f6f172375ed811c69deed5"
+    },
+    {
+      "path": "baseline/r3/PLAN-R3_本轮具体补充与改动说明_20261203.md",
+      "bytes": 8080,
+      "sha256": "a3e338042f8cdb63a80675fff00e109a0ebec1620642b999399ea31c86335741"
+    },
+    {
+      "path": "baseline/r3/统一升级方案_作者修订稿_PLAN-R3_20261203.md",
+      "bytes": 50560,
+      "sha256": "2d686cf44913cf8178995e9469b5e9888e13d5fcb0366582a19e1d51fa089124"
+    },
+    {
+      "path": "baseline/r3/长任务防跑偏_外部调研与采纳依据_20261203.md",
+      "bytes": 27740,
+      "sha256": "af538de7f43a239a27f5f25ec720a7e14f8a81b3d155bf26a866c65b63074dce"
+    },
+    {
+      "path": "baseline/r3/防跑偏调研_来源与证据目录_20261203.json",
+      "bytes": 114890,
+      "sha256": "558bada23a7b55f32a1a5267a825123a6104cfa3f4833fb90b4663c81b8eebbe"
+    },
+    {
+      "path": "baseline/selected_source_snapshots/advance-with-evidence/SKILL.md",
+      "bytes": 23210,
+      "sha256": "52a6ea248887a2e3f5ab925bf97208aa025c0900f070746073fcb38eec99a573"
+    },
+    {
+      "path": "baseline/selected_source_snapshots/advance-with-evidence/references/goal-execution.md",
+      "bytes": 11827,
+      "sha256": "324ace9f4274a1da4c0dc68826d190eb810813edabce35045a7a75b9f20bb766"
+    },
+    {
+      "path": "baseline/selected_source_snapshots/continue-long-tasks/SKILL.md",
+      "bytes": 8786,
+      "sha256": "d3a050c1d8bad0fed67dae455136a7876edf91afabf64e0c13b380709b10455f"
+    },
+    {
+      "path": "baseline/selected_source_snapshots/continue-long-tasks/references/learning.md",
+      "bytes": 6175,
+      "sha256": "828ad3c104739c0c99723aa5b367fc3bc465fcdf881483b660bebe553bc645ab"
+    },
+    {
+      "path": "baseline/selected_source_snapshots/continue-long-tasks/references/operation.md",
+      "bytes": 6821,
+      "sha256": "baed029574ee117565c911abaa29367bdbac65948ad48bb16c120e4c52e8012c"
+    },
+    {
+      "path": "baseline/selected_source_snapshots/continue-long-tasks/scripts/experience.py",
+      "bytes": 13085,
+      "sha256": "790919f4f1be1718b13567dd32c4ceada3f495c0667830733d548f45b80bf974"
+    },
+    {
+      "path": "baseline/selected_source_snapshots/continue-long-tasks/scripts/task_state.py",
+      "bytes": 19231,
+      "sha256": "4df596e54c1f1ba3291547f757a9c2528cf57242e8cc4d6610490bfa5c6692e2"
+    },
+    {
+      "path": "evidence/artifact_checks.json",
+      "bytes": 3086,
+      "sha256": "5686dfee52ee706b77b665678bb809e2292885cc1f847328068e17d9a0c2e319"
+    },
+    {
+      "path": "evidence/r4_edit_map.json",
+      "bytes": 777,
+      "sha256": "f6563ccc1e3e8c9ec9f030cb504a80fa832865db2e4fff08ad9f3bb9b4c78ce4"
+    },
+    {
+      "path": "evidence/r4_final_corrections.json",
+      "bytes": 916,
+      "sha256": "9e073e2e65f86f8daa1cac72d69aa403c9717972b2e3c38b0b3a712e4233e663"
+    },
+    {
+      "path": "evidence/read_chunks.json",
+      "bytes": 474,
+      "sha256": "56c522aaf27109202a338b2bea628b926c2075522bdf86ce894f93b93b54bbc1"
+    },
+    {
+      "path": "evidence/root_source_receipts.json",
+      "bytes": 4913,
+      "sha256": "71035fdd9dc6927ba147e0aeaf4507f7f18b71ccdbbc41ad021864671725be40"
+    },
+    {
+      "path": "evidence/validation_map.json",
+      "bytes": 14538,
+      "sha256": "7af89ecbf48b5e20fbe8b874164a2596790730198fcb96cc30d08fe9328852cd"
+    },
+    {
+      "path": "inputs/Gemini_4_Carbon_High_四报告复核与防跑偏独立调研_20261203.md",
+      "bytes": 136326,
+      "sha256": "2aa955194b171f9910126e734822c08c62277e13335e51d0ba8b914f3c44c06b"
+    },
+    {
+      "path": "inputs/Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+      "bytes": 152384,
+      "sha256": "93206dd48918638d332c5d5d37c11adee431e9fb096e0c0db36dbf6a9e446753"
+    },
+    {
+      "path": "prior_gsr/Gemini新增综合报告_作者分析与逐项处置_GSR-01_20261203.md",
+      "bytes": 30761,
+      "sha256": "e1de596f193e7f436f4ac125a167654d34335a12016b9870bc3d39b6f1242390"
+    },
+    {
+      "path": "prior_gsr/Gemini新增综合报告_逐项处置_GSR-01_20261203.json",
+      "bytes": 29792,
+      "sha256": "c3308b217f4d4b004cccc0fb009a76063d11c2fa078f62d7647eb3ed64597e4b"
+    },
+    {
+      "path": "prior_gsr/evidence/root_source_receipts.json",
+      "bytes": 3531,
+      "sha256": "9f8667f5fb8a01ef3088047e3f5fc1363f3cbcad13c3d757f6245c8c13af7054"
+    },
+    {
+      "path": "prior_gsr/workers/source_check.md",
+      "bytes": 14871,
+      "sha256": "441ecf89ea44ca1c169d25da7b5b016248a1d25d4974d3e74080a1bebd79c4b9"
+    },
+    {
+      "path": "prior_gsr/workers/source_evidence/source_receipts.json",
+      "bytes": 9993,
+      "sha256": "7b4924b81df6a3450ac44a7a10c95b9e2d9e59b74eb88b60d50ccd3d571d16b7"
+    },
+    {
+      "path": "prior_gsr/拟增补条款_GSR-01_20261203.md",
+      "bytes": 7870,
+      "sha256": "d7980f1ae9856537e45f274645793c1c5eb069de8ec1a6573358946754200faf"
+    },
+    {
+      "path": "workers/contract_review.md",
+      "bytes": 37099,
+      "sha256": "9dbaf24670513c896e755e80d3e29058d9f977da11cba22db4fbbe3e340c28ae"
+    },
+    {
+      "path": "workers/coverage_evidence/material_identity_and_counts.json",
+      "bytes": 40497,
+      "sha256": "e169a2f15311d0ac7b9a672284729e2dbb453880948134292895d8aa38c36f1b"
+    },
+    {
+      "path": "workers/coverage_review.md",
+      "bytes": 25968,
+      "sha256": "6afcff0520b311276abece13d49845791d26a565bb30e3b6117f778186823c74"
+    },
+    {
+      "path": "workers/r4_delta_check.md",
+      "bytes": 7294,
+      "sha256": "54512777310ed60fdf4f89cce2656fd49fd31d3f17e13b2738ef4a30ee5226a4"
+    },
+    {
+      "path": "workers/source_receipts.json",
+      "bytes": 11197,
+      "sha256": "7a99070295a15077f3dc4ad3b2f29da32afc8364f091802f0991708a408c0b7b"
+    },
+    {
+      "path": "workers/source_review.md",
+      "bytes": 21671,
+      "sha256": "fe47a3fde75d26363c261e290cc709367b5b4db68f205c995fbcdb869e7b6c7a"
+    },
+    {
+      "path": "统一升级方案_作者修订稿_PLAN-R4_20261203.md",
+      "bytes": 63815,
+      "sha256": "28cd40382b156614231e32f0b47f3c5d4e88766f68304f2c77a98b3dd4119334"
+    }
+  ],
+  "manifest_excluded_from_own_payloads": true
+}

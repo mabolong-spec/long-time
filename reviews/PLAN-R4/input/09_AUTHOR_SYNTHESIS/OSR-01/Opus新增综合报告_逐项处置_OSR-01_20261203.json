@@ -1,0 +1,960 @@
+{
+  "review_id": "OSR-20261203-01",
+  "date": "2026-12-03",
+  "timezone": "Asia/Shanghai",
+  "status": "author_adjudicated_design_only",
+  "input_sha256": "93206dd48918638d332c5d5d37c11adee431e9fb096e0c0db36dbf6a9e446753",
+  "meaning": "33 T主题、9 N发现标签、18 M候选机制，重叠而非60个独立缺陷；问题判断与方案处置分开。",
+  "current_author_plan": "PLAN-R4",
+  "historical_272_redone": false,
+  "formal_implementation_started": false,
+  "new_external_raw_probe_assets_received": false,
+  "candidate_tests_run": false,
+  "source_validation": "Primary sources targeted by material claim; not all 38 entries reread.",
+  "items": [
+    {
+      "id": "T01",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 165,
+        "claim": "OB：原方案既存 valid/needs-review/revoked 标记，又要求递归计算有效性，A→B→C 撤回 A 时 C 的标记仍是 valid，形成两份真相。OA、C：当前值应由追加日志推出。G：保留存储的 acceptance 加 acceptance_changes"
+      },
+      "problem_judgment": "成立",
+      "proposal_disposition": "采纳",
+      "R3_or_R4_location": "§4.1、§5.3",
+      "reason_and_counterexample": "单一验收真源成立且R3已覆盖；可重建缓存并非第二独立真源，不必一概禁止落盘投影。",
+      "author_action": "沿用追加验收事实和统一有效性判定。",
+      "cost_or_tradeoff": "缓存与按需计算由实现取舍，不以字段少证明维护少。",
+      "unverified_boundary": "未测性能或候选实现。"
+    },
+    {
+      "id": "T02",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 166,
+        "claim": "OA：按验收身份绑定会让产物没变也全链重验，应按产物摘要绑定并提前截断。OB：同路径修复会覆盖旧内容，claim 时重算输入哈希，不一致报 input-drift。C：路径和 revision 不能证明输入身份。G：后续批次原地修改同一文件，若按磁盘哈希判上游会误锁"
+      },
+      "problem_judgment": "部分成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§3.2、§4.2；R4-08",
+      "reason_and_counterexample": "同路径演进与非字节依赖判断正确；最近被接纳写者不保证消费者可取旧版本，也忽略已知未验收改动。摘要相同加一条命令仍不能证明语义等价。",
+      "author_action": "保留可取回版本、生产/核验输入及显式实质重验；只把摘要相同作为缩小核验范围的线索。",
+      "cost_or_tradeoff": "需要可靠版本引用；不能用多一条accept换掉核验。",
+      "unverified_boundary": "纯函数完整输入等价未证明，不启用通用cutoff。"
+    },
+    {
+      "id": "T03",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 167,
+        "claim": "撤回命令没有指定目标验收；a1 撤回并修成 a2 后，迟到的“撤回 A”会撤掉 a2；只改下游输入记录还会把旧产物写成用新输入生产"
+      },
+      "problem_judgment": "成立",
+      "proposal_disposition": "采纳",
+      "R3_or_R4_location": "§4.1—4.2、§5.3",
+      "reason_and_counterexample": "旧撤回必须定位a1而不伤a2；重验不能改写生产输入。Opus已承诺同请求返回原结果，示例省略字段不等于无幂等。",
+      "author_action": "保持稳定request_id、明确目标ID和先回放后版本冲突检查。",
+      "cost_or_tradeoff": "复用同一提交契约。",
+      "unverified_boundary": "未来需候选故障窗口验证。"
+    },
+    {
+      "id": "T04",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 168,
+        "claim": "G：改标准要建 replaces 替代批次，又不许原地改已启动下游的依赖，结果上游标准一改，已启动下游全部要建替代批次，是“级联报废死锁”；改为同一 batch_id 递增 spec_version"
+      },
+      "problem_judgment": "部分成立",
+      "proposal_disposition": "采纳",
+      "R3_or_R4_location": "§3.1、§5.2",
+      "reason_and_counterexample": "级联替代增加记账不等于死锁；稳定逻辑工作加不可变规格与R3一致。拆分合并仍需来源及预算继承。",
+      "author_action": "保留R3规格历史、真正新增工作新身份及不抹旧尝试。",
+      "cost_or_tradeoff": "少重复节点但历史仍须可重建。",
+      "unverified_boundary": "未跑候选级联/拆分轨迹。"
+    },
+    {
+      "id": "T05",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 169,
+        "claim": "OA：bind 之后、甚至已有回执时仍可改记 not-started 再派发；非最新尝试的迟到回执无法归档。C：历史回执应按该次冻结规格校验。G：uncertain 回执后查明仍在运行，却不能改回 running"
+      },
+      "problem_judgment": "成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§4.3、§6.2",
+      "reason_and_counterexample": "源码支持旧恢复守卫缺口；未bind无报告只是必要筛选，查无结果通常不足以证明未启动；已受理未执行也不同于未受理。",
+      "author_action": "保留宿主正证据、任意已登记尝试归档、uncertain与运行观察分轴。",
+      "cost_or_tradeoff": "同一历史容器可承载多种带来源事实。",
+      "unverified_boundary": "不认证Opus合成worker为真实执行。"
+    },
+    {
+      "id": "T06",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 170,
+        "claim": "OA：1.0 不校验调用者；同聊天定时任务、另开窗口或冷启动时若旧协调者仍活着，会出现第二个协调者。加纪元 epoch，写命令带 --epoch；接管依据可以是用户指令、宿主显示旧会话结束，或超过约定时长没有状态写入"
+      },
+      "problem_judgment": "成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§5.3、§6.1；R4-12",
+      "reason_and_counterexample": "显式holder与不凭静默接管正确；可复用名字不足以区分A→B→A，用户允许接管也不证明旧writer静止。",
+      "author_action": "保留等价的唯一接管代际及实际派发/发布入口约束。",
+      "cost_or_tradeoff": "不强制epoch字段名。",
+      "unverified_boundary": "宿主排他和静止证据待实际目标验证。"
+    },
+    {
+      "id": "T07",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 171,
+        "claim": "claim 已持久化后才收到暂停，旧协调者仍拿着有效 packet 派发；派发成功但 bind 返回丢失；查询无结果可能只是可见性延迟"
+      },
+      "problem_judgment": "成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§5.1、§5.3、§6.2",
+      "reason_and_counterexample": "派发前重读可缩小窗口，不能使读取和宿主派发原子化；查询为空须满足明确覆盖保证。",
+      "author_action": "保留实际入口当前权、意图/绑定时序、稳定请求及未知不重放。",
+      "cost_or_tradeoff": "目标宿主不足时准确降级。",
+      "unverified_boundary": "未测试真实跨系统竞态。"
+    },
+    {
+      "id": "T08",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 172,
+        "claim": "旧执行者进程已停，外部系统里的动作仍可能在执行；以新 attempt_id 重发会重复效果；应按逻辑动作保存稳定业务键、参数摘要和查询范围，跨尝试沿用"
+      },
+      "problem_judgment": "成立",
+      "proposal_disposition": "采纳",
+      "R3_or_R4_location": "§6.2—6.3",
+      "reason_and_counterexample": "不可重复外部动作需业务操作键与逐项对账；进程停止不证明外部动作未发生。与R3一致。",
+      "author_action": "仅对需要该语义的实际外部动作保留稳定键、载荷和查询范围。",
+      "cost_or_tradeoff": "普通读取不增逐动作台账。",
+      "unverified_boundary": "服务端支持去重和查询须实证。"
+    },
+    {
+      "id": "T09",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 173,
+        "claim": "原方案只在“旧写入者可靠静止且影响隔离”时放行，最常见的跨会话中断会让全部工作停住。OA、OB：文件产物批次让执行者写尝试私有目录，验收时由协调者提升到正式位置；查不到旧执行者时可放弃该尝试再派；外部效果批次没有这个出口。G：约定执行者把报告写到固定路径，新协调者可据此找回成果"
+      },
+      "problem_judgment": "部分成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§6.2—6.3；R4-13",
+      "reason_and_counterexample": "固定报告入口和暂存有用；一次提升前hash不能阻止旧writer稍后覆盖共享P。原C已有只读和隔离退路。",
+      "author_action": "保留尝试私有成果及报告；只有可靠静止或真实资源隔离成立才释放受影响新写入。",
+      "cost_or_tradeoff": "可能保守等待，但可继续有证据隔离的工作。",
+      "unverified_boundary": "staged遵守率不等于强制隔离。"
+    },
+    {
+      "id": "T10",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 174,
+        "claim": "OA、G：宿主明确拒绝（名额已满）不应消耗工作尝试；返工没有默认上限，依据可重复（K3）。OB：撤回后修复可能因预算用完而必须先 amend。C：保留三次派发口径，另报拒绝、确认启动、状态未知等计数，新工作入口先预留投入"
+      },
+      "problem_judgment": "部分成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§5.2；§10.2",
+      "reason_and_counterexample": "分类计数有用，3工作+3拒绝会改变旧三次派发口径；E.3拒绝上限3与F.2三次拒绝后无条件第四派发冲突。不同文字不等于新依据。",
+      "author_action": "保留默认每逻辑工作3次派发；有据调额与修复额度用稳定请求，禁止停放/改名/拆并清零。",
+      "cost_or_tradeoff": "分拆政策可另明选，但不是修bug必然结果。",
+      "unverified_boundary": "未验证最优阈值或真实费用。"
+    },
+    {
+      "id": "T11",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 175,
+        "claim": "阻碍要有类型，next 才分得清该问用户、稍后重查还是停止；“做到 B3 停下给我看”没有表达方式；取消后能否恢复没定义"
+      },
+      "problem_judgment": "成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§4.4、§5.1；R4-11",
+      "reason_and_counterexample": "阻碍分类、对象版本停点及真实恢复授权成立；普通依赖检查点不足以表达全局等待，独立B4也须受全停约束。",
+      "author_action": "停点按真实作用域和版本执行，取消保留历史并防旧resume越过新cancel。",
+      "cost_or_tradeoff": "复用控制记录，不新增普遍人工gate。",
+      "unverified_boundary": "宿主中止能力与用户答复身份待目标核实。"
+    },
+    {
+      "id": "T12",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 176,
+        "claim": "spec_digest 若含全局约束，措辞一改全部失效；若不含，新增硬约束不会让已接受但违反新约束的产物进入复核；运行中的执行者还拿着旧 packet"
+      },
+      "problem_judgment": "成立",
+      "proposal_disposition": "采纳",
+      "R3_or_R4_location": "§3.4、§4.4、§5.1；R4-02",
+      "reason_and_counterexample": "约束影响范围要明确，不能只靠全局revision数字失效一切；Opus已包含在途旧packet提示。",
+      "author_action": "保存有效变更并处理受影响在途工作，不误停无影响授权工作。",
+      "cost_or_tradeoff": "一次范围判断取代全量重验。",
+      "unverified_boundary": "语义影响不能全由脚本猜。"
+    },
+    {
+      "id": "T13",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 177,
+        "claim": "CLT 允许把大型验证委派给独立上下文，但这次派发不在尝试模型里，中断后可能重复派发或误判完成"
+      },
+      "problem_judgment": "成立",
+      "proposal_disposition": "采纳",
+      "R3_or_R4_location": "§4.3、§10.2",
+      "reason_and_counterexample": "真实验证派出后可中断，Opus保留此事实优于只在accept留证据；未观察到事故不否定恢复窗口。",
+      "author_action": "保持验证对象/版本、真实运行、投入和报告入口；不硬绑生产attempt.kind。",
+      "cost_or_tradeoff": "本地直接核对不虚构worker。",
+      "unverified_boundary": "验证在途恢复仍未实测。"
+    },
+    {
+      "id": "T14",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 183,
+        "claim": "OA：原方案 §11 写了执行报告与验收分开，但结构表没有报告字段，finish 仍一步建立验收，“自称完成、验收失败”的报告留不下；待保存经验在 §4.1 O04 和 §7.9 要求放进任务状态，结构表和命令表却都没有，建议改用任务本地 v2 经验文件加现有 merge。G：取消状态内队列，改用用户级外置经验库。C：待提交修订要保存修订身份和预期父节点"
+      },
+      "problem_judgment": "成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§4.3、§7.3",
+      "reason_and_counterexample": "报告与接纳分离成立；本地v2待保存文件可行，但不能要求它含主库完整祖先，或只merge而丢预期父叶/稳定修订。",
+      "author_action": "CLI可一条原子提交两事实；待提交语义复用原状态或一个outbox，保存确认后销项。",
+      "cost_or_tradeoff": "不默认每批新增一次CLI和重复整库。",
+      "unverified_boundary": "远端保存/条件合并按目标能力验证。"
+    },
+    {
+      "id": "T15",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 184,
+        "claim": "OB：经验库全局升为 v2，与“活动任务固定旧核心”互相卡住；安装新版会覆盖旧脚本，固定版本没有落点。OA：1.1 不迁移任务状态，init 时把脚本复制进任务目录；经验库待所有安装都升级后再迁，并提供有损降级导出。C：切换前要隔离旧写入者，并用旧客户端冷启动实证被拒。G：迁移时对现存产物补算快照，放宽 identity-unknown 阻断"
+      },
+      "problem_judgment": "成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§8、§6.1",
+      "reason_and_counterexample": "旧任务旧核与先清旧写端正确；仅复制两脚本不足以固定实际规则/配置，全部安装升级也非唯一可行隔离条件。",
+      "author_action": "保留可取回完整有效核心，先隔离v2验证再切共享库；有新事实向前修复。",
+      "cost_or_tradeoff": "默认不迁移活动v1，降低转换风险。",
+      "unverified_boundary": "真实整包保存与旧副本重启待验证。"
+    },
+    {
+      "id": "T16",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 185,
+        "claim": "execution_observation 与 resolutions 重复；budget_group 可由替代关系推出；acceptance 与 acceptance_changes 是同一信息存两遍；runtime_contract 每任务一份，应为宿主级；needs-review 可以计算。C 另指出四组事实不能合并：执行观察与业务结果、旧生产依据与新验收依据、事件与修订、任务控制与已发生效果"
+      },
+      "problem_judgment": "部分成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§3、§5.2、§6.2",
+      "reason_and_counterexample": "容器可合并，Opus也保留执行观察与业务结果分开；单个静止字段不能代替观察历史，投入推导必须完整不歧义。",
+      "author_action": "允许删冗余字段，不删时间、来源、对象、旧值及逻辑投入。",
+      "cost_or_tradeoff": "不以字段数作复杂度证据。",
+      "unverified_boundary": "实际schema尚未设计实现。"
+    },
+    {
+      "id": "T17",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 186,
+        "claim": "各报告给出不同规模的命令集：OB 新增 4 条；OA 共 14 条加 5 种退出码；G 共 11—12 条，并让 claim 同时生成 packet。G 提醒每批状态维护调用过多会消耗协调者上下文、增加拼错参数的机会"
+      },
+      "problem_judgment": "部分成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§5.3、§6.2；R4-13—14",
+      "reason_and_counterexample": "claim出packet与只读重建有用；G实际列13命令，11—12只是原报告自称；Opus自身10条计数成立。",
+      "author_action": "命令合并保留不同前置语义，输出失败不靠过强退出码承诺。",
+      "cost_or_tradeoff": "调用数须实测，少命令不自动少成本。",
+      "unverified_boundary": "没有候选调用负担数据。"
+    },
+    {
+      "id": "T18",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 187,
+        "claim": "next 和 packet 要有体积上限；把恢复判断从散文移进 next；主文和参考要有体积预算。C：投影给计数、最紧要阻碍和展开入口，不能为省字截掉危险项"
+      },
+      "problem_judgment": "成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§2.3、§3.6、§6.2；R4-01/13",
+      "reason_and_counterexample": "紧凑入口与展开正确；换成相对1.0体积或1.3倍仍未校准，不能截掉关键授权和排除条件。",
+      "author_action": "测总读取与实际成本，核心短入口、参考按需展开。",
+      "cost_or_tradeoff": "必要检查可有额外成本，受用户硬预算。",
+      "unverified_boundary": "0.5KB等只作待测展示候选。"
+    },
+    {
+      "id": "T19",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 193,
+        "claim": "两项 Skill 都要求维护项目记录、各有恢复规则，同时生效时可能双写；执行者上下文可能隐式加载 AWE，对已固定的批次重新比较路线；需要状态词汇映射和 packet 角色句。OA 主张改 AWE 两处；OB、G 主张只改 CLT；C 主张 AWE 只在有歧义处最小对接"
+      },
+      "problem_judgment": "部分成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§0、§2.1、§11",
+      "reason_and_counterexample": "唯一总控与复用记录合理；只有路线设计批次才可比较方法过窄，会误挡执行中的必要诊断、专业判断和已授权委派。",
+      "author_action": "角色句限制改总目标/另起总控，保留正常方法判断；AWE仅必要处最小对接。",
+      "cost_or_tradeoff": "不因隐式触发风险禁用一切方法选择。",
+      "unverified_boundary": "真实宿主遵守情况未测。"
+    },
+    {
+      "id": "T20",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 194,
+        "claim": "CLT 第 16 行说独立工作可并行，脚本全局只允许一个活动批次；v2 是否支持并行没有定"
+      },
+      "problem_judgment": "成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§2.2、§3.2、§6.1",
+      "reason_and_counterexample": "文档和脚本能力需对齐；单活动辅助器可作为首版能力边界，不能据此禁止宿主确能隔离的所有独立并行。",
+      "author_action": "按实际目标能力声明串/并行，不把staged出口宣传为一般并行。",
+      "cost_or_tradeoff": "不新增全局并发平台。",
+      "unverified_boundary": "当前本轮辅助核查并行不等于产品1.1已实现。"
+    },
+    {
+      "id": "T21",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 195,
+        "claim": "子执行者生命周期、完成能否唤醒协调者、/goal 的完成判定与暂停、同聊天定时任务、个人 Skill 保存、新会话能否查询旧执行者，这些宿主事实决定多处设计分支，放到 U5 才测返工风险最大。G：/goal 加 next 的 loop_directive 作为首选续跑驱动，应立即采用"
+      },
+      "problem_judgment": "成立",
+      "proposal_disposition": "采纳",
+      "R3_or_R4_location": "§6.1、§10；R4-15",
+      "reason_and_counterexample": "宿主应早核；E.8已含查询/停止、输出与个人Skill保存，不能照搬Gemini遗漏评价；/goal仅候选。",
+      "author_action": "U1先核当前路径所需能力，无新审批或全平台普查。",
+      "cost_or_tradeoff": "试验范围按实际需要。",
+      "unverified_boundary": "未做用户目标宿主运行测试。"
+    },
+    {
+      "id": "T22",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 196,
+        "claim": "执行者用新上下文，协调者的聊天会一直变长，最终依赖宿主压缩；应在自然检查点按冷启动流程重新进入"
+      },
+      "problem_judgment": "部分成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§3.5—3.6；R4-05/06",
+      "reason_and_counterexample": "恢复与冷启动选项合理；第二次1—3级纠正包括正常方法变化，不足以强制换会话；重读入口与新派发不同。",
+      "author_action": "按上下文余量、持续偏离和修复结果选原地或新上下文，保留长批中途观察。",
+      "cost_or_tradeoff": "新派发计入投入，不丢原始证据入口。",
+      "unverified_boundary": "收益没有本项目对照。"
+    },
+    {
+      "id": "T23",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 202,
+        "claim": "OA：派发、保存、唤醒这类运行环境教训与任务类型无关，但 --task-kind 必填，跨任务类型查不到；摘要截断会丢排除条件；tags 精确匹配且区分大小写，与 --text 的归一化不一致；建议 --runtime 查询、排除条件全文显示。OB：查询落空时给出被省略组的问题键和短症状并分页。G：带 --issue 或 --text 且精确范围不足时，补同环境其他任务类型的精确命中并加警示；第二代表槽强制放反证。C：严格查询无结果时业务照常继续，发现入口有界只读，不自动把跨范围数据晋升为 any"
+      },
+      "problem_judgment": "部分成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§7.2",
+      "reason_and_counterexample": "反证与完整条件有用；不等30条才允许text，已知同义漏检仍需可解释检索；严格query自动附跨域指针仍与明确发现入口混用。",
+      "author_action": "保留issue/text、严格范围和显式discover/scopes；采用前get全条件及当前叶。",
+      "cost_or_tradeoff": "不引入向量库；总输出可用少组加展开控制。",
+      "unverified_boundary": "实际检索收益待后续任务证据。"
+    },
+    {
+      "id": "T24",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 203,
+        "claim": "OA：失效若按 v1 格式写要复制全文，会把需要撤回的敏感内容再复制一份，应改用最小墓碑；另设 redact；corrects 允许为列表以合并分叉；related_events 记录后续采用结果。OB：失效记录只要求少数字段，增加 duplicate-of 理由；两任务同时修订同一叶时保留两边证据，由下一次修订选定。C：已失效叶的分类更正仍继承失效，恢复要有重新适用的证据；重复失效请求要区分同一操作与不同依据。G：回执可记 applied_experiences"
+      },
+      "problem_judgment": "部分成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§7.1、§7.3",
+      "reason_and_counterexample": "失效继承、冲突保留与采用结果有价值；最小墓碑引入新形状，当前敏感删除需求未建立；redact暂缓合理。",
+      "author_action": "首版保留可独立校验完整记录，CLI继承旧字段省重复输入；不做多父或强制tombstone。",
+      "cost_or_tradeoff": "减少schema分支；撤回不等于物理删除。",
+      "unverified_boundary": "未来有真实需求再设计删除副本边界。"
+    },
+    {
+      "id": "T25",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 204,
+        "claim": "读取上限 32 MiB，写回合并后的整库前没有同等检查，库合法增长越界后会整库读不了"
+      },
+      "problem_judgment": "成立",
+      "proposal_disposition": "采纳",
+      "R3_or_R4_location": "§7.3",
+      "reason_and_counterexample": "写前按真实序列化字节校同上限，R3已有。",
+      "author_action": "沿用容量保护，超限保留可读旧库。",
+      "cost_or_tradeoff": "局部检查，无需换数据库。",
+      "unverified_boundary": "容量场景未在本轮重跑。"
+    },
+    {
+      "id": "T26",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 210,
+        "claim": "未设 PYTHONUTF8 的 Windows 下，输出成为 GBK 字节或在 cp1252 下崩溃；task_state.py 拒绝 BOM；task_state.py 静默覆盖重复键；文档示例的 python3 在 Windows 上可能指向商店空壳"
+      },
+      "problem_judgment": "成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§9；R4-14",
+      "reason_and_counterexample": "严格JSON/UTF8/BOM/平台解释器成立；errors=replace可改变标识，预编码无法消除提交后I/O失败。",
+      "author_action": "结构化输出无损，提交不明按稳定请求读回；保存机器接口原边界。",
+      "cost_or_tradeoff": "不靠统一非零推断未提交。",
+      "unverified_boundary": "新Opus/Linux和Gemini/Windows具体运行均未附原资产。"
+    },
+    {
+      "id": "T27",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 211,
+        "claim": "AWE 的兼容说明记载某 Codex 版本不接受 products 中的 api，会使可选元数据解析失败；CLT 的 openai.yaml 同样含 api，却没有兼容配置"
+      },
+      "problem_judgment": "部分成立",
+      "proposal_disposition": "采纳",
+      "R3_or_R4_location": "§9",
+      "reason_and_counterexample": "某旧版本元数据失败只支持目标兼容检查，不证明现客户端普遍不兼容。",
+      "author_action": "保持目标版本说明与配置验证。",
+      "cost_or_tradeoff": "仅当前目标需要时核实。",
+      "unverified_boundary": "本轮未安装或实测目标配置。"
+    },
+    {
+      "id": "T28",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 212,
+        "claim": "task_state.py 在 finally 中无条件删锁，experience.py 用 samestat 只删自己的锁；锁争用和陈旧锁报同一条提示。G 主张保留 .prev，只用于排查损坏"
+      },
+      "problem_judgment": "成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§9、§8",
+      "reason_and_counterexample": "只释放本次锁及区分争用/孤锁合理；samestat或路径检查也不是跨主机fencing。",
+      "author_action": "沿用同锁对象释放，不自动抢锁；不采.prev业务回滚。",
+      "cost_or_tradeoff": "模块合并是实现选择，不增守护程序。",
+      "unverified_boundary": "真实竞争/故障注入未做。"
+    },
+    {
+      "id": "T29",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 218,
+        "claim": "小任务不必走 JSON 辅助。门槛各不相同：OA 是“有外部副作用、不少于 4 批或有汇合依赖、需要跨会话或无人值守，任一成立才用 JSON”；OB 是“少于 3 批、可安全重做、不跨会话就用 Markdown”；G 是“不超过 3 步用 Markdown”"
+      },
+      "problem_judgment": "部分成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§2.2",
+      "reason_and_counterexample": "按风险选轻重成立；所采OA条件仍含不少于4批，不能一面说非步数一面把该数作硬门槛。",
+      "author_action": "按不可重做效果、恢复/撤回/依赖需要选记录；简单任务复用现有记录。",
+      "cost_or_tradeoff": "不强迫每个Markdown小任务建新编号和三份清单。",
+      "unverified_boundary": "分档误拦需真实案例验证。"
+    },
+    {
+      "id": "T30",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 219,
+        "claim": "OA：状态改为追加式事件记录，先做小对照再定。C：经验库全量重写过慢时才试 SQLite，宿主若能持有运行事实就少维护本地记录。G：50 行受控 CLI 外循环列为 1.2 可选。四家都不建议现在换宿主或部署常驻服务"
+      },
+      "problem_judgment": "成立",
+      "proposal_disposition": "暂缓",
+      "R3_or_R4_location": "§2.2—2.3",
+      "reason_and_counterexample": "没有当前证据要求全量事件溯源、SQLite、常驻运行器或50行外循环。",
+      "author_action": "保留局部重整；只有实际瓶颈和授权需求成立才比较替代。",
+      "cost_or_tradeoff": "避免未经证明的结构投入。",
+      "unverified_boundary": "未测框架替换收益，也未把暂缓当永不使用。"
+    },
+    {
+      "id": "T31",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 220,
+        "claim": "都建议加宿主核验、补反例、用独立观察而不是命令成功来判定"
+      },
+      "problem_judgment": "成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§10—10.2",
+      "reason_and_counterexample": "区分可运行机制、真实产物与正常对照正确；不能把新命令在v1不存在当旧缺陷复现；总括映射不能替代在途验证、回退新事实、四领域交付。",
+      "author_action": "用现有测试族去重吸收，保留GD01—14加四个新边界，全部未运行。",
+      "cost_or_tradeoff": "只运行以后候选需要的有区分力验证。",
+      "unverified_boundary": "不把清单/三次采样/外审20CLI当效果。"
+    },
+    {
+      "id": "T32",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 226,
+        "claim": "OB：原方案否定 Claude O4 时连停止清单一起否了，应在 SKILL.md 保留 5 行以内的停止清单"
+      },
+      "problem_judgment": "部分成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§1、§3.5、§5—6",
+      "reason_and_counterexample": "短停止提示有用，原Skill已有异常表；五行不可成为穷尽许可，真实未知、资源阻碍和用户控制仍需准确处理。",
+      "author_action": "普通授权内纠偏直接推进；仅不可替代决定才问，保留真实等待/停止状态。",
+      "cost_or_tradeoff": "不加逐项审批台账。",
+      "unverified_boundary": "清单不会凭文字创造宿主续跑能力。"
+    },
+    {
+      "id": "T33",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 227,
+        "claim": "用户于 2026-12-03 确认三项取舍；第九、十一章“升格为可直接交接执行的定稿约束”；后续实施 AI 一律以本报告为准"
+      },
+      "problem_judgment": "证据不足",
+      "proposal_disposition": "采纳",
+      "R3_or_R4_location": "§11；R4-00/17",
+      "reason_and_counterexample": "G旧稿自称用户确认缺可核出处，不能覆盖当前设计阶段；技术选择与授权分开。",
+      "author_action": "采纳Opus不把该声明当实施授权的处置，保持正式1.0/v1。",
+      "cost_or_tradeoff": "不要求重复确认已授权的本轮设计工作。",
+      "unverified_boundary": "不判定外部用户会话从未存在，只是不认证其效力。"
+    },
+    {
+      "id": "N1",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 235,
+        "claim": "变更命令先写入状态再打印结果，输出编码失败时会“已写入但报告失败”"
+      },
+      "problem_judgment": "成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§9；R4-14",
+      "reason_and_counterexample": "提交后输出失败在旧G-P10/R3已处理；Opus独立发现价值保留，非作者首次发现。其非零先读状态正确，与过强退出码承诺需统一。",
+      "author_action": "预编码加稳定请求读回；不采errors=replace和任何输出错都在提交前。",
+      "cost_or_tradeoff": "补精确失败窗口，不重跑旧探针。",
+      "unverified_boundary": "新P3原始载荷未收到。"
+    },
+    {
+      "id": "N2",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 236,
+        "claim": "回执产物不受批次声明的输出范围约束，执行者在范围外的改动没有任何结构信号"
+      },
+      "problem_judgment": "成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§4.3；R4-09/18",
+      "reason_and_counterexample": "接口未交叉校验有源码依据；Opus已要求所有extra改动协调者独立决定，不能误说一句理由就按全文放行。outputs不天然等于写白名单。",
+      "author_action": "可信diff、归属、授权与决定分开；已发生影响不能靠停放取消。",
+      "cost_or_tradeoff": "复用版本，不建每步拦截层。",
+      "unverified_boundary": "报告字符串不证明真实越界写发生。"
+    },
+    {
+      "id": "N3",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 237,
+        "claim": "计划修订缺少“服务于哪条完成标准”的追溯，AI 可以用普通细化把支线写进计划，变成合法的必需工作（计划蔓延）"
+      },
+      "problem_judgment": "部分成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§3.3—3.4；R4-03",
+      "reason_and_counterexample": "明确追溯有价值，原AWE和C已部分连接用途/目标，R3已系统覆盖；正确ID不证明语义。",
+      "author_action": "允许serves/enables作投影，保持双向原要求核对及为何现在/退出条件。",
+      "cost_or_tradeoff": "不强制第二张图。",
+      "unverified_boundary": "初始标准遗漏或互指仍须实际判断。"
+    },
+    {
+      "id": "N4",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 238,
+        "claim": "整体完成判断对照的是最新计划，不是有效目标；累积修订可能悄悄改变“完成”的含义"
+      },
+      "problem_judgment": "部分成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§3.3、§4.4；R4-03/10",
+      "reason_and_counterexample": "有效目标不能被最新清单替换；E.4.1已允许AI起草澄清，评价须包含该出口。全部parked清空过度。",
+      "author_action": "保留原要求和有效变更，准确区分解释修正与实际削弱；无关可选项不阻塞完成。",
+      "cost_or_tradeoff": "不为每个小澄清新问用户。",
+      "unverified_boundary": "语义对齐未因冻结F而被证明。"
+    },
+    {
+      "id": "N5",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 239,
+        "claim": "用户在对话中途改范围、优先级、约束或停点，没有“先写进状态再继续”的规则；压缩或换会话后会丢失"
+      },
+      "problem_judgment": "部分成立",
+      "proposal_disposition": "采纳",
+      "R3_or_R4_location": "§3.3、§5.1；R4-02",
+      "reason_and_counterexample": "旧AWE已有重要变化记录修订，增量是准确时序和来源；只在下一派发前不足以覆盖协调者下一动作和在途工作。",
+      "author_action": "实质新要求在下一受影响动作前保存和处理，紧急停止先执行。",
+      "cost_or_tradeoff": "未变化问答不增加全局版本。",
+      "unverified_boundary": "持久失败不让新许可越过缺口。"
+    },
+    {
+      "id": "N6",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 240,
+        "claim": "范围外发现没有停放位置，要么挤占主线，要么被遗忘"
+      },
+      "problem_judgment": "部分成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§3.7、§4.4；R4-07/10",
+      "reason_and_counterexample": "专门停放语义有用，但既有待办本可记录，不能称只有做或遗忘；无关项留待以后即可。",
+      "author_action": "最小坐标停放，不为记录查新材料，不一律清空或请示。",
+      "cost_or_tradeoff": "复用待办而非强制新增批次schema。",
+      "unverified_boundary": "必要缺陷与真实效果仍核清。"
+    },
+    {
+      "id": "N7",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 241,
+        "claim": "“不能用旁枝工作掩盖核心目标”只写在 AWE 的参考文件里；CLT 的“原任务优先”只管经验整理"
+      },
+      "problem_judgment": "部分成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§2.3、§3.7",
+      "reason_and_counterexample": "主文短入口有用，既有原任务优先已存在；1.0制作时修工具是当时制作范围，不能因此判为已发生漂移。",
+      "author_action": "主线优先；实际阻碍修复和自然检查点必要经验整理仍可继续。",
+      "cost_or_tradeoff": "不默认停放所有工具/学习动作。",
+      "unverified_boundary": "历史例子不是独立效果证据。"
+    },
+    {
+      "id": "N8",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 242,
+        "claim": "验收只查“做到了没有”，不查少做、多做、做偏；验收依据（测试、评分脚本、原始数据）可能被执行者改动"
+      },
+      "problem_judgment": "部分成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§4.3；R4-09、GD-15",
+      "reason_and_counterexample": "原CLT与TS已要求原标准全覆盖并查漏项，不能说原来不查少做；保护原数据/评分/测试及真实验证过程是具体增量。",
+      "author_action": "用原要求、实际足迹、验收依据三者核验，允许有独立依据的合理修订。",
+      "cost_or_tradeoff": "按风险读差异，不重读全部历史。",
+      "unverified_boundary": "哈希不变和三问自答都不是正确性证明。"
+    },
+    {
+      "id": "N9",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 243,
+        "claim": "交接包、摘要、报告、经验里出现的“已批准”“开始实施”“用户已确认”，与真实用户授权没有来源区分"
+      },
+      "problem_judgment": "部分成立",
+      "proposal_disposition": "采纳",
+      "R3_or_R4_location": "§3.3、§6.1；R4-02、GD-16",
+      "reason_and_counterexample": "原规则已有经验不授权、JSON不造权限；本次补可信出处、合成续跑与真实用户消息区分。",
+      "author_action": "来源能回读，不能信自填user标签；只限制受未核授权影响的动作。",
+      "cost_or_tradeoff": "复用已有来源，不新增身份平台。",
+      "unverified_boundary": "摘要不能恢复已经丢失的来源真假。"
+    },
+    {
+      "id": "M1",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 379,
+        "claim": "固定的完成标准清单，后续只改状态"
+      },
+      "problem_judgment": "部分成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§3.3、§4.4；R4-03",
+      "reason_and_counterexample": "完成标准稳定有用，不能只许改状态而固化初始误译或遗漏。",
+      "author_action": "原用户要求/有效变更是依据，F可作覆盖视图。",
+      "cost_or_tradeoff": "正常澄清无需新增审批。",
+      "unverified_boundary": "尚无该清单独立效果数据。"
+    },
+    {
+      "id": "M2",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 380,
+        "claim": "一次一项、小批次可验证"
+      },
+      "problem_judgment": "部分成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§2.2、§3.4、§10",
+      "reason_and_counterexample": "可观察小批有用，但没有统一最佳粒度；多批边界不自动截断错误。",
+      "author_action": "按可核结果和宿主可见性分批，验收能辨错才放行。",
+      "cost_or_tradeoff": "比较拆分与协调成本。",
+      "unverified_boundary": "S06不同模型粒度结论不一，本项目未测。"
+    },
+    {
+      "id": "M3",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 381,
+        "claim": "定时复述或重注入 todo"
+      },
+      "problem_judgment": "部分成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§3.4—3.6；R4-01/13",
+      "reason_and_counterexample": "恢复锚点有用，定时反复注入整计划可能增负担；仅五节点又不足以覆盖可见长批异常。",
+      "author_action": "现有关键节点加长批可观察中间点，入口可展开。",
+      "cost_or_tradeoff": "不硬定0.5KB或五分钟。",
+      "unverified_boundary": "频次收益未测。"
+    },
+    {
+      "id": "M4",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 382,
+        "claim": "进度台账与决策记录"
+      },
+      "problem_judgment": "成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§3.3—3.6、§5.3",
+      "reason_and_counterexample": "关键决策/变化可追溯有用；不能把所有事实压成一句导致丢验证来源。",
+      "author_action": "复用现有状态与引用，普通无变化不造逐步日志。",
+      "cost_or_tradeoff": "控制常驻读取量。",
+      "unverified_boundary": "没有证明最短文字最可靠。"
+    },
+    {
+      "id": "M5",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 383,
+        "claim": "范围外发现停放"
+      },
+      "problem_judgment": "部分成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§3.7、§4.4；R4-07/10",
+      "reason_and_counterexample": "停放能避免当场扩围，但不需所有可选项放弃或全部请示。",
+      "author_action": "明确当前无影响即可留存，必要问题不能停放绕过。",
+      "cost_or_tradeoff": "不新增调查来完善待办。",
+      "unverified_boundary": "未测用户使用成本。"
+    },
+    {
+      "id": "M6",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 384,
+        "claim": "验收合规三问：漏做、多做、做偏"
+      },
+      "problem_judgment": "成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§3.3、§4.3",
+      "reason_and_counterexample": "漏/多/偏是好提示，不是三项自答即可证明对齐；原漏项检查本已有。",
+      "author_action": "结合原要求、真实成果、足迹和反证，不加审批层。",
+      "cost_or_tradeoff": "复用验收节点。",
+      "unverified_boundary": "自查收益未实测。"
+    },
+    {
+      "id": "M7",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 385,
+        "claim": "保护验收依据"
+      },
+      "problem_judgment": "成立",
+      "proposal_disposition": "采纳",
+      "R3_or_R4_location": "§4.3；R4-09、GD-15",
+      "reason_and_counterexample": "保护验收依据价值明确；改动理由不等于允许降标，哈希不能覆盖运行时绕过。",
+      "author_action": "留可信基线并核验证过程，必要时用独立判据。",
+      "cost_or_tradeoff": "合理修测试可有据继续。",
+      "unverified_boundary": "适用资产按任务选择，非通用全监控。"
+    },
+    {
+      "id": "M8",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 386,
+        "claim": "进度账与停滞计数"
+      },
+      "problem_judgment": "部分成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§3.4；R4-04",
+      "reason_and_counterexample": "循环/无进展计数作信号合理；Magentic-One超过2不是第二次普通修订重开。",
+      "author_action": "实际证据和贡献决定是否调整，不按固定计数强行暂停。",
+      "cost_or_tradeoff": "保留两轮无新证据对重复路线的原用途。",
+      "unverified_boundary": "误报/漏报与成本未测。"
+    },
+    {
+      "id": "M9",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 387,
+        "claim": "机械循环检测"
+      },
+      "problem_judgment": "成立",
+      "proposal_disposition": "暂缓",
+      "R3_or_R4_location": "§3.4",
+      "reason_and_counterexample": "相同调用模式可能是合法重复，单一机械循环检测不宜默认阻断。",
+      "author_action": "需要时提示并检查状态变化和必要进展。",
+      "cost_or_tradeoff": "不先建新监控器。",
+      "unverified_boundary": "本项目误报数据缺失。"
+    },
+    {
+      "id": "M10",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 388,
+        "claim": "逐动作对齐审查或 LLM 监控"
+      },
+      "problem_judgment": "部分成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§2.3、§3.4、§13",
+      "reason_and_counterexample": "不默认常驻监督可保留，但Task Shield表格不支持任务效用下降；安全攻击检测低基率不是本项目偏离率；授权不替代用途。",
+      "author_action": "按项目成本/可见性有条件定向核验，修正论文概括。",
+      "cost_or_tradeoff": "不增加常驻服务，也不预先否定高代价节点检查。",
+      "unverified_boundary": "本文未测试监控收益/成本。"
+    },
+    {
+      "id": "M11",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 389,
+        "claim": "改向收件箱与确认重规划"
+      },
+      "problem_judgment": "部分成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§3.3、§5.1；R4-02",
+      "reason_and_counterexample": "PulseAgent有真实最新事件/ack协议，固定实现未证明计划改变或语义落实。",
+      "author_action": "用已有修订来源和当前守卫，不因ack字段就放行。",
+      "cost_or_tradeoff": "不为此新引HTTP服务。",
+      "unverified_boundary": "静态源码核查非运行强制保证。"
+    },
+    {
+      "id": "M12",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 390,
+        "claim": "压缩后确定性重注入"
+      },
+      "problem_judgment": "证据不足",
+      "proposal_disposition": "暂缓",
+      "R3_or_R4_location": "§6.1—6.2",
+      "reason_and_counterexample": "压缩后注入依赖宿主hook，当前项目没有目标宿主证明。",
+      "author_action": "先保留恢复入口，需要时仅适配必要事实。",
+      "cost_or_tradeoff": "不自动安装hook或启动定时器。",
+      "unverified_boundary": "宿主行为待授权实施核验。"
+    },
+    {
+      "id": "M13",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 391,
+        "claim": "新上下文加交接包，不转聊天全文"
+      },
+      "problem_judgment": "成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§3.6、§6.2；R4-05/06/13",
+      "reason_and_counterexample": "新上下文与最小包有用；失败摘要须能回到原始观察，不把整理结论洗成事实。",
+      "author_action": "复用已证输入和否决条件，真实新派发登记投入。",
+      "cost_or_tradeoff": "避免全文聊天复制与强制新上下文。",
+      "unverified_boundary": "无本项目成本收益数据。"
+    },
+    {
+      "id": "M14",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 392,
+        "claim": "协调者冷启动轮换"
+      },
+      "problem_judgment": "部分成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§3.5；R4-05",
+      "reason_and_counterexample": "条件化轮换可候选，第二次纠正含正常方法变化会误触发。",
+      "author_action": "按持续偏离、修复结果、上下文及旧writer状态选择。",
+      "cost_or_tradeoff": "保留原地有界纠偏出口。",
+      "unverified_boundary": "条件和重复运行比较未测。"
+    },
+    {
+      "id": "M15",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 393,
+        "claim": "规则改为可执行检查"
+      },
+      "problem_judgment": "成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§3.4、§4.3",
+      "reason_and_counterexample": "引用/版本/变化可机械核，标准削弱和用途不能全由脚本算。",
+      "author_action": "机器信号引导有范围判断，独立证据承担语义。",
+      "cost_or_tradeoff": "不建万能漂移评分。",
+      "unverified_boundary": "结构全通过不等于任务正确。"
+    },
+    {
+      "id": "M16",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 394,
+        "claim": "不早停的外层循环"
+      },
+      "problem_judgment": "部分成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§5—6",
+      "reason_and_counterexample": "有界续跑适用；goal-driven同时写达标停止和手动停止强措辞，不应抹掉前者。",
+      "author_action": "只用实证宿主能力，沿当前控制、预算和停点。",
+      "cost_or_tradeoff": "无守护进程默认，不承诺永不中断。",
+      "unverified_boundary": "模板五分钟不证明实际唤醒。"
+    },
+    {
+      "id": "M17",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 395,
+        "claim": "授权与目标只认带来源的记录"
+      },
+      "problem_judgment": "成立",
+      "proposal_disposition": "采纳",
+      "R3_or_R4_location": "§3.3；R4-02",
+      "reason_and_counterexample": "来源可追溯必要，自填标签不足；最近用户回合也可能仅状态问答。",
+      "author_action": "由原要求与有效变更重建目标，合成续跑不造授权。",
+      "cost_or_tradeoff": "缺证只约束受影响动作。",
+      "unverified_boundary": "未证明来源字段可抵御全部注入。"
+    },
+    {
+      "id": "M18",
+      "source": {
+        "file": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+        "line": 396,
+        "claim": "旁聊处理旁支问题"
+      },
+      "problem_judgment": "部分成立",
+      "proposal_disposition": "部分采纳",
+      "R3_or_R4_location": "§3.7；R4-07",
+      "reason_and_counterexample": "旁聊可减少主线程中断，宿主专属；用户主动问题不应一律停放。",
+      "author_action": "简短回答状态/相关问题再接主线；真实目标改变按来源处理。",
+      "cost_or_tradeoff": "无需新建旁聊服务。",
+      "unverified_boundary": "宿主旁聊能力未测试。"
+    }
+  ],
+  "gemini_candidate_resolution": [
+    {
+      "id": "GSR-P01",
+      "status": "integrated_with_conditions",
+      "R4_location": "§3.7、§4.4"
+    },
+    {
+      "id": "GSR-P02",
+      "status": "integrated_with_conditions",
+      "R4_location": "§3.6"
+    },
+    {
+      "id": "GSR-P03",
+      "status": "integrated_with_conditions",
+      "R4_location": "§3.3—3.4"
+    },
+    {
+      "id": "GSR-P04",
+      "status": "integrated_with_conditions",
+      "R4_location": "§4.3"
+    },
+    {
+      "id": "GSR-P05",
+      "status": "integrated_with_conditions",
+      "R4_location": "§3.5—3.6"
+    },
+    {
+      "id": "GSR-P06",
+      "status": "integrated_with_conditions",
+      "R4_location": "§6.2"
+    },
+    {
+      "id": "GSR-P07",
+      "status": "integrated_with_conditions",
+      "R4_location": "§10.2"
+    }
+  ],
+  "new_scenarios": [
+    "GD-15",
+    "GD-16",
+    "GD-17",
+    "GD-18"
+  ],
+  "all_new_scenarios_unrun": true
+}

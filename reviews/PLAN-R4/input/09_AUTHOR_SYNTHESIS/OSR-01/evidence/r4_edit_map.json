@@ -1,0 +1,30 @@
+{
+  "source_sha256": "2d686cf44913cf8178995e9469b5e9888e13d5fcb0366582a19e1d51fa089124",
+  "edit_count": 22,
+  "edits": [
+    "R4-00-title",
+    "R4-00-lineage",
+    "R4-00-status",
+    "R4-01-cost",
+    "R4-02-source-and-change",
+    "R4-03-criteria-and-history",
+    "R4-04-progress",
+    "R4-05-context",
+    "R4-06-rejected-routes",
+    "R4-07-parking",
+    "R4-08-revalidation",
+    "R4-09-footprint-and-protected",
+    "R4-10-final",
+    "R4-11-checkpoint",
+    "R4-12-tenure",
+    "R4-13-recovery-entry",
+    "R4-14-output",
+    "R4-15-host-first",
+    "R4-16-validation",
+    "R4-17-close",
+    "R4-18-history-heading",
+    "R4-18-history-provenance"
+  ],
+  "output_sha256": "28cd40382b156614231e32f0b47f3c5d4e88766f68304f2c77a98b3dd4119334",
+  "output_bytes": 63815
+}

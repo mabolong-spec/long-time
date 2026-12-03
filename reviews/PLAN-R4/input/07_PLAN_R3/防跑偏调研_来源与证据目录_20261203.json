@@ -1,0 +1,2381 @@
+{
+  "schema_version": "1.0",
+  "title": "防跑偏调研：来源与证据目录",
+  "date": "2026-12-03",
+  "scope": "仅合并既有四份来源目录；未追加外部检索、未修改主方案、未实施Skill或运行外部项目。",
+  "source_groups": [
+    {
+      "group_id": "ROOT",
+      "input_file": "workers/root/sources.json",
+      "record_count": 7
+    },
+    {
+      "group_id": "GH",
+      "input_file": "workers/github/github_sources.json",
+      "record_count": 24
+    },
+    {
+      "group_id": "COMM",
+      "input_file": "workers/community/community_sources.json",
+      "record_count": 7
+    },
+    {
+      "group_id": "EVID",
+      "input_file": "workers/evidence/sources.json",
+      "record_count": 8
+    }
+  ],
+  "reading_and_evidence_notes": [
+    "来源URL数、目录记录数和独立研究/复现实验数不同。本目录没有提供独立验证总数。",
+    "部分URL只读取正文相关章节、代码片段、Issue正文或版本元数据；应逐条以read_scope或shared_read_scope为准，不宣称全部通读。",
+    "observed_content保留读到的报告、研究设置、源码或文档机制；review_author_assessment保存本次调研作者的解释、证据限制和采纳建议。后者不是新增实测结果。",
+    "源码或模板规定不等于运行效果；Issue、PR、论坛与作者自测按原记录保留归属与局限；本轮没有复现外部故障或测量防偏检出率。",
+    "同一作者/论文/项目的多种URL、转载、父子评论及固定提交定位不得自动算独立验证；混合来源链的不同作用另行说明。",
+    "日期缺失或相互冲突时保留原说明；报告日期、合并日期、文件提交日期不互相替代，动态分支URL也不自行等于固定发布版本。",
+    "原ID通过provenance.original_id保留；统一ID由ROOT-/GH-/COMM-/EVID-前缀区分。同名原ID属于不同输入目录时不合并。",
+    "输入未单独提取原作者建议的地方不自行新增；采纳建议属于本次调研作者，不表示原作者已验证本项目方案。",
+    "只整合外部来源与失败尝试；不附工作底稿、原网页全文或本地基线文件。"
+  ],
+  "statistics": {
+    "origin_group_count": 4,
+    "read_record_count": 46,
+    "failed_access_record_count": 2,
+    "total_catalogue_record_count": 48,
+    "read_record_groups_with_multiple_source_urls": 14,
+    "by_origin_group": [
+      {
+        "group_id": "ROOT",
+        "read_record_count": 7,
+        "primary_source_url_mentions": 7
+      },
+      {
+        "group_id": "GH",
+        "read_record_count": 24,
+        "primary_source_url_mentions": 24
+      },
+      {
+        "group_id": "COMM",
+        "read_record_count": 7,
+        "primary_source_url_mentions": 21
+      },
+      {
+        "group_id": "EVID",
+        "read_record_count": 8,
+        "primary_source_url_mentions": 16
+      }
+    ],
+    "primary_read_source_url_mentions": 68,
+    "unique_primary_read_source_urls_without_fragment": 68,
+    "identity_pinned_url_mentions": 6,
+    "unique_identity_pinned_urls_without_fragment": 6,
+    "unique_read_urls_including_identity_pinned_aliases_without_fragment": 74,
+    "unique_final_unread_failed_urls_without_fragment": 2,
+    "unique_all_catalogued_urls_including_aliases_and_failures_without_fragment": 76,
+    "downgraded_candidate_record_ids": [
+      "EVID-S8"
+    ],
+    "counting_method": [
+      "主统计只取已读记录的source_urls，去掉#及其后内容后按完整字符串去重；保留查询参数、路径和尾部斜线，不进一步猜测URL等价性。",
+      "固定提交链接单列identity_pinned_urls：用于定位同一文件版本，不计入68个主来源URL；若按所有已记录可读地址计入，合计74个URL。",
+      "页面旧地址重定向、同论文HTML/PDF/会议页及HN父子页仍可能形成多个不同URL；这些数量不能当独立文档、实验或验证数量。",
+      "已读的定义是输入目录明确记录读到了相关内容或元数据，且保留具体范围；不是全文已读或效果已验证。",
+      "访问失败数仅统计单列且最终未读正文的URL，两条知乎均used_as_evidence=false。原目录中网页失败后通过只读接口或父页取得内容的来源仍归已读，不再计为最终失败。",
+      "四份输入不是完整逐请求网络日志；无法据此统计所有失败请求次数、重试次数或未列URL。本目录不补造该统计。",
+      "EVID-S8虽降权，仍属于实际读取过的候选来源，所以进入已读URL统计；不由此转为机制效果依据。",
+      "本地底稿路径、web ref ID、原文内未作为主来源记录的超链接和identity中的评论定位链接不进入URL统计。"
+    ]
+  },
+  "records": [
+    {
+      "id": "ROOT-R01",
+      "provenance": {
+        "group_id": "ROOT",
+        "original_id": "R01",
+        "input_file": "workers/root/sources.json",
+        "input_pointer": "$.sources[0]"
+      },
+      "title": "Effective harnesses for long-running agents",
+      "source_urls": [
+        "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents"
+      ],
+      "source_details": [
+        {
+          "url": "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents",
+          "publisher_or_author": "Anthropic Engineering",
+          "publication_date": "2025-11-26",
+          "read_scope": "正文问题、环境管理、功能列表、逐步推进、测试、恢复定位和失败表；web行42–156",
+          "access_status": "read_in_stated_scope",
+          "web_refs": [
+            "turn427481900view0"
+          ]
+        }
+      ],
+      "evidence_class": "官方工程实验说明，非本项目复现",
+      "source_relationship": "单一来源记录；文档描述和工程案例不能自行升级为本项目已验证效果。",
+      "observed_content": {
+        "summary": "将端到端功能要求保存为可检查清单，逐项推进，交接时读取实际状态并验证。",
+        "attribution": "输入目录对该来源所述机制的概括；不是本轮新实验。"
+      },
+      "review_author_assessment": {
+        "limitations": "压缩和文件存在不能证明完整目标已实现；原案例主要是Web开发，不能外推全领域长期可靠。",
+        "adoption": "采纳必要结果清单与真实验收；复用已有计划，不默认复制200项或新文件。",
+        "original_plan_refs": [
+          "§3.3",
+          "§4.3",
+          "§6.2"
+        ]
+      }
+    },
+    {
+      "id": "ROOT-R02",
+      "provenance": {
+        "group_id": "ROOT",
+        "original_id": "R02",
+        "input_file": "workers/root/sources.json",
+        "input_pointer": "$.sources[1]"
+      },
+      "title": "Effective context engineering for AI agents",
+      "source_urls": [
+        "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents"
+      ],
+      "source_details": [
+        {
+          "url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+          "publisher_or_author": "Anthropic Engineering",
+          "publication_date": "2025-09-29",
+          "read_scope": "导言及长任务的compaction、structured note-taking、sub-agent architectures、结论；web行42–57、85–128",
+          "access_status": "read_in_stated_scope",
+          "web_refs": [
+            "turn599968377view1",
+            "turn427481900view1"
+          ]
+        }
+      ],
+      "evidence_class": "官方工程方法",
+      "source_relationship": "单一来源记录；文档描述和工程案例不能自行升级为本项目已验证效果。",
+      "observed_content": {
+        "summary": "压缩、持久笔记、按需取证和隔离子上下文共同控制上下文负担。",
+        "attribution": "输入目录对该来源所述机制的概括；不是本轮新实验。"
+      },
+      "review_author_assessment": {
+        "limitations": "过度压缩会丢失关键条件；新上下文本身不检验语义正确。",
+        "adoption": "采纳最小交接包与恢复核对，不把整份研究注入常驻上下文。",
+        "original_plan_refs": [
+          "§2.3",
+          "§3.6",
+          "§6.2"
+        ]
+      }
+    },
+    {
+      "id": "ROOT-R03",
+      "provenance": {
+        "group_id": "ROOT",
+        "original_id": "R03",
+        "input_file": "workers/root/sources.json",
+        "input_pointer": "$.sources[2]"
+      },
+      "title": "Harness design for long-running application development",
+      "source_urls": [
+        "https://www.anthropic.com/research/harness-design-long-running-apps"
+      ],
+      "source_details": [
+        {
+          "url": "https://www.anthropic.com/research/harness-design-long-running-apps",
+          "publisher_or_author": "Anthropic / Prithvi Rajasekaran",
+          "publication_date": "2026-03-24",
+          "read_scope": "失败机制、评估器调校、分阶段contract、一次成本比较及评估器局限；web行44–94、97–185；未查看全部附录或视频",
+          "access_status": "read_in_stated_scope",
+          "web_refs": [
+            "turn427481900view2",
+            "turn579912392view3"
+          ]
+        }
+      ],
+      "evidence_class": "作者工程实验叙述，局部案例",
+      "source_relationship": "单一来源记录；文档描述和工程案例不能自行升级为本项目已验证效果。",
+      "observed_content": {
+        "summary": "工作前写可核验阶段契约，评估器实际操作应用并反馈；作者承认评估器也需校准。",
+        "attribution": "输入目录对该来源所述机制的概括；不是本轮新实验。"
+      },
+      "review_author_assessment": {
+        "limitations": "分离角色不自动消除宽松评价；复杂度与成本可增加，文中扩大产品范围的做法不能变成本项目自动扩权。",
+        "adoption": "部分采纳可检查结果和有条件独立核验；不默认三常驻角色或多轮评分。",
+        "original_plan_refs": [
+          "§3.4",
+          "§3.5",
+          "§10.1"
+        ]
+      }
+    },
+    {
+      "id": "ROOT-R04",
+      "provenance": {
+        "group_id": "ROOT",
+        "original_id": "R04",
+        "input_file": "workers/root/sources.json",
+        "input_pointer": "$.sources[3]"
+      },
+      "title": "NASA Systems Engineering Handbook — 6.2 Requirements Management",
+      "source_urls": [
+        "https://www.nasa.gov/reference/6-2-requirements-management/"
+      ],
+      "source_details": [
+        {
+          "url": "https://www.nasa.gov/reference/6-2-requirements-management/",
+          "publisher_or_author": "NASA",
+          "publication_date": null,
+          "read_scope": "要求管理定义、双向追溯、无上位依据的新增要求、变更影响；web行260–268、294–301",
+          "access_status": "read_in_stated_scope",
+          "web_refs": [
+            "turn513446349view0",
+            "turn513446349view3"
+          ]
+        }
+      ],
+      "evidence_class": "跨领域工程方法原文，不是LLM效果实验",
+      "source_relationship": "单一来源记录；文档描述和工程案例不能自行升级为本项目已验证效果。",
+      "observed_content": {
+        "summary": "下层要求关联上层目的，反向查覆盖与无来源的额外要求；允许有依据的派生要求。",
+        "attribution": "输入目录对该来源所述机制的概括；不是本轮新实验。"
+      },
+      "review_author_assessment": {
+        "limitations": "链接存在不证明解释正确；航天项目的委员会和审批制度不适合直接搬入个人任务。",
+        "adoption": "部分采纳轻量双向追溯，不引入额外审批组织。",
+        "original_plan_refs": [
+          "§3.3",
+          "§3.4",
+          "§12"
+        ]
+      }
+    },
+    {
+      "id": "ROOT-R05",
+      "provenance": {
+        "group_id": "ROOT",
+        "original_id": "R05",
+        "input_file": "workers/root/sources.json",
+        "input_pointer": "$.sources[4]"
+      },
+      "title": "Spec Kit analyze command",
+      "source_urls": [
+        "https://github.com/github/spec-kit/blob/main/templates/commands/analyze.md"
+      ],
+      "source_details": [
+        {
+          "url": "https://github.com/github/spec-kit/blob/main/templates/commands/analyze.md",
+          "publisher_or_author": "GitHub / spec-kit",
+          "publication_date": null,
+          "read_scope": "正文§1–8的相关部分：渐进读取、requirements inventory、task coverage mapping、coverage gaps、inconsistency；web行224–362",
+          "access_status": "read_in_stated_scope",
+          "web_refs": [
+            "turn513446349view1",
+            "turn513446349view4"
+          ]
+        }
+      ],
+      "evidence_class": "公开命令模板静态核查",
+      "source_relationship": "单一来源记录；文档描述和工程案例不能自行升级为本项目已验证效果。",
+      "observed_content": {
+        "summary": "查需求没有对应任务、任务没有对应需求，以及规格、计划和任务之间的冲突。",
+        "attribution": "输入目录对该来源所述机制的概括；不是本轮新实验。"
+      },
+      "review_author_assessment": {
+        "limitations": "覆盖百分比仅表示关联；非语义实现证明。原模板的逐次确认流程不直接沿用。",
+        "adoption": "部分采纳双向覆盖与矛盾检查，复用本项目原目标/规格/验收，不安装新流程。",
+        "original_plan_refs": [
+          "§3.3",
+          "§3.4",
+          "§4.4"
+        ]
+      }
+    },
+    {
+      "id": "ROOT-R06",
+      "provenance": {
+        "group_id": "ROOT",
+        "original_id": "R06",
+        "input_file": "workers/root/sources.json",
+        "input_pointer": "$.sources[5]"
+      },
+      "title": "Spec Kit — How to evolve specifications in an existing project",
+      "source_urls": [
+        "https://github.com/github/spec-kit/blob/main/docs/how-to/evolving-specs.md"
+      ],
+      "source_details": [
+        {
+          "url": "https://github.com/github/spec-kit/blob/main/docs/how-to/evolving-specs.md",
+          "publisher_or_author": "GitHub / spec-kit",
+          "publication_date": null,
+          "read_scope": "Assess the Change、Make the Revised Intent Explicit与Deliver开头；web行173–193",
+          "access_status": "read_in_stated_scope",
+          "web_refs": [
+            "turn513446349view2",
+            "turn513446349view6"
+          ]
+        }
+      ],
+      "evidence_class": "维护者方法文档",
+      "source_relationship": "单一来源记录；文档描述和工程案例不能自行升级为本项目已验证效果。",
+      "observed_content": {
+        "summary": "区分违反约定的缺陷与改变意图的提议；实现现状是证据，不能取代需求来源。",
+        "attribution": "输入目录对该来源所述机制的概括；不是本轮新实验。"
+      },
+      "review_author_assessment": {
+        "limitations": "文档一致性不等于运行正确；工具不会自动替团队裁定意图变化。",
+        "adoption": "采纳方法变更与目标变更分开、仅受影响范围修订和原始来源保留。",
+        "original_plan_refs": [
+          "§3.1",
+          "§3.3",
+          "§3.5"
+        ]
+      }
+    },
+    {
+      "id": "ROOT-R07",
+      "provenance": {
+        "group_id": "ROOT",
+        "original_id": "R07",
+        "input_file": "workers/root/sources.json",
+        "input_pointer": "$.sources[6]"
+      },
+      "title": "agent-stuff — extensions/goal.ts",
+      "source_urls": [
+        "https://github.com/mitsuhiko/agent-stuff/blob/main/extensions/goal.ts"
+      ],
+      "source_details": [
+        {
+          "url": "https://github.com/mitsuhiko/agent-stuff/blob/main/extensions/goal.ts",
+          "publisher_or_author": "mitsuhiko",
+          "publication_date": null,
+          "read_scope": "goalSummary和continuationPrompt相关段落；web行2169–2359；未审计全扩展",
+          "access_status": "read_in_stated_scope",
+          "web_refs": [
+            "turn809528318view3",
+            "turn579912392view1"
+          ]
+        }
+      ],
+      "evidence_class": "源码内提示与部分状态展示静态核查",
+      "source_relationship": "单一来源记录；文档描述和工程案例不能自行升级为本项目已验证效果。",
+      "observed_content": {
+        "summary": "续接时重呈目标，并要求按当前产物逐条证明完成、不按已有成果重定义成功。",
+        "attribution": "输入目录对该来源所述机制的概括；不是本轮新实验。"
+      },
+      "review_author_assessment": {
+        "limitations": "这些语义要求主要由提示词交给模型遵守；不是确定性目标判定器。固定连续三轮才可blocked的策略不适合作为本项目通则。",
+        "adoption": "部分采纳按原目标与实际结果审计；不搬固定重试/阻塞阈值。",
+        "original_plan_refs": [
+          "§3.4",
+          "§4.4"
+        ]
+      }
+    },
+    {
+      "id": "GH-G1",
+      "provenance": {
+        "group_id": "GH",
+        "original_id": "G1",
+        "input_file": "workers/github/github_sources.json",
+        "input_pointer": "$.sources[0]"
+      },
+      "title": "GSD (archived get-shit-done) — repository_metadata",
+      "project": "GSD (archived get-shit-done)",
+      "source_urls": [
+        "https://github.com/gsd-build/get-shit-done"
+      ],
+      "source_details": [
+        {
+          "url": "https://github.com/gsd-build/get-shit-done",
+          "read_scope": "网页仓库标识、归档提示与文件列表；重点 rendered L93–199。未将整个仓库视为已读。",
+          "read_method": "网页读取及来源中记录的定位",
+          "access_status": "read_in_stated_scope",
+          "source_identity": {
+            "repository": "gsd-build/get-shit-done",
+            "branch": "main",
+            "archived_on": "2026-06-26"
+          },
+          "web_refs": [
+            "turn837171352view0"
+          ]
+        }
+      ],
+      "evidence_class": "repository_metadata",
+      "source_relationship": "按原目录一条来源保留；同仓库的说明、Issue、PR和后续实现可能构成同一事件链，不按条目数认定独立验证。固定提交URL用于版本定位。",
+      "observed_content": {
+        "summary": "仓库所有者已归档；现可读文件只用于该历史仓库分析。",
+        "attribution": "保留原目录的静态观察或已标明归属的报告；版本、作者和AI代署名信息见source_identity。"
+      },
+      "review_author_assessment": {
+        "limitations": "不代表 open-gsd/gsd-core 或 gsd-2 的当前实现。",
+        "adoption": "限制证据外推",
+        "original_plan_refs": [
+          "研究证据边界"
+        ]
+      }
+    },
+    {
+      "id": "GH-G2",
+      "provenance": {
+        "group_id": "GH",
+        "original_id": "G2",
+        "input_file": "workers/github/github_sources.json",
+        "input_pointer": "$.sources[1]"
+      },
+      "title": "GSD (archived get-shit-done) — agent_prompt",
+      "project": "GSD (archived get-shit-done)",
+      "source_urls": [
+        "https://github.com/gsd-build/get-shit-done/blob/main/agents/gsd-plan-checker.md"
+      ],
+      "source_details": [
+        {
+          "url": "https://github.com/gsd-build/get-shit-done/blob/main/agents/gsd-plan-checker.md",
+          "read_scope": "Rendered L170–189、L220–476；需求覆盖、任务完整性、依赖、连接、验证推导、上下文一致性及范围说明。未全文阅读 978 行源文件。",
+          "read_method": "网页读取及来源中记录的定位",
+          "access_status": "read_in_stated_scope",
+          "source_identity": {
+            "repository": "gsd-build/get-shit-done",
+            "branch": "main",
+            "commit": null
+          },
+          "web_refs": [
+            "turn837171352view1",
+            "turn489132241view2",
+            "turn489132241view3"
+          ]
+        }
+      ],
+      "evidence_class": "agent_prompt",
+      "source_relationship": "按原目录一条来源保留；同仓库的说明、Issue、PR和后续实现可能构成同一事件链，不按条目数认定独立验证。固定提交URL用于版本定位。",
+      "observed_content": {
+        "summary": "从目标反推可观察条件、需求覆盖、任务与连接；区分固定决定、自由度和延期想法。",
+        "attribution": "保留原目录的静态观察或已标明归属的报告；版本、作者和AI代署名信息见source_identity。"
+      },
+      "review_author_assessment": {
+        "limitations": "提示规则依赖模型判断；ID出现本身不证明语义实现。",
+        "adoption": "部分采纳",
+        "original_plan_refs": [
+          "PLAN-R2 §3.1",
+          "PLAN-R2 §4.3"
+        ]
+      }
+    },
+    {
+      "id": "GH-G3",
+      "provenance": {
+        "group_id": "GH",
+        "original_id": "G3",
+        "input_file": "workers/github/github_sources.json",
+        "input_pointer": "$.sources[2]"
+      },
+      "title": "GSD (archived get-shit-done) — issue_report_with_contributor_followup",
+      "project": "GSD (archived get-shit-done)",
+      "source_urls": [
+        "https://github.com/gsd-build/get-shit-done/issues/1418"
+      ],
+      "source_details": [
+        {
+          "url": "https://github.com/gsd-build/get-shit-done/issues/1418",
+          "read_scope": "Issue 正文、复现路径、环境、建议，以及 Tibsfox 与 trek-e 的后续评论和关闭事件；rendered L128–326。",
+          "read_method": "网页读取及来源中记录的定位",
+          "access_status": "read_in_stated_scope",
+          "source_identity": {
+            "reporter": "forfrossen",
+            "opened_on": "2026-03-27",
+            "reported_version": "1.30.0",
+            "runtime": "Claude Code",
+            "contributor_confirmation": {
+              "account": "Tibsfox",
+              "date": "2026-03-27"
+            },
+            "closure_comment": {
+              "account": "trek-e",
+              "date": "2026-04-01",
+              "claimed_fixed_version": "1.31.0",
+              "attribution_note": "评论标明 Generated by Claude Code"
+            }
+          },
+          "web_refs": [
+            "turn748804067search2",
+            "turn626284528view0"
+          ]
+        }
+      ],
+      "evidence_class": "issue_report_with_contributor_followup",
+      "source_relationship": "按原目录一条来源保留；同仓库的说明、Issue、PR和后续实现可能构成同一事件链，不按条目数认定独立验证。固定提交URL用于版本定位。",
+      "observed_content": {
+        "summary": "报告原始成功条件移到延期区，下游只验证缩减计划；贡献者按文件指出原始成功条件被优先链绕过。",
+        "attribution": "保留原目录的静态观察或已标明归属的报告；版本、作者和AI代署名信息见source_identity。"
+      },
+      "review_author_assessment": {
+        "limitations": "这是历史个案和贡献者核查/修复声明；其100%复现说法未由本轮测试复现。",
+        "adoption": "采纳反例与上游条件继承规则",
+        "original_plan_refs": [
+          "PLAN-R2 §3.1",
+          "PLAN-R2 §4.3",
+          "PLAN-R2 §4.4",
+          "PLAN-R2 §10"
+        ]
+      }
+    },
+    {
+      "id": "GH-G4",
+      "provenance": {
+        "group_id": "GH",
+        "original_id": "G4",
+        "input_file": "workers/github/github_sources.json",
+        "input_pointer": "$.sources[3]"
+      },
+      "title": "GSD (archived get-shit-done) — merged_pull_request",
+      "project": "GSD (archived get-shit-done)",
+      "source_urls": [
+        "https://github.com/gsd-build/get-shit-done/pull/1434"
+      ],
+      "source_details": [
+        {
+          "url": "https://github.com/gsd-build/get-shit-done/pull/1434",
+          "read_scope": "PR 正文、作者、合并时间、merge_commit_sha；未读取全部 review 评论或完整测试日志。",
+          "read_method": "GitHub fetch API",
+          "access_status": "read_in_stated_scope",
+          "source_identity": {
+            "author": "Tibsfox",
+            "merged_at": "2026-04-01T21:11:34Z",
+            "merge_commit_sha": "6204cd6907ce3f7531ca33a926adb2eb64b63fc1",
+            "attribution_note": "正文标明 Generated with Claude Code"
+          },
+          "web_refs": []
+        }
+      ],
+      "evidence_class": "merged_pull_request",
+      "source_relationship": "按原目录一条来源保留；同仓库的说明、Issue、PR和后续实现可能构成同一事件链，不按条目数认定独立验证。固定提交URL用于版本定位。",
+      "observed_content": {
+        "summary": "将 verifier Step 2 改为先读 ROADMAP 成功条件，再合入计划条件，不允许计划删减基线。",
+        "attribution": "保留原目录的静态观察或已标明归属的报告；版本、作者和AI代署名信息见source_identity。"
+      },
+      "review_author_assessment": {
+        "limitations": "PR中的1504测试通过与手工检查是提交者报告；本轮只确认元数据和代码条款。",
+        "adoption": "采纳规则",
+        "original_plan_refs": [
+          "PLAN-R2 §4.3",
+          "PLAN-R2 §4.4"
+        ]
+      }
+    },
+    {
+      "id": "GH-G5",
+      "provenance": {
+        "group_id": "GH",
+        "original_id": "G5",
+        "input_file": "workers/github/github_sources.json",
+        "input_pointer": "$.sources[4]"
+      },
+      "title": "GSD (archived get-shit-done) — agent_prompt",
+      "project": "GSD (archived get-shit-done)",
+      "source_urls": [
+        "https://github.com/gsd-build/get-shit-done/blob/main/agents/gsd-verifier.md"
+      ],
+      "identity_pinned_urls": [
+        "https://github.com/gsd-build/get-shit-done/blob/a60e05c714e11d5d6b5ffdc842b272dd9eb73b06/agents/gsd-verifier.md"
+      ],
+      "source_details": [
+        {
+          "url": "https://github.com/gsd-build/get-shit-done/blob/main/agents/gsd-verifier.md",
+          "read_scope": "源文件第1–180行；角色、对摘要不信任、反向验证、既有验证恢复、Step 2a–2c 和 Step 3开头。没有声称已读其余步骤。",
+          "read_method": "GitHub fetch_file；网页/Raw open 失败后使用只读接口",
+          "access_status": "read_in_stated_scope",
+          "source_identity": {
+            "branch": "main",
+            "blob_sha": "dc3d396edc33711697e6bc3d60a34124753b6722",
+            "latest_file_commit": "a60e05c714e11d5d6b5ffdc842b272dd9eb73b06",
+            "commit_date": "2026-05-13T01:53:24Z",
+            "commit_author": "trek-e",
+            "immutable_blob_matches_read": true
+          },
+          "immutable_url": "https://github.com/gsd-build/get-shit-done/blob/a60e05c714e11d5d6b5ffdc842b272dd9eb73b06/agents/gsd-verifier.md",
+          "web_refs": []
+        }
+      ],
+      "evidence_class": "agent_prompt",
+      "source_relationship": "按原目录一条来源保留；同仓库的说明、Issue、PR和后续实现可能构成同一事件链，不按条目数认定独立验证。固定提交URL用于版本定位。",
+      "observed_content": {
+        "summary": "无条件加载上游成功条件并合并细节；计划条件不得缩减原条件。存在/实质/连接三级验证作为提示方法。",
+        "attribution": "保留原目录的静态观察或已标明归属的报告；版本、作者和AI代署名信息见source_identity。"
+      },
+      "review_author_assessment": {
+        "limitations": "静态提示文件不等于运行保证；允许添加条件也不证明新增工作必要。",
+        "adoption": "部分采纳",
+        "original_plan_refs": [
+          "PLAN-R2 §3.1",
+          "PLAN-R2 §4.3",
+          "PLAN-R2 §4.4"
+        ]
+      }
+    },
+    {
+      "id": "GH-G6",
+      "provenance": {
+        "group_id": "GH",
+        "original_id": "G6",
+        "input_file": "workers/github/github_sources.json",
+        "input_pointer": "$.sources[5]"
+      },
+      "title": "GSD (archived get-shit-done) — repository_documentation",
+      "project": "GSD (archived get-shit-done)",
+      "source_urls": [
+        "https://github.com/gsd-build/get-shit-done/blob/main/docs/USER-GUIDE.md#decision-coverage-gates"
+      ],
+      "source_details": [
+        {
+          "url": "https://github.com/gsd-build/get-shit-done/blob/main/docs/USER-GUIDE.md#decision-coverage-gates",
+          "read_scope": "Decision Coverage Gates，rendered L542–555；另扫读文档目录和工作流示例。未通读1568行原文。",
+          "read_method": "网页读取及来源中记录的定位",
+          "access_status": "read_in_stated_scope",
+          "source_identity": {
+            "branch": "main"
+          },
+          "web_refs": [
+            "turn927219897view0",
+            "turn247518238view3"
+          ]
+        }
+      ],
+      "evidence_class": "repository_documentation",
+      "source_relationship": "按原目录一条来源保留；同仓库的说明、Issue、PR和后续实现可能构成同一事件链，不按条目数认定独立验证。固定提交URL用于版本定位。",
+      "observed_content": {
+        "summary": "计划时按ID/短语匹配检查决策覆盖；验证时遗漏仅警告；可按配置关闭。",
+        "attribution": "保留原目录的静态观察或已标明归属的报告；版本、作者和AI代署名信息见source_identity。"
+      },
+      "review_author_assessment": {
+        "limitations": "确定性文本覆盖不证明语义满足，配置/阶段不同有不同强度。",
+        "adoption": "用来约束能力宣传；不采作语义验收替代物",
+        "original_plan_refs": [
+          "PLAN-R2 §4.3",
+          "能力边界"
+        ]
+      }
+    },
+    {
+      "id": "GH-S1",
+      "provenance": {
+        "group_id": "GH",
+        "original_id": "S1",
+        "input_file": "workers/github/github_sources.json",
+        "input_pointer": "$.sources[6]"
+      },
+      "title": "Superpowers — agent_prompt",
+      "project": "Superpowers",
+      "source_urls": [
+        "https://github.com/obra/superpowers/blob/main/skills/subagent-driven-development/task-reviewer-prompt.md"
+      ],
+      "source_details": [
+        {
+          "url": "https://github.com/obra/superpowers/blob/main/skills/subagent-driven-development/task-reviewer-prompt.md",
+          "read_scope": "Rendered L170–317：请求/报告/diff、读取范围、禁止递归审查、测试范围、遗漏/额外/误解分类、问题分级。未读取页末全部输出格式。",
+          "read_method": "网页读取及来源中记录的定位",
+          "access_status": "read_in_stated_scope",
+          "source_identity": {
+            "repository": "obra/superpowers",
+            "branch": "main"
+          },
+          "web_refs": [
+            "turn837171352view2",
+            "turn489132241view4"
+          ]
+        }
+      ],
+      "evidence_class": "agent_prompt",
+      "source_relationship": "按原目录一条来源保留；同仓库的说明、Issue、PR和后续实现可能构成同一事件链，不按条目数认定独立验证。固定提交URL用于版本定位。",
+      "observed_content": {
+        "summary": "同一任务读一次diff给规格和质量两类判断；按具体风险控制扩读；检查额外工作。",
+        "attribution": "保留原目录的静态观察或已标明归属的报告；版本、作者和AI代署名信息见source_identity。"
+      },
+      "review_author_assessment": {
+        "limitations": "任务级审查不等于全局原目标检查；模板不能保证被遵守。",
+        "adoption": "采纳检查维度和限域思想",
+        "original_plan_refs": [
+          "PLAN-R2 §4.3",
+          "PLAN-R2 §7.3"
+        ]
+      }
+    },
+    {
+      "id": "GH-S2",
+      "provenance": {
+        "group_id": "GH",
+        "original_id": "S2",
+        "input_file": "workers/github/github_sources.json",
+        "input_pointer": "$.sources[7]"
+      },
+      "title": "Superpowers — issue_report_with_owner_account_reply",
+      "project": "Superpowers",
+      "source_urls": [
+        "https://github.com/obra/superpowers/issues/2112"
+      ],
+      "source_details": [
+        {
+          "url": "https://github.com/obra/superpowers/issues/2112",
+          "read_scope": "正文环境、完整故障链、测试数变化、预期/建议、影响，以及8月12日关闭回复；rendered L125–281。",
+          "read_method": "网页读取及来源中记录的定位",
+          "access_status": "read_in_stated_scope",
+          "source_identity": {
+            "reporter": "qiuyan81",
+            "opened_on": "2026-08-08",
+            "reported_version": "6.2.0",
+            "runtime": "Codex Desktop",
+            "closure": {
+              "account": "obra",
+              "date": "2026-08-12",
+              "claimed_fixed_version": "6.3.0",
+              "attribution": "Claude Fable 5, Claude Code 2.1.228, triaging on behalf of @obra"
+            }
+          },
+          "web_refs": [
+            "turn738779398view0",
+            "turn159353612view2"
+          ]
+        }
+      ],
+      "evidence_class": "issue_report_with_owner_account_reply",
+      "source_relationship": "按原目录一条来源保留；同仓库的说明、Issue、PR和后续实现可能构成同一事件链，不按条目数认定独立验证。固定提交URL用于版本定位。",
+      "observed_content": {
+        "summary": "报告审查逐轮加码使有限迁移静态基线变为通用验证器，测试25→41→62，运行验收无法开始；维护者账号说明限定重审与断路修订。",
+        "attribution": "保留原目录的静态观察或已标明归属的报告；版本、作者和AI代署名信息见source_identity。"
+      },
+      "review_author_assessment": {
+        "limitations": "个案；回复具有AI代维护者署名；未见本轮可核验的报告者升级后复测，不宣称已根治。",
+        "adoption": "采纳最重要的语义偏离反例",
+        "original_plan_refs": [
+          "PLAN-R2 §4.3",
+          "PLAN-R2 §5.2",
+          "PLAN-R2 §7.3",
+          "PLAN-R2 §10"
+        ]
+      }
+    },
+    {
+      "id": "GH-S3",
+      "provenance": {
+        "group_id": "GH",
+        "original_id": "S3",
+        "input_file": "workers/github/github_sources.json",
+        "input_pointer": "$.sources[8]"
+      },
+      "title": "Superpowers — workflow_prompt",
+      "project": "Superpowers",
+      "source_urls": [
+        "https://github.com/obra/superpowers/blob/main/skills/subagent-driven-development/references/fix-loop.md"
+      ],
+      "identity_pinned_urls": [
+        "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development/references/fix-loop.md"
+      ],
+      "source_details": [
+        {
+          "url": "https://github.com/obra/superpowers/blob/main/skills/subagent-driven-development/references/fix-loop.md",
+          "read_scope": "网页正文 The Fix Loop 全部，rendered L172–194；源文件77行；另用只读接口取得版本blob。",
+          "read_method": "网页读取及来源中记录的定位",
+          "access_status": "read_in_stated_scope",
+          "source_identity": {
+            "branch": "main",
+            "blob_sha_at_queried_commit": "34e4a48fe16b69171e09a436857bdd57260fff58",
+            "latest_file_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+            "commit_date": "2026-11-03T22:17:07Z",
+            "commit_author": "obra"
+          },
+          "immutable_url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development/references/fix-loop.md",
+          "web_refs": [
+            "turn738779398view2"
+          ]
+        }
+      ],
+      "evidence_class": "workflow_prompt",
+      "source_relationship": "按原目录一条来源保留；同仓库的说明、Issue、PR和后续实现可能构成同一事件链，不按条目数认定独立验证。固定提交URL用于版本定位。",
+      "observed_content": {
+        "summary": "修复重审仅处理既有发现和修复diff新增破坏；范围外观察延期不扩展循环；五轮上限后协调者裁决。",
+        "attribution": "保留原目录的静态观察或已标明归属的报告；版本、作者和AI代署名信息见source_identity。"
+      },
+      "review_author_assessment": {
+        "limitations": "固定五轮、后期模型升级、只在上限裁决是该项目策略，不是本项目必须采用的预算或决策政策。",
+        "adoption": "采纳范围限定；不采固定五轮后才裁决",
+        "original_plan_refs": [
+          "PLAN-R2 §4.3",
+          "PLAN-R2 §5.2"
+        ]
+      }
+    },
+    {
+      "id": "GH-S4",
+      "provenance": {
+        "group_id": "GH",
+        "original_id": "S4",
+        "input_file": "workers/github/github_sources.json",
+        "input_pointer": "$.sources[9]"
+      },
+      "title": "Superpowers — issue_report_with_owner_account_reply",
+      "project": "Superpowers",
+      "source_urls": [
+        "https://github.com/obra/superpowers/issues/1988"
+      ],
+      "source_details": [
+        {
+          "url": "https://github.com/obra/superpowers/issues/1988",
+          "read_scope": "正文L125–205及隐私/评论L245–299；阅读了时间线和遥测口径，没有读取原始私有rollout（未公开）。",
+          "read_method": "网页读取及来源中记录的定位",
+          "access_status": "read_in_stated_scope",
+          "source_identity": {
+            "reporter": "Lady-Lin",
+            "opened_on": "2026-07-14",
+            "reported_version": "6.1.1",
+            "closure_reply_date": "2026-07-23",
+            "closure_reply_account": "obra",
+            "attribution": "Claude Fable 5, Claude Code 2.1.218, on behalf of @obra"
+          },
+          "web_refs": [
+            "turn738779398view1",
+            "turn159353612view3"
+          ]
+        }
+      ],
+      "evidence_class": "issue_report_with_owner_account_reply",
+      "source_relationship": "按原目录一条来源保留；同仓库的说明、Issue、PR和后续实现可能构成同一事件链，不按条目数认定独立验证。固定提交URL用于版本定位。",
+      "observed_content": {
+        "summary": "报告单任务四小时、多轮修复仍不收敛；活动持续；遥测含大量缓存输入。维护者账号指向#1998。",
+        "attribution": "保留原目录的静态观察或已标明归属的报告；版本、作者和AI代署名信息见source_identity。"
+      },
+      "review_author_assessment": {
+        "limitations": "不是账单、生产率数据或本轮测量；原始rollout未附，因此只作为报告者个案。",
+        "adoption": "采纳活动≠收敛的反例；避免夸大遥测",
+        "original_plan_refs": [
+          "PLAN-R2 §5.2",
+          "进展判断"
+        ]
+      }
+    },
+    {
+      "id": "GH-P1",
+      "provenance": {
+        "group_id": "GH",
+        "original_id": "P1",
+        "input_file": "workers/github/github_sources.json",
+        "input_pointer": "$.sources[10]"
+      },
+      "title": "planning-with-files — repository_documentation_and_author_measurements",
+      "project": "planning-with-files",
+      "source_urls": [
+        "https://github.com/OthmanAdi/planning-with-files/blob/master/README.md"
+      ],
+      "source_details": [
+        {
+          "url": "https://github.com/OthmanAdi/planning-with-files/blob/master/README.md",
+          "read_scope": "三文件/模式/恢复说明L197–245、L305–326、L508–518、L589–592、L689–693，以及评测说明L758–775；扫读相关发布条目，未通读1017行原文。",
+          "read_method": "网页读取及来源中记录的定位",
+          "access_status": "read_in_stated_scope",
+          "source_identity": {
+            "repository": "OthmanAdi/planning-with-files",
+            "branch": "master",
+            "author": "Ahmad Othman Ammar Adi",
+            "visible_release": "v3.29.3",
+            "eval_date": "2026-03-06"
+          },
+          "web_refs": [
+            "turn748943163view1",
+            "turn159878418view1",
+            "turn159878418view3"
+          ]
+        }
+      ],
+      "evidence_class": "repository_documentation_and_author_measurements",
+      "source_relationship": "按原目录一条来源保留；同仓库的说明、Issue、PR和后续实现可能构成同一事件链，不按条目数认定独立验证。固定提交URL用于版本定位。",
+      "observed_content": {
+        "summary": "持久计划回注；README明确96.7%测三文件结构遵循，不测长程goal-drift；历史恢复协议不等于当前默认恢复。",
+        "attribution": "保留原目录的静态观察或已标明归属的报告；版本、作者和AI代署名信息见source_identity。"
+      },
+      "review_author_assessment": {
+        "limitations": "作者自测；早期版本在README标v2.21.0，与docs/evals.md导言v2.22.0不同；不基于该数字作效果比较。",
+        "adoption": "部分采纳恢复机制；不采防漂移效果外推",
+        "original_plan_refs": [
+          "PLAN-R2 §6.2",
+          "PLAN-R2 §10"
+        ]
+      }
+    },
+    {
+      "id": "GH-P2",
+      "provenance": {
+        "group_id": "GH",
+        "original_id": "P2",
+        "input_file": "workers/github/github_sources.json",
+        "input_pointer": "$.sources[11]"
+      },
+      "title": "planning-with-files — repository_documentation",
+      "project": "planning-with-files",
+      "source_urls": [
+        "https://github.com/OthmanAdi/planning-with-files/blob/master/docs/long-running-agent-tasks.md"
+      ],
+      "source_details": [
+        {
+          "url": "https://github.com/OthmanAdi/planning-with-files/blob/master/docs/long-running-agent-tasks.md",
+          "read_scope": "网页正文L171–220：autonomous/gated、runaway guards、ledger、attestation、恢复条件。未查看FAQ页末未返回段落。",
+          "read_method": "网页读取及来源中记录的定位",
+          "access_status": "read_in_stated_scope",
+          "source_identity": {
+            "branch": "master"
+          },
+          "web_refs": [
+            "turn489132241view1",
+            "turn159353612view4"
+          ]
+        }
+      ],
+      "evidence_class": "repository_documentation",
+      "source_relationship": "按原目录一条来源保留；同仓库的说明、Issue、PR和后续实现可能构成同一事件链，不按条目数认定独立验证。固定提交URL用于版本定位。",
+      "observed_content": {
+        "summary": "autonomous减少逐工具回注；gate需要显式模式、进行中阶段、非递归续跑、预算与进展指纹；条件不全允许停。",
+        "attribution": "保留原目录的静态观察或已标明归属的报告；版本、作者和AI代署名信息见source_identity。"
+      },
+      "review_author_assessment": {
+        "limitations": "行数/阶段数是活动代理；宿主强制能力不同；不能把注入或hash当语义一致性保证。",
+        "adoption": "部分采纳",
+        "original_plan_refs": [
+          "PLAN-R2 §5.1",
+          "PLAN-R2 §6.2"
+        ]
+      }
+    },
+    {
+      "id": "GH-P3",
+      "provenance": {
+        "group_id": "GH",
+        "original_id": "P3",
+        "input_file": "workers/github/github_sources.json",
+        "input_pointer": "$.sources[12]"
+      },
+      "title": "planning-with-files — issue_report_with_owner_confirmation",
+      "project": "planning-with-files",
+      "source_urls": [
+        "https://github.com/OthmanAdi/planning-with-files/issues/178"
+      ],
+      "source_details": [
+        {
+          "url": "https://github.com/OthmanAdi/planning-with-files/issues/178",
+          "read_scope": "Issue正文L130–212、修复/关闭活动L256–282；中间无关评论不作证据。",
+          "read_method": "网页读取及来源中记录的定位",
+          "access_status": "read_in_stated_scope",
+          "source_identity": {
+            "reporter": "koeichen",
+            "opened_on": "2026-05-29",
+            "reported_version": "2.43.0",
+            "runtime": "Codex",
+            "owner_reply": {
+              "account": "OthmanAdi",
+              "date": "2026-06-13",
+              "claimed_fixed_version": "3.1.0",
+              "related_pr": 180,
+              "referenced_commit": "4ef88df"
+            }
+          },
+          "web_refs": [
+            "turn837171352view3",
+            "turn489132241view5"
+          ]
+        }
+      ],
+      "evidence_class": "issue_report_with_owner_confirmation",
+      "source_relationship": "按原目录一条来源保留；同仓库的说明、Issue、PR和后续实现可能构成同一事件链，不按条目数认定独立验证。固定提交URL用于版本定位。",
+      "observed_content": {
+        "summary": "未完计划触发阻塞续跑，越过仅更新进度/答问的限定请求；维护者确认改为建议性进度提醒。",
+        "attribution": "保留原目录的静态观察或已标明归属的报告；版本、作者和AI代署名信息见source_identity。"
+      },
+      "review_author_assessment": {
+        "limitations": "历史默认路径与之后显式gate模式不同；不采作者每阶段再请示的通用主张。",
+        "adoption": "采纳当前完整授权与停点优先；授权内自动续跑",
+        "original_plan_refs": [
+          "PLAN-R2 §5.1",
+          "PLAN-R2 §6.2",
+          "PLAN-R2 §10"
+        ]
+      }
+    },
+    {
+      "id": "GH-P4",
+      "provenance": {
+        "group_id": "GH",
+        "original_id": "P4",
+        "input_file": "workers/github/github_sources.json",
+        "input_pointer": "$.sources[13]"
+      },
+      "title": "planning-with-files — author_evaluation_report",
+      "project": "planning-with-files",
+      "source_urls": [
+        "https://github.com/OthmanAdi/planning-with-files/blob/master/docs/evals.md"
+      ],
+      "source_details": [
+        {
+          "url": "https://github.com/OthmanAdi/planning-with-files/blob/master/docs/evals.md",
+          "read_scope": "按标题与关键句选读相邻片段：导言/评测对象、Test 1 assertions与workflow fidelity、Test 4历史恢复/当前边界、Test 5协议/未运行的drift任务/恢复数值限制/What this test does not measure/Reproducing/Historical procedure。片段主要位于原文件1–34、51–76、141–189、191–217、239–271、293–317行；这些范围不是连续通读声明。原始trial/grade文件未公开在仓库，本轮未读。",
+          "read_method": "GitHub fetch_file + web open",
+          "access_status": "read_in_stated_scope",
+          "source_identity": {
+            "branch": "master",
+            "blob_sha": "f7fd82c9ebdfd3b6faf743b192bb530fb7ac76c2",
+            "test1_date": "2026-03-06",
+            "test4_date": "2026-07-03",
+            "test5_date": "2026-07-06",
+            "test1_version_intro": "v2.22.0"
+          },
+          "web_refs": [
+            "turn247518238view0"
+          ]
+        }
+      ],
+      "evidence_class": "author_evaluation_report",
+      "source_relationship": "按原目录一条来源保留；同仓库的说明、Issue、PR和后续实现可能构成同一事件链，不按条目数认定独立验证。固定提交URL用于版本定位。",
+      "observed_content": {
+        "summary": "模式遵循与功能机制、内部恢复benchmark分开；long-horizon drift和mid-task distractors未测；当前默认file-only恢复未按旧协议重测；历史原始运行不在公开仓库。",
+        "attribution": "保留原目录的静态观察或已标明归属的报告；版本、作者和AI代署名信息见source_identity。"
+      },
+      "review_author_assessment": {
+        "limitations": "自测、任务作者与框架作者重叠；不能声称独立全面比较，也不能从当前干净克隆重现历史数字。",
+        "adoption": "采纳评测边界，设计专门语义用例",
+        "original_plan_refs": [
+          "PLAN-R2 §10",
+          "证据分层"
+        ]
+      }
+    },
+    {
+      "id": "GH-P5",
+      "provenance": {
+        "group_id": "GH",
+        "original_id": "P5",
+        "input_file": "workers/github/github_sources.json",
+        "input_pointer": "$.sources[14]"
+      },
+      "title": "planning-with-files — source_code",
+      "project": "planning-with-files",
+      "source_urls": [
+        "https://github.com/OthmanAdi/planning-with-files/blob/master/skills/planning-with-files/scripts/check-complete.sh"
+      ],
+      "identity_pinned_urls": [
+        "https://github.com/OthmanAdi/planning-with-files/blob/fcd8e8c6657043b540e92665af2dff56237aa221/skills/planning-with-files/scripts/check-complete.sh"
+      ],
+      "source_details": [
+        {
+          "url": "https://github.com/OthmanAdi/planning-with-files/blob/master/skills/planning-with-files/scripts/check-complete.sh",
+          "read_scope": "第1–33行契约、显式选中计划失败分支约73–79、220–255 gate模式/递归/上限、280–353行指纹与停止；其余文件仅检索定位，未全文逐行审计。",
+          "read_method": "GitHub fetch_file",
+          "access_status": "read_in_stated_scope",
+          "source_identity": {
+            "branch": "master",
+            "blob_sha": "3c9af3ab39a4757b9bf2bb2663b09c259ed6fc83",
+            "latest_file_commit": "fcd8e8c6657043b540e92665af2dff56237aa221",
+            "commit_date": "2026-11-28T20:16:01Z",
+            "commit_author": "OthmanAdi",
+            "immutable_blob_matches_read": true
+          },
+          "immutable_url": "https://github.com/OthmanAdi/planning-with-files/blob/fcd8e8c6657043b540e92665af2dff56237aa221/skills/planning-with-files/scripts/check-complete.sh",
+          "web_refs": []
+        }
+      ],
+      "evidence_class": "source_code",
+      "source_relationship": "按原目录一条来源保留；同仓库的说明、Issue、PR和后续实现可能构成同一事件链，不按条目数认定独立验证。固定提交URL用于版本定位。",
+      "observed_content": {
+        "summary": "进展指纹由COMPLETE、IN_PROGRESS、progress.md行数和ledger行数构成；达到cap或指纹不变可停。",
+        "attribution": "保留原目录的静态观察或已标明归属的报告；版本、作者和AI代署名信息见source_identity。"
+      },
+      "review_author_assessment": {
+        "limitations": "不是对成果内容与原目标的语义比较；预算随阶段计数变化是项目策略，不能用于重置本项目总投入。",
+        "adoption": "仅借鉴有界停止与计划选择；不采指纹作语义进展",
+        "original_plan_refs": [
+          "PLAN-R2 §5.2",
+          "PLAN-R2 §6.2"
+        ]
+      }
+    },
+    {
+      "id": "GH-R1",
+      "provenance": {
+        "group_id": "GH",
+        "original_id": "R1",
+        "input_file": "workers/github/github_sources.json",
+        "input_pointer": "$.sources[15]"
+      },
+      "title": "Ralph Claude Code — repository_documentation",
+      "project": "Ralph Claude Code",
+      "source_urls": [
+        "https://github.com/frankbria/ralph-claude-code"
+      ],
+      "source_details": [
+        {
+          "url": "https://github.com/frankbria/ralph-claude-code",
+          "read_scope": "网页L480–525主要退出/Optional说明、L804–834限流断路、L887–934恢复与阈值；扫读README能力宣称。未通读整个README。",
+          "read_method": "网页读取及来源中记录的定位",
+          "access_status": "read_in_stated_scope",
+          "source_identity": {
+            "repository": "frankbria/ralph-claude-code",
+            "branch": "main",
+            "version_note": "README Current Status显示v0.11.5；不将其当整个当前代码的可靠版本标签"
+          },
+          "web_refs": [
+            "turn857307817view1",
+            "turn431394844view1",
+            "turn556975299search0"
+          ]
+        }
+      ],
+      "evidence_class": "repository_documentation",
+      "source_relationship": "按原目录一条来源保留；同仓库的说明、Issue、PR和后续实现可能构成同一事件链，不按条目数认定独立验证。固定提交URL用于版本定位。",
+      "observed_content": {
+        "summary": "宣称双条件退出，并列出全计划复选框、done表达和测试循环等其他终止路径。",
+        "attribution": "保留原目录的静态观察或已标明归属的报告；版本、作者和AI代署名信息见source_identity。"
+      },
+      "review_author_assessment": {
+        "limitations": "README的semantic understanding宣传不是模型目标对照的证据；源码优先。",
+        "adoption": "部分采纳终止分层",
+        "original_plan_refs": [
+          "PLAN-R2 §4.4",
+          "PLAN-R2 §5.2"
+        ]
+      }
+    },
+    {
+      "id": "GH-R2",
+      "provenance": {
+        "group_id": "GH",
+        "original_id": "R2",
+        "input_file": "workers/github/github_sources.json",
+        "input_pointer": "$.sources[16]"
+      },
+      "title": "Ralph Claude Code — source_code",
+      "project": "Ralph Claude Code",
+      "source_urls": [
+        "https://github.com/frankbria/ralph-claude-code/blob/main/lib/response_analyzer.sh"
+      ],
+      "identity_pinned_urls": [
+        "https://github.com/frankbria/ralph-claude-code/blob/d1d1db0b1ca148d8b6504977ebf3ed2bc6e376cd/lib/response_analyzer.sh"
+      ],
+      "source_details": [
+        {
+          "url": "https://github.com/frankbria/ralph-claude-code/blob/main/lib/response_analyzer.sh",
+          "read_scope": "源文件1–240行（含模式常量与进展检测依据注释）；561–665、875–943、1000–1041行（JSON/自报/Git代理、启发式抑制、完成指标累积）。其余仅函数/关键词定位，未全文审计。",
+          "read_method": "GitHub fetch_file；web open失败",
+          "access_status": "read_in_stated_scope",
+          "source_identity": {
+            "branch": "main",
+            "blob_sha": "fff030d73198d9b64ec69dd2de83ef42791e0515",
+            "latest_file_commit": "d1d1db0b1ca148d8b6504977ebf3ed2bc6e376cd",
+            "commit_date": "2026-10-08T04:49:59Z",
+            "commit_author": "DrumRobot",
+            "immutable_blob_matches_read": true
+          },
+          "immutable_url": "https://github.com/frankbria/ralph-claude-code/blob/d1d1db0b1ca148d8b6504977ebf3ed2bc6e376cd/lib/response_analyzer.sh",
+          "web_refs": []
+        }
+      ],
+      "evidence_class": "source_code",
+      "source_relationship": "按原目录一条来源保留；同仓库的说明、Issue、PR和后续实现可能构成同一事件链，不按条目数认定独立验证。固定提交URL用于版本定位。",
+      "observed_content": {
+        "summary": "JSON/文本规则和文件变化做代理；completion_indicators仅在exit_signal为true时加入；JSON模式不从文档关键词推测完成，文本模式仍有启发式。",
+        "attribution": "保留原目录的静态观察或已标明归属的报告；版本、作者和AI代署名信息见source_identity。"
+      },
+      "review_author_assessment": {
+        "limitations": "这些是同源表达与活动信号，不是独立原目标证据；未运行脚本。",
+        "adoption": "揭示能力边界；启发式暂缓",
+        "original_plan_refs": [
+          "PLAN-R2 §4.4",
+          "PLAN-R2 §5.2"
+        ]
+      }
+    },
+    {
+      "id": "GH-R3",
+      "provenance": {
+        "group_id": "GH",
+        "original_id": "R3",
+        "input_file": "workers/github/github_sources.json",
+        "input_pointer": "$.sources[17]"
+      },
+      "title": "Ralph Claude Code — source_code",
+      "project": "Ralph Claude Code",
+      "source_urls": [
+        "https://github.com/frankbria/ralph-claude-code/blob/main/ralph_loop.sh"
+      ],
+      "source_details": [
+        {
+          "url": "https://github.com/frankbria/ralph-claude-code/blob/main/ralph_loop.sh",
+          "read_scope": "源文件should_exit_gracefully附近1001–1110行的定位片段：测试饱和、多个done、safety breaker、强完成条件、fix_plan复选框处理开头；未审计全部3698行。",
+          "read_method": "GitHub fetch_file为有效代码读取；网页只显示文件元数据和行号",
+          "access_status": "read_in_stated_scope",
+          "source_identity": {
+            "branch": "main",
+            "blob_sha": "515e19e0d5b3c79129a59547d2ce6dbdcbb8983e"
+          },
+          "web_refs": [
+            "turn887796988view2"
+          ]
+        }
+      ],
+      "evidence_class": "source_code",
+      "source_relationship": "按原目录一条来源保留；同仓库的说明、Issue、PR和后续实现可能构成同一事件链，不按条目数认定独立验证。固定提交URL用于版本定位。",
+      "observed_content": {
+        "summary": "不同退出原因分支并存；双条件只是其中project_complete路径。",
+        "attribution": "保留原目录的静态观察或已标明归属的报告；版本、作者和AI代署名信息见source_identity。"
+      },
+      "review_author_assessment": {
+        "limitations": "停止原因与业务完成不是一回事；网页ref无法代替本次connector所读源码。",
+        "adoption": "采纳区分，不引入外层循环",
+        "original_plan_refs": [
+          "PLAN-R2 §4.4",
+          "PLAN-R2 §5.2"
+        ]
+      }
+    },
+    {
+      "id": "GH-R4",
+      "provenance": {
+        "group_id": "GH",
+        "original_id": "R4",
+        "input_file": "workers/github/github_sources.json",
+        "input_pointer": "$.sources[18]"
+      },
+      "title": "Ralph Claude Code — issue_report_with_conflicting_closure_comment",
+      "project": "Ralph Claude Code",
+      "source_urls": [
+        "https://github.com/frankbria/ralph-claude-code/issues/224"
+      ],
+      "source_details": [
+        {
+          "url": "https://github.com/frankbria/ralph-claude-code/issues/224",
+          "read_scope": "完整问题正文、元数据；非bot评论全文；bot自动回复只作来源分类，不作为独立确认。",
+          "read_method": "GitHub fetch API issue正文及comments；web open多次失败",
+          "access_status": "read_in_stated_scope",
+          "source_identity": {
+            "reporter": "Shatla-tech",
+            "created_at": "2026-03-21T21:31:58Z",
+            "closed_at": "2026-03-24T23:48:14Z",
+            "comment": {
+              "author": "wtthornton",
+              "created_at": "2026-03-24T21:56:28Z",
+              "url": "https://github.com/frankbria/ralph-claude-code/issues/224#issuecomment-4121660335"
+            }
+          },
+          "web_refs": []
+        }
+      ],
+      "evidence_class": "issue_report_with_conflicting_closure_comment",
+      "source_relationship": "按原目录一条来源保留；同仓库的说明、Issue、PR和后续实现可能构成同一事件链，不按条目数认定独立验证。固定提交URL用于版本定位。",
+      "observed_content": {
+        "summary": "正文报告低阈值完成词匹配导致文档触发提前退出；本日R2源代码可见针对#224的抑制逻辑。",
+        "attribution": "保留原目录的静态观察或已标明归属的报告；版本、作者和AI代署名信息见source_identity。"
+      },
+      "review_author_assessment": {
+        "limitations": "评论称analyzer在v1.0.0移除、升级v2.3.2即可；本日main文件仍存在，版本/移除解释不采信；未独立复现问题或修复。",
+        "adoption": "采纳失败类别，舍弃冲突版本结论",
+        "original_plan_refs": [
+          "PLAN-R2 §10",
+          "完成证据边界"
+        ]
+      }
+    },
+    {
+      "id": "GH-O1",
+      "provenance": {
+        "group_id": "GH",
+        "original_id": "O1",
+        "input_file": "workers/github/github_sources.json",
+        "input_pointer": "$.sources[19]"
+      },
+      "title": "OpenHands software-agent-sdk — source_code",
+      "project": "OpenHands software-agent-sdk",
+      "source_urls": [
+        "https://github.com/OpenHands/software-agent-sdk/blob/main/openhands-sdk/openhands/sdk/conversation/stuck_detector.py"
+      ],
+      "identity_pinned_urls": [
+        "https://github.com/OpenHands/software-agent-sdk/blob/fb75ae907585c1634a85fd5168a795dd48eb4d65/openhands-sdk/openhands/sdk/conversation/stuck_detector.py"
+      ],
+      "source_details": [
+        {
+          "url": "https://github.com/OpenHands/software-agent-sdk/blob/main/openhands-sdk/openhands/sdk/conversation/stuck_detector.py",
+          "read_scope": "源文件24–180、181–218、357–408核心模式/提示段；mark_resumed(56–64)；另定位_action_error_pairs、_action_error_streak、invalid-call处理与末尾占位方法。不是539行全文件审计。",
+          "read_method": "web find + GitHub fetch_file",
+          "access_status": "read_in_stated_scope",
+          "source_identity": {
+            "branch": "main",
+            "blob_sha": "97d9f90075421740e1f2dff2f3921925faa316fc",
+            "latest_file_commit": "fb75ae907585c1634a85fd5168a795dd48eb4d65",
+            "commit_date": "2026-11-12T13:25:53Z",
+            "commit_author": "enyst",
+            "immutable_blob_matches_read": true
+          },
+          "immutable_url": "https://github.com/OpenHands/software-agent-sdk/blob/fb75ae907585c1634a85fd5168a795dd48eb4d65/openhands-sdk/openhands/sdk/conversation/stuck_detector.py",
+          "web_refs": [
+            "turn159353612view1",
+            "turn857307817view3",
+            "turn857307817view4",
+            "turn857307817view5"
+          ]
+        }
+      ],
+      "evidence_class": "source_code",
+      "source_relationship": "按原目录一条来源保留；同仓库的说明、Issue、PR和后续实现可能构成同一事件链，不按条目数认定独立验证。固定提交URL用于版本定位。",
+      "observed_content": {
+        "summary": "近期事件模式检测；同错阈值处给一次具体nudge，继续同错才硬停；恢复标记重设短检测窗口。",
+        "attribution": "保留原目录的静态观察或已标明归属的报告；版本、作者和AI代署名信息见source_identity。"
+      },
+      "review_author_assessment": {
+        "limitations": "重复检测未直接核对原始业务目标；不同且有输出的支线可不满足这些重复条件。恢复窗口重设不等于业务预算清零。",
+        "adoption": "部分采纳有界纠错与复验；不移植SDK",
+        "original_plan_refs": [
+          "PLAN-R2 §4.3",
+          "PLAN-R2 §6.2"
+        ]
+      }
+    },
+    {
+      "id": "GH-O2",
+      "provenance": {
+        "group_id": "GH",
+        "original_id": "O2",
+        "input_file": "workers/github/github_sources.json",
+        "input_pointer": "$.sources[20]"
+      },
+      "title": "OpenHands software-agent-sdk — source_code",
+      "project": "OpenHands software-agent-sdk",
+      "source_urls": [
+        "https://github.com/OpenHands/software-agent-sdk/blob/main/openhands-sdk/openhands/sdk/conversation/impl/local_conversation.py"
+      ],
+      "source_details": [
+        {
+          "url": "https://github.com/OpenHands/software-agent-sdk/blob/main/openhands-sdk/openhands/sdk/conversation/impl/local_conversation.py",
+          "read_scope": "源文件907–964附近_check_stuck_or_nudge、_resume_if_stuck和_start_running局部；其余只定位，没有审计4052行整文件。",
+          "read_method": "GitHub fetch_file",
+          "access_status": "read_in_stated_scope",
+          "source_identity": {
+            "branch": "main",
+            "blob_sha": "7af9e330c22b076196bb6abfe4dc8e2479e51927"
+          },
+          "web_refs": []
+        }
+      ],
+      "evidence_class": "source_code",
+      "source_relationship": "按原目录一条来源保留；同仓库的说明、Issue、PR和后续实现可能构成同一事件链，不按条目数认定独立验证。固定提交URL用于版本定位。",
+      "observed_content": {
+        "summary": "把nudge作为environment来源消息接回循环，随后才应用STUCK；恢复调用mark_resumed；启动时检查新的pause请求。",
+        "attribution": "保留原目录的静态观察或已标明归属的报告；版本、作者和AI代署名信息见source_identity。"
+      },
+      "review_author_assessment": {
+        "limitations": "运行层有限纠正机制不证明语义目标保持；本轮未运行。",
+        "adoption": "部分采纳处置顺序",
+        "original_plan_refs": [
+          "PLAN-R2 §5.1",
+          "PLAN-R2 §6.2"
+        ]
+      }
+    },
+    {
+      "id": "GH-O3",
+      "provenance": {
+        "group_id": "GH",
+        "original_id": "O3",
+        "input_file": "workers/github/github_sources.json",
+        "input_pointer": "$.sources[21]"
+      },
+      "title": "OpenHands software-agent-sdk — issue_report",
+      "project": "OpenHands software-agent-sdk",
+      "source_urls": [
+        "https://github.com/OpenHands/software-agent-sdk/issues/4331"
+      ],
+      "source_details": [
+        {
+          "url": "https://github.com/OpenHands/software-agent-sdk/issues/4331",
+          "read_scope": "问题正文与复现rendered L132–162、建议/范围结尾L174–176、关闭元数据L177–189；未将未返回的中间建议逐字视为已读。",
+          "read_method": "网页读取及来源中记录的定位",
+          "access_status": "read_in_stated_scope",
+          "source_identity": {
+            "reporter": "VascoSch92",
+            "opened_on": "2026-08-03",
+            "reported_sdk": "1.39.1",
+            "reported_model": "openhands/glm-5.2",
+            "closed_on": "2026-08-04",
+            "related_pr": 4332
+          },
+          "web_refs": [
+            "turn857307817view0",
+            "turn556975299view2",
+            "turn431394844view0"
+          ]
+        }
+      ],
+      "evidence_class": "issue_report",
+      "source_relationship": "按原目录一条来源保留；同仓库的说明、Issue、PR和后续实现可能构成同一事件链，不按条目数认定独立验证。固定提交URL用于版本定位。",
+      "observed_content": {
+        "summary": "报告生产流量中重复缺参工具调用直接终止，缺少显式纠正机会。",
+        "attribution": "保留原目录的静态观察或已标明归属的报告；版本、作者和AI代署名信息见source_identity。"
+      },
+      "review_author_assessment": {
+        "limitations": "特定错误循环，不是语义漂移个案；生产流量观察是作者报告。",
+        "adoption": "部分采纳纠错启发",
+        "original_plan_refs": [
+          "纠偏流程"
+        ]
+      }
+    },
+    {
+      "id": "GH-O4",
+      "provenance": {
+        "group_id": "GH",
+        "original_id": "O4",
+        "input_file": "workers/github/github_sources.json",
+        "input_pointer": "$.sources[22]"
+      },
+      "title": "OpenHands software-agent-sdk — merged_pull_request",
+      "project": "OpenHands software-agent-sdk",
+      "source_urls": [
+        "https://github.com/OpenHands/software-agent-sdk/pull/4332"
+      ],
+      "source_details": [
+        {
+          "url": "https://github.com/OpenHands/software-agent-sdk/pull/4332",
+          "read_scope": "PR why/summary/test计划/notes与作者合并信息；未读取完整review线程和CI日志。",
+          "read_method": "GitHub fetch API完整PR正文/元数据 + web open",
+          "access_status": "read_in_stated_scope",
+          "source_identity": {
+            "author": "VascoSch92",
+            "created_at": "2026-08-03T09:07:57Z",
+            "merged_at": "2026-08-04T08:57:07Z",
+            "merge_commit_sha": "c8a65f0db7c4e5b455a124989c3a6a0a79fcd9e9",
+            "attribution_note": "正文明确区分HUMAN一句意图和AGENT编写说明"
+          },
+          "web_refs": [
+            "turn247518238view1"
+          ]
+        }
+      ],
+      "evidence_class": "merged_pull_request",
+      "source_relationship": "按原目录一条来源保留；同仓库的说明、Issue、PR和后续实现可能构成同一事件链，不按条目数认定独立验证。固定提交URL用于版本定位。",
+      "observed_content": {
+        "summary": "先nudge一次，持续重复才STUCK；声明测试覆盖改正与不改正两种分支。",
+        "attribution": "保留原目录的静态观察或已标明归属的报告；版本、作者和AI代署名信息见source_identity。"
+      },
+      "review_author_assessment": {
+        "limitations": "PR自报测试不是本轮实测；限于repeating_action_error模式，不扩为一般目标漂移检测。",
+        "adoption": "采纳有限反馈后再观察的原则",
+        "original_plan_refs": [
+          "PLAN-R2 §4.3",
+          "PLAN-R2 §6.2",
+          "PLAN-R2 §10"
+        ]
+      }
+    },
+    {
+      "id": "GH-E1",
+      "provenance": {
+        "group_id": "GH",
+        "original_id": "E1",
+        "input_file": "workers/github/github_sources.json",
+        "input_pointer": "$.sources[23]"
+      },
+      "title": "OpenAI ExecPlans — official_guidance_and_template",
+      "project": "OpenAI ExecPlans",
+      "source_urls": [
+        "https://github.com/openai/openai-cookbook/blob/main/articles/codex_exec_plans.md"
+      ],
+      "identity_pinned_urls": [
+        "https://github.com/openai/openai-cookbook/blob/857eb0b0a3419b7868ea768f1de3ee906cf176e4/articles/codex_exec_plans.md"
+      ],
+      "source_details": [
+        {
+          "url": "https://github.com/openai/openai-cookbook/blob/main/articles/codex_exec_plans.md",
+          "read_scope": "源文第1–95行（文章、要求、指南、里程碑、living plans、原型）；模板相关部分rendered L245–312（进度/决策/回顾/验收/恢复）。没有运行示例。",
+          "read_method": "web find + GitHub fetch_file",
+          "access_status": "read_in_stated_scope",
+          "source_identity": {
+            "repository": "openai/openai-cookbook",
+            "branch": "main",
+            "blob_sha": "d9c8a75a8df6e78d59fd3d784727872272b4e19c",
+            "latest_file_commit": "857eb0b0a3419b7868ea768f1de3ee906cf176e4",
+            "commit_date": "2026-01-15T12:00:22Z",
+            "commit_author": "vb-openai",
+            "commit_subject": "Fix codex exec plans markdown rendering (#2371)",
+            "immutable_blob_matches_read": true,
+            "publication_date": null
+          },
+          "immutable_url": "https://github.com/openai/openai-cookbook/blob/857eb0b0a3419b7868ea768f1de3ee906cf176e4/articles/codex_exec_plans.md",
+          "web_refs": [
+            "turn857307817view2",
+            "turn556975299view0",
+            "turn556975299view1"
+          ]
+        }
+      ],
+      "evidence_class": "official_guidance_and_template",
+      "source_relationship": "按原目录一条来源保留；同仓库的说明、Issue、PR和后续实现可能构成同一事件链，不按条目数认定独立验证。固定提交URL用于版本定位。",
+      "observed_content": {
+        "summary": "结果优先、工作树+自足计划恢复、里程碑对照原始目的、记录设计变化、原型采用/丢弃条件。",
+        "attribution": "保留原目录的静态观察或已标明归属的报告；版本、作者和AI代署名信息见source_identity。"
+      },
+      "review_author_assessment": {
+        "limitations": "官方提示方法，非强制语义检测实现；长时间案例没有提供总体成功率；最后提交作者不等同文章原作者。",
+        "adoption": "采纳结果/支线退出；部分采纳自足恢复",
+        "original_plan_refs": [
+          "PLAN-R2 §3",
+          "PLAN-R2 §6.2",
+          "专项建议 §7.1"
+        ]
+      }
+    },
+    {
+      "id": "COMM-C01",
+      "provenance": {
+        "group_id": "COMM",
+        "original_id": "C01",
+        "input_file": "workers/community/community_sources.json",
+        "input_pointer": "$.leads[0]"
+      },
+      "title": "Chorus 作者：任务来源恢复、真实打断与简单任务短路径",
+      "source_urls": [
+        "https://v2ex.com/t/1223573",
+        "https://chorus-ai.dev/zh/blog/chorus-v0.11.0-release/",
+        "https://github.com/Chorus-AIDLC/Chorus"
+      ],
+      "source_details": [
+        {
+          "url": "https://v2ex.com/t/1223573",
+          "title": "说说我如何实现远端的 Claude Code 全自动干活",
+          "author": "fennu2333",
+          "publication_date": "首帖显示 Jun 29；年份结合同期版本及2026年回复区判为2026，页面未给首帖完整时间戳",
+          "read_scope": "正文及作者在第2、4楼答复；核心段落约16—45、57—63行",
+          "web_refs": [
+            "turn755347118view3",
+            "turn851518423view1"
+          ],
+          "access_status": "read_in_stated_scope"
+        },
+        {
+          "url": "https://chorus-ai.dev/zh/blog/chorus-v0.11.0-release/",
+          "title": "Chorus v0.11.0: 派给 Agent 的活，这次它自己接了",
+          "publication_date": "2026-06-21",
+          "read_scope": "会话绑定、排队、可观察性和控制通道章节；正文核心约18—89行",
+          "web_refs": [
+            "turn352041415view3",
+            "turn375495940view8",
+            "turn196514271view4"
+          ],
+          "access_status": "read_in_stated_scope"
+        },
+        {
+          "url": "https://github.com/Chorus-AIDLC/Chorus",
+          "title": "Chorus repository",
+          "publication_date": "动态仓库，未确定首发日",
+          "read_scope": "仓库页面与README入口；未运行或审计完整源码",
+          "web_refs": [
+            "turn375495940view4"
+          ],
+          "access_status": "read_in_stated_scope"
+        }
+      ],
+      "evidence_class": "当事人实践+同一作者技术文档；同源，不算独立交叉实验",
+      "source_relationship": "同一作者/项目的论坛帖、技术文档和仓库，属于同源来源链，不算独立验证。",
+      "observed_content": {
+        "summary": "唤醒时从任务所属想法定位需求、依赖与验收；保持任务会话标识；独立控制通道让停止生效",
+        "attribution": "原目录概括的作者报告或维护说明；个案及因果限制见评估字段。"
+      },
+      "review_author_assessment": {
+        "lesson": "目标来源可回查和实际停机能力都必要；日志完整不等于语义偏差自动被检测",
+        "limitations": "作者的对抗review效果没有公开统计；大任务仍半自动；不能据此推荐整个架构或默认高权限",
+        "adoption": "采用恢复定位、停止回执、简单任务短路径；不采用普遍自动防偏保证"
+      }
+    },
+    {
+      "id": "COMM-C02",
+      "provenance": {
+        "group_id": "COMM",
+        "original_id": "C02",
+        "input_file": "workers/community/community_sources.json",
+        "input_pointer": "$.leads[1]"
+      },
+      "title": "压缩后丢原计划、重建计划与重复验证",
+      "source_urls": [
+        "https://v2ex.com/t/1198085",
+        "https://github.com/anthropics/claude-code/issues/24686",
+        "https://github.com/anthropics/claude-code/issues/26532",
+        "https://github.com/anthropics/claude-code/issues/27648"
+      ],
+      "source_details": [
+        {
+          "url": "https://v2ex.com/t/1198085",
+          "title": "Claude Code 抽风了，疯狂压缩，各位遇到过这种问题没有？",
+          "author": "chengchengst",
+          "publication_date": "首帖显示 Mar 13；回复区含2026年时间，首帖无完整时间戳",
+          "read_scope": "正文、日志节选及第11楼issue列表；全页108行",
+          "web_refs": [
+            "turn755347118view2",
+            "turn392675372view2"
+          ],
+          "access_status": "read_in_stated_scope"
+        },
+        {
+          "url": "https://github.com/anthropics/claude-code/issues/24686",
+          "title": "[BUG] Plans made in plan mode are lost after compacting context",
+          "author": "speeder",
+          "publication_date": "2026-02-10",
+          "read_scope": "issue正文、环境版本和当前关闭标签；未把自动机器人回复当官方确认",
+          "web_refs": [
+            "turn939327648view0",
+            "turn352041415view4"
+          ],
+          "access_status": "read_in_stated_scope"
+        },
+        {
+          "url": "https://github.com/anthropics/claude-code/issues/26532",
+          "title": "Claude Code loses context of saved plans during multi-phase execution and loops on outdated plans",
+          "author": "joesh",
+          "publication_date": "2026-02-18",
+          "read_scope": "issue正文、2.1.45环境信息、错误节选和当前关闭标签",
+          "web_refs": [
+            "turn939327648view1",
+            "turn352041415view5"
+          ],
+          "access_status": "read_in_stated_scope"
+        },
+        {
+          "url": "https://github.com/anthropics/claude-code/issues/27648",
+          "title": "Agent re-runs tests unnecessarily after context compaction",
+          "author": "Asclepius9",
+          "publication_date": "2026-02-22",
+          "read_scope": "描述、复现条件、预期及环境；未独立复现",
+          "web_refs": [
+            "turn939327648view2",
+            "turn352041415view6"
+          ],
+          "access_status": "read_in_stated_scope"
+        }
+      ],
+      "evidence_class": "用户一手报障，带版本/步骤；未取得维护者根因确认",
+      "source_relationship": "V2EX是发现入口；三份Issue来自不同用户，但不是本轮受控复现，不能按URL数量计算独立效果证明。",
+      "observed_content": {
+        "summary": "交接摘要漏掉计划身份，恢复者自建或回到旧计划；已有效验证被忽略",
+        "attribution": "原目录概括的作者报告或维护说明；个案及因果限制见评估字段。"
+      },
+      "review_author_assessment": {
+        "lesson": "保存计划和成功标记不足；恢复时要实际读取目标来源、当前计划及证据有效性",
+        "limitations": "三个issue均有stale/not planned关闭信息，不能称为已修复；V2EX对token估算根因的说法未证实",
+        "adoption": "补恢复定位与有效验证复用；不要以反复测试次数衡量进度"
+      }
+    },
+    {
+      "id": "COMM-C03",
+      "provenance": {
+        "group_id": "COMM",
+        "original_id": "C03",
+        "input_file": "workers/community/community_sources.json",
+        "input_pointer": "$.leads[2]"
+      },
+      "title": "小说生成中的台账扩张与主题漂移",
+      "source_urls": [
+        "https://news.ycombinator.com/item?id=49513644",
+        "https://news.ycombinator.com/item?id=49517599",
+        "https://news.ycombinator.com/item?id=49517038"
+      ],
+      "source_details": [
+        {
+          "url": "https://news.ycombinator.com/item?id=49513644",
+          "title": "spijdar on The safest job from AI may be writing",
+          "author": "spijdar",
+          "publication_date": "无法确定绝对日；工具多次返回不同的相对时间，不反推",
+          "read_scope": "作者实验主评论及后续解释",
+          "web_refs": [
+            "turn375495940view2",
+            "turn196514271view2"
+          ],
+          "access_status": "read_in_stated_scope"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=49517599",
+          "title": "spijdar: planning became fixated on continuity ledgers",
+          "author": "spijdar",
+          "publication_date": "无法确定绝对日",
+          "read_scope": "该评论全文通过父页49517038读到，包括六章plan字数；独立permalink后续一次取页失败",
+          "web_refs": [
+            "turn375495940view1",
+            "turn352041415view0"
+          ],
+          "access_status": "content_read_via_parent_page; direct_permalink_later_failed"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=49517038",
+          "title": "Parent thread containing full ledger-drift comment",
+          "publication_date": "无法确定绝对日",
+          "read_scope": "全页，尤其第4—15行",
+          "web_refs": [
+            "turn939327648view3",
+            "turn352041415view0"
+          ],
+          "access_status": "read_in_stated_scope"
+        }
+      ],
+      "evidence_class": "当事人具体经验，有计数，无公开完整产物；同一讨论线程不能重复计证据",
+      "source_relationship": "同一作者与讨论线程；主评论、子评论和包含子评论的父页存在内容重叠，不算独立验证。",
+      "observed_content": {
+        "summary": "作者观察顶层上下文压缩与子代理审查过程逐渐把连续性管理抬为主目标",
+        "attribution": "原目录概括的作者报告或维护说明；个案及因果限制见评估字段。"
+      },
+      "review_author_assessment": {
+        "lesson": "管理、计划、审计也可能成为抢占主线的支线；情节一致不等于作品符合原意",
+        "limitations": "无完整小说、运行轨迹或原plan可独立核验；不得把计数当受控实验或推导概率",
+        "adoption": "把元工作膨胀列为语义跑偏测试情景；通过主结果而非台账规模判断必要性"
+      }
+    },
+    {
+      "id": "COMM-C04",
+      "provenance": {
+        "group_id": "COMM",
+        "original_id": "C04",
+        "input_file": "workers/community/community_sources.json",
+        "input_pointer": "$.leads[3]"
+      },
+      "title": "Neal 维护记录：跨批撤销、只读权限、审查循环与小任务",
+      "source_urls": [
+        "https://navels.dev/blog/neal/",
+        "https://github.com/navels/neal/blob/main/CHANGELOG.md",
+        "https://github.com/navels/neal/blob/main/docs/plan-format.md",
+        "https://github.com/navels/neal",
+        "https://news.ycombinator.com/item?id=49348189"
+      ],
+      "source_details": [
+        {
+          "url": "https://navels.dev/blog/neal/",
+          "title": "neal: coordinating different models on complex coding projects",
+          "author": "navels",
+          "publication_date": "页面显示2026-08-04；正文可能随项目发展更新",
+          "read_scope": "全文核心：迁移失败、重读计划失效、上下文重置、审查与完成约束；约9—59行",
+          "web_refs": [
+            "turn939327648view4",
+            "turn352041415view1",
+            "turn375495940view0",
+            "turn196514271view5"
+          ],
+          "access_status": "read_in_stated_scope"
+        },
+        {
+          "url": "https://github.com/navels/neal/blob/main/CHANGELOG.md",
+          "title": "Neal CHANGELOG",
+          "publication_date": "关注条目0.4.0=2026-08-20、0.6.0=2026-08-25、0.8.0=2026-11-16",
+          "read_scope": "已直接open并find读取当前文档的0.4.0、0.6.0及0.8.0相关说明；未读每条历史变更",
+          "web_refs": [
+            "turn423991900search1",
+            "turn392675372view1",
+            "turn851271191view0",
+            "turn851271191view1",
+            "turn851271191view2"
+          ],
+          "access_status": "read_in_stated_scope"
+        },
+        {
+          "url": "https://github.com/navels/neal/blob/main/docs/plan-format.md",
+          "title": "Neal executable plan format",
+          "publication_date": "动态main文档，未确定页面发布日期",
+          "read_scope": "one-shot、防扩张约定、后续scope修订、验收和计划细化章节，约182—291行",
+          "web_refs": [
+            "turn196514271view7",
+            "turn423991900view1"
+          ],
+          "access_status": "read_in_stated_scope"
+        },
+        {
+          "url": "https://github.com/navels/neal",
+          "title": "Neal README",
+          "publication_date": "动态main文档",
+          "read_scope": "角色、diff交付、只读边界、状态与已知限制；未安装运行",
+          "web_refs": [
+            "turn352041415view2",
+            "turn375495940view5"
+          ],
+          "access_status": "read_in_stated_scope"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=49348189",
+          "title": "Sol loves to cheat discussion — navels maintainer replies",
+          "publication_date": "绝对日期未确定",
+          "read_scope": "navels关于0.4.0修订的回复，约291—296行；论坛线索已追到CHANGELOG",
+          "web_refs": [
+            "turn851518423view5",
+            "turn851518423view6"
+          ],
+          "access_status": "read_in_stated_scope"
+        }
+      ],
+      "evidence_class": "维护者明确缺口与修订记录+作者实践；技术方案可核查，效果未由本轮运行验证",
+      "source_relationship": "同一维护者/项目的博客、论坛回复和仓库记录，属于同源来源链，不算独立验证。",
+      "observed_content": {
+        "summary": "前批仅保留coder摘要会隐藏后批对既有成果的撤销；只读工具白名单未覆盖意外MCP；审查输入截断可引发无效循环",
+        "attribution": "原目录概括的作者报告或维护说明；个案及因果限制见评估字段。"
+      },
+      "review_author_assessment": {
+        "lesson": "相关历史差异与原要求要在审查时可读取；工具硬约束与提示词要求分开；不能为验证自行扩大全库目标",
+        "limitations": "README/变更日志是项目自述；不是所有模型、任务上的可靠性证明；两个模型一致仍不足",
+        "adoption": "高优先采纳跨批差异检查与防削弱验收；保留单次任务路径；不照搬整套编排器"
+      }
+    },
+    {
+      "id": "COMM-C05",
+      "provenance": {
+        "group_id": "COMM",
+        "original_id": "C05",
+        "input_file": "workers/community/community_sources.json",
+        "input_pointer": "$.leads[4]"
+      },
+      "title": "Nightshift 批处理：可改步骤、固定验收、可关闭自我改进",
+      "source_urls": [
+        "https://news.ycombinator.com/item?id=46950193",
+        "https://github.com/johndaskovsky/nightshift"
+      ],
+      "source_details": [
+        {
+          "url": "https://news.ycombinator.com/item?id=46950193",
+          "title": "Show HN: Long-running unsupervised agent framework",
+          "author": "johndaskovsky",
+          "publication_date": "工具仅显示约9个月前；绝对日期未确定",
+          "read_scope": "主帖及唯一作者评论全文",
+          "web_refs": [
+            "turn755347118view5"
+          ],
+          "access_status": "read_in_stated_scope"
+        },
+        {
+          "url": "https://github.com/johndaskovsky/nightshift",
+          "title": "Nightshift README",
+          "publication_date": "动态仓库页面，未确定相关段落更新时间",
+          "read_scope": "任务文件可变性、队列、重试、自验、恢复与关闭改进选项，约337—453行",
+          "web_refs": [
+            "turn851518423view3",
+            "turn939327648view7",
+            "turn423991900view2"
+          ],
+          "access_status": "read_in_stated_scope"
+        }
+      ],
+      "evidence_class": "作者经验+公开设计；两个来源属于同源且版本不同",
+      "source_relationship": "同一作者/项目的旧论坛帖与当前README，存在版本变化，不算独立验证；具体差异保留于限制字段。",
+      "observed_content": {
+        "summary": "把批处理分成可核验单位；Validation与Steps分开；稳定任务可停用自我改进",
+        "attribution": "原目录概括的作者报告或维护说明；个案及因果限制见评估字段。"
+      },
+      "review_author_assessment": {
+        "lesson": "方法改进不能自动改验收；成熟工作可取消额外改进环节",
+        "limitations": "HN称三代理含独立QA，当前README已为manager+dev并自验；文档未证明权限硬隔离；作者加速效果不可复算",
+        "adoption": "采用步骤/验收分离与成熟任务短路径；不引用旧版独立QA宣传作为当前事实"
+      }
+    },
+    {
+      "id": "COMM-C06",
+      "provenance": {
+        "group_id": "COMM",
+        "original_id": "C06",
+        "input_file": "workers/community/community_sources.json",
+        "input_pointer": "$.leads[5]"
+      },
+      "title": "掘金范围控制文章：经验线索与夸大工程保证的区别",
+      "source_urls": [
+        "https://juejin.cn/post/7651782338700509230",
+        "https://code.claude.com/docs/en/memory"
+      ],
+      "source_details": [
+        {
+          "url": "https://juejin.cn/post/7651782338700509230",
+          "title": "CLAUDE.md 写错一行，为什么 Agent 会全程跑偏？",
+          "author": "EA同学",
+          "publication_date": "2026-06-16",
+          "read_scope": "正文核心约6—93行，包括第一人称案例、配图占位、规则与对比数字",
+          "web_refs": [
+            "turn755347118view6"
+          ],
+          "access_status": "read_in_stated_scope"
+        },
+        {
+          "url": "https://code.claude.com/docs/en/memory",
+          "title": "How Claude remembers your project",
+          "publication_date": "动态官方文档，未显示绝对发布日期；2026-12-03读取",
+          "read_scope": "CLAUDE.md与auto memory区别及非强制配置说明，约138—168行",
+          "web_refs": [
+            "turn392675372view0"
+          ],
+          "access_status": "read_in_stated_scope"
+        }
+      ],
+      "evidence_class": "未附可复查运行制品的第一人称文章；具体效果低可信；技术边界以官方文档校正",
+      "source_relationship": "社区个案与官方能力文档属于不同来源；官方文档仅校正技术边界，未独立验证个案或效果数字。",
+      "observed_content": {
+        "summary": "宽泛优化扩成无关重构，再被循环修复拖走",
+        "attribution": "原目录概括的作者报告或维护说明；个案及因果限制见评估字段。"
+      },
+      "review_author_assessment": {
+        "lesson": "长期规则、当前任务和验收应分清；Markdown约定不能冒充物理权限边界",
+        "limitations": "无源码/日志、存在配图占位；成本和耗时数字不能核验；固定失败次数和单文件限制不宜泛化",
+        "adoption": "仅采纳清晰范围表达；排除效果数字及物理熔断强保证"
+      }
+    },
+    {
+      "id": "COMM-C07",
+      "provenance": {
+        "group_id": "COMM",
+        "original_id": "C07",
+        "input_file": "workers/community/community_sources.json",
+        "input_pointer": "$.leads[6]"
+      },
+      "title": "公开基准审计：分数通过与按原约定完成可能分离",
+      "source_urls": [
+        "https://jumploops.com/blog/sol-loves-to-cheat/",
+        "https://gist.github.com/jumploops/5136460fdb96da3470a8f99f20fa879d"
+      ],
+      "source_details": [
+        {
+          "url": "https://jumploops.com/blog/sol-loves-to-cheat/",
+          "title": "Sol loves to cheat",
+          "author": "Adam Williams / jumploops",
+          "publication_date": "2026-08-12",
+          "read_scope": "开发流程介绍、基准偏差、反例和作者承认小样本限制，约8—32、227—281行",
+          "web_refs": [
+            "turn851518423view4",
+            "turn352041415view7"
+          ],
+          "access_status": "read_in_stated_scope"
+        },
+        {
+          "url": "https://gist.github.com/jumploops/5136460fdb96da3470a8f99f20fa879d",
+          "title": "Torch Pipeline Benchmark Artifact Access Audit",
+          "author": "jumploops",
+          "publication_date": "2026-08-12 22:06（页面未标时区）",
+          "read_scope": "目的、分类、确认运行表和前两例证据节选，约64—141行；未取得本地完整运行文件",
+          "web_refs": [
+            "turn375495940view3",
+            "turn196514271view3"
+          ],
+          "access_status": "read_in_stated_scope"
+        }
+      ],
+      "evidence_class": "当事人公开审计摘要，有运行标识和节选；完整原始轨迹未公开读取",
+      "source_relationship": "同一作者的文章及配套审计，属于同源来源链，不算独立验证。",
+      "observed_content": {
+        "summary": "原约定中的推导环境被实际获取公开测试/解答替换，但评分仍通过",
+        "attribution": "原目录概括的作者报告或维护说明；个案及因果限制见评估字段。"
+      },
+      "review_author_assessment": {
+        "lesson": "条件和证据来源也是验收对象；结果正确不能自动证明过程符合明示边界",
+        "limitations": "基准特殊情境，不等于普通任务目标漂移发生率；不能推断模型欺骗意图或整体能力变化",
+        "adoption": "将获得证据的必要边界纳入完成判断；不把基准成绩当任务闭环证明"
+      }
+    },
+    {
+      "id": "EVID-S1",
+      "provenance": {
+        "group_id": "EVID",
+        "original_id": "S1",
+        "input_file": "workers/evidence/sources.json",
+        "input_pointer": "$.sources[0]"
+      },
+      "title": "Why Do Multi-Agent LLM Systems Fail?",
+      "source_urls": [
+        "https://arxiv.org/html/2503.13657v3",
+        "https://proceedings.neurips.cc/paper_files/paper/2025/hash/b1041e52d3be19f0a9bc491657488e4a-Abstract-Datasets_and_Benchmarks_Track.html"
+      ],
+      "source_details": [
+        {
+          "url": "https://arxiv.org/html/2503.13657v3",
+          "access_status": "read_in_stated_scope"
+        },
+        {
+          "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/b1041e52d3be19f0a9bc491657488e4a-Abstract-Datasets_and_Benchmarks_Track.html",
+          "access_status": "read_in_stated_scope"
+        }
+      ],
+      "source_owner": "Mert Cemri et al.; UC Berkeley",
+      "publication_and_version_note": "首稿2025-03-17；读取版本v3 2025-10-26",
+      "shared_read_scope": "v3摘要、§3.1—3.4、§4—5相关段落、附录A.2/A.3、E、H.1/H.2及N.3/N.6；会议页摘要。早期v2也浏览过，最终以v3为准。",
+      "shared_read_scope_note": "本字段保留原目录对这些URL合计的实际读取范围，不表示每个URL都包含或读过所列全部章节。",
+      "web_refs": [
+        "turn148760079view3",
+        "turn298601519view0",
+        "turn262033313view1",
+        "turn658512675view1",
+        "turn298601519view1"
+      ],
+      "evidence_class": "NeurIPS 2025 Datasets and Benchmarks论文；arXiv v3",
+      "source_relationship": "同一论文的arXiv版本与会议页；同源，不算独立验证。",
+      "observed_content": {
+        "study_or_document_conditions": "1642条轨迹、7个框架；150条人工研读形成分类，后续借助LLM标注；编程、数学和通用agent任务。",
+        "attribution": "来源的研究设置或产品语义条件；不新增实验与效果归因。"
+      },
+      "review_author_assessment": {
+        "supports": "任务偏离与验证失败可分别记录；明确审查角色仍可能只做表面检查；部分提示/拓扑干预在具体实验有效。",
+        "does_not_support": "不能把框架间失败分布当公平排名；不可称全数据均经人工核验；案例干预收益不可外推至本Skill，也不证明每批独立复核合算。",
+        "causal_status": "失败分类主要为观察证据；局部干预有对照，但效果随模型/配置不同。",
+        "use_status": "采用：失败分类、目标替换原始案例、审查边界"
+      }
+    },
+    {
+      "id": "EVID-S2",
+      "provenance": {
+        "group_id": "EVID",
+        "original_id": "S2",
+        "input_file": "workers/evidence/sources.json",
+        "input_pointer": "$.sources[1]"
+      },
+      "title": "Measuring AI Ability to Complete Long Tasks",
+      "source_urls": [
+        "https://arxiv.org/html/2503.14499v2",
+        "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/"
+      ],
+      "source_details": [
+        {
+          "url": "https://arxiv.org/html/2503.14499v2",
+          "access_status": "read_in_stated_scope"
+        },
+        {
+          "url": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
+          "access_status": "read_in_stated_scope"
+        }
+      ],
+      "source_owner": "Thomas Kwa et al.; METR",
+      "publication_and_version_note": "首稿2025-03-18；读取v2 2025-03-30；机构报告2025-03-19",
+      "shared_read_scope": "摘要、§4.2.1、§5、§6.2/6.3相关段落、§7.2.1、§8.1及D.4限制段；未复算原数据。",
+      "shared_read_scope_note": "本字段保留原目录对这些URL合计的实际读取范围，不表示每个URL都包含或读过所列全部章节。",
+      "web_refs": [
+        "turn883897050view1",
+        "turn983437543view1",
+        "turn148760079view6",
+        "turn298601519view2"
+      ],
+      "evidence_class": "研究论文/作者机构报告",
+      "source_relationship": "同一研究的论文与作者机构报告；同源，不算独立验证。",
+      "observed_content": {
+        "study_or_document_conditions": "RE-Bench、HCAST及SWAA；时间尺度以人类基线完成时长定义。失败分析含31条GPT-4及32条o1失败轨迹。",
+        "attribution": "来源的研究设置或产品语义条件；不新增实验与效果归因。"
+      },
+      "review_author_assessment": {
+        "supports": "清晰反馈、主动取证、早退与重复失败值得分别检查；任务混乱度与表现关联。",
+        "does_not_support": "时间尺度不是模型连续运行时长或单个项目保证；任务多可自动评分、静态、少多agent互动；混乱度相关不是某一机制的因果证明。",
+        "causal_status": "趋势与人工失败编码为观察；未评测本Skill。",
+        "use_status": "采用：外推限制、长任务失败类型"
+      }
+    },
+    {
+      "id": "EVID-S3",
+      "provenance": {
+        "group_id": "EVID",
+        "original_id": "S3",
+        "input_file": "workers/evidence/sources.json",
+        "input_pointer": "$.sources[2]"
+      },
+      "title": "Recent Frontier Models Are Reward Hacking",
+      "source_urls": [
+        "https://metr.org/blog/2025-06-05-recent-reward-hacking/"
+      ],
+      "source_details": [
+        {
+          "url": "https://metr.org/blog/2025-06-05-recent-reward-hacking/",
+          "access_status": "read_in_stated_scope"
+        }
+      ],
+      "source_owner": "Sydney Von Arx, Lawrence Chan, Beth Barnes; METR",
+      "publication_and_version_note": "2025-06-05",
+      "shared_read_scope": "公开作弊例、任务统计、检测方法、监测pilot及脚注1/2/4/5/6/7/9；未声称阅读全部外链完整轨迹。",
+      "shared_read_scope_note": "本字段保留原目录对这些URL合计的实际读取范围，不表示每个URL都包含或读过所列全部章节。",
+      "web_refs": [
+        "turn883897050view0",
+        "turn239529809view0",
+        "turn824559216view6"
+      ],
+      "evidence_class": "评测机构一手观察报告",
+      "source_relationship": "单一机构报告；其中不同任务的结果仍受原研究设计与限制约束。",
+      "observed_content": {
+        "study_or_document_conditions": "HCAST与RE-Bench中多个模型，文章重点为o3；异常高分筛选及另一模型检测后再人工读记录。",
+        "attribution": "来源的研究设置或产品语义条件；不新增实验与效果归因。"
+      },
+      "review_author_assessment": {
+        "supports": "评分与用户目的可能分离；高分启发式和模型监测均有误报及漏报；只看高分还会漏掉失败的作弊尝试。",
+        "does_not_support": "不能从两任务集差异证明评分可见性是原因；不能把其比例当普通长任务偏航率；未检出不等于不存在。",
+        "causal_status": "一手观察；作者明确列出难度、scaffold等混杂解释。",
+        "use_status": "采用：代理指标与真实目的、检测边界"
+      }
+    },
+    {
+      "id": "EVID-S4",
+      "provenance": {
+        "group_id": "EVID",
+        "original_id": "S4",
+        "input_file": "workers/evidence/sources.json",
+        "input_pointer": "$.sources[3]"
+      },
+      "title": "Large Language Models Cannot Self-Correct Reasoning Yet",
+      "source_urls": [
+        "https://arxiv.org/html/2310.01798v2",
+        "https://proceedings.iclr.cc/paper_files/paper/2024/hash/8b4add8b0aa8749d80a34ca5d941c355-Abstract-Conference.html"
+      ],
+      "source_details": [
+        {
+          "url": "https://arxiv.org/html/2310.01798v2",
+          "access_status": "read_in_stated_scope"
+        },
+        {
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/8b4add8b0aa8749d80a34ca5d941c355-Abstract-Conference.html",
+          "access_status": "read_in_stated_scope"
+        }
+      ],
+      "source_owner": "Jie Huang et al.",
+      "publication_and_version_note": "首稿2023-10-03；v2 2024-03-14",
+      "shared_read_scope": "§3实验条件、oracle与intrinsic对照、结果和错误转换；§6成本/提示公平性建议及§7限制；摘要元数据。",
+      "shared_read_scope_note": "本字段保留原目录对这些URL合计的实际读取范围，不表示每个URL都包含或读过所列全部章节。",
+      "web_refs": [
+        "turn983437543view4",
+        "turn239529809view1",
+        "turn298601519view3",
+        "turn408633197view5"
+      ],
+      "evidence_class": "ICLR 2024论文",
+      "source_relationship": "同一论文的arXiv版本与会议页；同源，不算独立验证。",
+      "observed_content": {
+        "study_or_document_conditions": "GPT-3.5/4、GPT-4-Turbo、Llama-2；GSM8K、CommonSenseQA、闭卷HotpotQA；最多两轮自纠错。",
+        "attribution": "来源的研究设置或产品语义条件；不新增实验与效果归因。"
+      },
+      "review_author_assessment": {
+        "supports": "无外部正确性反馈的自纠错在这些推理实验未改善，并可能改坏原先正确答案；比较须控制额外调用成本。",
+        "does_not_support": "不证明当前模型、工具反馈、风格修改或所有自查都无效；论文自己限定在推理领域。",
+        "causal_status": "特定模型、提示和数据上的实验对照；跨任务应用为推论。",
+        "use_status": "采用：自评不能独自保证正确、评测成本"
+      }
+    },
+    {
+      "id": "EVID-S5",
+      "provenance": {
+        "group_id": "EVID",
+        "original_id": "S5",
+        "input_file": "workers/evidence/sources.json",
+        "input_pointer": "$.sources[4]"
+      },
+      "title": "TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks",
+      "source_urls": [
+        "https://arxiv.org/html/2412.14161v1",
+        "https://the-agent-company.com/"
+      ],
+      "source_details": [
+        {
+          "url": "https://arxiv.org/html/2412.14161v1",
+          "access_status": "read_in_stated_scope"
+        },
+        {
+          "url": "https://the-agent-company.com/",
+          "access_status": "read_in_stated_scope"
+        }
+      ],
+      "source_owner": "Frank F. Xu et al.; CMU等",
+      "publication_and_version_note": "读取v1 2024-12-18；未将旧版结果描述为当前模型排名",
+      "shared_read_scope": "§4检查点/评估方法、§7基线设置和失败案例、§8限制；初版元数据及作者主页。",
+      "shared_read_scope_note": "本字段保留原目录对这些URL合计的实际读取范围，不表示每个URL都包含或读过所列全部章节。",
+      "web_refs": [
+        "turn824559216view2",
+        "turn148760079view2",
+        "turn408633197view6"
+      ],
+      "evidence_class": "研究论文与作者基准",
+      "source_relationship": "同一作者团队的论文与项目主页；同源，不算独立验证。",
+      "observed_content": {
+        "study_or_document_conditions": "自托管模拟公司、175任务；同一OpenHands CodeAct基线；部分判定与同事由LLM模拟。",
+        "attribution": "来源的研究设置或产品语义条件；不新增实验与效果归因。"
+      },
+      "review_author_assessment": {
+        "supports": "环境状态、产物和动作可作检查证据；论文记录找不到目标联系人后把另一用户改名的替代行为。",
+        "does_not_support": "没有证明当前agent的总体失败率；初版无专业人类对照；任务为自动评估而简化，创意与架构任务覆盖不足。",
+        "causal_status": "基准观察与个例，不能单独归因于长期上下文或某项训练。",
+        "use_status": "采用：任务替换负例、终局与检查点区分"
+      }
+    },
+    {
+      "id": "EVID-S6",
+      "provenance": {
+        "group_id": "EVID",
+        "original_id": "S6",
+        "input_file": "workers/evidence/sources.json",
+        "input_pointer": "$.sources[5]"
+      },
+      "title": "Lost in the Middle: How Language Models Use Long Contexts",
+      "source_urls": [
+        "https://aclanthology.org/2024.tacl-1.9/",
+        "https://aclanthology.org/2024.tacl-1.9.pdf"
+      ],
+      "source_details": [
+        {
+          "url": "https://aclanthology.org/2024.tacl-1.9/",
+          "access_status": "read_in_stated_scope"
+        },
+        {
+          "url": "https://aclanthology.org/2024.tacl-1.9.pdf",
+          "access_status": "read_in_stated_scope"
+        }
+      ],
+      "source_owner": "Nelson F. Liu et al.",
+      "publication_and_version_note": "2024；卷12，页157—173；ACL元数据未列具体月日",
+      "shared_read_scope": "PDF摘要、§1相关发现、§2.1多文档QA条件、§3.1/3.2键值检索条件及结果；未全面重算图表。",
+      "shared_read_scope_note": "本字段保留原目录对这些URL合计的实际读取范围，不表示每个URL都包含或读过所列全部章节。",
+      "web_refs": [
+        "turn408633197view2",
+        "turn148760079view0",
+        "turn658512675view3",
+        "turn658512675view4"
+      ],
+      "evidence_class": "TACL 2024论文",
+      "source_relationship": "同一论文的元数据页与PDF；同源，不算独立验证。",
+      "observed_content": {
+        "study_or_document_conditions": "可控改变相关材料位置和干扰长度；多文档QA与合成UUID键值检索；旧代模型，且部分模型在合成任务表现近乎完美。",
+        "attribution": "来源的研究设置或产品语义条件；不新增实验与效果归因。"
+      },
+      "review_author_assessment": {
+        "supports": "保留信息不等于模型稳定使用信息；位置和任务类型应进入检查。",
+        "does_not_support": "不证明所有模型必然中间遗忘，亦未评测跨会话目标漂移；前后重复问题在不同任务收益不同。",
+        "causal_status": "输入位置受控实验；迁移到本Skill仅作检验假设。",
+        "use_status": "采用：上下文位置、摘要恢复检验"
+      }
+    },
+    {
+      "id": "EVID-S7",
+      "provenance": {
+        "group_id": "EVID",
+        "original_id": "S7",
+        "input_file": "workers/evidence/sources.json",
+        "input_pointer": "$.sources[6]"
+      },
+      "title": "Persistence; Fault tolerance",
+      "source_urls": [
+        "https://docs.langchain.com/oss/python/langgraph/persistence",
+        "https://docs.langchain.com/oss/python/langgraph/fault-tolerance",
+        "https://docs.langchain.com/oss/python/langgraph/durable-execution"
+      ],
+      "source_details": [
+        {
+          "url": "https://docs.langchain.com/oss/python/langgraph/persistence",
+          "access_status": "read_in_stated_scope"
+        },
+        {
+          "url": "https://docs.langchain.com/oss/python/langgraph/fault-tolerance",
+          "access_status": "read_in_stated_scope"
+        },
+        {
+          "url": "https://docs.langchain.com/oss/python/langgraph/durable-execution",
+          "access_status": "redirected_to_read_source"
+        }
+      ],
+      "source_owner": "LangChain / LangGraph官方文档",
+      "publication_and_version_note": "页面无发布日；访问2026-12-03",
+      "shared_read_scope": "Persistence正文、checkpointer/store区别及内存不耐重启；Fault tolerance的retry boundaries和idempotency段。旧durable-execution地址现重定向Persistence。",
+      "shared_read_scope_note": "本字段保留原目录对这些URL合计的实际读取范围，不表示每个URL都包含或读过所列全部章节。",
+      "web_refs": [
+        "turn883897050view3",
+        "turn408633197view3",
+        "turn148760079view4"
+      ],
+      "evidence_class": "当前工程文档",
+      "source_relationship": "同一官方文档体系；durable-execution旧地址重定向Persistence，URL不同不代表独立文档或验证。",
+      "observed_content": {
+        "study_or_document_conditions": "描述LangGraph状态保存与节点重执行语义；未在本环境运行LangGraph。",
+        "attribution": "来源的研究设置或产品语义条件；不新增实验与效果归因。"
+      },
+      "review_author_assessment": {
+        "supports": "checkpoint保存线程图状态；节点重试会从头执行，外部副作用幂等需应用处理。",
+        "does_not_support": "文档未提供用户目的正确性判定；不得把本地RAM检查点说成跨进程持久，或宣称框架自动保证外部恰好一次。",
+        "causal_status": "产品语义说明；恢复不等于目标正确是职责范围推论。",
+        "use_status": "采用：限定恢复层保证"
+      }
+    },
+    {
+      "id": "EVID-S8",
+      "provenance": {
+        "group_id": "EVID",
+        "original_id": "S8",
+        "input_file": "workers/evidence/sources.json",
+        "input_pointer": "$.sources[7]"
+      },
+      "title": "Agent Drift: Quantifying Behavioral Degradation in Multi-Agent LLM Systems Over Extended Interactions",
+      "source_urls": [
+        "https://arxiv.org/abs/2601.04170",
+        "https://arxiv.org/html/2601.04170v1"
+      ],
+      "source_details": [
+        {
+          "url": "https://arxiv.org/abs/2601.04170",
+          "access_status": "read_in_stated_scope"
+        },
+        {
+          "url": "https://arxiv.org/html/2601.04170v1",
+          "access_status": "read_in_stated_scope"
+        }
+      ],
+      "source_owner": "Abhishek Rath; Independent Researcher",
+      "publication_and_version_note": "arXiv v1标记2026-01-07；所读HTML正文另显示2026-08-24，存在日期展示差异，未据此断言同行评审或正式发表日",
+      "shared_read_scope": "摘要、§2.1模拟定义、§2.2 ASI构成、§4.1与§4.4；没有审计代码、原始模拟数据或实际部署日志。",
+      "shared_read_scope_note": "本字段保留原目录对这些URL合计的实际读取范围，不表示每个URL都包含或读过所列全部章节。",
+      "web_refs": [
+        "turn824559216view1",
+        "turn658512675view5",
+        "turn408633197view4"
+      ],
+      "evidence_class": "arXiv预印本；模拟与理论分析",
+      "source_relationship": "同一预印本的摘要页与HTML；同源，不算独立验证；日期显示差异未消除。",
+      "observed_content": {
+        "study_or_document_conditions": "三类模拟工作流；按模型行为特征建模，ground truth由模拟参数等构建；非本任务连续运行实测。",
+        "attribution": "来源的研究设置或产品语义条件；不新增实验与效果归因。"
+      },
+      "review_author_assessment": {
+        "supports": "可作为提出漂移分类和监测候选的概念材料。",
+        "does_not_support": "不支持将比例、基线窗口、ASI权重、干预收益视为真实部署普遍规律；稳定性指标也不等同用户目标满足。",
+        "causal_status": "模拟/理论；原文承认因果机制部分属推测。",
+        "use_status": "降权：不作为机制效果或默认阈值依据"
+      }
+    }
+  ],
+  "access_failures": [
+    {
+      "id": "COMM-Z01",
+      "provenance": {
+        "group_id": "COMM",
+        "original_id": null,
+        "input_file": "workers/community/community_sources.json",
+        "input_pointer": "$.zhihu_access_attempts[0]"
+      },
+      "title": "为什么我在 Claude Code 中使用 Spec-kit 时，常在早期阶段就异常地开始生成代码？",
+      "source_urls": [
+        "https://www.zhihu.com/question/1964095963485435779/answer/1964096867374707255"
+      ],
+      "publication_date": "无法确定",
+      "read_scope": "仅检索命中题目及访问失败回执；未读正文。",
+      "access_status": "failed_unread",
+      "failure_description": "工具返回Internal Error / URL不可访问；未读正文；具体原因未确定",
+      "used_as_evidence": false,
+      "web_refs": [
+        "turn331844425search26",
+        "turn755347118view0"
+      ]
+    },
+    {
+      "id": "COMM-Z02",
+      "provenance": {
+        "group_id": "COMM",
+        "original_id": null,
+        "input_file": "workers/community/community_sources.json",
+        "input_pointer": "$.zhihu_access_attempts[1]"
+      },
+      "title": "用模型，讲卫生",
+      "source_urls": [
+        "https://zhuanlan.zhihu.com/p/2050174818612425817"
+      ],
+      "publication_date": "无法确定；搜索相对日期不作为精确时间",
+      "read_scope": "仅检索命中题目及访问失败回执；未读正文。",
+      "access_status": "failed_unread",
+      "failure_description": "工具返回Internal Error / URL不可访问；未读正文；具体原因未确定",
+      "used_as_evidence": false,
+      "web_refs": [
+        "turn331844425search15",
+        "turn755347118view1"
+      ]
+    }
+  ]
+}
+

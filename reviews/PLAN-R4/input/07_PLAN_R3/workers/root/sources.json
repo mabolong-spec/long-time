@@ -1,0 +1,151 @@
+{
+  "retrieved_at": "2026-12-03",
+  "lane": "root",
+  "sources": [
+    {
+      "id": "R01",
+      "title": "Effective harnesses for long-running agents",
+      "url": "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents",
+      "publisher": "Anthropic Engineering",
+      "published": "2025-11-26",
+      "read_scope": "正文问题、环境管理、功能列表、逐步推进、测试、恢复定位和失败表；web行42–156",
+      "evidence_type": "官方工程实验说明，非本项目复现",
+      "mechanism": "将端到端功能要求保存为可检查清单，逐项推进，交接时读取实际状态并验证。",
+      "limitation": "压缩和文件存在不能证明完整目标已实现；原案例主要是Web开发，不能外推全领域长期可靠。",
+      "decision": "采纳必要结果清单与真实验收；复用已有计划，不默认复制200项或新文件。",
+      "plan_refs": [
+        "§3.3",
+        "§4.3",
+        "§6.2"
+      ],
+      "web_refs": [
+        "turn427481900view0"
+      ]
+    },
+    {
+      "id": "R02",
+      "title": "Effective context engineering for AI agents",
+      "url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+      "publisher": "Anthropic Engineering",
+      "published": "2025-09-29",
+      "read_scope": "导言及长任务的compaction、structured note-taking、sub-agent architectures、结论；web行42–57、85–128",
+      "evidence_type": "官方工程方法",
+      "mechanism": "压缩、持久笔记、按需取证和隔离子上下文共同控制上下文负担。",
+      "limitation": "过度压缩会丢失关键条件；新上下文本身不检验语义正确。",
+      "decision": "采纳最小交接包与恢复核对，不把整份研究注入常驻上下文。",
+      "plan_refs": [
+        "§2.3",
+        "§3.6",
+        "§6.2"
+      ],
+      "web_refs": [
+        "turn599968377view1",
+        "turn427481900view1"
+      ]
+    },
+    {
+      "id": "R03",
+      "title": "Harness design for long-running application development",
+      "url": "https://www.anthropic.com/research/harness-design-long-running-apps",
+      "publisher": "Anthropic / Prithvi Rajasekaran",
+      "published": "2026-03-24",
+      "read_scope": "失败机制、评估器调校、分阶段contract、一次成本比较及评估器局限；web行44–94、97–185；未查看全部附录或视频",
+      "evidence_type": "作者工程实验叙述，局部案例",
+      "mechanism": "工作前写可核验阶段契约，评估器实际操作应用并反馈；作者承认评估器也需校准。",
+      "limitation": "分离角色不自动消除宽松评价；复杂度与成本可增加，文中扩大产品范围的做法不能变成本项目自动扩权。",
+      "decision": "部分采纳可检查结果和有条件独立核验；不默认三常驻角色或多轮评分。",
+      "plan_refs": [
+        "§3.4",
+        "§3.5",
+        "§10.1"
+      ],
+      "web_refs": [
+        "turn427481900view2",
+        "turn579912392view3"
+      ]
+    },
+    {
+      "id": "R04",
+      "title": "NASA Systems Engineering Handbook — 6.2 Requirements Management",
+      "url": "https://www.nasa.gov/reference/6-2-requirements-management/",
+      "publisher": "NASA",
+      "published": null,
+      "read_scope": "要求管理定义、双向追溯、无上位依据的新增要求、变更影响；web行260–268、294–301",
+      "evidence_type": "跨领域工程方法原文，不是LLM效果实验",
+      "mechanism": "下层要求关联上层目的，反向查覆盖与无来源的额外要求；允许有依据的派生要求。",
+      "limitation": "链接存在不证明解释正确；航天项目的委员会和审批制度不适合直接搬入个人任务。",
+      "decision": "部分采纳轻量双向追溯，不引入额外审批组织。",
+      "plan_refs": [
+        "§3.3",
+        "§3.4",
+        "§12"
+      ],
+      "web_refs": [
+        "turn513446349view0",
+        "turn513446349view3"
+      ]
+    },
+    {
+      "id": "R05",
+      "title": "Spec Kit analyze command",
+      "url": "https://github.com/github/spec-kit/blob/main/templates/commands/analyze.md",
+      "publisher": "GitHub / spec-kit",
+      "published": null,
+      "read_scope": "正文§1–8的相关部分：渐进读取、requirements inventory、task coverage mapping、coverage gaps、inconsistency；web行224–362",
+      "evidence_type": "公开命令模板静态核查",
+      "mechanism": "查需求没有对应任务、任务没有对应需求，以及规格、计划和任务之间的冲突。",
+      "limitation": "覆盖百分比仅表示关联；非语义实现证明。原模板的逐次确认流程不直接沿用。",
+      "decision": "部分采纳双向覆盖与矛盾检查，复用本项目原目标/规格/验收，不安装新流程。",
+      "plan_refs": [
+        "§3.3",
+        "§3.4",
+        "§4.4"
+      ],
+      "web_refs": [
+        "turn513446349view1",
+        "turn513446349view4"
+      ]
+    },
+    {
+      "id": "R06",
+      "title": "Spec Kit — How to evolve specifications in an existing project",
+      "url": "https://github.com/github/spec-kit/blob/main/docs/how-to/evolving-specs.md",
+      "publisher": "GitHub / spec-kit",
+      "published": null,
+      "read_scope": "Assess the Change、Make the Revised Intent Explicit与Deliver开头；web行173–193",
+      "evidence_type": "维护者方法文档",
+      "mechanism": "区分违反约定的缺陷与改变意图的提议；实现现状是证据，不能取代需求来源。",
+      "limitation": "文档一致性不等于运行正确；工具不会自动替团队裁定意图变化。",
+      "decision": "采纳方法变更与目标变更分开、仅受影响范围修订和原始来源保留。",
+      "plan_refs": [
+        "§3.1",
+        "§3.3",
+        "§3.5"
+      ],
+      "web_refs": [
+        "turn513446349view2",
+        "turn513446349view6"
+      ]
+    },
+    {
+      "id": "R07",
+      "title": "agent-stuff — extensions/goal.ts",
+      "url": "https://github.com/mitsuhiko/agent-stuff/blob/main/extensions/goal.ts",
+      "publisher": "mitsuhiko",
+      "published": null,
+      "read_scope": "goalSummary和continuationPrompt相关段落；web行2169–2359；未审计全扩展",
+      "evidence_type": "源码内提示与部分状态展示静态核查",
+      "mechanism": "续接时重呈目标，并要求按当前产物逐条证明完成、不按已有成果重定义成功。",
+      "limitation": "这些语义要求主要由提示词交给模型遵守；不是确定性目标判定器。固定连续三轮才可blocked的策略不适合作为本项目通则。",
+      "decision": "部分采纳按原目标与实际结果审计；不搬固定重试/阻塞阈值。",
+      "plan_refs": [
+        "§3.4",
+        "§4.4"
+      ],
+      "web_refs": [
+        "turn809528318view3",
+        "turn579912392view1"
+      ]
+    }
+  ]
+}
