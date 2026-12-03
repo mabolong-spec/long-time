@@ -1,0 +1,13 @@
+interface:
+  display_name: 目标推进与验证
+  short_description: 主动重新设计解决办法、寻找专业及跨领域方法，按需引导并用证据推进
+  default_prompt: 请用 $advance-with-evidence 推进这件事，主动找更好的解决办法、专业方法及可借用的其他领域方法，需要时引导我。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
