@@ -1,0 +1,264 @@
+{
+  "task_id": "GSR-20261203-01",
+  "batch_id": "G-SOURCES",
+  "attempt_id": "G-SOURCES-01",
+  "worker": "/root/gemini_source_check",
+  "date": "2026-12-03",
+  "purpose": "Small primary-source receipt index; metadata and bounded excerpts only. No scripts or experiments executed.",
+  "connectors": [
+    {
+      "receipt_id": "GH-CONNECTOR-01",
+      "tool": "mcp__codex_apps__github_fetch_issue",
+      "request": {
+        "repository_full_name": "anthropics/claude-code",
+        "issue_number": 112120
+      },
+      "observed": {
+        "id": 6597653879,
+        "url": "https://github.com/anthropics/claude-code/issues/112120",
+        "title": "[FEATURE] Capture out-of-scope findings as follow-ups, and stop at the goal instead of asking \"should I also fix…?\"",
+        "state": "open",
+        "user": "comsky",
+        "created_at": "2026-11-25T05:08:22Z",
+        "updated_at": "2026-12-01T08:54:10Z",
+        "comments": 7
+      },
+      "read_scope": "Entire issue body. Comments not retrieved.",
+      "critical_excerpt": "I can only let a finding go if I trust it will not disappear.",
+      "note_zh": "第一人称主体为提出请求的用户；其建议是持久跟进表和范围规则。不是模型心理机制实验。",
+      "web_ref": null
+    },
+    {
+      "receipt_id": "GH-CONNECTOR-02",
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "request": {
+        "repository_full_name": "OpenHands/software-agent-sdk",
+        "path": "openhands-sdk/openhands/sdk/context/condenser/llm_summarizing_condenser.py",
+        "ref": "main",
+        "start_line": 1,
+        "end_line": 105
+      },
+      "observed": {
+        "url": "https://github.com/OpenHands/software-agent-sdk/blob/main/openhands-sdk/openhands/sdk/context/condenser/llm_summarizing_condenser.py",
+        "blob_sha": "08b586ec9c78915130aee51675992a61dd1c36df"
+      },
+      "critical_excerpt": "keep_first: int = Field(default=2, ge=0)",
+      "note_zh": "注释说明前 keep_first 个事件不压缩；这一源码定义不等于已复现某个用户报障的因果。",
+      "web_ref": "turn771678482view2"
+    },
+    {
+      "receipt_id": "GH-CONNECTOR-03",
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "request": {
+        "repository_full_name": "clawnify/greybeard",
+        "path": "skills/sidenote/SKILL.md",
+        "ref": "main"
+      },
+      "observed": {
+        "url": "https://github.com/clawnify/greybeard/blob/main/skills/sidenote/SKILL.md",
+        "blob_sha": "deba093262dd61fb356e55d0fb7e43e5535ce3a4"
+      },
+      "read_scope": "Entire sidenote SKILL.md only. No execution, no README/wrap/LICENSE verification.",
+      "critical_excerpt": "Do not open files, grep, or investigate the note's subject to complete it",
+      "note_zh": "原技能针对用户明确暂存的输入；记录坐标只能使用已有信息。其规则是设计候选，无遵守率实验。",
+      "web_ref": null
+    }
+  ],
+  "key_web_sources": [
+    {
+      "url": "https://arxiv.org/html/2603.03258v1",
+      "refs": [
+        "turn681412364view3",
+        "turn959593921view9",
+        "turn681412364view4"
+      ],
+      "read_scope": "§3, §4.1, §4.3, §5.1–5.2; reset find has no matches",
+      "note_zh": "存在继承型漂移及环境依赖，也存在保留历史后的恢复；未测本项目 repair-vs-reset。"
+    },
+    {
+      "url": "https://www.anthropic.com/research/harness-design-long-running-apps",
+      "refs": [
+        "turn959593921view4",
+        "turn681412364view0"
+      ],
+      "read_scope": "L50–58, L184–199",
+      "note_zh": "作者工程经验；reset 需开销；独立评估者仍要调校且可能对模型能力内任务成为额外负担。"
+    },
+    {
+      "url": "https://www.anthropic.com/research/managed-agents",
+      "refs": [
+        "turn693310337view1"
+      ],
+      "read_scope": "L44–46",
+      "note_zh": "Sonnet 4.5 曾需 reset；同机制到 Opus 4.5 被作者称为已成额外负担。"
+    },
+    {
+      "url": "https://github.com/cline/cline/issues/13216",
+      "refs": [
+        "turn836059088view1"
+      ],
+      "read_scope": "Issue body and comments L143–211",
+      "critical_excerpt": "not really creating additional benefits when benchmarking",
+      "note_zh": "Linear bot 2026-08-14 转述 renee 的弃用理由；无公开对照数据，未给小模型复读因果。"
+    },
+    {
+      "url": "https://cline.bot/blog/cline-v3-25",
+      "refs": [
+        "turn959593921view6"
+      ],
+      "read_scope": "L116–130",
+      "note_zh": "默认每6条消息回注Todo的历史官方产品说明成立。"
+    },
+    {
+      "url": "https://github.com/openclaw/openclaw/issues/67434",
+      "refs": [
+        "turn836059088view3"
+      ],
+      "read_scope": "L135–190, L205–213",
+      "observed_numbers": {
+        "all_update_plan_calls": 554,
+        "max_consecutive_update_plan_calls": 290,
+        "burst_duration": "27m56s"
+      },
+      "note_zh": "报障作者明确最终继续并完成；数字未独立复算；没有2次阈值对照。"
+    },
+    {
+      "url": "https://github.com/OpenHands/OpenHands/issues/19337",
+      "refs": [
+        "turn836059088view0"
+      ],
+      "read_scope": "L144–192",
+      "note_zh": "用户报告新目标被旧首条消息覆盖，模型与环境特定；未控制复现。"
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code/issues/97117",
+      "refs": [
+        "turn836059088view2"
+      ],
+      "read_scope": "L136–161",
+      "note_zh": "有界任务扩围与未重跑三测试套件的用户自报。"
+    },
+    {
+      "url": "https://github.com/openai/codex/issues/19749",
+      "refs": [
+        "turn959593921view8",
+        "turn146896576view3"
+      ],
+      "read_scope": "Proposal and closing rationale L143–237",
+      "note_zh": "one-shot是用户提案；票数不足而关闭，不是机制效果结论。"
+    },
+    {
+      "url": "https://github.com/openai/codex/issues/21777",
+      "refs": [
+        "turn146896576view2"
+      ],
+      "read_scope": "Original proposal L143–179",
+      "note_zh": "边界压缩提案，包含可配置和暂停时不自动压缩的限定；无对照效果。"
+    },
+    {
+      "url": "https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus",
+      "refs": [
+        "turn959593921view5"
+      ],
+      "read_scope": "L75–100; metadata L11–16",
+      "note_zh": "作者关于约50工具调用、todo复诵和保留错误证据的经验；非公开消融研究。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2505.02709",
+      "refs": [
+        "turn959593921view3",
+        "turn531119724view2",
+        "turn531119724view3"
+      ],
+      "read_scope": "Abstract; HTML selected §5.2, §6 limitations, conclusion",
+      "note_zh": ">100k上下文真实；最强受测scaffolded Sonnet近乎完美、低分限制未来模型比较不能省略。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.04066",
+      "refs": [
+        "turn693310337academia4"
+      ],
+      "read_scope": "arXiv-hosted indexed title, author, date and abstract only; direct full text unavailable",
+      "note_zh": "存在可核；与作者工作样本0/52吻合。"
+    },
+    {
+      "url": "https://github.com/arjmandi/ARG/blob/main/docs_arg_worksample.md",
+      "refs": [
+        "turn531119724view0"
+      ],
+      "read_scope": "§5 results L217–226",
+      "note_zh": "52次零完成；3种子/格为作者报告，未复算。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.29346",
+      "refs": [
+        "turn693310337academia5"
+      ],
+      "read_scope": "arXiv-hosted indexed title, authors, date and abstract only",
+      "note_zh": "存在及过程诊断主旨可核；Query Drift、Rabbit Hole、必须中途锚点与Workshop身份未直接正文核实。"
+    },
+    {
+      "url": "https://arxiv.org/html/2605.03228v2",
+      "refs": [
+        "turn177312007view3",
+        "turn705902717view1",
+        "turn531119724view1"
+      ],
+      "read_scope": "Metadata, abstract, selected §6.2.3 and adjacent evaluation/design passages",
+      "note_zh": "安全攻击研究；本地小模型与额外token成本的具体设计不支持成本时延必然成倍。"
+    }
+  ],
+  "access_limits": [
+    {
+      "urls": [
+        "https://arxiv.org/abs/2608.04066",
+        "https://arxiv.org/abs/2608.04066v1",
+        "https://arxiv.org/html/2608.04066v1",
+        "https://arxiv.org/pdf/2608.04066"
+      ],
+      "refs": [
+        "turn177312007view1",
+        "turn959593921view1",
+        "turn836059088view5",
+        "turn146896576view4"
+      ],
+      "result": "Web tool Internal Error; not a verified HTTP status or proof of nonexistent source"
+    },
+    {
+      "urls": [
+        "https://arxiv.org/abs/2610.29346",
+        "https://arxiv.org/abs/2610.29346v1",
+        "https://arxiv.org/html/2610.29346v1",
+        "https://arxiv.org/pdf/2610.29346"
+      ],
+      "refs": [
+        "turn177312007view2",
+        "turn959593921view2",
+        "turn836059088view6",
+        "turn771678482view0"
+      ],
+      "result": "Web tool Internal Error; indexed primary abstract obtained separately"
+    },
+    {
+      "url": "https://openreview.net/pdf/6d50adf163ae6cad2247f24e895f07f5ddd1a72c.pdf",
+      "ref": "turn146896576view5",
+      "result": "Redirected to browser verification; paper body unread; no bypass attempted"
+    },
+    {
+      "urls": [
+        "https://github.com/anthropics/claude-code/issues/112120",
+        "https://api.github.com/repos/anthropics/claude-code/issues/112120"
+      ],
+      "refs": [
+        "turn394083769view3",
+        "turn959593921view0"
+      ],
+      "result": "Web access failed; GitHub connector read succeeded"
+    },
+    {
+      "url": "https://github.com/clawnify/greybeard/blob/main/skills/sidenote/SKILL.md",
+      "ref": "turn771678482view1",
+      "result": "Web access failed; GitHub connector read succeeded"
+    }
+  ]
+}

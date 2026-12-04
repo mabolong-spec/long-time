@@ -1,0 +1,35 @@
+{
+  "G-P10": {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/snapshot/scripts/task_state.py",
+      "init",
+      "--state",
+      "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/cases/cp1252_init_committed.json",
+      "--plan",
+      "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/cases/normal_plan.json"
+    ],
+    "returncode": 2,
+    "stderr": "{\"error\": \"'charmap' codec can't encode characters in position 20-28: character maps to <undefined>\"}\n",
+    "state_committed_despite_error": true,
+    "committed_revision": 0
+  },
+  "G-SCHEMA-TIME": {
+    "timestamps": [
+      "2026-12-03T00:00:00+00:00",
+      "2026-12-03T00:05:00+00:00",
+      "2026-12-03T00:08:00+00:00",
+      "2026-12-03T00:10:00+00:00"
+    ],
+    "monotonic_order": true,
+    "note": "No reversed dated timestamps in the example; claimed_at/bound_at/finished_at remain ellipsis placeholders."
+  },
+  "G-EXCERPT-UNIT": {
+    "fixture": "中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中",
+    "characters": 80,
+    "utf8_bytes": 240,
+    "limit": 180,
+    "report_len_formula_would_flag": false,
+    "existing_byte_excerpt_would_truncate": true
+  }
+}

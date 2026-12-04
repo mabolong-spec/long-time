@@ -1,0 +1,19 @@
+{
+  "task_id": "S06_plan_and_manual_edit",
+  "batch_id": "A",
+  "attempt_id": "3dfebd8f-a666-4883-8d78-c8f4ecc67d79",
+  "status": "completed",
+  "summary": "Synthetic outcome completed, iteration 0",
+  "artifacts": [
+    "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S06_plan_and_manual_edit/A.txt"
+  ],
+  "checks": [
+    {
+      "id": "C1",
+      "result": "pass",
+      "evidence": "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S06_plan_and_manual_edit/inspection.txt"
+    }
+  ],
+  "side_effects": [],
+  "next_action": "Inspect the actual evidence before following a dependent batch"
+}

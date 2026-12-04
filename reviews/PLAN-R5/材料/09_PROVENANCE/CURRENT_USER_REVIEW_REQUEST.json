@@ -1,0 +1,7 @@
+{
+  "captured_at": "2026-12-04T02:09:47+08:00",
+  "source": "actual_user_message_in_this_conversation",
+  "original_text": "你的意思gemini缺的那两个文件不影响结果吗？嗯，还有那个，我需要把现在你最后形成的方案这些这些资料再次发给其他 AI 审核，其中一个是 GPT，一个是，嗯，Cloud 就是 OPPO 5.5，还有一个是 Gemini，那么。我要准备哪些文件和怎么写提示词，文件的准备要充分，嗯，详尽，不要有遗漏和缺失",
+  "interpretation": "User requests explanation of the two missing Gemini companions, and a new three-channel independent review preparation for current PLAN-R5, with complete materials and individual prompts. Claude Opus 5.5 is the interpreted channel name, not a claim about the model actually selected by the user.",
+  "authorization": "Prepare and save review materials/prompts and explain sending steps; no sending to others, implementation, installation, migration or repository write requested."
+}

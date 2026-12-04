@@ -1,0 +1,583 @@
+{
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "scope": "Linux encoding injection; no Windows OS, PATH, Codex loader or worker lifecycle test"
+  },
+  "source_identity": [
+    {
+      "relative": "scripts/task_state.py",
+      "source": "/workspace/scratch/3d7661f5293b/long_task_handoff_20261203/source_snapshots/continue-long-tasks/scripts/task_state.py",
+      "copy": "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/snapshot/scripts/task_state.py",
+      "bytes": 19231,
+      "sha256": "4df596e54c1f1ba3291547f757a9c2528cf57242e8cc4d6610490bfa5c6692e2",
+      "copy_matches": true
+    },
+    {
+      "relative": "scripts/experience.py",
+      "source": "/workspace/scratch/3d7661f5293b/long_task_handoff_20261203/source_snapshots/continue-long-tasks/scripts/experience.py",
+      "copy": "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/snapshot/scripts/experience.py",
+      "bytes": 13085,
+      "sha256": "790919f4f1be1718b13567dd32c4ceada3f495c0667830733d548f45b80bf974",
+      "copy_matches": true
+    },
+    {
+      "relative": "memory/experience.json",
+      "source": "/workspace/scratch/3d7661f5293b/long_task_handoff_20261203/source_snapshots/continue-long-tasks/memory/experience.json",
+      "copy": "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/snapshot/memory/experience.json",
+      "bytes": 2089,
+      "sha256": "20d4b0f1173e411e5a3d1ccaa77461870a26d38a336a51820cbd632a9353097a",
+      "copy_matches": true
+    }
+  ],
+  "observations": [
+    {
+      "id": "G-P01",
+      "normal_init_rc": 0
+    },
+    {
+      "id": "G-P02",
+      "task_bom_rc": 2,
+      "task_bom_error": "{\"error\": \"Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)\"}\n",
+      "experience_bom_rc": 0
+    },
+    {
+      "id": "G-P03",
+      "task_duplicate_rc": 0,
+      "stored_goal": "后键覆盖",
+      "experience_duplicate_rc": 2,
+      "experience_error": "error: duplicate JSON key: records\n"
+    },
+    {
+      "id": "G-P04-task-cp1252",
+      "returncode": 2,
+      "stdout_utf8": true,
+      "stderr": "{\"error\": \"'charmap' codec can't encode characters in position 137-145: character maps to <undefined>\"}\n"
+    },
+    {
+      "id": "G-P04-experience-cp1252",
+      "returncode": 2,
+      "stdout_utf8": true,
+      "stderr": "error: 'charmap' codec can't encode characters in position 583-632: character maps to <undefined>\n"
+    },
+    {
+      "id": "G-P04-task-gbk",
+      "returncode": 0,
+      "stdout_utf8": false,
+      "stderr": ""
+    },
+    {
+      "id": "G-P04-experience-gbk",
+      "returncode": 0,
+      "stdout_utf8": false,
+      "stderr": ""
+    },
+    {
+      "id": "G-P05",
+      "normal_resolve_running_rc": 0,
+      "uncertain_receipt_rc": 0,
+      "uncertain_resolve_running_rc": 2,
+      "error": "{\"error\": \"receipt already exists; use resolve awaiting-evidence to inspect existing work\"}\n"
+    },
+    {
+      "id": "G-P06",
+      "existing_empty_rc": 0,
+      "missing_rc": 2,
+      "missing_error": "error: [Errno 2] No such file or directory: '/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/cases/missing_store.json'\n"
+    },
+    {
+      "id": "G-P07",
+      "rc": 2,
+      "state_created": false,
+      "error": "{\"error\": \"Out of range float values are not JSON compliant: nan\"}\n",
+      "interpretation": "read_json permits NaN; atomic_write rejects allow_nan=False before state replacement"
+    },
+    {
+      "id": "G-P08-task_state.py",
+      "replacement_lock_preserved": false,
+      "original_preserved": true
+    },
+    {
+      "id": "G-P08-experience.py",
+      "replacement_lock_preserved": true,
+      "original_preserved": true
+    },
+    {
+      "id": "G-P09",
+      "v2_refused_rc": 2,
+      "v2_error": "error: store: unsupported schema_version\n",
+      "tag_tombstone_rc": 0,
+      "returned_record_ids": [
+        "synthetic-retracted"
+      ]
+    },
+    {
+      "id": "G-SCHEMA",
+      "cli_names": [
+        "init",
+        "migrate",
+        "show",
+        "next",
+        "claim",
+        "packet",
+        "bind",
+        "finish",
+        "resolve",
+        "invalidate",
+        "revalidate",
+        "amend",
+        "control"
+      ],
+      "cli_count": 13,
+      "spec_change_summary": [
+        "B1.spec_version 1 -> 2"
+      ],
+      "current_plan_spec_version": 1,
+      "spec_history_count": 0,
+      "completed_attempt_receipt_count": 0,
+      "acceptance_change_count": 0,
+      "observation_source": "finish_receipt",
+      "runtime_keys": [
+        "dispatch_mode",
+        "worker_query_scope",
+        "wake_mode",
+        "state_store"
+      ],
+      "normalization_collision": {
+        "original": [
+          "git -C repository",
+          "git -c repository"
+        ],
+        "normalized": [
+          "git -c repository",
+          "git -c repository"
+        ]
+      }
+    }
+  ],
+  "calls": [
+    {
+      "label": "01_normal_init",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/snapshot/scripts/task_state.py",
+        "init",
+        "--state",
+        "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/cases/normal_state.json",
+        "--plan",
+        "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/cases/normal_plan.json"
+      ],
+      "env_overrides": {
+        "PYTHONUTF8": "1",
+        "PYTHONIOENCODING": "utf-8"
+      },
+      "returncode": 0,
+      "stdout_utf8": true,
+      "stderr_utf8": true,
+      "stdout_file": "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/raw/01_normal_init.stdout.bin",
+      "stderr_file": "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/raw/01_normal_init.stderr.bin",
+      "stdout_decoded": "{\"authorization\": [\"仅本轮隔离记录测试\"], \"batches\": [{\"attempt_count\": 0, \"attempt_id\": null, \"id\": \"B1\", \"status\": \"pending\"}], \"constraints\": [\"只写隔离目录\"], \"core_version\": \"1.0\", \"goal\": \"中文目标与输出\", \"next_eligible\": [\"B1\"], \"plan_ref\": \"isolated fixture\", \"revision\": 0, \"state_path\": \"/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/cases/normal_state.json\", \"task_id\": \"G-confirm\"}\n",
+      "stderr_decoded": ""
+    },
+    {
+      "label": "02_bom_task_init",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/snapshot/scripts/task_state.py",
+        "init",
+        "--state",
+        "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/cases/bom_state.json",
+        "--plan",
+        "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/cases/bom_plan.json"
+      ],
+      "env_overrides": {
+        "PYTHONUTF8": "1",
+        "PYTHONIOENCODING": "utf-8"
+      },
+      "returncode": 2,
+      "stdout_utf8": true,
+      "stderr_utf8": true,
+      "stdout_file": "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/raw/02_bom_task_init.stdout.bin",
+      "stderr_file": "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/raw/02_bom_task_init.stderr.bin",
+      "stdout_decoded": "",
+      "stderr_decoded": "{\"error\": \"Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)\"}\n"
+    },
+    {
+      "label": "03_bom_experience",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/snapshot/scripts/experience.py",
+        "query",
+        "--store",
+        "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/cases/bom_store.json",
+        "--task-kind",
+        "skill-development",
+        "--environment",
+        "chatgpt-collaboration"
+      ],
+      "env_overrides": {
+        "PYTHONUTF8": "1",
+        "PYTHONIOENCODING": "utf-8"
+      },
+      "returncode": 0,
+      "stdout_utf8": true,
+      "stderr_utf8": true,
+      "stdout_file": "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/raw/03_bom_experience.stdout.bin",
+      "stderr_file": "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/raw/03_bom_experience.stderr.bin",
+      "stdout_decoded": "{\n  \"scope\": {\n    \"task_kind\": \"skill-development\",\n    \"environment\": \"chatgpt-collaboration\"\n  },\n  \"summary_only\": true,\n  \"groups\": [\n    {\n      \"issue_key\": \"worker-capacity-exhausted\",\n      \"active_count\": 1,\n      \"omitted_count\": 0,\n      \"distinct_conclusion_count\": 1,\n      \"has_other_conclusions\": false,\n      \"omitted_record_ids\": [],\n      \"records\": [\n        {\n          \"record_id\": \"creation-2026-12-01-worker-slot-limit\",\n          \"scope_match\": {\n            \"task_kind\": \"exact\",\n            \"environment\": \"exact\"\n          },\n          \"action_excerpt\": \"未把其他正在工作的批次当作失败；等经验辅助执行者发出完成结果后，再次提交同一项尚未被接受的派发请求。\",\n          \"outcome_excerpt\": \"随后一次派发成功，获得 /root/resume_summary_project 的真实执行者标识。\",\n          \"applicability_excerpt\": \"同一 collaboration 运行环境在 Skill 制作或验证中明确返回名额用满，且这次派发没有被接受。等待已有执行者结束后可再尝试；其他任…\",\n          \"exclusions_excerpt\": \"不能用于调用超时、回执丢失或任务是否已创建未知的情形；这些情况必须先查询真实状态。\",\n          \"cause\": {\n            \"status\": \"supported\",\n            \"text_excerpt\": \"当时执行者名额已用满；依据是派发接口的明确限额错误。此结论不涵盖普通超时或未知提交结果。\"\n          },\n          \"observation\": {\n            \"evidence_excerpt\": [\n              \"2026-12-01 本次制作会话：collaboration.spawn_agent(task_name=resume_summary_project) 返回 collab spawn failed: agent thread limit reached。\"\n            ],\n            \"evidence_count\": 2\n          },\n          \"validation\": {\n            \"evidence_excerpt\": [\n              \"本次观察顺序：明确容量拒绝 → 已有执行者完成 → 新派发成功；仅验证这一实例，未验证后台或跨环境行为。\"\n            ],\n            \"evidence_count\": 1,\n            \"status\": \"supported\"\n          }\n        }\n      ]\n    }\n  ],\n  \"matched_groups\": 1,\n  \"omitted_groups\": 0\n}\n",
+      "stderr_decoded": ""
+    },
+    {
+      "label": "04_duplicate_task_key",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/snapshot/scripts/task_state.py",
+        "init",
+        "--state",
+        "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/cases/duplicate_state.json",
+        "--plan",
+        "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/cases/duplicate_plan.json"
+      ],
+      "env_overrides": {
+        "PYTHONUTF8": "1",
+        "PYTHONIOENCODING": "utf-8"
+      },
+      "returncode": 0,
+      "stdout_utf8": true,
+      "stderr_utf8": true,
+      "stdout_file": "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/raw/04_duplicate_task_key.stdout.bin",
+      "stderr_file": "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/raw/04_duplicate_task_key.stderr.bin",
+      "stdout_decoded": "{\"authorization\": [\"仅本轮隔离记录测试\"], \"batches\": [{\"attempt_count\": 0, \"attempt_id\": null, \"id\": \"B1\", \"status\": \"pending\"}], \"constraints\": [\"只写隔离目录\"], \"core_version\": \"1.0\", \"goal\": \"后键覆盖\", \"next_eligible\": [\"B1\"], \"plan_ref\": \"isolated fixture\", \"revision\": 0, \"state_path\": \"/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/cases/duplicate_state.json\", \"task_id\": \"G-confirm\"}\n",
+      "stderr_decoded": ""
+    },
+    {
+      "label": "05_duplicate_experience_key",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/snapshot/scripts/experience.py",
+        "scopes",
+        "--store",
+        "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/cases/duplicate_store.json"
+      ],
+      "env_overrides": {
+        "PYTHONUTF8": "1",
+        "PYTHONIOENCODING": "utf-8"
+      },
+      "returncode": 2,
+      "stdout_utf8": true,
+      "stderr_utf8": true,
+      "stdout_file": "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/raw/05_duplicate_experience_key.stdout.bin",
+      "stderr_file": "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/raw/05_duplicate_experience_key.stderr.bin",
+      "stdout_decoded": "",
+      "stderr_decoded": "error: duplicate JSON key: records\n"
+    },
+    {
+      "label": "06_task_cp1252",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/snapshot/scripts/task_state.py",
+        "show",
+        "--state",
+        "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/cases/normal_state.json"
+      ],
+      "env_overrides": {
+        "PYTHONUTF8": "0",
+        "PYTHONIOENCODING": "cp1252"
+      },
+      "returncode": 2,
+      "stdout_utf8": true,
+      "stderr_utf8": true,
+      "stdout_file": "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/raw/06_task_cp1252.stdout.bin",
+      "stderr_file": "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/raw/06_task_cp1252.stderr.bin",
+      "stdout_decoded": "",
+      "stderr_decoded": "{\"error\": \"'charmap' codec can't encode characters in position 137-145: character maps to <undefined>\"}\n"
+    },
+    {
+      "label": "06_experience_cp1252",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/snapshot/scripts/experience.py",
+        "query",
+        "--store",
+        "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/snapshot/memory/experience.json",
+        "--task-kind",
+        "skill-development",
+        "--environment",
+        "chatgpt-collaboration"
+      ],
+      "env_overrides": {
+        "PYTHONUTF8": "0",
+        "PYTHONIOENCODING": "cp1252"
+      },
+      "returncode": 2,
+      "stdout_utf8": true,
+      "stderr_utf8": true,
+      "stdout_file": "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/raw/06_experience_cp1252.stdout.bin",
+      "stderr_file": "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/raw/06_experience_cp1252.stderr.bin",
+      "stdout_decoded": "",
+      "stderr_decoded": "error: 'charmap' codec can't encode characters in position 583-632: character maps to <undefined>\n"
+    },
+    {
+      "label": "06_task_gbk",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/snapshot/scripts/task_state.py",
+        "show",
+        "--state",
+        "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/cases/normal_state.json"
+      ],
+      "env_overrides": {
+        "PYTHONUTF8": "0",
+        "PYTHONIOENCODING": "gbk"
+      },
+      "returncode": 0,
+      "stdout_utf8": false,
+      "stderr_utf8": true,
+      "stdout_file": "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/raw/06_task_gbk.stdout.bin",
+      "stderr_file": "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/raw/06_task_gbk.stderr.bin",
+      "stdout_decoded": "{\"batches\": {\"B1\": {\"attempts\": [], \"status\": \"pending\"}}, \"created_at\": \"2026-12-02T19:40:54.625090+00:00\", \"plan\": {\"authorization\": [\"仅本轮隔离记录测试\"], \"batches\": [{\"criteria\": [{\"id\": \"C1\", \"text\": \"结构检查\"}], \"depends_on\": [], \"id\": \"B1\", \"inputs\": [], \"objective\": \"记录转换测试\", \"outputs\": [\"fixture.txt\"]}], \"budgets\": {\"max_attempts_per_batch\": 3}, \"constraints\": [\"只写隔离目录\"], \"core_version\": \"1.0\", \"goal\": \"中文目标与输出\", \"plan_ref\": \"isolated fixture\", \"runtime\": {\"mode\": \"fixture\"}, \"task_id\": \"G-confirm\"}, \"revision\": 0, \"schema_version\": 1, \"state_path\": \"/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/cases/normal_state.json\", \"updated_at\": \"2026-12-02T19:40:54.625100+00:00\"}\n",
+      "stderr_decoded": ""
+    },
+    {
+      "label": "06_experience_gbk",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/snapshot/scripts/experience.py",
+        "query",
+        "--store",
+        "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/snapshot/memory/experience.json",
+        "--task-kind",
+        "skill-development",
+        "--environment",
+        "chatgpt-collaboration"
+      ],
+      "env_overrides": {
+        "PYTHONUTF8": "0",
+        "PYTHONIOENCODING": "gbk"
+      },
+      "returncode": 0,
+      "stdout_utf8": false,
+      "stderr_utf8": true,
+      "stdout_file": "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/raw/06_experience_gbk.stdout.bin",
+      "stderr_file": "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/raw/06_experience_gbk.stderr.bin",
+      "stdout_decoded": "{\n  \"scope\": {\n    \"task_kind\": \"skill-development\",\n    \"environment\": \"chatgpt-collaboration\"\n  },\n  \"summary_only\": true,\n  \"groups\": [\n    {\n      \"issue_key\": \"worker-capacity-exhausted\",\n      \"active_count\": 1,\n      \"omitted_count\": 0,\n      \"distinct_conclusion_count\": 1,\n      \"has_other_conclusions\": false,\n      \"omitted_record_ids\": [],\n      \"records\": [\n        {\n          \"record_id\": \"creation-2026-12-01-worker-slot-limit\",\n          \"scope_match\": {\n            \"task_kind\": \"exact\",\n            \"environment\": \"exact\"\n          },\n          \"action_excerpt\": \"未把其他正在工作的批次当作失败；等经验辅助执行者发出完成结果后，再次提交同一项尚未被接受的派发请求。\",\n          \"outcome_excerpt\": \"随后一次派发成功，获得 /root/resume_summary_project 的真实执行者标识。\",\n          \"applicability_excerpt\": \"同一 collaboration 运行环境在 Skill 制作或验证中明确返回名额用满，且这次派发没有被接受。等待已有执行者结束后可再尝试；其他任…\",\n          \"exclusions_excerpt\": \"不能用于调用超时、回执丢失或任务是否已创建未知的情形；这些情况必须先查询真实状态。\",\n          \"cause\": {\n            \"status\": \"supported\",\n            \"text_excerpt\": \"当时执行者名额已用满；依据是派发接口的明确限额错误。此结论不涵盖普通超时或未知提交结果。\"\n          },\n          \"observation\": {\n            \"evidence_excerpt\": [\n              \"2026-12-01 本次制作会话：collaboration.spawn_agent(task_name=resume_summary_project) 返回 collab spawn failed: agent thread limit reached。\"\n            ],\n            \"evidence_count\": 2\n          },\n          \"validation\": {\n            \"evidence_excerpt\": [\n              \"本次观察顺序：明确容量拒绝 → 已有执行者完成 → 新派发成功；仅验证这一实例，未验证后台或跨环境行为。\"\n            ],\n            \"evidence_count\": 1,\n            \"status\": \"supported\"\n          }\n        }\n      ]\n    }\n  ],\n  \"matched_groups\": 1,\n  \"omitted_groups\": 0\n}\n",
+      "stderr_decoded": ""
+    },
+    {
+      "label": "07_claim",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/snapshot/scripts/task_state.py",
+        "claim",
+        "--state",
+        "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/cases/normal_state.json",
+        "--batch",
+        "B1"
+      ],
+      "env_overrides": {
+        "PYTHONUTF8": "1",
+        "PYTHONIOENCODING": "utf-8"
+      },
+      "returncode": 0,
+      "stdout_utf8": true,
+      "stderr_utf8": true,
+      "stdout_file": "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/raw/07_claim.stdout.bin",
+      "stderr_file": "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/raw/07_claim.stderr.bin",
+      "stdout_decoded": "{\"attempt_id\": \"f96196d9-20d3-4d4a-88f7-ed27fa09531f\", \"attempt_limit\": 3, \"attempt_number\": 1, \"batch_id\": \"B1\", \"dispatch_key\": \"f96196d9-20d3-4d4a-88f7-ed27fa09531f\", \"revision\": 1, \"state_path\": \"/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/cases/normal_state.json\", \"status\": \"dispatching\", \"task_id\": \"G-confirm\"}\n",
+      "stderr_decoded": ""
+    },
+    {
+      "label": "08_normal_running",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/snapshot/scripts/task_state.py",
+        "resolve",
+        "--state",
+        "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/cases/normal_state.json",
+        "--attempt",
+        "f96196d9-20d3-4d4a-88f7-ed27fa09531f",
+        "--outcome",
+        "running",
+        "--worker",
+        "fixture-worker",
+        "--evidence",
+        "synthetic observation for transition only"
+      ],
+      "env_overrides": {
+        "PYTHONUTF8": "1",
+        "PYTHONIOENCODING": "utf-8"
+      },
+      "returncode": 0,
+      "stdout_utf8": true,
+      "stderr_utf8": true,
+      "stdout_file": "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/raw/08_normal_running.stdout.bin",
+      "stderr_file": "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/raw/08_normal_running.stderr.bin",
+      "stdout_decoded": "{\"attempt_id\": \"f96196d9-20d3-4d4a-88f7-ed27fa09531f\", \"batch_id\": \"B1\", \"revision\": 2, \"state_path\": \"/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/cases/normal_state.json\", \"status\": \"running\", \"task_id\": \"G-confirm\"}\n",
+      "stderr_decoded": ""
+    },
+    {
+      "label": "09_finish_uncertain",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/snapshot/scripts/task_state.py",
+        "finish",
+        "--state",
+        "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/cases/normal_state.json",
+        "--receipt",
+        "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/cases/uncertain_receipt.json"
+      ],
+      "env_overrides": {
+        "PYTHONUTF8": "1",
+        "PYTHONIOENCODING": "utf-8"
+      },
+      "returncode": 0,
+      "stdout_utf8": true,
+      "stderr_utf8": true,
+      "stdout_file": "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/raw/09_finish_uncertain.stdout.bin",
+      "stderr_file": "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/raw/09_finish_uncertain.stderr.bin",
+      "stdout_decoded": "{\"attempt_id\": \"f96196d9-20d3-4d4a-88f7-ed27fa09531f\", \"batch_id\": \"B1\", \"revision\": 3, \"state_path\": \"/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/cases/normal_state.json\", \"status\": \"uncertain\", \"task_id\": \"G-confirm\"}\n",
+      "stderr_decoded": ""
+    },
+    {
+      "label": "10_uncertain_running",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/snapshot/scripts/task_state.py",
+        "resolve",
+        "--state",
+        "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/cases/normal_state.json",
+        "--attempt",
+        "f96196d9-20d3-4d4a-88f7-ed27fa09531f",
+        "--outcome",
+        "running",
+        "--worker",
+        "fixture-worker",
+        "--evidence",
+        "new synthetic observation"
+      ],
+      "env_overrides": {
+        "PYTHONUTF8": "1",
+        "PYTHONIOENCODING": "utf-8"
+      },
+      "returncode": 2,
+      "stdout_utf8": true,
+      "stderr_utf8": true,
+      "stdout_file": "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/raw/10_uncertain_running.stdout.bin",
+      "stderr_file": "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/raw/10_uncertain_running.stderr.bin",
+      "stdout_decoded": "",
+      "stderr_decoded": "{\"error\": \"receipt already exists; use resolve awaiting-evidence to inspect existing work\"}\n"
+    },
+    {
+      "label": "11_existing_empty_store",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/snapshot/scripts/experience.py",
+        "scopes",
+        "--store",
+        "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/cases/empty_store.json"
+      ],
+      "env_overrides": {
+        "PYTHONUTF8": "1",
+        "PYTHONIOENCODING": "utf-8"
+      },
+      "returncode": 0,
+      "stdout_utf8": true,
+      "stderr_utf8": true,
+      "stdout_file": "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/raw/11_existing_empty_store.stdout.bin",
+      "stderr_file": "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/raw/11_existing_empty_store.stderr.bin",
+      "stdout_decoded": "{\n  \"scopes\": [],\n  \"omitted_scopes\": 0\n}\n",
+      "stderr_decoded": ""
+    },
+    {
+      "label": "12_missing_store",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/snapshot/scripts/experience.py",
+        "scopes",
+        "--store",
+        "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/cases/missing_store.json"
+      ],
+      "env_overrides": {
+        "PYTHONUTF8": "1",
+        "PYTHONIOENCODING": "utf-8"
+      },
+      "returncode": 2,
+      "stdout_utf8": true,
+      "stderr_utf8": true,
+      "stdout_file": "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/raw/12_missing_store.stdout.bin",
+      "stderr_file": "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/raw/12_missing_store.stderr.bin",
+      "stdout_decoded": "",
+      "stderr_decoded": "error: [Errno 2] No such file or directory: '/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/cases/missing_store.json'\n"
+    },
+    {
+      "label": "13_nan_task",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/snapshot/scripts/task_state.py",
+        "init",
+        "--state",
+        "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/cases/nan_state.json",
+        "--plan",
+        "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/cases/nan_plan.json"
+      ],
+      "env_overrides": {
+        "PYTHONUTF8": "1",
+        "PYTHONIOENCODING": "utf-8"
+      },
+      "returncode": 2,
+      "stdout_utf8": true,
+      "stderr_utf8": true,
+      "stdout_file": "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/raw/13_nan_task.stdout.bin",
+      "stderr_file": "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/raw/13_nan_task.stderr.bin",
+      "stdout_decoded": "",
+      "stderr_decoded": "{\"error\": \"Out of range float values are not JSON compliant: nan\"}\n"
+    },
+    {
+      "label": "14_v2_refusal",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/snapshot/scripts/experience.py",
+        "scopes",
+        "--store",
+        "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/cases/v2_store.json"
+      ],
+      "env_overrides": {
+        "PYTHONUTF8": "1",
+        "PYTHONIOENCODING": "utf-8"
+      },
+      "returncode": 2,
+      "stdout_utf8": true,
+      "stderr_utf8": true,
+      "stdout_file": "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/raw/14_v2_refusal.stdout.bin",
+      "stderr_file": "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/raw/14_v2_refusal.stderr.bin",
+      "stdout_decoded": "",
+      "stderr_decoded": "error: store: unsupported schema_version\n"
+    },
+    {
+      "label": "15_tag_tombstone",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/snapshot/scripts/experience.py",
+        "query",
+        "--store",
+        "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/cases/tag_tombstone_store.json",
+        "--task-kind",
+        "skill-development",
+        "--environment",
+        "chatgpt-collaboration"
+      ],
+      "env_overrides": {
+        "PYTHONUTF8": "1",
+        "PYTHONIOENCODING": "utf-8"
+      },
+      "returncode": 0,
+      "stdout_utf8": true,
+      "stderr_utf8": true,
+      "stdout_file": "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/raw/15_tag_tombstone.stdout.bin",
+      "stderr_file": "/workspace/scratch/3d7661f5293b/review_round2/workers/gemini/raw/15_tag_tombstone.stderr.bin",
+      "stdout_decoded": "{\n  \"scope\": {\n    \"task_kind\": \"skill-development\",\n    \"environment\": \"chatgpt-collaboration\"\n  },\n  \"summary_only\": true,\n  \"groups\": [\n    {\n      \"issue_key\": \"worker-capacity-exhausted\",\n      \"active_count\": 1,\n      \"omitted_count\": 0,\n      \"distinct_conclusion_count\": 1,\n      \"has_other_conclusions\": false,\n      \"omitted_record_ids\": [],\n      \"records\": [\n        {\n          \"record_id\": \"synthetic-retracted\",\n          \"scope_match\": {\n            \"task_kind\": \"exact\",\n            \"environment\": \"exact\"\n          },\n          \"action_excerpt\": \"此观察已撤回，勿采用\",\n          \"outcome_excerpt\": \"随后一次派发成功，获得 /root/resume_summary_project 的真实执行者标识。\",\n          \"applicability_excerpt\": \"同一 collaboration 运行环境在 Skill 制作或验证中明确返回名额用满，且这次派发没有被接受。等待已有执行者结束后可再尝试；其他任…\",\n          \"exclusions_excerpt\": \"不能用于调用超时、回执丢失或任务是否已创建未知的情形；这些情况必须先查询真实状态。\",\n          \"cause\": {\n            \"status\": \"supported\",\n            \"text_excerpt\": \"当时执行者名额已用满；依据是派发接口的明确限额错误。此结论不涵盖普通超时或未知提交结果。\"\n          },\n          \"observation\": {\n            \"evidence_excerpt\": [\n              \"2026-12-01 本次制作会话：collaboration.spawn_agent(task_name=resume_summary_project) 返回 collab spawn failed: agent thread limit reached。\"\n            ],\n            \"evidence_count\": 2\n          },\n          \"validation\": {\n            \"evidence_excerpt\": [\n              \"本次观察顺序：明确容量拒绝 → 已有执行者完成 → 新派发成功；仅验证这一实例，未验证后台或跨环境行为。\"\n            ],\n            \"evidence_count\": 1,\n            \"status\": \"supported\"\n          }\n        }\n      ]\n    }\n  ],\n  \"matched_groups\": 1,\n  \"omitted_groups\": 0\n}\n",
+      "stderr_decoded": ""
+    }
+  ]
+}

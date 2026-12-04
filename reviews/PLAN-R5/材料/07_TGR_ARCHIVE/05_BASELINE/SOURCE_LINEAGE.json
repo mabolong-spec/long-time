@@ -1,0 +1,68 @@
+{
+  "purpose": "Archive identity and lineage references. Original large handoff is not duplicated; canonical same-version review input is included byte for byte.",
+  "original_handoff_id": "CLT-AUTHOR-HANDOFF-20261203-R3",
+  "original_handoff_filename": "PLAN-R4-handoff(1).zip",
+  "original_handoff_bytes": 62674422,
+  "original_handoff_sha256": "1a03e6c87bdb8c255d082c565a5dd9abd6e8f20220ab7402735b8185f702ccc5",
+  "original_handoff_library_file_id": "libfile_fde3_f-7be4709197cc8191a6c7add88df67eb7_b09ab0a729cc8191aee68bd7ab923e80",
+  "canonical_input": {
+    "filename": "PLAN-R4_三方独立审核完整输入包_EXT-R4-01_20261203.zip",
+    "local_path": "/workspace/scratch/19e3068e0570/baseline/handoff_R3/archive/outgoing_deliverables/PLAN-R4_三方独立审核完整输入包_EXT-R4-01_20261203.zip",
+    "bytes": 1450108,
+    "sha256": "454439e0587bae9f9d3f25e236a973749cf1d9c28f0b6e945224346cb2f5b968"
+  },
+  "prior_GPO_package": {
+    "filename": "PLAN-R4_两报告作者复核资料_GPO-01_20261204.zip",
+    "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_两报告作者复核资料_GPO-01_20261204.zip",
+    "bytes": 1494727,
+    "sha256": "d208cdc5999bc2bc82e1261acf0f636c1bef9af3b25bac2d132a478ac342d6b9",
+    "library_file_id": "libfile_fde3_f-8dc16083fdbc8191857dda651ec47d81_b09ab0a729cc8191aee68bd7ab923e80"
+  },
+  "current_saved_primary_artifacts": [
+    {
+      "filename": "统一升级方案_作者修订稿_PLAN-R5_20261204.md",
+      "local_path": "/workspace/scratch/19e3068e0570/deliverables/统一升级方案_作者修订稿_PLAN-R5_20261204.md",
+      "bytes": 86487,
+      "sha256": "b35acee49f46accb5a7fc98933295b53797e192b4458d635a39d5337f3f2b183",
+      "library_file_id": "libfile_fde3_f-44d90cac0374819182b3df06420d6706_b09ab0a729cc8191aee68bd7ab923e80",
+      "file_id": "file_000000000150822fb77b39613b47b462",
+      "current_version_number": 0,
+      "saved": true
+    },
+    {
+      "filename": "PLAN-R4_三方审核综合裁定_TGR-01_20261204.md",
+      "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_三方审核综合裁定_TGR-01_20261204.md",
+      "bytes": 25585,
+      "sha256": "bc0ef03faca15152eb3e353863c544c117aaed944aabafedb96b20af90c228a8",
+      "library_file_id": "libfile_fde3_f-c5b2015b13f88191b9733668eb371eb1_b09ab0a729cc8191aee68bd7ab923e80",
+      "file_id": "file_00000000041881fdac777f8c4dda77af",
+      "current_version_number": 0,
+      "saved": true
+    },
+    {
+      "filename": "PLAN-R5_三方意见处置与验证映射_TGR-01_20261204.json",
+      "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R5_三方意见处置与验证映射_TGR-01_20261204.json",
+      "bytes": 61367,
+      "sha256": "e9c3c743f96355846a17db253b9ca66144b5726f8ddf64049c808d578bf74d4f",
+      "library_file_id": "libfile_fde3_f-e0d0a35cf5ec8191ac182ca402709b55_b09ab0a729cc8191aee68bd7ab923e80",
+      "file_id": "file_00000000418881fd9c9aad26da8db519",
+      "current_version_number": 0,
+      "saved": true
+    },
+    {
+      "filename": "PLAN-R4_to_PLAN-R5_20261204.diff",
+      "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_to_PLAN-R5_20261204.diff",
+      "bytes": 55811,
+      "sha256": "bcaf44cc90aa7798e147c0e1639f168748ae1d1fcae417d2d061a68e6fdf4859",
+      "library_file_id": "libfile_fde3_f-ed720e630648819184a11a1ae01a4fb2_b09ab0a729cc8191aee68bd7ab923e80",
+      "file_id": "file_00000000e64081fd930e0e9e2b7f6814",
+      "current_version_number": 0,
+      "saved": true
+    }
+  ],
+  "sole_authoritative_state": {
+    "library_file_id": "libfile_fde3_f-08509a2f9ab48191b1ae7dd0dec39abb_b09ab0a729cc8191aee68bd7ab923e80",
+    "filename": "长任务作者接手状态_20261203_R2.json"
+  },
+  "old_272_items_redone": false
+}

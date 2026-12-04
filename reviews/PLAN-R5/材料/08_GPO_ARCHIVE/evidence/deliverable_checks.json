@@ -1,0 +1,49 @@
+{
+  "checked_at": "2026-12-04T00:48:31+08:00",
+  "checks": [
+    {
+      "check": "received_original_byte_identity",
+      "path": "upload/PLAN-R4_独立审核报告_GPT_20261203(1).md",
+      "result": "pass"
+    },
+    {
+      "check": "received_original_byte_identity",
+      "path": "upload/PLAN-R4_独立审核报告_Opus_20261203.md",
+      "result": "pass"
+    },
+    {
+      "check": "received_original_byte_identity",
+      "path": "upload/PLAN-R4_独立审核报告_Opus_20261203_逐项.json",
+      "result": "pass"
+    },
+    {
+      "check": "frozen_R4_unchanged",
+      "result": "pass"
+    },
+    {
+      "check": "seven_unique_items_eight_amendments_and_two_of_three_status",
+      "result": "pass"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_GPT与Opus本轮报告_作者裁定_GPO-01_20261204.md",
+      "bytes": 21608,
+      "sha256": "66b98ce4a5065ddd8eb8bf354469d92a36501fbcf3287e75fef9ef60cb5c0179"
+    },
+    {
+      "path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_拟合入修订条款_GPO-01_20261204.md",
+      "bytes": 11633,
+      "sha256": "dac05a9c3a2db5b063abc86f87c3025f9c3a7a06ce3dfae856e8921f0ce57b9d"
+    },
+    {
+      "path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_EXT-R4-01_作者逐项处置_GPO-01_20261204.json",
+      "bytes": 23551,
+      "sha256": "2337401a304381073ef6e7d1eca5f59b2e39dc182729f83986273c5976fd54ed"
+    }
+  ],
+  "product_runtime_tests_run": false,
+  "attachment_scripts_run": false,
+  "historical_design_reviews_reopened": false,
+  "scope": "Bounded final deliverable checks; no new semantic full review or product implementation."
+}

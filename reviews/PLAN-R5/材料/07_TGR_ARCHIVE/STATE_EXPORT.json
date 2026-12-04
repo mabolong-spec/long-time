@@ -1,0 +1,3048 @@
+{
+  "handoff_id": "CLT-AUTHOR-HANDOFF-20261203-R3",
+  "handoff_record_format": "author-handoff-1; not a product task-state schema",
+  "date": "2026-12-04",
+  "timezone": "Asia/Shanghai",
+  "current_state_authority": "The sole writable author state is the existing persistent file identified by persistent_state_file. This incoming author completed intake on 2026-12-04. Original handoff root STATE.json and every packaged STATE_EXPORT.json are immutable historical snapshots, never a competing writer. Validated later evidence and explicit user instructions govern current work; the R2 filename is historical.",
+  "role_transfer": {
+    "incoming_role": "author and sole coordinator",
+    "incoming_coordinator": "current author conversation /root",
+    "effective_when": "incoming session completes actual entry reading, identity checks and intake acceptance",
+    "outgoing_after_delivery": "read-only archive; no further dispatch",
+    "resume_old_tool_handles": false,
+    "simultaneous_coordinators_allowed": false,
+    "intake_completed": true,
+    "accepted_at": "2026-12-04T00:27:00+08:00",
+    "prior_R2_intake_is_historical": true,
+    "acceptance_basis": "Prior completed intake and receipt in this same conversation; local receipt from previous runtime unavailable, recovered package rehashed on resume."
+  },
+  "project_goal": "Low-prompt long-task continuity, bounded context/rules, reliable recovery, discover/save/correct/reuse evidence-backed experience, and prevention/detection/correction of semantic goal or mainline drift.",
+  "phase": "Three EXT-R4-01 main reports author-adjudicated; complete PLAN-R5 integrated; design only, no implementation.",
+  "versions": {
+    "formal_continue_long_tasks": "1.0",
+    "current_author_design": "PLAN-R5",
+    "task_state_schema": 1,
+    "experience_schema": 1,
+    "proposed_skill": "1.1, not implemented",
+    "proposed_schemas": "v2, not implemented"
+  },
+  "authorized": [
+    "read and preserve materials",
+    "identity and text checks",
+    "targeted evidence review/research within existing design task",
+    "receive and adjudicate external reports",
+    "revise design documents and explain concrete changes",
+    "prepare and verify this author handoff",
+    "prepare a complete same-version PLAN-R4 external review package and channel-specific prompts for GPT new chat, Gemini and Opus under the explicit 2026-12-03 user request",
+    "read mabolong-spec/long-time and prepare repository layout recommendation, submit-ready files and Opus GitHub review prompt after user confirmed scope"
+  ],
+  "not_authorized_by_handoff": [
+    "formal Skill upgrade/installation",
+    "real task or experience migration",
+    "release/deployment",
+    "unspecified public repository writes",
+    "messages to external recipients",
+    "start new full review or endless research without new need"
+  ],
+  "implementation_started": false,
+  "formal_skill_changed": false,
+  "real_experience_changed": false,
+  "original_four_reports": [
+    {
+      "id": "OA",
+      "source": "Opus max",
+      "path": "archive/upload/09_Claude第二轮独立设计审查报告_完整版.md",
+      "bytes": 110112,
+      "sha256": "3d49576625813f6d74d22761378b1cb39620e54905a6d9d745172bd459a21d41",
+      "status": "received_and_adjudicated"
+    },
+    {
+      "id": "G",
+      "source": "Gemini",
+      "path": "archive/upload/long_task_1.1_independent_design_review.md",
+      "bytes": 97420,
+      "sha256": "f259bd2a3d22374398fad544c60ebd5985b744e5ce8f04d2b2a5a5b4274d46a2",
+      "status": "received_and_adjudicated"
+    },
+    {
+      "id": "OB",
+      "source": "Opus medium",
+      "path": "archive/upload/长任务持续推进1.1_实施前设计审查报告_20261202.md",
+      "bytes": 42504,
+      "sha256": "621773e8c57dac70b54fbba745e754b0616e9273e638875fef39448e3af78b93",
+      "status": "received_and_adjudicated"
+    },
+    {
+      "id": "C",
+      "source": "Codex",
+      "path": "archive/upload/长任务持续推进_1.1_实施前独立设计审查与实施规格.md",
+      "bytes": 71317,
+      "sha256": "0653a2cbdd52318de40f990e1540daf5ee9966d94d34f0750305a66f7bf1b1ea",
+      "status": "received_and_adjudicated"
+    }
+  ],
+  "additional_synthesis_reports": {
+    "Opus": {
+      "received": true,
+      "file": "work/opus_synthesis_20261203/inputs/Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+      "library_file_id": "libfile_fde3_f-00734847691881919c4c7c0857875c8d_b09ab0a729cc8191aee68bd7ab923e80",
+      "original_filename": "Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+      "bytes": 152384,
+      "sha256": "93206dd48918638d332c5d5d37c11adee431e9fb096e0c0db36dbf6a9e446753",
+      "lines": 925,
+      "first_version_preserved": true,
+      "received_at": "2026-12-03T18:11:58+08:00",
+      "source_model_user_attachment": "Opus",
+      "reported_model_and_setting": "Claude Opus 5.5 / Kiro Web Vibe; reasoning setting not exposed",
+      "reported_baseline": "EXT-DRIFT-GH-02 commit 3306eac3f703dd2edaaae2fe81f42d61407f4d24",
+      "status": "author_review_completed",
+      "new_raw_probe_assets_received": false,
+      "source_report_full_read": true,
+      "review_id": "OSR-20261203-01",
+      "review_completed_at": "2026-12-03T18:37:39+08:00",
+      "source_report_unchanged": true,
+      "review_artifacts": [
+        {
+          "filename": "Opus新增报告与双报告综合复核_作者裁定_OSR-01_20261203.md",
+          "library_file_id": "libfile_fde3_f-fadecf8a05788191b6e15c34383b406c_b09ab0a729cc8191aee68bd7ab923e80",
+          "file_id": "file_00000000f53c8212b3f4e889093ead83",
+          "bytes": 21854,
+          "sha256": "37636dee5ce042b37a3dd3a402430be24378690bc20a255603c168327f5d2b94",
+          "current_version_number": 0,
+          "saved": true,
+          "local_path": "/workspace/scratch/54ec2cf208e6/deliverables/Opus新增报告与双报告综合复核_作者裁定_OSR-01_20261203.md"
+        },
+        {
+          "filename": "PLAN-R4_本轮具体补充与改动说明_20261203.md",
+          "library_file_id": "libfile_fde3_f-a98c05f645d88191b914486ded4889bd_b09ab0a729cc8191aee68bd7ab923e80",
+          "file_id": "file_00000000335c82128a711a0c31020a03",
+          "bytes": 7695,
+          "sha256": "5c8a1fff2b2084b15b1a6b91adc10c4329a83565e705f0d318a707fe8f9642a4",
+          "current_version_number": 0,
+          "saved": true,
+          "local_path": "/workspace/scratch/54ec2cf208e6/deliverables/PLAN-R4_本轮具体补充与改动说明_20261203.md"
+        },
+        {
+          "filename": "双报告综合复核与完整方案_PLAN-R4_OSR-01_20261203.zip",
+          "library_file_id": "libfile_fde3_f-857f52447bec8191ab3c08b6327fc03b_b09ab0a729cc8191aee68bd7ab923e80",
+          "file_id": "file_000000008e0c82128e06aa9ee45f53d8",
+          "bytes": 557633,
+          "sha256": "1d3adbdb575e3a41652d448ff50ec80bb81d7481860fcdb7953af5d6c2255b58",
+          "current_version_number": 0,
+          "saved": true,
+          "local_path": "/workspace/scratch/54ec2cf208e6/deliverables/双报告综合复核与完整方案_PLAN-R4_OSR-01_20261203.zip"
+        }
+      ],
+      "incorporated_in_current_design": "PLAN-R4"
+    },
+    "Gemini": {
+      "received": true,
+      "file": "work/gemini_synthesis_20261203/inputs/Gemini_4_Carbon_High_四报告复核与防跑偏独立调研_20261203.md",
+      "library_file_id": "libfile_fde3_f-038c060ab5408191bd9040792a103975_b09ab0a729cc8191aee68bd7ab923e80",
+      "original_filename": "Gemini_4_Carbon_High_四报告复核与防跑偏独立调研_20261203.md",
+      "sha256": "2aa955194b171f9910126e734822c08c62277e13335e51d0ba8b914f3c44c06b",
+      "bytes": 136326,
+      "first_version_preserved": true,
+      "received_at": "2026-12-03T17:05:40+08:00",
+      "source_model_user_attachment": "Gemini",
+      "reported_model_and_setting": "Gemini 4 Carbon (High)",
+      "status": "author_review_completed",
+      "review_id": "GSR-20261203-01",
+      "review_completed_at": "2026-12-03T17:30:36+08:00",
+      "review_artifacts": [
+        {
+          "filename": "Gemini新增综合报告_作者分析与逐项处置_GSR-01_20261203.md",
+          "library_file_id": "libfile_fde3_f-f4ed892747b481918d2a10f2e1a3ad52_b09ab0a729cc8191aee68bd7ab923e80",
+          "file_id": "file_00000000f23c8212acdc69ff358a15ae",
+          "bytes": 30761,
+          "sha256": "e1de596f193e7f436f4ac125a167654d34335a12016b9870bc3d39b6f1242390",
+          "current_version_number": 0,
+          "saved": true
+        },
+        {
+          "filename": "Gemini新增综合报告_作者复核资料_GSR-01_20261203.zip",
+          "library_file_id": "libfile_fde3_f-6089826404e48191b5d2efeafc6c2e6a_b09ab0a729cc8191aee68bd7ab923e80",
+          "file_id": "file_00000000566481fdbbd08a6ec3d6a560",
+          "bytes": 157132,
+          "sha256": "4b3777c80615b884ddbee163e71e88a47c68f8549bdef6da5d880edef6e6d2cc",
+          "current_version_number": 0,
+          "saved": true
+        }
+      ],
+      "source_report_full_read": true,
+      "reviewed_baseline": "EXT-DRIFT-01 original common inputs, not PLAN-R3",
+      "new_windows_raw_logs_received": false,
+      "incorporated_in_current_design": "PLAN-R4",
+      "candidate_resolution": "GSR P-01 through P-07 integrated with stated conditions; original GSR-01 remains an immutable historical first version"
+    },
+    "external_generation_status": "Previous EXT-DRIFT/GH02 Gemini and Opus synthesis reports were received and adjudicated as GSR/OSR. This says nothing about the pending EXT-R4-01 GPT/Gemini/Opus reports.",
+    "sent_by_assistant": false,
+    "user_sent_status": "unknown",
+    "incoming_attachments_may_update": true,
+    "historical_only": true,
+    "previous_generation_status_wording": "Both requested additional reports received and adjudicated; no outstanding report-generation wait for the current design stage"
+  },
+  "completed": [
+    "first handoff verified",
+    "four-report synthesis and 272 trace entries",
+    "PLAN-R2",
+    "GDR-01 coverage and gap check",
+    "external goal-drift research",
+    "PLAN-R3 including drift design",
+    "bounded C-01/C-02 text corrections",
+    "neutral external packages",
+    "user GitHub upload and 37-file identity checks",
+    "GSR-20261203-01: new Gemini synthesis full read, targeted original/source checks, 16 C themes + 8 D candidates adjudicated; design candidates recorded, no formal implementation",
+    "OSR-20261203-01: Opus 925 lines fully read; 33 T + 9 N + 18 M adjudicated; material sources checked; two-report convergence completed; full PLAN-R4, concrete changes, diff and verified 43-payload bundle saved; no formal implementation",
+    {
+      "id": "EXT-R4-01-PREP",
+      "completed_at": "2026-12-03T20:28:41+08:00",
+      "summary": "Prepared and verified complete same-version PLAN-R4 review inputs, three full prompts, 9 lossless text volumes, sending guide and identity records; all 7 deliverables saved. No external sending or implementation."
+    },
+    {
+      "id": "EXT-R4-01-GH-PREP",
+      "completed_at": "2026-12-03T22:30:34+08:00",
+      "summary": "Inspected current long-time repository; compared all37 identities and full R4 dependencies; selected existing-repository independent directory; prepared and saved 5 deliverables with preserved268 input files, new Opus GitHub prompt, overlay278 paths, archival recovery, and validation. No remote writes."
+    },
+    {
+      "id": "EXT-R4-01-GPT-OPUS-AUTHOR-01",
+      "completed_at": "2026-12-04T00:50:22+08:00",
+      "summary": "GPT/Opus complete source reading, format comparison, seven numbered dispositions plus supplemental themes, precise A1–A8 amendments. Gemini pending; common R4 frozen; no implementation."
+    },
+    {
+      "id": "EXT-R4-01-GPT-ANNEX-01",
+      "completed_at": "2026-12-04T01:03:19+08:00",
+      "summary": "16 annex files, 15 internal hashes, exact GPT report/input ZIP, 267 canonical identities, 268 register identities, prompt/common body, rebuilt diff, reading logs and three memos checked; no material new design evidence."
+    }
+  ],
+  "artifacts": {
+    "current_plan": "/workspace/scratch/19e3068e0570/deliverables/统一升级方案_作者修订稿_PLAN-R5_20261204.md",
+    "changes": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_to_PLAN-R5_20261204.diff",
+    "adjudications": "archive/previous_author_R2/archive/review_round2/deliverables/四报告逐项处置表_20261203.json",
+    "research": "archive/previous_author_R2/archive/drift_research_20261203/deliverables/长任务防跑偏_外部调研与采纳依据_20261203.md",
+    "sources": "archive/previous_author_R2/archive/drift_research_20261203/deliverables/防跑偏调研_来源与证据目录_20261203.json",
+    "bounded_corrections": "archive/previous_author_R2/archive/drift_research_20261203/evidence/PLAN-R3_有界一致性复核记录.md",
+    "prior_workspace_state": "archive/previous_author_R2/archive/review_round2/project_state.json",
+    "previous_author_plan": "/workspace/scratch/19e3068e0570/baseline/handoff_R3/current/author/统一升级方案_作者修订稿_PLAN-R4_20261203.md",
+    "current_plan_library_file_id": "libfile_fde3_f-44d90cac0374819182b3df06420d6706_b09ab0a729cc8191aee68bd7ab923e80",
+    "combined_review": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_三方审核综合裁定_TGR-01_20261204.md",
+    "new_Opus_dispositions": "current/author/Opus新增综合报告_逐项处置_OSR-01_20261203.json",
+    "new_review_bundle": "/workspace/scratch/54ec2cf208e6/deliverables/双报告综合复核与完整方案_PLAN-R4_OSR-01_20261203.zip",
+    "external_review_round": "EXT-R4-01",
+    "external_review_sending_kit": {
+      "filename": "PLAN-R4_三方审核发送套件_20261203.zip",
+      "local_path": "/workspace/scratch/54ec2cf208e6/deliverables/PLAN-R4_三方审核发送套件_20261203.zip",
+      "library_file_id": "libfile_fde3_f-044677032d248191a09639d76f12c905_b09ab0a729cc8191aee68bd7ab923e80",
+      "file_id": "file_000000000eec81fdad7d8de6e14b11f0",
+      "current_version_number": 0,
+      "saved": true,
+      "bytes": 2636447,
+      "sha256": "72cb672013f542e837ea74630c774ac6ac5b5f8fec6817a75b79beeee1f97fd6"
+    },
+    "external_review_canonical_package": {
+      "filename": "PLAN-R4_三方独立审核完整输入包_EXT-R4-01_20261203.zip",
+      "local_path": "/workspace/scratch/54ec2cf208e6/deliverables/PLAN-R4_三方独立审核完整输入包_EXT-R4-01_20261203.zip",
+      "library_file_id": "libfile_fde3_f-25c67de9103c8191a8b74b3dfdab0c77_b09ab0a729cc8191aee68bd7ab923e80",
+      "file_id": "file_00000000869481fd92c49e5647490538",
+      "current_version_number": 0,
+      "saved": true,
+      "bytes": 1450108,
+      "sha256": "454439e0587bae9f9d3f25e236a973749cf1d9c28f0b6e945224346cb2f5b968"
+    },
+    "external_review_guide": {
+      "filename": "PLAN-R4_三方审核发送说明_20261203.md",
+      "local_path": "/workspace/scratch/54ec2cf208e6/deliverables/PLAN-R4_三方审核发送说明_20261203.md",
+      "library_file_id": "libfile_fde3_f-564762ee386c819197c6dcfd75741224_b09ab0a729cc8191aee68bd7ab923e80",
+      "file_id": "file_00000000752c81fda8f99ad66464300d",
+      "current_version_number": 0,
+      "saved": true,
+      "bytes": 5687,
+      "sha256": "d9f6e75de80c6fb0f3de15f397a003a736990e05498d78e9a4c54243a28b2598"
+    },
+    "opus_github_delivery_package": {
+      "filename": "PLAN-R4_Opus_GitHub待提交文件与提示词_20261203.zip",
+      "local_path": "/workspace/scratch/54ec2cf208e6/deliverables/PLAN-R4_Opus_GitHub待提交文件与提示词_20261203.zip",
+      "library_file_id": "libfile_fde3_f-3572bde1f8248191a57c3f80c535155b_b09ab0a729cc8191aee68bd7ab923e80",
+      "file_id": "file_00000000853481f5bf67fe53ce7c3481",
+      "current_version_number": 0,
+      "saved": true,
+      "bytes": 1615481,
+      "sha256": "961fb3a791f344e2b00d9784130f0cbd7d0f1ffe5f48144b571c0a969c9a6412"
+    },
+    "opus_github_review_prompt": {
+      "filename": "发给Opus_PLAN-R4_GitHub审核提示词_20261203.txt",
+      "local_path": "current/prompts/发给Opus_PLAN-R4_GitHub审核提示词_20261203.txt",
+      "library_file_id": "libfile_fde3_f-c3b5182ee6088191ad89247ed1ee8b22_b09ab0a729cc8191aee68bd7ab923e80",
+      "file_id": "file_0000000030ac81f59ada14ecc1b2cd4d",
+      "current_version_number": 1,
+      "saved": true,
+      "bytes": 12826,
+      "sha256": "68782bb09a692d05e08d089c157fa24dbe32b20b1ba28bfd6623c124cb8098f0",
+      "delivery_scope": "Updated standalone user-to-Opus prompt; published repository and prepared ZIP preserve their original prompt bytes",
+      "original_packaged_prompt": {
+        "filename": "发给Opus_PLAN-R4_GitHub审核提示词_20261203.txt",
+        "library_file_id": "libfile_fde3_f-c3b5182ee6088191ad89247ed1ee8b22_b09ab0a729cc8191aee68bd7ab923e80",
+        "file_id": "file_00000000f67881f588f87ce09806ac3f",
+        "current_version_number": 0,
+        "saved": true,
+        "bytes": 12514,
+        "sha256": "d18b773507ed19d5523a697e80c277aa803de28e2e0fb96a2d1fcf3af18ef855",
+        "immutable_repository_copy": "reviews/PLAN-R4/01_OPUS_GITHUB_PROMPT.txt at 0655c7c1d3a747755499607e2ce7542da4fe4074"
+      }
+    },
+    "repository_review_report": {
+      "filename": "long-time仓库核对与PLAN-R4送审整理建议_20261203.md",
+      "local_path": "/workspace/scratch/54ec2cf208e6/deliverables/long-time仓库核对与PLAN-R4送审整理建议_20261203.md",
+      "library_file_id": "libfile_fde3_f-4e57517f1de881919f83fb43e506e3b3_b09ab0a729cc8191aee68bd7ab923e80",
+      "file_id": "file_00000000806081f58b6b8890cd4768c4",
+      "current_version_number": 0,
+      "saved": true,
+      "bytes": 8348,
+      "sha256": "36bfccd7f0a322c9eeae447e73b4c883f0a82be21631cfa6530cd2fc45cf36cf"
+    },
+    "EXT_R4_01_GPO_01": [
+      {
+        "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_GPT与Opus本轮报告_作者裁定_GPO-01_20261204.md",
+        "filename": "PLAN-R4_GPT与Opus本轮报告_作者裁定_GPO-01_20261204.md",
+        "bytes": 21608,
+        "sha256": "66b98ce4a5065ddd8eb8bf354469d92a36501fbcf3287e75fef9ef60cb5c0179",
+        "library_file_id": "libfile_fde3_f-adb5b98d33448191a441cbd6a5a1876d_b09ab0a729cc8191aee68bd7ab923e80",
+        "file_id": "file_00000000d00482129267bfcdb8935370",
+        "current_version_number": 0,
+        "saved": true
+      },
+      {
+        "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_拟合入修订条款_GPO-01_20261204.md",
+        "filename": "PLAN-R4_拟合入修订条款_GPO-01_20261204.md",
+        "bytes": 11633,
+        "sha256": "dac05a9c3a2db5b063abc86f87c3025f9c3a7a06ce3dfae856e8921f0ce57b9d",
+        "library_file_id": "libfile_fde3_f-395f173e3dd48191852a4b2e0573d9e4_b09ab0a729cc8191aee68bd7ab923e80",
+        "file_id": "file_000000008bec81fd877d92e5ce97eb56",
+        "current_version_number": 0,
+        "saved": true
+      },
+      {
+        "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_EXT-R4-01_作者逐项处置_GPO-01_20261204.json",
+        "filename": "PLAN-R4_EXT-R4-01_作者逐项处置_GPO-01_20261204.json",
+        "bytes": 23551,
+        "sha256": "2337401a304381073ef6e7d1eca5f59b2e39dc182729f83986273c5976fd54ed",
+        "library_file_id": "libfile_fde3_f-222087b5bbd88191ae2ca75e0d937bf5_b09ab0a729cc8191aee68bd7ab923e80",
+        "file_id": "file_0000000062288212a6dcc35f1bfd9d24",
+        "current_version_number": 0,
+        "saved": true
+      },
+      {
+        "filename": "PLAN-R4_两报告作者复核资料_GPO-01_20261204.zip",
+        "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_两报告作者复核资料_GPO-01_20261204.zip",
+        "bytes": 1494727,
+        "sha256": "d208cdc5999bc2bc82e1261acf0f636c1bef9af3b25bac2d132a478ac342d6b9",
+        "library_file_id": "libfile_fde3_f-8dc16083fdbc8191857dda651ec47d81_b09ab0a729cc8191aee68bd7ab923e80",
+        "file_id": "file_00000000079881fba175e7e2d63cc097",
+        "current_version_number": 0,
+        "saved": true
+      }
+    ],
+    "EXT_R4_01_GPT_ANNEX_01": [
+      {
+        "filename": "PLAN-R4_GPT核验附件补收回执_20261204.md",
+        "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_GPT核验附件补收回执_20261204.md",
+        "bytes": 4195,
+        "sha256": "73489a5f0d74a2d9c186b08780cc966ec30120f204e48e8e9a9ae0763c46c14c",
+        "library_file_id": "libfile_fde3_f-e992a1d71d788191b2e8ff9ebf903694_b09ab0a729cc8191aee68bd7ab923e80",
+        "file_id": "file_00000000bed481fda6ca3f1c2c95d911",
+        "current_version_number": 0,
+        "saved": true
+      },
+      {
+        "filename": "PLAN-R4_GPT核验附件补收记录_20261204.json",
+        "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_GPT核验附件补收记录_20261204.json",
+        "bytes": 18351,
+        "sha256": "c3a1b8059bdef8a2ee3057dd1a80fd68063bbebcd56993a1eb517d095e36be73",
+        "library_file_id": "libfile_fde3_f-5fb1a4a365108191a1178304951064fa_b09ab0a729cc8191aee68bd7ab923e80",
+        "file_id": "file_000000006ca081fdabe2023c1c657790",
+        "current_version_number": 0,
+        "saved": true
+      }
+    ],
+    "frozen_review_baseline_R4": {
+      "identity": {
+        "filename": "统一升级方案_作者修订稿_PLAN-R4_20261203.md",
+        "local_path": "/workspace/scratch/19e3068e0570/baseline/handoff_R3/current/author/统一升级方案_作者修订稿_PLAN-R4_20261203.md",
+        "bytes": 63815,
+        "sha256": "28cd40382b156614231e32f0b47f3c5d4e88766f68304f2c77a98b3dd4119334"
+      },
+      "original_current_plan": "current/author/统一升级方案_作者修订稿_PLAN-R4_20261203.md",
+      "original_library_file_id": "libfile_fde3_f-1b37d4ee61508191a75d3b9cad8715bf_b09ab0a729cc8191aee68bd7ab923e80"
+    },
+    "previous_author_plan_before_TGR": "archive/previous_author_R2/archive/drift_research_20261203/deliverables/统一升级方案_作者修订稿_PLAN-R3_20261203.md",
+    "current_plan_identity": {
+      "filename": "统一升级方案_作者修订稿_PLAN-R5_20261204.md",
+      "local_path": "/workspace/scratch/19e3068e0570/deliverables/统一升级方案_作者修订稿_PLAN-R5_20261204.md",
+      "bytes": 86487,
+      "sha256": "b35acee49f46accb5a7fc98933295b53797e192b4458d635a39d5337f3f2b183",
+      "library_file_id": "libfile_fde3_f-44d90cac0374819182b3df06420d6706_b09ab0a729cc8191aee68bd7ab923e80",
+      "file_id": "file_000000000150822fb77b39613b47b462",
+      "current_version_number": 0,
+      "saved": true
+    },
+    "EXT_R4_01_TGR_01": [
+      {
+        "filename": "统一升级方案_作者修订稿_PLAN-R5_20261204.md",
+        "local_path": "/workspace/scratch/19e3068e0570/deliverables/统一升级方案_作者修订稿_PLAN-R5_20261204.md",
+        "bytes": 86487,
+        "sha256": "b35acee49f46accb5a7fc98933295b53797e192b4458d635a39d5337f3f2b183",
+        "library_file_id": "libfile_fde3_f-44d90cac0374819182b3df06420d6706_b09ab0a729cc8191aee68bd7ab923e80",
+        "file_id": "file_000000000150822fb77b39613b47b462",
+        "current_version_number": 0,
+        "saved": true
+      },
+      {
+        "filename": "PLAN-R4_三方审核综合裁定_TGR-01_20261204.md",
+        "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_三方审核综合裁定_TGR-01_20261204.md",
+        "bytes": 25585,
+        "sha256": "bc0ef03faca15152eb3e353863c544c117aaed944aabafedb96b20af90c228a8",
+        "library_file_id": "libfile_fde3_f-c5b2015b13f88191b9733668eb371eb1_b09ab0a729cc8191aee68bd7ab923e80",
+        "file_id": "file_00000000041881fdac777f8c4dda77af",
+        "current_version_number": 0,
+        "saved": true
+      },
+      {
+        "filename": "PLAN-R5_三方意见处置与验证映射_TGR-01_20261204.json",
+        "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R5_三方意见处置与验证映射_TGR-01_20261204.json",
+        "bytes": 61367,
+        "sha256": "e9c3c743f96355846a17db253b9ca66144b5726f8ddf64049c808d578bf74d4f",
+        "library_file_id": "libfile_fde3_f-e0d0a35cf5ec8191ac182ca402709b55_b09ab0a729cc8191aee68bd7ab923e80",
+        "file_id": "file_00000000418881fd9c9aad26da8db519",
+        "current_version_number": 0,
+        "saved": true
+      },
+      {
+        "filename": "PLAN-R4_to_PLAN-R5_20261204.diff",
+        "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_to_PLAN-R5_20261204.diff",
+        "bytes": 55811,
+        "sha256": "bcaf44cc90aa7798e147c0e1639f168748ae1d1fcae417d2d061a68e6fdf4859",
+        "library_file_id": "libfile_fde3_f-ed720e630648819184a11a1ae01a4fb2_b09ab0a729cc8191aee68bd7ab923e80",
+        "file_id": "file_00000000e64081fd930e0e9e2b7f6814",
+        "current_version_number": 0,
+        "saved": true
+      }
+    ],
+    "TGR_01_dispositions": {
+      "filename": "PLAN-R5_三方意见处置与验证映射_TGR-01_20261204.json",
+      "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R5_三方意见处置与验证映射_TGR-01_20261204.json",
+      "bytes": 61367,
+      "sha256": "e9c3c743f96355846a17db253b9ca66144b5726f8ddf64049c808d578bf74d4f",
+      "library_file_id": "libfile_fde3_f-e0d0a35cf5ec8191ac182ca402709b55_b09ab0a729cc8191aee68bd7ab923e80",
+      "file_id": "file_00000000418881fd9c9aad26da8db519",
+      "current_version_number": 0,
+      "saved": true
+    }
+  },
+  "external_inputs": {
+    "Opus": {
+      "version": "EXT-DRIFT-GH-02",
+      "repository": "https://github.com/mabolong-spec/long-time",
+      "visibility": "public",
+      "branch": "main",
+      "verified_commit": "3306eac3f703dd2edaaae2fe81f42d61407f4d24",
+      "files": 37,
+      "user_upload_complete": true,
+      "remote_paths_sizes_git_blob_match": true,
+      "recipient_actual_read_verified": false,
+      "complete_local_copy": "archive/long_time_reuse_20261203/planned_repository",
+      "launch_prompt": "archive/long_time_reuse_20261203/deliverables/发给Opus_long-time仓库启动提示词_20261203.md"
+    },
+    "Gemini": {
+      "version": "EXT-DRIFT-01",
+      "archive": "archive/external_review_drift_20261203/四报告复核与防跑偏独立调研_中性输入包_EXT-DRIFT-01_20261203.zip",
+      "recipient_actual_read_verified": false
+    },
+    "same_original_inputs": 31,
+    "same_substantive_task": true,
+    "author_new_findings_excluded": true,
+    "strict_prior_free_blind_review": false,
+    "historical_only": true,
+    "scope": "Previous EXT-DRIFT/GH02 inputs only; current PLAN-R4 round is external_review_rounds[id=EXT-R4-01]."
+  },
+  "next_action_without_new_reports": "Design stage complete. No further full review or implementation automatically starts; await applicable implementation instruction or material new evidence.",
+  "next_action_with_new_reports": "Preserve and identify new material, check whether it changes an affected TGR-01 decision, and reopen only that scope. Do not redo all historical reviews merely for a new report.",
+  "known_limits": [
+    "original video unavailable",
+    "complete verbatim chats unavailable",
+    "complete external reviewer raw execution assets unavailable",
+    "two Zhihu full texts unread",
+    "GD-01 to GD-14 unrun",
+    "no v2 implementation acceptance",
+    "no proven Windows/multi-host/background/long-run behavior",
+    "no verified external model read receipt",
+    "Gemini additional report Windows 30-call raw assets not supplied; reported execution is not author-reproduced",
+    "Gemini D-V1 to D-V6 and GSR-V01 to GSR-V12 are unrun designs; no measured guard effectiveness or false-positive rate",
+    "Opus P1–P7 and 20 CLI executions are report-side claims; original predictions, probe and command/observation assets were not supplied",
+    "GD-15 to GD-18, GSR 12 mapped scenarios and Opus 30 named scenarios remain unrun designs",
+    "Opus source S07 first-party full text not retrieved; S13 only primary-domain indexed abstract read by worker; not decisive evidence"
+  ],
+  "historical_counts": {
+    "trace_entries": 272,
+    "trace_entries_are_independent_bugs": false,
+    "old_cli_calls": 82,
+    "old_cli_calls_are_new_acceptance": false
+  },
+  "archive_source_files": 906,
+  "archive_source_bytes": 62463807,
+  "runtime": {
+    "project_background_scheduler_created": false,
+    "old_workers_are_live_production": false,
+    "historical_locks_are_active": false,
+    "active_intake_workers": [],
+    "active_review_workers": [],
+    "active_packaging_workers": []
+  },
+  "intake": {
+    "status": "completed",
+    "task_id": "CLT-AUTHOR-HANDOFF-20261203-R2-INTAKE",
+    "coordinator": "/root",
+    "source_zip_sha256": "1c018c1617bc682dad6cbf177e88660f7362ba4d7cd0d78a275a848c3839c7fd",
+    "batch": {
+      "id": "CONTENTS",
+      "attempt_id": "CONTENTS-01",
+      "status": "completed_and_accepted",
+      "scope": "read-only material identity, counts, and mapped path existence; no substantive new review",
+      "worker": "/root/handoff_material_inventory",
+      "acceptance_basis": "Worker final receipt matched root full manifest verification and supplied attachment inventory; this is intake verification only."
+    },
+    "full_text_read_by_coordinator": [
+      {
+        "path": "00_START_HERE.md",
+        "bytes": 3476,
+        "sha256": "8a9ca58a4c502fbdfb7ceb5c29ee17f2c9c5a8c9fcb396d8779c839ee773631c"
+      },
+      {
+        "path": "01_TASK_STATE.md",
+        "bytes": 3659,
+        "sha256": "f56818cfa1fbe3ba4032605cb9a16c0be0bbda3fd527bad7f986e1eb0ecc868f"
+      },
+      {
+        "path": "02_DECISIONS.md",
+        "bytes": 5027,
+        "sha256": "0fbfeb9687cb351edb7feccf15c1c7a0e7a15004ea0dfd3deb4c87d35e25e023"
+      },
+      {
+        "path": "03_FILE_MAP.md",
+        "bytes": 5704,
+        "sha256": "d6d83b6f51e660f86166c21cb9c609e6f8ce3a256d82c498569190c517a38000"
+      },
+      {
+        "path": "04_RECEPTION_CHECK.md",
+        "bytes": 3477,
+        "sha256": "02bd9810988efe2eaf42cb9ec9bf43005ba34629f3b9c3af0ffb688c3758e44f"
+      },
+      {
+        "path": "05_LIMITS_AND_HISTORY.md",
+        "bytes": 3068,
+        "sha256": "bc5486352c4b1bc5ad20660c1244cd855062f25bbbe2110a7c0dcd06e739b5c5"
+      },
+      {
+        "path": "06_NEW_CHAT_PROMPT.txt",
+        "bytes": 3880,
+        "sha256": "093bdecc6ab0121b4adde9cc80a71a12a6ac90ae52e0dd000c7d340e7b897e98"
+      },
+      {
+        "path": "07_USER_REQUIREMENTS_CURRENT.md",
+        "bytes": 4202,
+        "sha256": "ecabbce3548334562b56c5e6802848e3b91c2126c0c34a6ee69e3e304cc0a372"
+      },
+      {
+        "path": "08_EXTERNAL_REVIEW_PROTOCOL.md",
+        "bytes": 3775,
+        "sha256": "7fc6d6c996b96ce3b63506296d13d8bc5fd4cdf1c03a2b4a704faac3bf3a13af"
+      },
+      {
+        "path": "09_HISTORY_AND_VERSION_MAP.md",
+        "bytes": 2596,
+        "sha256": "204bba0b764892ef8436835604cc7d26fdd74bc38cfc5b2eedbe0529af843050"
+      },
+      {
+        "path": "10_PROJECT_LESSONS.md",
+        "bytes": 2182,
+        "sha256": "0fac520731f57a8dbc43bbcd7ae4d279b2e616fe4954bd12ba26948460fb72e5"
+      },
+      {
+        "path": "STATE.json",
+        "bytes": 6929,
+        "sha256": "bb5f433d70bee3cab9dce1d9ac012ddfd81713bea59eb503ae9d7b70d8767786"
+      },
+      {
+        "path": "VERIFY_PACKAGE.py",
+        "bytes": 3180,
+        "sha256": "071a962d44d7999469e3084edbd5bd8a97ab9e59327d11500d0a213a0b4d1bea"
+      },
+      {
+        "path": "archive/drift_research_20261203/deliverables/统一升级方案_作者修订稿_PLAN-R3_20261203.md",
+        "bytes": 50560,
+        "sha256": "2d686cf44913cf8178995e9469b5e9888e13d5fcb0366582a19e1d51fa089124"
+      },
+      {
+        "path": "archive/drift_research_20261203/deliverables/PLAN-R3_本轮具体补充与改动说明_20261203.md",
+        "bytes": 8080,
+        "sha256": "a3e338042f8cdb63a80675fff00e109a0ebec1620642b999399ea31c86335741"
+      },
+      {
+        "path": "archive/drift_research_20261203/evidence/PLAN-R3_有界一致性复核记录.md",
+        "bytes": 2808,
+        "sha256": "5990cd106ed0dd57556546e32c0cac7edde788ed17f6f172375ed811c69deed5"
+      }
+    ],
+    "not_semantically_reread": [
+      "four original reports",
+      "full PLAN-R2",
+      "full GDR-01",
+      "full research/source texts",
+      "17 source files",
+      "historical scripts, logs and test data"
+    ],
+    "checks": {
+      "manifest": {
+        "handoff_id": "CLT-AUTHOR-HANDOFF-20261203-R2",
+        "root": "/workspace/scratch/54ec2cf208e6/work/author_handoff_R2",
+        "listed_payloads": 933,
+        "passed_payloads": 933,
+        "actual_files": 934,
+        "missing": [],
+        "extra": [],
+        "invalid_paths_or_duplicates": [],
+        "mismatches": [],
+        "manifest_counts_valid": true,
+        "allow_extra": false,
+        "passed": true,
+        "scope": "Local paths, byte lengths and SHA-256 only; not semantic review or runtime acceptance."
+      },
+      "zip_crc": {
+        "passed": true,
+        "bad_entry": null
+      },
+      "standalone_prompt_same_bytes_as_06_NEW_CHAT_PROMPT": true
+    },
+    "C_01_retained": "Evidence deficiency only limits affected actions or acceptance; bounded evidence gathering and unaffected authorized work remain allowed.",
+    "C_02_retained": "After necessary containment and minimal correction, authorized bounded corrective or regression work may obtain evidence before closure.",
+    "completed_at": "2026-12-03T16:58:59+08:00",
+    "project_implementation_started": false,
+    "project_phase_changed": false,
+    "additional_new_reports_in_this_message": {
+      "Opus": false,
+      "Gemini": false
+    },
+    "external_generation_status": "unknown",
+    "source_package_modified": false,
+    "historical_business_or_probe_scripts_executed": false,
+    "formal_skill_or_real_task_experience_modified": false,
+    "remote_revalidation_performed": false,
+    "external_messages_sent": false,
+    "background_scheduler_created": false,
+    "material_inventory": {
+      "checked_by": "/root/handoff_material_inventory",
+      "task_id": "CLT-AUTHOR-HANDOFF-20261203-R2-INTAKE",
+      "batch_id": "CONTENTS",
+      "attempt_id": "CONTENTS-01",
+      "archive_files": 906,
+      "archive_bytes": 62463807,
+      "coverage_records": 906,
+      "archive_groups": 9,
+      "all_coverage_paths_and_sizes_match": true,
+      "all_archive_files_opened_for_read": true,
+      "original_baseline_documents": 9,
+      "source_snapshot_files": 17,
+      "original_reports": 4,
+      "report_copies_in_review_package": 4,
+      "gh02_local_files": 37,
+      "file_map_file_links": 24,
+      "file_map_directory_links": 3,
+      "all_mapped_paths_available": true,
+      "gemini_neutral_zip_entries": 50,
+      "gemini_neutral_zip_duplicate_entries": 0,
+      "gemini_neutral_zip_crc_retested": false,
+      "incoming_attachment_count": 2,
+      "additional_review_attachments": 0,
+      "missing": [],
+      "extra": [],
+      "invalid_paths": [],
+      "scope": "Read-only inventory, map alignment, counts, byte lengths and openability; no semantic review of historical reports or sources and no remote checks."
+    },
+    "archived_github_evidence_read": {
+      "paths": [
+        "checks/github_handoff_recheck.json",
+        "archive/long_time_reuse_20261203/long-time上传后文件核对_3306eac_20261203.json"
+      ],
+      "read_scope": "Parsed stored evidence metadata; per-file arrays summarized as 37 entries. No new remote tree query or complete remote download.",
+      "verified_commit_in_archived_evidence": "3306eac3f703dd2edaaae2fe81f42d61407f4d24",
+      "method_in_archived_evidence": "remote paths, byte lengths and Git blob SHA-1 matched local GH02 content",
+      "recipient_actual_read_verified": false
+    },
+    "read_scope_note": "Coordinator read the 16 listed entry/current design files in full, with PLAN-R3 read in two complete line ranges 1-180 and 181-379. The separate prompt was identical to root 06_NEW_CHAT_PROMPT.txt. Archive integrity and inventory do not imply semantic full-text review of all 906 source files.",
+    "summary_zh": "作者与唯一协调者接手完成。正式Skill仍1.0、真实schema仍v1、当前作者方案PLAN-R3；已完成历史阶段保留。本轮新增Opus及Gemini综合报告均未收到，外部生成状态未知。继续等待报告，届时直接按既定协议综合复核；不进入正式实施。933项载荷字节数与SHA-256全部匹配，共934文件，archive 906来源文件。"
+  },
+  "source_handoff": {
+    "handoff_id": "CLT-AUTHOR-HANDOFF-20261203-R2",
+    "archive_library_file_id": "libfile_fde3_f-b3013259122481918219c37d35ccaaf8_b09ab0a729cc8191aee68bd7ab923e80",
+    "prompt_library_file_id": "libfile_fde3_f-8fd3f1e30b88819187e3a04465d43e69_b09ab0a729cc8191aee68bd7ab923e80",
+    "uploaded_zip_name": "long_task_author_handoff_20261203_R2(1).zip",
+    "zip_bytes": 17003612,
+    "zip_sha256": "1c018c1617bc682dad6cbf177e88660f7362ba4d7cd0d78a275a848c3839c7fd",
+    "manifest_sha256": "3499f8090460759239f38fa4681477f04a554f63b00b031c1f9b68187a2bfb3d",
+    "original_state_sha256": "bb5f433d70bee3cab9dce1d9ac012ddfd81713bea59eb503ae9d7b70d8767786",
+    "artifact_path_rule": "All inherited artifacts, report paths, source read paths and external-input local copies are relative to the root of this source ZIP, not to the directory containing this successor file. Old absolute paths and handles are historical.",
+    "package_archive_root": "archive/previous_author_R2/",
+    "historical_only": true
+  },
+  "current_review": {
+    "id": "OSR-20261203-01",
+    "objective": "Read and adjudicate new Opus report, verify material sources, compare with GSR-01 and PLAN-R3, and form justified complete author design revision if needed; no implementation",
+    "status": "completed",
+    "author_coordinator": "/root",
+    "source_report_sha256": "93206dd48918638d332c5d5d37c11adee431e9fb096e0c0db36dbf6a9e446753",
+    "working_directory": "/workspace/scratch/54ec2cf208e6/work/opus_synthesis_20261203",
+    "started_at": "2026-12-03T18:11:58+08:00",
+    "batches": [
+      {
+        "id": "O-CONTRACT",
+        "attempt_id": "O-CONTRACT-01",
+        "status": "completed_and_accepted",
+        "worker": "/root/opus_contract_review",
+        "receipt": "work/opus_synthesis_20261203/workers/contract_review.md",
+        "acceptance_basis": "Root coordinator read full receipt and checked material claims against original report, R3, GSR and relevant primary/static evidence. Acceptance of bounded analytical work only; no runtime product acceptance.",
+        "bounded_delta_verification": {
+          "receipt": "work/opus_synthesis_20261203/workers/r4_delta_check.md",
+          "status": "accepted_with_DR01_wording_correction_applied",
+          "same_original_bounded_batch": true,
+          "root_final_adjustment_receipt": "work/opus_synthesis_20261203/evidence/r4_final_corrections.json"
+        }
+      },
+      {
+        "id": "O-COVERAGE",
+        "attempt_id": "O-COVERAGE-01",
+        "status": "completed_and_accepted",
+        "worker": "/root/opus_coverage_review",
+        "receipt": "work/opus_synthesis_20261203/workers/coverage_review.md",
+        "acceptance_basis": "Root coordinator read full receipt and checked material claims against original report, R3, GSR and relevant primary/static evidence. Acceptance of bounded analytical work only; no runtime product acceptance."
+      },
+      {
+        "id": "O-SOURCES",
+        "attempt_id": "O-SOURCES-01",
+        "status": "completed_and_accepted",
+        "worker": "/root/opus_source_review",
+        "receipt": "work/opus_synthesis_20261203/workers/source_review.md",
+        "acceptance_basis": "Root coordinator read full receipt and checked material claims against original report, R3, GSR and relevant primary/static evidence. Acceptance of bounded analytical work only; no runtime product acceptance."
+      }
+    ],
+    "coordinator_full_read": {
+      "source_report_lines": 925,
+      "read_ranges": [
+        [
+          1,
+          96
+        ],
+        [
+          97,
+          178
+        ],
+        [
+          179,
+          255
+        ],
+        [
+          256,
+          374
+        ],
+        [
+          375,
+          453
+        ],
+        [
+          454,
+          557
+        ],
+        [
+          558,
+          690
+        ],
+        [
+          691,
+          821
+        ],
+        [
+          822,
+          925
+        ]
+      ],
+      "unread_report_lines": [],
+      "all_report_sections_and_appendices_read": true,
+      "report_reads_untruncated": true
+    },
+    "stop_condition": "New Opus report fully read and materially adjudicated; both external reports consolidated against R3; any justified design changes issued as complete new author draft with traceable differences, unrun boundaries retained, no formal implementation",
+    "completed_at": "2026-12-03T18:37:39+08:00",
+    "decision": "Retain R3 architecture and correctness contracts; integrate bounded GSR and Opus additions into complete PLAN-R4. Correct literature and contract overclaims; no wholesale adoption of either external E chapter.",
+    "worker_receipts_accepted_at": "2026-12-03T18:37:39+08:00",
+    "worker_receipts_all_accepted": true,
+    "trace_coverage": {
+      "T_themes": 33,
+      "N_labels": 9,
+      "M_candidates": 18,
+      "total_rows": 60,
+      "rows_are_independent_bugs_or_passed_tests": false,
+      "Gemini_candidates_resolved": 7
+    },
+    "design_artifacts": [
+      {
+        "filename": "统一升级方案_作者修订稿_PLAN-R4_20261203.md",
+        "library_file_id": "libfile_fde3_f-1b37d4ee61508191a75d3b9cad8715bf_b09ab0a729cc8191aee68bd7ab923e80",
+        "file_id": "file_00000000a85081fd8f6f1b161ae1c876",
+        "bytes": 63815,
+        "sha256": "28cd40382b156614231e32f0b47f3c5d4e88766f68304f2c77a98b3dd4119334",
+        "current_version_number": 0,
+        "saved": true,
+        "local_path": "/workspace/scratch/54ec2cf208e6/deliverables/统一升级方案_作者修订稿_PLAN-R4_20261203.md"
+      },
+      {
+        "filename": "Opus新增报告与双报告综合复核_作者裁定_OSR-01_20261203.md",
+        "library_file_id": "libfile_fde3_f-fadecf8a05788191b6e15c34383b406c_b09ab0a729cc8191aee68bd7ab923e80",
+        "file_id": "file_00000000f53c8212b3f4e889093ead83",
+        "bytes": 21854,
+        "sha256": "37636dee5ce042b37a3dd3a402430be24378690bc20a255603c168327f5d2b94",
+        "current_version_number": 0,
+        "saved": true,
+        "local_path": "/workspace/scratch/54ec2cf208e6/deliverables/Opus新增报告与双报告综合复核_作者裁定_OSR-01_20261203.md"
+      },
+      {
+        "filename": "PLAN-R4_本轮具体补充与改动说明_20261203.md",
+        "library_file_id": "libfile_fde3_f-a98c05f645d88191b914486ded4889bd_b09ab0a729cc8191aee68bd7ab923e80",
+        "file_id": "file_00000000335c82128a711a0c31020a03",
+        "bytes": 7695,
+        "sha256": "5c8a1fff2b2084b15b1a6b91adc10c4329a83565e705f0d318a707fe8f9642a4",
+        "current_version_number": 0,
+        "saved": true,
+        "local_path": "/workspace/scratch/54ec2cf208e6/deliverables/PLAN-R4_本轮具体补充与改动说明_20261203.md"
+      },
+      {
+        "filename": "双报告综合复核与完整方案_PLAN-R4_OSR-01_20261203.zip",
+        "library_file_id": "libfile_fde3_f-857f52447bec8191ab3c08b6327fc03b_b09ab0a729cc8191aee68bd7ab923e80",
+        "file_id": "file_000000008e0c82128e06aa9ee45f53d8",
+        "bytes": 557633,
+        "sha256": "1d3adbdb575e3a41652d448ff50ec80bb81d7481860fcdb7953af5d6c2255b58",
+        "current_version_number": 0,
+        "saved": true,
+        "local_path": "/workspace/scratch/54ec2cf208e6/deliverables/双报告综合复核与完整方案_PLAN-R4_OSR-01_20261203.zip"
+      }
+    ],
+    "package_verification": {
+      "review_id": "OSR-20261203-01",
+      "prepared_at": "2026-12-03T18:36:00+08:00",
+      "payload_count": 43,
+      "zip_file_count": 44,
+      "manifest_verified_all_payloads": true,
+      "zip_crc_pass": true,
+      "zip_payload_hashes_verified": true,
+      "source_inputs_unchanged": true,
+      "deliverables": [
+        {
+          "path": "/workspace/scratch/54ec2cf208e6/deliverables/统一升级方案_作者修订稿_PLAN-R4_20261203.md",
+          "bytes": 63815,
+          "sha256": "28cd40382b156614231e32f0b47f3c5d4e88766f68304f2c77a98b3dd4119334"
+        },
+        {
+          "path": "/workspace/scratch/54ec2cf208e6/deliverables/Opus新增报告与双报告综合复核_作者裁定_OSR-01_20261203.md",
+          "bytes": 21854,
+          "sha256": "37636dee5ce042b37a3dd3a402430be24378690bc20a255603c168327f5d2b94"
+        },
+        {
+          "path": "/workspace/scratch/54ec2cf208e6/deliverables/PLAN-R4_本轮具体补充与改动说明_20261203.md",
+          "bytes": 7695,
+          "sha256": "5c8a1fff2b2084b15b1a6b91adc10c4329a83565e705f0d318a707fe8f9642a4"
+        },
+        {
+          "path": "/workspace/scratch/54ec2cf208e6/deliverables/双报告综合复核与完整方案_PLAN-R4_OSR-01_20261203.zip",
+          "bytes": 557633,
+          "sha256": "1d3adbdb575e3a41652d448ff50ec80bb81d7481860fcdb7953af5d6c2255b58"
+        }
+      ],
+      "not_runtime_tests": true
+    },
+    "evidence_boundaries": {
+      "Opus_full_read_lines": 925,
+      "GH02_manifest_payloads_verified": 36,
+      "GH02_files_including_manifest": 37,
+      "GH02_archived_git_blob_matches": 37,
+      "source_claim_groups": 9,
+      "root_primary_source_objects": 8,
+      "all_38_external_sources_fully_read": false,
+      "new_raw_Opus_probe_assets_received": false,
+      "new_Windows_runtime_verification": false,
+      "static_counterexamples_not_runtime_tests": true,
+      "old_272_entries_redone": false,
+      "C_01_retained": true,
+      "C_02_retained": true,
+      "default_dispatch_budget_3_retained": true,
+      "formal_skill_modified": false,
+      "real_tasks_or_experience_modified": false,
+      "external_messages_sent": false,
+      "repository_writes": false,
+      "candidate_or_historical_probe_scripts_executed": false,
+      "original_coordinator_remains_read_only": true
+    },
+    "validation_mapping": {
+      "file_in_zip": "evidence/validation_map.json",
+      "Gemini_scenarios": 12,
+      "Opus_named_scenarios": 30,
+      "Opus_merged_category_rows": 8,
+      "R3_GD_retained": 14,
+      "R4_GD_added": 4,
+      "all_unrun": true,
+      "overlap_not_sum_of_independent_tests": true
+    },
+    "stop_condition_satisfied": true,
+    "historical_only": true,
+    "scope": "Historical completed OSR-01 adjudication. Current EXT-R4-01 author result is current_activity/TGR-01 and external_review_rounds[id=EXT-R4-01]."
+  },
+  "current_summary_zh": "三家主报告已完成作者裁定并合入完整PLAN-R5。12个正式编号和未编号建议均有处置；GPT核验附件缺口已闭合；Gemini两个过程JSON未收到，仅限制过程追溯。正式Skill 1.0/真实schema v1不变；U1—U5未启动。",
+  "intake_summary_is_historical": true,
+  "review_artifact_path_rule": "Current R5 files resolve by their saved file identities and TGR_package_paths (01_CURRENT etc.). Absolute local paths record the creation workspace and are not required for recovery. Older current/... paths, SOURCE_FILE_MAP.json and archive/previous_author_R2 refer to the original handoff archive identified in SOURCE_LINEAGE, not the TGR package root.",
+  "persistent_state_file": {
+    "library_file_id": "libfile_fde3_f-08509a2f9ab48191b1ae7dd0dec39abb_b09ab0a729cc8191aee68bd7ab923e80",
+    "filename": "长任务作者接手状态_20261203_R2.json",
+    "update_policy": "Replace the same saved file; no competing successor state. Local deliverable is an export of this sole coordinator state.",
+    "last_update_basis": "All three EXT-R4-01 main reports adjudicated and complete PLAN-R5 integrated; package and final same-object state commit.",
+    "replacement_expected_version": 11,
+    "replacement_target_version": 12,
+    "state_export_in_GPO_package": "Immutable pre-final-save export; package own identity is recorded only in this authoritative successor to avoid self-reference.",
+    "state_export_in_TGR_package": "Immutable content-complete export; latest same-object version records package save and final completion."
+  },
+  "review_history": [
+    {
+      "id": "GSR-20261203-01",
+      "objective": "Fully read Gemini synthesis and adjudicate material differences against original sources and PLAN-R3; no formal implementation",
+      "author_coordinator": "/root",
+      "source_report_sha256": "2aa955194b171f9910126e734822c08c62277e13335e51d0ba8b914f3c44c06b",
+      "working_directory": "/workspace/scratch/54ec2cf208e6/work/gemini_synthesis_20261203",
+      "batches": [
+        {
+          "id": "G-STATE",
+          "attempt_id": "G-STATE-01",
+          "status": "completed_and_accepted",
+          "worker": "/root/gemini_state_review",
+          "receipt": "work/gemini_synthesis_20261203/workers/state_review.md",
+          "acceptance_basis": "Coordinator read the complete worker receipt and checked material claims against the new report, current PLAN-R3 and targeted original evidence. Static analysis only; no candidate or product runtime acceptance."
+        },
+        {
+          "id": "G-COVERAGE",
+          "attempt_id": "G-COVERAGE-01",
+          "status": "completed_and_accepted",
+          "worker": "/root/gemini_evidence_coverage",
+          "receipt": "work/gemini_synthesis_20261203/workers/evidence_coverage.md",
+          "acceptance_basis": "Coordinator read the complete worker receipt and checked material claims against the new report, current PLAN-R3 and targeted original evidence. Static analysis only; no candidate or product runtime acceptance."
+        },
+        {
+          "id": "G-SOURCES",
+          "attempt_id": "G-SOURCES-01",
+          "status": "completed_and_accepted",
+          "worker": "/root/gemini_source_check",
+          "receipt": "work/gemini_synthesis_20261203/workers/source_check.md",
+          "acceptance_basis": "Coordinator read the complete worker receipt and checked material claims against the new report, current PLAN-R3 and targeted original evidence. Static analysis only; no candidate or product runtime acceptance."
+        }
+      ],
+      "stop_condition": "Gemini report analysed with traceable dispositions and material source checks; preserve Opus pending; no full historical redo or formal upgrade",
+      "coordinator_full_read": {
+        "source_report_lines": 608,
+        "read_ranges": [
+          [
+            1,
+            89
+          ],
+          [
+            90,
+            115
+          ],
+          [
+            116,
+            163
+          ],
+          [
+            164,
+            279
+          ],
+          [
+            280,
+            395
+          ],
+          [
+            396,
+            494
+          ],
+          [
+            495,
+            582
+          ],
+          [
+            583,
+            608
+          ]
+        ],
+        "unread_report_lines": [],
+        "initial_truncated_read_replaced_by_complete_bounded_reads": true
+      },
+      "status": "completed",
+      "worker_receipts_accepted_at": "2026-12-03T17:20:13+08:00",
+      "completed_at": "2026-12-03T17:30:36+08:00",
+      "decision": "Retain PLAN-R3; accept useful independent convergence and concrete examples/interfaces; do not wholesale adopt Gemini E.3. Seven bounded candidate additions preserved for later combined convergence with Opus.",
+      "trace_coverage": {
+        "C_themes": 16,
+        "D_candidates": 8,
+        "cross_cutting_notes": 12,
+        "counts_are_independent_bugs_or_test_results": false
+      },
+      "worker_receipts_all_accepted": true,
+      "author_full_report_written": true,
+      "design_artifacts": [
+        {
+          "filename": "Gemini新增综合报告_作者分析与逐项处置_GSR-01_20261203.md",
+          "library_file_id": "libfile_fde3_f-f4ed892747b481918d2a10f2e1a3ad52_b09ab0a729cc8191aee68bd7ab923e80",
+          "file_id": "file_00000000f23c8212acdc69ff358a15ae",
+          "bytes": 30761,
+          "sha256": "e1de596f193e7f436f4ac125a167654d34335a12016b9870bc3d39b6f1242390",
+          "current_version_number": 0,
+          "saved": true
+        },
+        {
+          "filename": "Gemini新增综合报告_作者复核资料_GSR-01_20261203.zip",
+          "library_file_id": "libfile_fde3_f-6089826404e48191b5d2efeafc6c2e6a_b09ab0a729cc8191aee68bd7ab923e80",
+          "file_id": "file_00000000566481fdbbd08a6ec3d6a560",
+          "bytes": 157132,
+          "sha256": "4b3777c80615b884ddbee163e71e88a47c68f8549bdef6da5d880edef6e6d2cc",
+          "current_version_number": 0,
+          "saved": true
+        }
+      ],
+      "package_verification": {
+        "review_id": "GSR-20261203-01",
+        "main_report": {
+          "path": "/workspace/scratch/54ec2cf208e6/deliverables/Gemini新增综合报告_作者分析与逐项处置_GSR-01_20261203.md",
+          "bytes": 30761,
+          "sha256": "e1de596f193e7f436f4ac125a167654d34335a12016b9870bc3d39b6f1242390"
+        },
+        "review_zip": {
+          "path": "/workspace/scratch/54ec2cf208e6/deliverables/Gemini新增综合报告_作者复核资料_GSR-01_20261203.zip",
+          "bytes": 157132,
+          "sha256": "4b3777c80615b884ddbee163e71e88a47c68f8549bdef6da5d880edef6e6d2cc"
+        },
+        "payload_count": 14,
+        "zip_file_count": 15,
+        "zip_crc_pass": true,
+        "manifest_all_payloads_match": true,
+        "source_inputs_unchanged": true
+      },
+      "source_report_unchanged": true,
+      "PLAN_R3_unchanged": true,
+      "formal_implementation_started": false,
+      "formal_skill_modified": false,
+      "real_tasks_or_experience_modified": false,
+      "external_messages_sent": false,
+      "repository_writes": false,
+      "candidate_or_historical_probe_scripts_executed": false,
+      "original_coordinator_remains_read_only": true,
+      "evidence_boundaries": {
+        "new_report_full_read_lines": 608,
+        "neutral_payload_identity_checks": 49,
+        "original_source_snapshots_identity_checks": 17,
+        "original_four_reports_identity_checks": 4,
+        "external_material_claim_groups": 10,
+        "worker_primary_source_objects": 19,
+        "all_external_objects_fully_read": false,
+        "coordinator_primary_source_receipts": "evidence/root_source_receipts.json in GSR-01 ZIP",
+        "new_Windows_runtime_verification": false,
+        "static_counterexamples_not_runtime_tests": true,
+        "old_272_entries_redone": false,
+        "C_01_retained": true,
+        "C_02_retained": true
+      },
+      "candidate_additions": {
+        "file_in_zip": "拟增补条款_GSR-01_20261203.md",
+        "proposals": 7,
+        "candidate_comparison_scenarios": 12,
+        "applied_to_PLAN_R3": false,
+        "new_author_plan_version_created": false,
+        "all_scenarios_unrun": true
+      },
+      "stop_condition_satisfied": true
+    }
+  ],
+  "current_design_delivery_completed_at": null,
+  "current_activity": {
+    "id": "EXT-R4-01-THREEWAY-01",
+    "status": "substantive_complete_delivery_finalizing",
+    "author_coordinator": "/root",
+    "started_at": "2026-12-04T01:22:41+08:00",
+    "objective": "Fully adjudicate the new Gemini report, reconcile all three EXT-R4-01 channels and GPO-01, and issue a complete integrated author design if warranted. Preserve R4 and original reports; no implementation.",
+    "inputs": [
+      {
+        "filename": "PLAN-R4_独立审核报告_Gemini_20261203.md",
+        "path": "/workspace/scratch/19e3068e0570/upload/PLAN-R4_独立审核报告_Gemini_20261203.md",
+        "bytes": 81461,
+        "sha256": "44a4d071fef8d3d0c1df02a5bd01bbbe7bb84790703c507c40888d478d6d16ad",
+        "library_file_id": "libfile_fde3_f-fa8defd4279c81919ac1195ba8499481_b09ab0a729cc8191aee68bd7ab923e80",
+        "intake_recorded_at": "2026-12-04T01:22:41+08:00",
+        "received_at_exact_not_exposed": true,
+        "report_self_date": "2026-12-04 Asia/Shanghai (filename baseline 2026-12-03)",
+        "channel": "Gemini",
+        "kind": "main_report"
+      }
+    ],
+    "root_full_read": {
+      "lines": 356,
+      "ranges": [
+        [
+          1,
+          75
+        ],
+        [
+          76,
+          170
+        ],
+        [
+          171,
+          248
+        ],
+        [
+          249,
+          356
+        ]
+      ],
+      "all_report_sections_and_appendix_read": true,
+      "display_truncation": false
+    },
+    "batches": [
+      {
+        "id": "GEM-SOURCES",
+        "attempt_id": "GEM-SOURCES-01",
+        "worker": "/root/format_scope",
+        "status": "completed_and_accepted",
+        "output": "/workspace/scratch/19e3068e0570/work/ext_r4_01_threeway/gem_001_005.md",
+        "accepted_at": "2026-12-04T01:46:50+08:00",
+        "receipt_identity": {
+          "filename": "gem_001_005.md",
+          "local_path": "/workspace/scratch/19e3068e0570/work/ext_r4_01_threeway/gem_001_005.md",
+          "bytes": 14579,
+          "sha256": "8e982fa196d925ac64a416b74b21a51afad33c074da75ef78df7b9f74af1678c"
+        },
+        "bounded_delta_receipt": {
+          "filename": "r5_delta_sources.md",
+          "local_path": "/workspace/scratch/19e3068e0570/work/ext_r4_01_threeway/r5_delta_sources.md",
+          "bytes": 1589,
+          "sha256": "eb879393209987dd30a2249cebd51bfc36970051222ddb2624501700133f61f1"
+        },
+        "acceptance_basis": "Root fully read original report, R4, this receipt and bounded delta; verified material evidence and counterexamples. Accepted design integration only, not a model vote or runtime test."
+      },
+      {
+        "id": "GEM-GUARDS",
+        "attempt_id": "GEM-GUARDS-01",
+        "worker": "/root/opus_123",
+        "status": "completed_and_accepted",
+        "output": "/workspace/scratch/19e3068e0570/work/ext_r4_01_threeway/gem_002_003.md",
+        "accepted_at": "2026-12-04T01:46:50+08:00",
+        "receipt_identity": {
+          "filename": "gem_002_003.md",
+          "local_path": "/workspace/scratch/19e3068e0570/work/ext_r4_01_threeway/gem_002_003.md",
+          "bytes": 23431,
+          "sha256": "c9e095019f6ac3e085634faa61cfa53804004b5f09aee347860cc20ad1c21020"
+        },
+        "bounded_delta_receipt": {
+          "filename": "r5_delta_guards.md",
+          "local_path": "/workspace/scratch/19e3068e0570/work/ext_r4_01_threeway/r5_delta_guards.md",
+          "bytes": 2265,
+          "sha256": "1f96670f3ba45d6f423e8526fb0c9d137083ec39865684aa8b9dcc99b1e5feaf"
+        },
+        "acceptance_basis": "Root fully read original report, R4, this receipt and bounded delta; verified material evidence and counterexamples. Accepted design integration only, not a model vote or runtime test."
+      },
+      {
+        "id": "GEM-IO",
+        "attempt_id": "GEM-IO-01",
+        "worker": "/root/opus_456",
+        "status": "completed_and_accepted",
+        "output": "/workspace/scratch/19e3068e0570/work/ext_r4_01_threeway/gem_004.md",
+        "accepted_at": "2026-12-04T01:46:50+08:00",
+        "receipt_identity": {
+          "filename": "gem_004.md",
+          "local_path": "/workspace/scratch/19e3068e0570/work/ext_r4_01_threeway/gem_004.md",
+          "bytes": 28402,
+          "sha256": "883a1ac5d67eceeaf814a3afe96cce86a9bb493beba3a756fa5930b013e04b47"
+        },
+        "bounded_delta_receipt": {
+          "filename": "r5_delta_io.md",
+          "local_path": "/workspace/scratch/19e3068e0570/work/ext_r4_01_threeway/r5_delta_io.md",
+          "bytes": 927,
+          "sha256": "fcc5ca0619e248114dbd9d15f324506343f8a1cd5323518b1c330d47f1331987"
+        },
+        "acceptance_basis": "Root fully read original report, R4, this receipt and bounded delta; verified material evidence and counterexamples. Accepted design integration only, not a model vote or runtime test."
+      }
+    ],
+    "report_process_gaps": [
+      {
+        "file": "PLAN-R4_只读核验回执_Gemini_20261203.json",
+        "declared_bytes": 3023,
+        "declared_sha256": "8b861a49ac2b8f51843ea15388bd515a233f054c3a8f05c39357df10b071febb",
+        "status": "not_received; source-local file URI is not accessible here"
+      },
+      {
+        "file": "PLAN-R4_逐项审查记录_Gemini_20261203.json",
+        "declared_bytes": 15554,
+        "declared_sha256": "7c933c22a6fdb5307b289f960b721be3ef53028586e05f968ef11b17a483e6fb",
+        "status": "not_received; complete argument is present in report"
+      }
+    ],
+    "decision_id": "TGR-01",
+    "substantive_completed_at": "2026-12-04T01:46:50+08:00",
+    "substantive_stop_condition_satisfied": true,
+    "stop_condition_satisfied": false,
+    "design_artifacts": [
+      {
+        "filename": "统一升级方案_作者修订稿_PLAN-R5_20261204.md",
+        "local_path": "/workspace/scratch/19e3068e0570/deliverables/统一升级方案_作者修订稿_PLAN-R5_20261204.md",
+        "bytes": 86487,
+        "sha256": "b35acee49f46accb5a7fc98933295b53797e192b4458d635a39d5337f3f2b183",
+        "library_file_id": "libfile_fde3_f-44d90cac0374819182b3df06420d6706_b09ab0a729cc8191aee68bd7ab923e80",
+        "file_id": "file_000000000150822fb77b39613b47b462",
+        "current_version_number": 0,
+        "saved": true
+      },
+      {
+        "filename": "PLAN-R4_三方审核综合裁定_TGR-01_20261204.md",
+        "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_三方审核综合裁定_TGR-01_20261204.md",
+        "bytes": 25585,
+        "sha256": "bc0ef03faca15152eb3e353863c544c117aaed944aabafedb96b20af90c228a8",
+        "library_file_id": "libfile_fde3_f-c5b2015b13f88191b9733668eb371eb1_b09ab0a729cc8191aee68bd7ab923e80",
+        "file_id": "file_00000000041881fdac777f8c4dda77af",
+        "current_version_number": 0,
+        "saved": true
+      },
+      {
+        "filename": "PLAN-R5_三方意见处置与验证映射_TGR-01_20261204.json",
+        "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R5_三方意见处置与验证映射_TGR-01_20261204.json",
+        "bytes": 61367,
+        "sha256": "e9c3c743f96355846a17db253b9ca66144b5726f8ddf64049c808d578bf74d4f",
+        "library_file_id": "libfile_fde3_f-e0d0a35cf5ec8191ac182ca402709b55_b09ab0a729cc8191aee68bd7ab923e80",
+        "file_id": "file_00000000418881fd9c9aad26da8db519",
+        "current_version_number": 0,
+        "saved": true
+      },
+      {
+        "filename": "PLAN-R4_to_PLAN-R5_20261204.diff",
+        "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_to_PLAN-R5_20261204.diff",
+        "bytes": 55811,
+        "sha256": "bcaf44cc90aa7798e147c0e1639f168748ae1d1fcae417d2d061a68e6fdf4859",
+        "library_file_id": "libfile_fde3_f-ed720e630648819184a11a1ae01a4fb2_b09ab0a729cc8191aee68bd7ab923e80",
+        "file_id": "file_00000000e64081fd930e0e9e2b7f6814",
+        "current_version_number": 0,
+        "saved": true
+      }
+    ],
+    "numbered_items": 12,
+    "counts_are_defects_or_tests": false,
+    "decision": "Retain overall route; qualified Gemini clarifications and GPO-01 integrated in complete PLAN-R5. No extra default verification pool, path-derived permissions, unsafe nonce deletion guarantee or unmeasured cost/platform promises.",
+    "baseline_unchanged": true,
+    "product_runtime_tests_run": false,
+    "formal_implementation_started": false,
+    "three_way_synthesis_complete": true,
+    "remaining_external_main_reports": [],
+    "reading_scope_receipt": "04_EVIDENCE/root_read_scope.json",
+    "source_receipts": "04_EVIDENCE/root_primary_sources.json",
+    "document_checks": {
+      "id": "TGR-01-DOCUMENT-CHECK",
+      "checked_at": "2026-12-04T01:43:18+08:00",
+      "scope": "Author-created deliverable identity, reconstruction, trace coverage and bounded design integration only; not candidate/product execution.",
+      "checks": [
+        {
+          "name": "frozen_R4_identity_unchanged",
+          "passed": true,
+          "identity": {
+            "filename": "统一升级方案_作者修订稿_PLAN-R4_20261203.md",
+            "local_path": "/workspace/scratch/19e3068e0570/baseline/handoff_R3/current/author/统一升级方案_作者修订稿_PLAN-R4_20261203.md",
+            "bytes": 63815,
+            "sha256": "28cd40382b156614231e32f0b47f3c5d4e88766f68304f2c77a98b3dd4119334"
+          }
+        },
+        {
+          "name": "34_exact_changes_reconstruct_R5_bytes",
+          "passed": true,
+          "changes": 34
+        },
+        {
+          "name": "unified_diff_exactly_matches_R4_to_R5",
+          "passed": true
+        },
+        {
+          "name": "complete_sections_0_to_14_and_GD01_to_GD18_present",
+          "passed": true
+        },
+        {
+          "name": "all_12_unique_numbered_opinions_in_full_design_report_and_index",
+          "passed": true
+        },
+        {
+          "name": "five_input_and_five_prior_author_files_unchanged",
+          "passed": true,
+          "files": [
+            {
+              "filename": "PLAN-R4_独立审核报告_GPT_20261203(1).md",
+              "local_path": "/workspace/scratch/19e3068e0570/upload/PLAN-R4_独立审核报告_GPT_20261203(1).md",
+              "bytes": 45757,
+              "sha256": "04989e3aaf7605f9eb3d5230bf1896826b07b2831d42fa2b08d3dee69b14954c"
+            },
+            {
+              "filename": "PLAN-R4_独立审核报告_Opus_20261203.md",
+              "local_path": "/workspace/scratch/19e3068e0570/upload/PLAN-R4_独立审核报告_Opus_20261203.md",
+              "bytes": 54157,
+              "sha256": "e786abc0d0edea7cd3bde4ea510a7b0a1245c18299079cfb0331a639cdb11cba"
+            },
+            {
+              "filename": "PLAN-R4_独立审核报告_Opus_20261203_逐项.json",
+              "local_path": "/workspace/scratch/19e3068e0570/upload/PLAN-R4_独立审核报告_Opus_20261203_逐项.json",
+              "bytes": 6836,
+              "sha256": "fead3e36b27ad76c60e7f4af0d029eefd7fe7b72aac3b315e907b26fd1e0e3a2"
+            },
+            {
+              "filename": "PLAN-R4_GPT审核核验附件_20261203(2).zip",
+              "local_path": "/workspace/scratch/19e3068e0570/upload/PLAN-R4_GPT审核核验附件_20261203(2).zip",
+              "bytes": 94813,
+              "sha256": "d47500cb68b939776f5c043fa718d7e7302bf32a13ad92c40e1c089939aefd8e"
+            },
+            {
+              "filename": "PLAN-R4_独立审核报告_Gemini_20261203.md",
+              "local_path": "/workspace/scratch/19e3068e0570/upload/PLAN-R4_独立审核报告_Gemini_20261203.md",
+              "bytes": 81461,
+              "sha256": "44a4d071fef8d3d0c1df02a5bd01bbbe7bb84790703c507c40888d478d6d16ad"
+            },
+            {
+              "filename": "PLAN-R4_GPT与Opus本轮报告_作者裁定_GPO-01_20261204.md",
+              "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_GPT与Opus本轮报告_作者裁定_GPO-01_20261204.md",
+              "bytes": 21608,
+              "sha256": "66b98ce4a5065ddd8eb8bf354469d92a36501fbcf3287e75fef9ef60cb5c0179"
+            },
+            {
+              "filename": "PLAN-R4_拟合入修订条款_GPO-01_20261204.md",
+              "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_拟合入修订条款_GPO-01_20261204.md",
+              "bytes": 11633,
+              "sha256": "dac05a9c3a2db5b063abc86f87c3025f9c3a7a06ce3dfae856e8921f0ce57b9d"
+            },
+            {
+              "filename": "PLAN-R4_EXT-R4-01_作者逐项处置_GPO-01_20261204.json",
+              "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_EXT-R4-01_作者逐项处置_GPO-01_20261204.json",
+              "bytes": 23551,
+              "sha256": "2337401a304381073ef6e7d1eca5f59b2e39dc182729f83986273c5976fd54ed"
+            },
+            {
+              "filename": "PLAN-R4_GPT核验附件补收回执_20261204.md",
+              "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_GPT核验附件补收回执_20261204.md",
+              "bytes": 4195,
+              "sha256": "73489a5f0d74a2d9c186b08780cc966ec30120f204e48e8e9a9ae0763c46c14c"
+            },
+            {
+              "filename": "PLAN-R4_GPT核验附件补收记录_20261204.json",
+              "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_GPT核验附件补收记录_20261204.json",
+              "bytes": 18351,
+              "sha256": "c3a1b8059bdef8a2ee3057dd1a80fd68063bbebcd56993a1eb517d095e36be73"
+            }
+          ]
+        },
+        {
+          "name": "canonical_R4_input_zip_unchanged",
+          "passed": true,
+          "identity": {
+            "filename": "PLAN-R4_三方独立审核完整输入包_EXT-R4-01_20261203.zip",
+            "local_path": "/workspace/scratch/19e3068e0570/baseline/handoff_R3/archive/outgoing_deliverables/PLAN-R4_三方独立审核完整输入包_EXT-R4-01_20261203.zip",
+            "bytes": 1450108,
+            "sha256": "454439e0587bae9f9d3f25e236a973749cf1d9c28f0b6e945224346cb2f5b968"
+          }
+        },
+        {
+          "name": "strict_JSON_UTF8_and_heading_spacing",
+          "passed": true
+        },
+        {
+          "name": "three_bounded_delta_receipts_for_exact_final_design_identity",
+          "passed": true,
+          "receipts": [
+            {
+              "filename": "r5_delta_sources.md",
+              "local_path": "/workspace/scratch/19e3068e0570/work/ext_r4_01_threeway/r5_delta_sources.md",
+              "bytes": 1589,
+              "sha256": "eb879393209987dd30a2249cebd51bfc36970051222ddb2624501700133f61f1"
+            },
+            {
+              "filename": "r5_delta_guards.md",
+              "local_path": "/workspace/scratch/19e3068e0570/work/ext_r4_01_threeway/r5_delta_guards.md",
+              "bytes": 2265,
+              "sha256": "1f96670f3ba45d6f423e8526fb0c9d137083ec39865684aa8b9dcc99b1e5feaf"
+            },
+            {
+              "filename": "r5_delta_io.md",
+              "local_path": "/workspace/scratch/19e3068e0570/work/ext_r4_01_threeway/r5_delta_io.md",
+              "bytes": 927,
+              "sha256": "fcc5ca0619e248114dbd9d15f324506343f8a1cd5323518b1c330d47f1331987"
+            }
+          ]
+        },
+        {
+          "name": "root_full_read_and_semantic_acceptance",
+          "passed": true,
+          "basis": "Root fully read R5 and all six worker receipts; verified source/authorization, default budget, C-01/C-02, request identity/IO and final completion boundaries against original R4 and GPO. This is a bounded design assessment, not a proof of runtime behavior."
+        },
+        {
+          "name": "formal_versions_unrun_validation_and_process_gaps_not_overstated",
+          "passed": true
+        }
+      ],
+      "deliverables": [
+        {
+          "filename": "统一升级方案_作者修订稿_PLAN-R5_20261204.md",
+          "local_path": "/workspace/scratch/19e3068e0570/deliverables/统一升级方案_作者修订稿_PLAN-R5_20261204.md",
+          "bytes": 86487,
+          "sha256": "b35acee49f46accb5a7fc98933295b53797e192b4458d635a39d5337f3f2b183"
+        },
+        {
+          "filename": "PLAN-R4_三方审核综合裁定_TGR-01_20261204.md",
+          "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_三方审核综合裁定_TGR-01_20261204.md",
+          "bytes": 25585,
+          "sha256": "bc0ef03faca15152eb3e353863c544c117aaed944aabafedb96b20af90c228a8"
+        },
+        {
+          "filename": "PLAN-R5_三方意见处置与验证映射_TGR-01_20261204.json",
+          "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R5_三方意见处置与验证映射_TGR-01_20261204.json",
+          "bytes": 61367,
+          "sha256": "e9c3c743f96355846a17db253b9ca66144b5726f8ddf64049c808d578bf74d4f"
+        },
+        {
+          "filename": "PLAN-R4_to_PLAN-R5_20261204.diff",
+          "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_to_PLAN-R5_20261204.diff",
+          "bytes": 55811,
+          "sha256": "bcaf44cc90aa7798e147c0e1639f168748ae1d1fcae417d2d061a68e6fdf4859"
+        }
+      ],
+      "document_size_change": {
+        "R4_bytes": 63815,
+        "R5_bytes": 86487,
+        "increase_bytes": 22672,
+        "reference_design_not_runtime_prompt": true,
+        "net_runtime_cost_improvement_measured": false
+      },
+      "product_runtime_tests_run": 0,
+      "historical_scripts_run": 0,
+      "U1_U5_started": false,
+      "stop": "Bounded checks sufficient; no additional optional full review or testing."
+    },
+    "worker_receipts_all_accepted": true,
+    "package_save_pending_at_export": true,
+    "delivery_files_saved": false,
+    "next_action": "Finish package verification/save and same-object authoritative state replacement; no new content review."
+  },
+  "external_review_rounds": [
+    {
+      "id": "EXT-R4-01",
+      "status": "3_of_3_main_reports_adjudicated_R5_integrated_delivery_finalizing",
+      "author_coordinator": "/root",
+      "prepared_at": "2026-12-03T20:28:41+08:00",
+      "authorization": "User explicitly requested three-way review of current author PLAN-R4 in GPT new chat, Gemini and Opus, with complete files and prompts.",
+      "current_design": "PLAN-R4",
+      "current_design_bytes": 63815,
+      "current_design_sha256": "28cd40382b156614231e32f0b47f3c5d4e88766f68304f2c77a98b3dd4119334",
+      "same_materials_for_all_channels": true,
+      "common_prompt_sha256": "ffb88bb1a9dc3fec6833985e91b6ad32fecf9f5b8f5c14bf8cc9b1baabf25880",
+      "deliverables": [
+        {
+          "filename": "PLAN-R4_三方审核发送套件_20261203.zip",
+          "local_path": "/workspace/scratch/54ec2cf208e6/deliverables/PLAN-R4_三方审核发送套件_20261203.zip",
+          "library_file_id": "libfile_fde3_f-044677032d248191a09639d76f12c905_b09ab0a729cc8191aee68bd7ab923e80",
+          "file_id": "file_000000000eec81fdad7d8de6e14b11f0",
+          "current_version_number": 0,
+          "saved": true,
+          "bytes": 2636447,
+          "sha256": "72cb672013f542e837ea74630c774ac6ac5b5f8fec6817a75b79beeee1f97fd6"
+        },
+        {
+          "filename": "PLAN-R4_三方独立审核完整输入包_EXT-R4-01_20261203.zip",
+          "local_path": "/workspace/scratch/54ec2cf208e6/deliverables/PLAN-R4_三方独立审核完整输入包_EXT-R4-01_20261203.zip",
+          "library_file_id": "libfile_fde3_f-25c67de9103c8191a8b74b3dfdab0c77_b09ab0a729cc8191aee68bd7ab923e80",
+          "file_id": "file_00000000869481fd92c49e5647490538",
+          "current_version_number": 0,
+          "saved": true,
+          "bytes": 1450108,
+          "sha256": "454439e0587bae9f9d3f25e236a973749cf1d9c28f0b6e945224346cb2f5b968"
+        },
+        {
+          "filename": "PLAN-R4_三方审核发送说明_20261203.md",
+          "local_path": "/workspace/scratch/54ec2cf208e6/deliverables/PLAN-R4_三方审核发送说明_20261203.md",
+          "library_file_id": "libfile_fde3_f-564762ee386c819197c6dcfd75741224_b09ab0a729cc8191aee68bd7ab923e80",
+          "file_id": "file_00000000752c81fda8f99ad66464300d",
+          "current_version_number": 0,
+          "saved": true,
+          "bytes": 5687,
+          "sha256": "d9f6e75de80c6fb0f3de15f397a003a736990e05498d78e9a4c54243a28b2598"
+        },
+        {
+          "filename": "发给GPT新会话_PLAN-R4独立审核提示词_20261203.txt",
+          "local_path": "/workspace/scratch/54ec2cf208e6/deliverables/发给GPT新会话_PLAN-R4独立审核提示词_20261203.txt",
+          "library_file_id": "libfile_fde3_f-4ab28350b0f8819182bbbc6d63ce6ff3_b09ab0a729cc8191aee68bd7ab923e80",
+          "file_id": "file_00000000f98c81fd8ebb4386691f9f26",
+          "current_version_number": 0,
+          "saved": true,
+          "bytes": 10470,
+          "sha256": "a6457c5e4f2dddc49fcf973e506bf6e29abc4b645210bafe3163c3d65b5bf167"
+        },
+        {
+          "filename": "发给Gemini_PLAN-R4独立审核提示词_20261203.txt",
+          "local_path": "/workspace/scratch/54ec2cf208e6/deliverables/发给Gemini_PLAN-R4独立审核提示词_20261203.txt",
+          "library_file_id": "libfile_fde3_f-dab7a3d392948191b398582eadb87a82_b09ab0a729cc8191aee68bd7ab923e80",
+          "file_id": "file_000000004e9481fd80b6e458aa20289b",
+          "current_version_number": 0,
+          "saved": true,
+          "bytes": 10467,
+          "sha256": "a7271b72287be8630332d09084f3098443942fc0704431f05dab9cf580909cc6"
+        },
+        {
+          "filename": "发给Opus_PLAN-R4独立审核提示词_20261203.txt",
+          "local_path": "/workspace/scratch/54ec2cf208e6/deliverables/发给Opus_PLAN-R4独立审核提示词_20261203.txt",
+          "library_file_id": "libfile_fde3_f-5c691c963cac819197664ba6a3d0c0c4_b09ab0a729cc8191aee68bd7ab923e80",
+          "file_id": "file_00000000b09081f4a803a47d507818ed",
+          "current_version_number": 0,
+          "saved": true,
+          "bytes": 10493,
+          "sha256": "0fb44af53612dbd5e9c35f1c91b49313d2dc540445f8d47694b2309588baf1ba"
+        },
+        {
+          "filename": "PLAN-R4_三方审核交付核验结果_20261203.md",
+          "local_path": "/workspace/scratch/54ec2cf208e6/deliverables/PLAN-R4_三方审核交付核验结果_20261203.md",
+          "library_file_id": "libfile_fde3_f-7ff7b9a41934819197385c088a96f958_b09ab0a729cc8191aee68bd7ab923e80",
+          "file_id": "file_000000000b9c81fdaf1cdb7237dee6f9",
+          "current_version_number": 0,
+          "saved": true,
+          "bytes": 2640,
+          "sha256": "4dd6d2029f187dd0513dbc08e76eb1ff601b5b4bb8e35d1ac5a9c503b87844b3"
+        }
+      ],
+      "verification": {
+        "package_id": "EXT-R4-01",
+        "canonical_payload_count": 267,
+        "canonical_total_files_including_manifest": 268,
+        "canonical_zip": {
+          "filename": "PLAN-R4_三方独立审核完整输入包_EXT-R4-01_20261203.zip",
+          "bytes": 1450108,
+          "sha256": "454439e0587bae9f9d3f25e236a973749cf1d9c28f0b6e945224346cb2f5b968"
+        },
+        "all_payload_hashes_verified": true,
+        "zip_crc_pass": true,
+        "zip_all_bytes_match_canonical_files": true,
+        "source_paths_checked": 284,
+        "source_paths_included": 278,
+        "obsolete_entry_paths_excluded": 6,
+        "unique_canonical_source_files": 258,
+        "source_inputs_unchanged_after_packaging": true,
+        "source_snapshot_count": 17,
+        "original_four_report_count": 4,
+        "previous_new_external_report_count": 2,
+        "historical_round2_worker_files": 84,
+        "historical_round2_evidence_files": 6,
+        "historical_original_synthesis_files": 82,
+        "volume_count": 9,
+        "all_canonical_files_in_volumes_once": true,
+        "round_trip_byte_comparison_pass": true,
+        "encoding_counts": {
+          "utf-8": 229,
+          "zlib+base64": 1,
+          "base64": 38
+        },
+        "common_prompt_sha256": "ffb88bb1a9dc3fec6833985e91b6ad32fecf9f5b8f5c14bf8cc9b1baabf25880",
+        "three_common_prompt_bodies_byte_identical": true,
+        "r4_bytes": 63815,
+        "r4_sha256_unchanged": "28cd40382b156614231e32f0b47f3c5d4e88766f68304f2c77a98b3dd4119334",
+        "scope": "Package identity, completeness and transport verification only; no new design review or runtime product tests.",
+        "external_messages_sent": false,
+        "repository_changed": false,
+        "implementation_started": false,
+        "sending_kit": {
+          "filename": "PLAN-R4_三方审核发送套件_20261203.zip",
+          "bytes": 2636447,
+          "sha256": "72cb672013f542e837ea74630c774ac6ac5b5f8fec6817a75b79beeee1f97fd6"
+        },
+        "sending_kit_total_files": 20,
+        "sending_kit_crc_and_all_bytes_verified": true,
+        "deliverables": [
+          {
+            "path": "/workspace/scratch/54ec2cf208e6/deliverables/PLAN-R4_三方审核发送套件_20261203.zip",
+            "bytes": 2636447,
+            "sha256": "72cb672013f542e837ea74630c774ac6ac5b5f8fec6817a75b79beeee1f97fd6"
+          },
+          {
+            "path": "/workspace/scratch/54ec2cf208e6/deliverables/PLAN-R4_三方独立审核完整输入包_EXT-R4-01_20261203.zip",
+            "bytes": 1450108,
+            "sha256": "454439e0587bae9f9d3f25e236a973749cf1d9c28f0b6e945224346cb2f5b968"
+          },
+          {
+            "path": "/workspace/scratch/54ec2cf208e6/deliverables/PLAN-R4_三方审核发送说明_20261203.md",
+            "bytes": 5687,
+            "sha256": "d9f6e75de80c6fb0f3de15f397a003a736990e05498d78e9a4c54243a28b2598"
+          },
+          {
+            "path": "/workspace/scratch/54ec2cf208e6/deliverables/发给GPT新会话_PLAN-R4独立审核提示词_20261203.txt",
+            "bytes": 10470,
+            "sha256": "a6457c5e4f2dddc49fcf973e506bf6e29abc4b645210bafe3163c3d65b5bf167"
+          },
+          {
+            "path": "/workspace/scratch/54ec2cf208e6/deliverables/发给Gemini_PLAN-R4独立审核提示词_20261203.txt",
+            "bytes": 10467,
+            "sha256": "a7271b72287be8630332d09084f3098443942fc0704431f05dab9cf580909cc6"
+          },
+          {
+            "path": "/workspace/scratch/54ec2cf208e6/deliverables/发给Opus_PLAN-R4独立审核提示词_20261203.txt",
+            "bytes": 10493,
+            "sha256": "0fb44af53612dbd5e9c35f1c91b49313d2dc540445f8d47694b2309588baf1ba"
+          },
+          {
+            "path": "/workspace/scratch/54ec2cf208e6/deliverables/PLAN-R4_三方审核交付核验结果_20261203.md",
+            "bytes": 2640,
+            "sha256": "4dd6d2029f187dd0513dbc08e76eb1ff601b5b4bb8e35d1ac5a9c503b87844b3"
+          }
+        ],
+        "volume_sizes": [
+          {
+            "filename": "PLAN-R4_文本分册_00_入口_清单与来源映射_20261203.txt",
+            "bytes": 422347,
+            "original_file_count": 14
+          },
+          {
+            "filename": "PLAN-R4_文本分册_01_当前方案与用户需求_20261203.txt",
+            "bytes": 118260,
+            "original_file_count": 6
+          },
+          {
+            "filename": "PLAN-R4_文本分册_02_两套Skill完整17源文件_20261203.txt",
+            "bytes": 134551,
+            "original_file_count": 17
+          },
+          {
+            "filename": "PLAN-R4_文本分册_03_原需求验收与早期材料_20261203.txt",
+            "bytes": 677525,
+            "original_file_count": 8
+          },
+          {
+            "filename": "PLAN-R4_文本分册_04_原四份审查报告_20261203.txt",
+            "bytes": 323929,
+            "original_file_count": 4
+          },
+          {
+            "filename": "PLAN-R4_文本分册_05_PLAN-R2与272项处置_20261203.txt",
+            "bytes": 559833,
+            "original_file_count": 4
+          },
+          {
+            "filename": "PLAN-R4_文本分册_06_PLAN-R3与防偏研究_20261203.txt",
+            "bytes": 386503,
+            "original_file_count": 16
+          },
+          {
+            "filename": "PLAN-R4_文本分册_07_上一轮Gemini和Opus完整报告_20261203.txt",
+            "bytes": 290413,
+            "original_file_count": 2
+          },
+          {
+            "filename": "PLAN-R4_文本分册_08_作者综合与历史原始证据_20261203.txt",
+            "bytes": 1403793,
+            "original_file_count": 197
+          }
+        ],
+        "bounded_helper_checks_accepted": true,
+        "three_packaging_wording_corrections_applied": true
+      },
+      "bounded_checks": [
+        {
+          "worker": "/root/r4_package_dependencies",
+          "status": "completed_and_accepted",
+          "receipt_in_sending_kit": "核验/依赖覆盖复核.md",
+          "acceptance": "Coordinator fully read receipt; all 284 source paths accounted for, 278 mappings present, 6 obsolete entry files explicitly excluded; no missing substantive dependency found."
+        },
+        {
+          "worker": "/root/r4_review_prompt_checks",
+          "status": "completed_and_accepted",
+          "receipt_in_sending_kit": "核验/交付文字核对.md",
+          "acceptance": "Coordinator fully read receipt; identities, reading map, roles, same common prompts and 9-part delivery route checked. Three known packaging wording fixes were applied and all affected manifests, volumes, ZIP and prompt identities rebuilt."
+        }
+      ],
+      "channels": {
+        "GPT": {
+          "report_status": "received_and_author_adjudicated",
+          "external_sending_by_assistant": false,
+          "user_send_status": "unverified",
+          "recipient_receipt_status": "unverified",
+          "expected_report_filename": "PLAN-R4_独立审核报告_GPT_20261203.md",
+          "files": [
+            {
+              "filename": "PLAN-R4_独立审核报告_GPT_20261203(1).md",
+              "path": "/workspace/scratch/19e3068e0570/upload/PLAN-R4_独立审核报告_GPT_20261203(1).md",
+              "bytes": 45757,
+              "sha256": "04989e3aaf7605f9eb3d5230bf1896826b07b2831d42fa2b08d3dee69b14954c",
+              "library_file_id": "libfile_fde3_f-14cd1b11c34081919371a57ac2d7d5ef_b09ab0a729cc8191aee68bd7ab923e80",
+              "intake_recorded_at": "2026-12-04T00:33:27+08:00",
+              "received_at_exact_not_exposed": true,
+              "channel": "GPT",
+              "kind": "main_report"
+            },
+            {
+              "filename": "PLAN-R4_GPT审核核验附件_20261203(2).zip",
+              "path": "/workspace/scratch/19e3068e0570/upload/PLAN-R4_GPT审核核验附件_20261203(2).zip",
+              "bytes": 94813,
+              "sha256": "d47500cb68b939776f5c043fa718d7e7302bf32a13ad92c40e1c089939aefd8e",
+              "library_file_id": "libfile_fde3_f-1402c6bfb1a08191bfd3e9f1ce082e50_b09ab0a729cc8191aee68bd7ab923e80",
+              "channel": "GPT",
+              "kind": "process_evidence_annex",
+              "intake_recorded_at": "2026-12-04T00:57:45+08:00",
+              "received_at_exact_not_exposed": true
+            }
+          ],
+          "reviewer_reading_scope_status": "report_declarations_received; independent session process not authenticated",
+          "author_adjudication_id": "GPO-01",
+          "author_completed_at": "2026-12-04T00:50:22+08:00",
+          "full_report_read_by_author": true,
+          "process_verification_limit": "Annex received; internal identities, canonical inputs and reading-scope consistency checked. Logs do not independently prove or replay every historical action; web bodies not included.",
+          "process_annex_status": "received_and_verified_against_report_and_inputs",
+          "process_annex_verification": {
+            "id": "EXT-R4-01-GPT-ANNEX-01",
+            "prior_gap": "GPO-01: GPT G.3 verification ZIP not received",
+            "resolved_at": "2026-12-04T01:03:19+08:00",
+            "status": "received_and_bounded_verification_complete",
+            "input_identity": {
+              "filename": "PLAN-R4_GPT审核核验附件_20261203(2).zip",
+              "path": "/workspace/scratch/19e3068e0570/upload/PLAN-R4_GPT审核核验附件_20261203(2).zip",
+              "bytes": 94813,
+              "sha256": "d47500cb68b939776f5c043fa718d7e7302bf32a13ad92c40e1c089939aefd8e",
+              "library_file_id": "libfile_fde3_f-1402c6bfb1a08191bfd3e9f1ce082e50_b09ab0a729cc8191aee68bd7ab923e80",
+              "channel": "GPT",
+              "kind": "process_evidence_annex",
+              "intake_recorded_at": "2026-12-04T00:57:45+08:00",
+              "received_at_exact_not_exposed": true
+            },
+            "artifacts": [
+              {
+                "filename": "PLAN-R4_GPT核验附件补收回执_20261204.md",
+                "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_GPT核验附件补收回执_20261204.md",
+                "bytes": 4195,
+                "sha256": "73489a5f0d74a2d9c186b08780cc966ec30120f204e48e8e9a9ae0763c46c14c",
+                "library_file_id": "libfile_fde3_f-e992a1d71d788191b2e8ff9ebf903694_b09ab0a729cc8191aee68bd7ab923e80",
+                "file_id": "file_00000000bed481fda6ca3f1c2c95d911",
+                "current_version_number": 0,
+                "saved": true
+              },
+              {
+                "filename": "PLAN-R4_GPT核验附件补收记录_20261204.json",
+                "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_GPT核验附件补收记录_20261204.json",
+                "bytes": 18351,
+                "sha256": "c3a1b8059bdef8a2ee3057dd1a80fd68063bbebcd56993a1eb517d095e36be73",
+                "library_file_id": "libfile_fde3_f-5fb1a4a365108191a1178304951064fa_b09ab0a729cc8191aee68bd7ab923e80",
+                "file_id": "file_000000006ca081fdabe2023c1c657790",
+                "current_version_number": 0,
+                "saved": true
+              }
+            ],
+            "remaining_limits": [
+              "Historical tool/read actions not independently replayed",
+              "Source receipts are reading-scope logs, not complete web captures"
+            ],
+            "author_decision_changed": false
+          },
+          "integration_decision_id": "TGR-01",
+          "integrated_design": "PLAN-R5"
+        },
+        "Gemini": {
+          "report_status": "received_and_author_adjudicated",
+          "external_sending_by_assistant": false,
+          "user_send_status": "unverified",
+          "recipient_receipt_status": "unverified",
+          "expected_report_filename": "PLAN-R4_独立审核报告_Gemini_20261203.md",
+          "files": [
+            {
+              "filename": "PLAN-R4_独立审核报告_Gemini_20261203.md",
+              "path": "/workspace/scratch/19e3068e0570/upload/PLAN-R4_独立审核报告_Gemini_20261203.md",
+              "bytes": 81461,
+              "sha256": "44a4d071fef8d3d0c1df02a5bd01bbbe7bb84790703c507c40888d478d6d16ad",
+              "library_file_id": "libfile_fde3_f-fa8defd4279c81919ac1195ba8499481_b09ab0a729cc8191aee68bd7ab923e80",
+              "intake_recorded_at": "2026-12-04T01:22:41+08:00",
+              "received_at_exact_not_exposed": true,
+              "report_self_date": "2026-12-04 Asia/Shanghai (filename baseline 2026-12-03)",
+              "channel": "Gemini",
+              "kind": "main_report"
+            }
+          ],
+          "reviewer_scope_status": "Self-declared reading scope retained as declaration; root full reading and targeted source checks separately recorded.",
+          "integration_decision_id": "TGR-01",
+          "integrated_design": "PLAN-R5",
+          "author_adjudication_id": "TGR-01",
+          "author_completed_at": "2026-12-04T01:46:50+08:00",
+          "full_report_read_by_author": true,
+          "process_verification_limit": "Main report fully read and material claims independently adjudicated; declared two companion JSONs not received. Historical reading/run declarations not independently authenticated.",
+          "process_annex_status": "two_declared_JSONs_not_received_nonblocking_for_content"
+        },
+        "Opus": {
+          "report_status": "received_and_author_adjudicated",
+          "external_sending_by_assistant": false,
+          "user_send_status": "unverified",
+          "recipient_receipt_status": "unverified",
+          "expected_report_filename": "PLAN-R4_独立审核报告_Opus_20261203.md",
+          "preferred_delivery": "GitHub via EXT-R4-01-GH-01 pinned to verified commit 0655c7c1d3a747755499607e2ce7542da4fe4074",
+          "github_material_status": "published_by_user_and_verified_on_main",
+          "github_prompt_library_file_id": "libfile_fde3_f-c3b5182ee6088191ad89247ed1ee8b22_b09ab0a729cc8191aee68bd7ab923e80",
+          "github_verified_commit": "0655c7c1d3a747755499607e2ce7542da4fe4074",
+          "github_publication_verified_at": "2026-12-03T23:19:01+08:00",
+          "latest_send_prompt_version": 1,
+          "latest_send_prompt_sha256": "68782bb09a692d05e08d089c157fa24dbe32b20b1ba28bfd6623c124cb8098f0",
+          "github_prompt_includes_verified_commit": true,
+          "files": [
+            {
+              "filename": "PLAN-R4_独立审核报告_Opus_20261203.md",
+              "path": "/workspace/scratch/19e3068e0570/upload/PLAN-R4_独立审核报告_Opus_20261203.md",
+              "bytes": 54157,
+              "sha256": "e786abc0d0edea7cd3bde4ea510a7b0a1245c18299079cfb0331a639cdb11cba",
+              "library_file_id": "libfile_fde3_f-690d7c59e0008191bc2dc172f5907423_b09ab0a729cc8191aee68bd7ab923e80",
+              "intake_recorded_at": "2026-12-04T00:33:27+08:00",
+              "received_at_exact_not_exposed": true,
+              "channel": "Opus",
+              "kind": "main_report"
+            },
+            {
+              "filename": "PLAN-R4_独立审核报告_Opus_20261203_逐项.json",
+              "path": "/workspace/scratch/19e3068e0570/upload/PLAN-R4_独立审核报告_Opus_20261203_逐项.json",
+              "bytes": 6836,
+              "sha256": "fead3e36b27ad76c60e7f4af0d029eefd7fe7b72aac3b315e907b26fd1e0e3a2",
+              "library_file_id": "libfile_fde3_f-201b566cce3c81918dfa1daedf5e9453_b09ab0a729cc8191aee68bd7ab923e80",
+              "intake_recorded_at": "2026-12-04T00:33:27+08:00",
+              "received_at_exact_not_exposed": true,
+              "channel": "Opus",
+              "kind": "structured_companion"
+            }
+          ],
+          "reviewer_reading_scope_status": "report_declarations_received; independent session process not authenticated",
+          "author_adjudication_id": "GPO-01",
+          "author_completed_at": "2026-12-04T00:50:22+08:00",
+          "full_report_read_by_author": true,
+          "process_verification_limit": "Opus raw command asset not separately received; companion JSON is a compressed issue index.",
+          "integration_decision_id": "TGR-01",
+          "integrated_design": "PLAN-R5"
+        }
+      },
+      "previous_rounds_unchanged": "GSR-20261203-01 and OSR-20261203-01 remain completed; their previous external reports were received and adjudicated. Current pending statuses concern only this newly requested R4 review round.",
+      "authoritative_inputs_not_changed": true,
+      "current_R4_revised_for_packaging": false,
+      "new_R4_design_review_performed_by_author_this_task": false,
+      "old_272_items_redone": false,
+      "formal_implementation_started": false,
+      "formal_skill_modified": false,
+      "real_tasks_or_experience_modified": false,
+      "historical_or_product_scripts_executed": false,
+      "external_messages_sent": false,
+      "old_author_session_remains_read_only": true,
+      "stop_condition_satisfied": false,
+      "delivery_revisions": [
+        {
+          "id": "EXT-R4-01-GH-01",
+          "scope": "Opus delivery adaptation to existing GitHub repository; same complete EXT-R4-01 input, unchanged PLAN-R4 and common review instructions",
+          "status": "published_by_user_verified_and_recorded",
+          "completed_at": "2026-12-03T22:30:34+08:00",
+          "repository": "mabolong-spec/long-time",
+          "observed_base_commit": "3306eac3f703dd2edaaae2fe81f42d61407f4d24",
+          "recommended_layout": "reuse existing repository; independent reviews/PLAN-R4/input/ with all 268 canonical files",
+          "entry": "reviews/PLAN-R4/00_START_HERE.md",
+          "current_R4_path": "reviews/PLAN-R4/input/01_CURRENT/统一升级方案_作者修订稿_PLAN-R4_20261203.md",
+          "deliverables": [
+            {
+              "filename": "PLAN-R4_Opus_GitHub待提交文件与提示词_20261203.zip",
+              "local_path": "/workspace/scratch/54ec2cf208e6/deliverables/PLAN-R4_Opus_GitHub待提交文件与提示词_20261203.zip",
+              "library_file_id": "libfile_fde3_f-3572bde1f8248191a57c3f80c535155b_b09ab0a729cc8191aee68bd7ab923e80",
+              "file_id": "file_00000000853481f5bf67fe53ce7c3481",
+              "current_version_number": 0,
+              "saved": true,
+              "bytes": 1615481,
+              "sha256": "961fb3a791f344e2b00d9784130f0cbd7d0f1ffe5f48144b571c0a969c9a6412"
+            },
+            {
+              "filename": "发给Opus_PLAN-R4_GitHub审核提示词_20261203.txt",
+              "local_path": "/workspace/scratch/54ec2cf208e6/deliverables/发给Opus_PLAN-R4_GitHub审核提示词_20261203.txt",
+              "library_file_id": "libfile_fde3_f-c3b5182ee6088191ad89247ed1ee8b22_b09ab0a729cc8191aee68bd7ab923e80",
+              "file_id": "file_0000000030ac81f59ada14ecc1b2cd4d",
+              "current_version_number": 1,
+              "saved": true,
+              "bytes": 12826,
+              "sha256": "68782bb09a692d05e08d089c157fa24dbe32b20b1ba28bfd6623c124cb8098f0",
+              "delivery_scope": "Updated standalone user-to-Opus prompt; published repository and prepared ZIP preserve their original prompt bytes",
+              "original_packaged_prompt": {
+                "filename": "发给Opus_PLAN-R4_GitHub审核提示词_20261203.txt",
+                "library_file_id": "libfile_fde3_f-c3b5182ee6088191ad89247ed1ee8b22_b09ab0a729cc8191aee68bd7ab923e80",
+                "file_id": "file_00000000f67881f588f87ce09806ac3f",
+                "current_version_number": 0,
+                "saved": true,
+                "bytes": 12514,
+                "sha256": "d18b773507ed19d5523a697e80c277aa803de28e2e0fb96a2d1fcf3af18ef855",
+                "immutable_repository_copy": "reviews/PLAN-R4/01_OPUS_GITHUB_PROMPT.txt at 0655c7c1d3a747755499607e2ce7542da4fe4074"
+              }
+            },
+            {
+              "filename": "PLAN-R4_现仓库提交说明_20261203.md",
+              "local_path": "/workspace/scratch/54ec2cf208e6/deliverables/PLAN-R4_现仓库提交说明_20261203.md",
+              "library_file_id": "libfile_fde3_f-c7a0d09a904c8191ac5e5ac948a2e95c_b09ab0a729cc8191aee68bd7ab923e80",
+              "file_id": "file_0000000013e081f5b03c078e47141a17",
+              "current_version_number": 0,
+              "saved": true,
+              "bytes": 4795,
+              "sha256": "62215b5ee018a8dddb3e1d3db37b4150fdb4e60d238df85fea8e6cc912e91371"
+            },
+            {
+              "filename": "long-time仓库核对与PLAN-R4送审整理建议_20261203.md",
+              "local_path": "/workspace/scratch/54ec2cf208e6/deliverables/long-time仓库核对与PLAN-R4送审整理建议_20261203.md",
+              "library_file_id": "libfile_fde3_f-4e57517f1de881919f83fb43e506e3b3_b09ab0a729cc8191aee68bd7ab923e80",
+              "file_id": "file_00000000806081f58b6b8890cd4768c4",
+              "current_version_number": 0,
+              "saved": true,
+              "bytes": 8348,
+              "sha256": "36bfccd7f0a322c9eeae447e73b4c883f0a82be21631cfa6530cd2fc45cf36cf"
+            },
+            {
+              "filename": "PLAN-R4_GitHub待提交包核验结果_20261203.md",
+              "local_path": "/workspace/scratch/54ec2cf208e6/deliverables/PLAN-R4_GitHub待提交包核验结果_20261203.md",
+              "library_file_id": "libfile_fde3_f-669576ee70c08191beb979f89ab9706c_b09ab0a729cc8191aee68bd7ab923e80",
+              "file_id": "file_00000000071881f5a440b7954a2ccb83",
+              "current_version_number": 0,
+              "saved": true,
+              "bytes": 1795,
+              "sha256": "d2b229f87b75ebbc3bf8d35cd24c40a55d21dc97f9fad8a3d4017e615109429c"
+            }
+          ],
+          "verification": {
+            "transport_id": "EXT-R4-01-GH-01",
+            "prepared_at": "2026-12-03T22:27:56+08:00",
+            "remote_observed_commit": "3306eac3f703dd2edaaae2fe81f42d61407f4d24",
+            "remote_observed_files": 37,
+            "remote_tree_not_truncated": true,
+            "all_37_remote_git_blobs_match_archived_bytes": true,
+            "canonical_files": 268,
+            "canonical_payloads": 267,
+            "all_canonical_files_byte_identical_in_candidate": true,
+            "canonical_manifest_sha256_unchanged": "0bd8939fe3aae3d64c536dab482ff8d314b7b7ce62933a42e63e462188a22171",
+            "R4_sha256_unchanged": "28cd40382b156614231e32f0b47f3c5d4e88766f68304f2c77a98b3dd4119334",
+            "common_prompt_sha256_unchanged": "ffb88bb1a9dc3fec6833985e91b6ad32fecf9f5b8f5c14bf8cc9b1baabf25880",
+            "new_opus_common_body_matches_GPT_and_Gemini": true,
+            "old_files_modified": [
+              "00_START_HERE.md",
+              "MANIFEST.json",
+              "README.md"
+            ],
+            "old_files_unchanged": 34,
+            "old_files_deleted": [],
+            "all_old_37_originals_restorable_byte_identically": true,
+            "new_files": 275,
+            "overlay_files": 278,
+            "candidate_files": 312,
+            "root_manifest_payloads": 311,
+            "git_index_checked_with_core_autocrlf_true": true,
+            "git_index_all_312_blob_ids_match_exact_prepared_bytes": true,
+            "candidate_git_tree_sha1": "52388a18352f5ca7fbe918a2069c6bc8951946a7",
+            "git_tree_is_not_commit_or_publication_receipt": true,
+            "git_remote_operations_executed": false,
+            "product_or_attached_scripts_executed": false,
+            "remote_files_written": false,
+            "messages_sent": false,
+            "implementation_started": false,
+            "largest_raw_file_bytes": 33573753,
+            "zip_crc_and_each_file_byte_comparison_pass": true,
+            "delivery_zip": {
+              "filename": "PLAN-R4_Opus_GitHub待提交文件与提示词_20261203.zip",
+              "bytes": 1615481,
+              "sha256": "961fb3a791f344e2b00d9784130f0cbd7d0f1ffe5f48144b571c0a969c9a6412",
+              "git_blob_sha1": "33e556dd28ab01d6c00f3b58e669ee0423b4db3f"
+            },
+            "delivery_kit_files": 288,
+            "deliverables": [
+              {
+                "path": "/workspace/scratch/54ec2cf208e6/deliverables/PLAN-R4_Opus_GitHub待提交文件与提示词_20261203.zip",
+                "bytes": 1615481,
+                "sha256": "961fb3a791f344e2b00d9784130f0cbd7d0f1ffe5f48144b571c0a969c9a6412",
+                "git_blob_sha1": "33e556dd28ab01d6c00f3b58e669ee0423b4db3f"
+              },
+              {
+                "path": "/workspace/scratch/54ec2cf208e6/deliverables/发给Opus_PLAN-R4_GitHub审核提示词_20261203.txt",
+                "bytes": 12514,
+                "sha256": "d18b773507ed19d5523a697e80c277aa803de28e2e0fb96a2d1fcf3af18ef855",
+                "git_blob_sha1": "5d1b505fab3ce31ed2c1e0b00ae9c26dd3510b98"
+              },
+              {
+                "path": "/workspace/scratch/54ec2cf208e6/deliverables/PLAN-R4_现仓库提交说明_20261203.md",
+                "bytes": 4795,
+                "sha256": "62215b5ee018a8dddb3e1d3db37b4150fdb4e60d238df85fea8e6cc912e91371",
+                "git_blob_sha1": "20ff1fffb86f26fc12c8de70da45f69aba867fc9"
+              },
+              {
+                "path": "/workspace/scratch/54ec2cf208e6/deliverables/long-time仓库核对与PLAN-R4送审整理建议_20261203.md",
+                "bytes": 8348,
+                "sha256": "36bfccd7f0a322c9eeae447e73b4c883f0a82be21631cfa6530cd2fc45cf36cf",
+                "git_blob_sha1": "f3d079ee3e287fabd9c672d83e1d1bba9b752c29"
+              },
+              {
+                "path": "/workspace/scratch/54ec2cf208e6/deliverables/PLAN-R4_GitHub待提交包核验结果_20261203.md",
+                "bytes": 1795,
+                "sha256": "d2b229f87b75ebbc3bf8d35cd24c40a55d21dc97f9fad8a3d4017e615109429c",
+                "git_blob_sha1": "8e046dce1e8d9312c16d8b1c6c66c118c868f46e"
+              }
+            ]
+          },
+          "bounded_review_corrections": {
+            "FD-01": "corrected: instructions now explicitly use main before synchronization and commit",
+            "FD-02": "corrected: root README uses full valid relative link",
+            "affected_entry_local_links_checked": [
+              {
+                "entry": "README.md",
+                "link": "reviews/PLAN-R4/00_START_HERE.md"
+              },
+              {
+                "entry": "README.md",
+                "link": "reviews/PLAN-R4/01_OPUS_GITHUB_PROMPT.txt"
+              },
+              {
+                "entry": "README.md",
+                "link": "reviews/PLAN-R4/input/01_CURRENT/统一升级方案_作者修订稿_PLAN-R4_20261203.md"
+              },
+              {
+                "entry": "README.md",
+                "link": "reviews/PLAN-R4/input/02_FILE_MAP.md"
+              },
+              {
+                "entry": "README.md",
+                "link": "reviews/PLAN-R4/input/MANIFEST.json"
+              },
+              {
+                "entry": "README.md",
+                "link": "archive/EXT-DRIFT-GH-02/00_ARCHIVE_MAP.md"
+              },
+              {
+                "entry": "README.md",
+                "link": "reviews/PLAN-R4/input/05_KNOWN_LIMITS_AND_HISTORY.md"
+              },
+              {
+                "entry": "00_START_HERE.md",
+                "link": "reviews/PLAN-R4/00_START_HERE.md"
+              },
+              {
+                "entry": "00_START_HERE.md",
+                "link": "reviews/PLAN-R4/01_OPUS_GITHUB_PROMPT.txt"
+              },
+              {
+                "entry": "00_START_HERE.md",
+                "link": "reviews/PLAN-R4/input/01_CURRENT/统一升级方案_作者修订稿_PLAN-R4_20261203.md"
+              },
+              {
+                "entry": "00_START_HERE.md",
+                "link": "archive/EXT-DRIFT-GH-02/entrypoints/00_START_HERE.md"
+              },
+              {
+                "entry": "00_START_HERE.md",
+                "link": "archive/EXT-DRIFT-GH-02/00_ARCHIVE_MAP.md"
+              },
+              {
+                "entry": "reviews/PLAN-R4/00_START_HERE.md",
+                "link": "input/01_CURRENT/统一升级方案_作者修订稿_PLAN-R4_20261203.md"
+              },
+              {
+                "entry": "reviews/PLAN-R4/00_START_HERE.md",
+                "link": "01_OPUS_GITHUB_PROMPT.txt"
+              },
+              {
+                "entry": "reviews/PLAN-R4/00_START_HERE.md",
+                "link": "input/00_START_HERE.md"
+              },
+              {
+                "entry": "reviews/PLAN-R4/00_START_HERE.md",
+                "link": "input/02_FILE_MAP.md"
+              },
+              {
+                "entry": "reviews/PLAN-R4/00_START_HERE.md",
+                "link": "input/MANIFEST.json"
+              }
+            ],
+            "no_new_design_review": true
+          },
+          "remote_submission_authorized_in_this_task": false,
+          "remote_submission_performed": true,
+          "actual_publication_commit": "0655c7c1d3a747755499607e2ce7542da4fe4074",
+          "old_prompt_note": "For Opus GitHub delivery, use the new GitHub prompt instead of the previous 9-text-volume wrapper. The full previous transport remains a valid fallback; common review criteria unchanged.",
+          "pending_action": "Send complete existing GitHub prompt to Opus if not yet sent; await actual new-round report. Material upload and remote verification are complete.",
+          "workers": [
+            {
+              "attempt_id": "R4-GH-INV-01",
+              "worker": "/root/r4_github_inventory",
+              "status": "completed_and_accepted",
+              "evidence": "repo_inventory.md/json; exact inventory JSON included in delivery ZIP; coordinator read complete memo and checked remote identity plus canonical coverage"
+            },
+            {
+              "attempt_id": "R4-GH-LAYOUT-01",
+              "worker": "/root/r4_github_layout",
+              "status": "completed_and_accepted",
+              "evidence": "layout_and_prompt_advice.md and final_delivery_check.md; coordinator read both completely, applied FD-01/FD-02, regenerated affected root manifest and Git tree, and validated 17 entry links"
+            }
+          ],
+          "lessons": [
+            {
+              "finding": "Upload instructions and review prompt must use the same branch; otherwise pushed files can be absent from reviewer main.",
+              "action": "Set Desktop instructions explicitly to main before sync and commit.",
+              "evidence": "FD-01 corrected; final_wording_corrections.json; persisted submission guide."
+            },
+            {
+              "finding": "Changing a repository README invalidates an old whole-root manifest; an old manifest cannot be relabeled as the new snapshot.",
+              "action": "Archive the three replaced old entry files, supply recovery map, keep canonical input manifest unchanged, and generate a separately scoped current root manifest.",
+              "evidence": "All old37 originals restored byte-identically; root311 plus manifest and input267 plus manifest verified."
+            }
+          ],
+          "base_still_current_at_preparation_final_read": true,
+          "actual_publication_tree": "52388a18352f5ca7fbe918a2069c6bc8951946a7",
+          "publication_verified_at": "2026-12-03T23:19:01+08:00",
+          "remote_submission_performed_at_preparation": false,
+          "remote_submission_performed_by_assistant": false,
+          "remote_submission_actor": "user",
+          "publication_verification": {
+            "verification_id": "EXT-R4-01-GH-VERIFY-01",
+            "checked_at": "2026-12-03T23:16:23+08:00",
+            "repository": "mabolong-spec/long-time",
+            "branch": "main",
+            "actual_publication_commit": "0655c7c1d3a747755499607e2ce7542da4fe4074",
+            "commit_url": "https://github.com/mabolong-spec/long-time/commit/0655c7c1d3a747755499607e2ce7542da4fe4074",
+            "commit_time_Asia_Shanghai": "2026-12-03T23:09:10+08:00",
+            "base_commit": "3306eac3f703dd2edaaae2fe81f42d61407f4d24",
+            "remote_tree": "52388a18352f5ca7fbe918a2069c6bc8951946a7",
+            "prepared_tree": "52388a18352f5ca7fbe918a2069c6bc8951946a7",
+            "exact_tree_identity_match": true,
+            "remote_tree_truncated": false,
+            "remote_files": 312,
+            "files_added": 275,
+            "files_modified": 3,
+            "files_deleted": 0,
+            "changed_files_total": 278,
+            "modified_paths": [
+              "00_START_HERE.md",
+              "MANIFEST.json",
+              "README.md"
+            ],
+            "old_files_unchanged_at_original_paths": 34,
+            "all_old_37_originals_preserved": true,
+            "canonical_input_files": 268,
+            "canonical_input_byte_identity": true,
+            "canonical_input_category_counts": {
+              "00_START_HERE.md": 1,
+              "01_CONTEXT_AND_SCOPE.md": 1,
+              "01_CURRENT": 3,
+              "02_FILE_MAP.md": 1,
+              "02_REQUIREMENTS": 3,
+              "03_COMMON_REVIEW_INSTRUCTIONS.md": 1,
+              "03_SOURCE_SNAPSHOTS": 17,
+              "04_BASELINE_DOCUMENTS": 8,
+              "04_REPORT_TEMPLATE.md": 1,
+              "05_KNOWN_LIMITS_AND_HISTORY.md": 1,
+              "05_ORIGINAL_REVIEWS": 4,
+              "06_PLAN_R2": 4,
+              "06_TEXT_TRANSPORT.md": 1,
+              "07_PLAN_R3": 16,
+              "08_PREVIOUS_EXTERNAL": 2,
+              "09_AUTHOR_SYNTHESIS": 25,
+              "10_HISTORICAL_EVIDENCE": 172,
+              "11_PROVENANCE": 6,
+              "MANIFEST.json": 1
+            },
+            "root_manifest_payloads_verified": 311,
+            "input_manifest_payloads_verified": 267,
+            "all_remote_blobs_path_size_mode_sha1_match_expected": true,
+            "missing_paths": [],
+            "unexpected_paths": [],
+            "mismatched_paths": [],
+            "direct_remote_file_reads": [
+              {
+                "path": "README.md",
+                "bytes": 2231,
+                "sha256": "8bd509238e903d802ec68f233d8365264ca0ba23ab54fbdf307e5086ae3e326a",
+                "git_blob_sha1": "7600fc630375275a839bc590998586d34cbfc639",
+                "byte_equal": true
+              },
+              {
+                "path": "00_START_HERE.md",
+                "bytes": 979,
+                "sha256": "232e5a32acb4f2e2381504f516eccb27475d899ffc87ea439bccd055a85b1548",
+                "git_blob_sha1": "9b0d05fe0596258185b2015a4185824385ef9f2c",
+                "byte_equal": true
+              },
+              {
+                "path": "MANIFEST.json",
+                "bytes": 90681,
+                "sha256": "02c5949042e0e3acfd0d3b91193817cbde33796afaea7895d3a8254297db0c6e",
+                "git_blob_sha1": "19e39d50f207e2ebce224f2389d4de0f0e367241",
+                "byte_equal": true
+              },
+              {
+                "path": "reviews/PLAN-R4/00_START_HERE.md",
+                "bytes": 2440,
+                "sha256": "c6b21830d66c5329318773dae103cee86e4b98f83466e1411d44a2ca589279a4",
+                "git_blob_sha1": "c6e350af59b2372fbf88f38a1e0d3cd58fc30bd2",
+                "byte_equal": true
+              },
+              {
+                "path": "reviews/PLAN-R4/01_OPUS_GITHUB_PROMPT.txt",
+                "bytes": 12514,
+                "sha256": "d18b773507ed19d5523a697e80c277aa803de28e2e0fb96a2d1fcf3af18ef855",
+                "git_blob_sha1": "5d1b505fab3ce31ed2c1e0b00ae9c26dd3510b98",
+                "byte_equal": true
+              },
+              {
+                "path": "reviews/PLAN-R4/input/MANIFEST.json",
+                "bytes": 86746,
+                "sha256": "0bd8939fe3aae3d64c536dab482ff8d314b7b7ce62933a42e63e462188a22171",
+                "git_blob_sha1": "aada40e42e2e12697e07ee3cfade74a070c83e79",
+                "byte_equal": true
+              },
+              {
+                "path": "reviews/PLAN-R4/input/01_CURRENT/统一升级方案_作者修订稿_PLAN-R4_20261203.md",
+                "bytes": 63815,
+                "sha256": "28cd40382b156614231e32f0b47f3c5d4e88766f68304f2c77a98b3dd4119334",
+                "git_blob_sha1": "fddb1fd25333a58675c2f4ed8c8c17875b5ab574",
+                "byte_equal": true
+              }
+            ],
+            "root_manifest_publication_commit_is_preparation_snapshot_null": true,
+            "root_manifest_null_publication_field_is_not_missing_upload": true,
+            "remote_writes_by_assistant": false,
+            "external_messages_sent_by_assistant": false,
+            "implementation_started": false,
+            "reviewer_receipt_status": "unverified",
+            "current_round_report_status": "pending",
+            "scope": "Full remote Git tree and all 312 blob path/size/mode/SHA1 identities compared with the prepared candidate; all 268 canonical input files and both manifests checked through identical local bytes; 7 critical files additionally fetched from the actual commit and directly byte-compared. No design re-review or product/attachment scripts executed.",
+            "final_main_read_matches_verified_commit": true,
+            "entry_navigation_check": {
+              "status": "passed",
+              "relative_links_checked": 17,
+              "distinct_targets": 9,
+              "missing_targets": 0,
+              "no_round_role_or_order_conflict": true,
+              "worker": "/root/r4_github_publication_check",
+              "coordinator_read_and_accepted": true
+            },
+            "receipt": {
+              "local_path": "/workspace/scratch/54ec2cf208e6/deliverables/PLAN-R4_GitHub提交后核验回执_20261203.md",
+              "purpose": "create_library_file",
+              "status": "succeeded",
+              "file_id": "file_00000000c0bc8212ad332fd32aee9ea0",
+              "library_file_id": "libfile_fde3_f-b2192564022081918078a1801a3cf3c8_b09ab0a729cc8191aee68bd7ab923e80",
+              "file_name": "PLAN-R4_GitHub提交后核验回执_20261203.md",
+              "local_metadata_applied": true,
+              "path": "/PLAN-R4_GitHub提交后核验回执_20261203.md",
+              "current_version_number": 0
+            },
+            "bounded_entry_check_receipt": "# 发布后入口核对回执\n\n结论：**通过，未发现入口层面的阻断项。** 已下载的三个入口与完整 Opus 提示词能够将审查者引导至 **EXT-R4-01 / PLAN-R4**，任务为独立审核并交付中文报告，没有要求进入实施。\n\n## 核对依据\n\n- 已保存的远端提交：`0655c7c1d3a747755499607e2ce7542da4fe4074`。\n- 已保存的远端树：`52388a18352f5ca7fbe918a2069c6bc8951946a7`；`tree.json` 内 Git API 结果为 `truncated: false`，包含 312 个 blob。\n- 全文读取 `fetched/README.md`、`fetched/00_START_HERE.md`、`fetched/reviews/PLAN-R4/00_START_HERE.md` 和 `fetched/reviews/PLAN-R4/01_OPUS_GITHUB_PROMPT.txt`。\n- 为核对引导顺序，补读同字节候选目录中的输入入口、文件地图的分层阅读说明及报告模板；不评审方案内容。\n\n## 通过项\n\n| 检查项 | 结果 |\n| --- | --- |\n| 根 `README.md` 的 Markdown 相对链接 | 7 / 7 个目标存在于远端树，均为文件 |\n| 根 `00_START_HERE.md` 的 Markdown 相对链接 | 5 / 5 个目标存在于远端树，均为文件 |\n| `reviews/PLAN-R4/00_START_HERE.md` 的 Markdown 相对链接 | 5 / 5 个目标存在于远端树，均为文件 |\n| 本轮身份 | 三入口和完整提示词一致指向 `EXT-R4-01`、投递标识 `EXT-R4-01-GH-01`，当前对象为 `input/01_CURRENT/统一升级方案_作者修订稿_PLAN-R4_20261203.md` |\n| 审查者角色 | Opus 负责独立审核与报告；原作者会话保留作者和唯一协调者身份 |\n| 实施边界 | 明确正式 Skill 仍为 1.0、真实任务与经验格式仍为 v1，R4 尚未实施；禁止运行附件或产品代码、安装、迁移及修改仓库等动作 |\n| 历史区分 | 旧 GH02 提交、根目录旧提示词与旧方案只供追溯；上一轮两份外审归入共同历史材料，本轮其他渠道的新首版结论不作为输入 |\n| 接收方式 | GitHub 材料齐全可读后直接审核；公共正文的 9 分册规则仅适用于文本附件路线，不要求等待 TXT、ZIP 或再次开审指令 |\n| 清单范围 | 根 `MANIFEST.json` 与 `input/MANIFEST.json` 的范围有明确区分，审核内容身份以输入清单为准 |\n| 读取与交付顺序 | 核实当前入口和原件身份，读输入入口、地图及范围说明，再读第一层全文、第二层整合材料，第三层按争议追溯，最后交付 A—G 报告；各处要求可兼容执行 |\n| 报告标识 | 文件名 `PLAN-R4_独立审核报告_Opus_20261203.md` 和问题前缀 `R4-OPU-001` 与报告模板一致 |\n\n合计 **17 个相对链接、9 个不同目标，缺失 0 个**。未发现将旧阶段当成本轮、将报告任务改成作者接手或实施任务的指令。\n\n入口保留的“远端是否完成上传以实际访问为准”属于核实条件；它没有把已存在的新目录判为未上传，也没有新增等待要求。\n\n## 范围限制\n\n本回执只核对已下载远端入口、链接存在性及提示词的任务引导。未联网复查，未重新进行全包逐 blob 核验，未重审 PLAN-R4，未运行产品或附件脚本，未修改仓库或主状态，未发送外部消息。全包一致性采用作者已完成的独立核验结果作为候选目录可读副本的依据。本回执不代表 Opus 已完成审核，也不验证其连接器权限或本次记录之后的分支变化。\n"
+          },
+          "post_publication_prompt_revision": {
+            "id": "EXT-R4-01-GH-01-PROMPT-PIN-01",
+            "updated_at": "2026-12-03T23:25:48+08:00",
+            "scope": "Prepend user-requested verified commit paragraph and align wrapper read instruction with pinned commit; unchanged common review body and all review inputs",
+            "commit": "0655c7c1d3a747755499607e2ce7542da4fe4074",
+            "local_path": "/workspace/scratch/54ec2cf208e6/deliverables/发给Opus_PLAN-R4_GitHub审核提示词_20261203.txt",
+            "previous_bytes": 12514,
+            "previous_sha256": "d18b773507ed19d5523a697e80c277aa803de28e2e0fb96a2d1fcf3af18ef855",
+            "bytes": 12826,
+            "sha256": "68782bb09a692d05e08d089c157fa24dbe32b20b1ba28bfd6623c124cb8098f0",
+            "common_body_byte_identical": true,
+            "common_sha256": "ffb88bb1a9dc3fec6833985e91b6ad32fecf9f5b8f5c14bf8cc9b1baabf25880",
+            "published_repository_unchanged": true,
+            "input_package_unchanged": true,
+            "implementation_started": false,
+            "save_receipt": {
+              "local_path": "/workspace/scratch/54ec2cf208e6/deliverables/发给Opus_PLAN-R4_GitHub审核提示词_20261203.txt",
+              "purpose": "replace_library_file",
+              "status": "succeeded",
+              "file_id": "file_0000000030ac81f59ada14ecc1b2cd4d",
+              "library_file_id": "libfile_fde3_f-c3b5182ee6088191ad89247ed1ee8b22_b09ab0a729cc8191aee68bd7ab923e80",
+              "file_name": "发给Opus_PLAN-R4_GitHub审核提示词_20261203.txt",
+              "local_metadata_applied": true,
+              "path": "/发给Opus_PLAN-R4_GitHub审核提示词_20261203.txt",
+              "current_version_number": 1
+            },
+            "bounded_wording_check": {
+              "worker": "/root/r4_prompt_pin_check",
+              "status": "passed_and_accepted",
+              "result": "Opening and wrapper consistently pin 0655c7c1; no latest-main instruction or new ZIP/text-volume waiting requirement."
+            }
+          }
+        }
+      ],
+      "repository_writes_by_assistant": false,
+      "repository_publication_by_user_verified": true,
+      "author_adjudication": {
+        "id": "TGR-01",
+        "status": "three_channels_content_complete",
+        "substantive_completed_at": "2026-12-04T01:46:50+08:00",
+        "numbered_items": 12,
+        "artifacts": [
+          {
+            "filename": "统一升级方案_作者修订稿_PLAN-R5_20261204.md",
+            "local_path": "/workspace/scratch/19e3068e0570/deliverables/统一升级方案_作者修订稿_PLAN-R5_20261204.md",
+            "bytes": 86487,
+            "sha256": "b35acee49f46accb5a7fc98933295b53797e192b4458d635a39d5337f3f2b183",
+            "library_file_id": "libfile_fde3_f-44d90cac0374819182b3df06420d6706_b09ab0a729cc8191aee68bd7ab923e80",
+            "file_id": "file_000000000150822fb77b39613b47b462",
+            "current_version_number": 0,
+            "saved": true
+          },
+          {
+            "filename": "PLAN-R4_三方审核综合裁定_TGR-01_20261204.md",
+            "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_三方审核综合裁定_TGR-01_20261204.md",
+            "bytes": 25585,
+            "sha256": "bc0ef03faca15152eb3e353863c544c117aaed944aabafedb96b20af90c228a8",
+            "library_file_id": "libfile_fde3_f-c5b2015b13f88191b9733668eb371eb1_b09ab0a729cc8191aee68bd7ab923e80",
+            "file_id": "file_00000000041881fdac777f8c4dda77af",
+            "current_version_number": 0,
+            "saved": true
+          },
+          {
+            "filename": "PLAN-R5_三方意见处置与验证映射_TGR-01_20261204.json",
+            "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R5_三方意见处置与验证映射_TGR-01_20261204.json",
+            "bytes": 61367,
+            "sha256": "e9c3c743f96355846a17db253b9ca66144b5726f8ddf64049c808d578bf74d4f",
+            "library_file_id": "libfile_fde3_f-e0d0a35cf5ec8191ac182ca402709b55_b09ab0a729cc8191aee68bd7ab923e80",
+            "file_id": "file_00000000418881fd9c9aad26da8db519",
+            "current_version_number": 0,
+            "saved": true
+          },
+          {
+            "filename": "PLAN-R4_to_PLAN-R5_20261204.diff",
+            "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_to_PLAN-R5_20261204.diff",
+            "bytes": 55811,
+            "sha256": "bcaf44cc90aa7798e147c0e1639f168748ae1d1fcae417d2d061a68e6fdf4859",
+            "library_file_id": "libfile_fde3_f-ed720e630648819184a11a1ae01a4fb2_b09ab0a729cc8191aee68bd7ab923e80",
+            "file_id": "file_00000000e64081fd930e0e9e2b7f6814",
+            "current_version_number": 0,
+            "saved": true
+          }
+        ],
+        "new_full_design_version_created": true,
+        "integrated_design": "PLAN-R5",
+        "integrated_design_identity": {
+          "filename": "统一升级方案_作者修订稿_PLAN-R5_20261204.md",
+          "local_path": "/workspace/scratch/19e3068e0570/deliverables/统一升级方案_作者修订稿_PLAN-R5_20261204.md",
+          "bytes": 86487,
+          "sha256": "b35acee49f46accb5a7fc98933295b53797e192b4458d635a39d5337f3f2b183",
+          "library_file_id": "libfile_fde3_f-44d90cac0374819182b3df06420d6706_b09ab0a729cc8191aee68bd7ab923e80",
+          "file_id": "file_000000000150822fb77b39613b47b462",
+          "current_version_number": 0,
+          "saved": true
+        },
+        "three_way_synthesis_complete": true,
+        "formal_implementation_started": false,
+        "product_runtime_tests_run": false,
+        "process_limits": {
+          "GPT_annex": "Received and prior bounded verification complete; supplied historical logs are not independent authentication; source webpages not fully captured.",
+          "Opus": "Raw command asset not separately provided; main report and compressed JSON available.",
+          "Gemini_missing_companions": [
+            {
+              "file": "PLAN-R4_只读核验回执_Gemini_20261203.json",
+              "declared_bytes": 3023,
+              "declared_sha256": "8b861a49ac2b8f51843ea15388bd515a233f054c3a8f05c39357df10b071febb",
+              "status": "not_received; source-local file URI is not accessible here"
+            },
+            {
+              "file": "PLAN-R4_逐项审查记录_Gemini_20261203.json",
+              "declared_bytes": 15554,
+              "declared_sha256": "7c933c22a6fdb5307b289f960b721be3ef53028586e05f968ef11b17a483e6fb",
+              "status": "not_received; complete argument is present in report"
+            }
+          ],
+          "Gemini_content_adjudication_blocked": false,
+          "all_reviewers_claimed_reads_independently_authenticated": false
+        },
+        "document_checks": "04_EVIDENCE/root_document_checks.json"
+      },
+      "preparation_fields_scope": "Original preparation and publication fields remain historical. Current report receipt and adjudication are governed by channels, current status and author_adjudication.",
+      "prior_author_adjudications": [
+        {
+          "id": "GPO-01",
+          "status": "two_received_channels_complete",
+          "completed_at": "2026-12-04T00:50:22+08:00",
+          "artifacts": [
+            {
+              "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_GPT与Opus本轮报告_作者裁定_GPO-01_20261204.md",
+              "filename": "PLAN-R4_GPT与Opus本轮报告_作者裁定_GPO-01_20261204.md",
+              "bytes": 21608,
+              "sha256": "66b98ce4a5065ddd8eb8bf354469d92a36501fbcf3287e75fef9ef60cb5c0179",
+              "library_file_id": "libfile_fde3_f-adb5b98d33448191a441cbd6a5a1876d_b09ab0a729cc8191aee68bd7ab923e80",
+              "file_id": "file_00000000d00482129267bfcdb8935370",
+              "current_version_number": 0,
+              "saved": true
+            },
+            {
+              "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_拟合入修订条款_GPO-01_20261204.md",
+              "filename": "PLAN-R4_拟合入修订条款_GPO-01_20261204.md",
+              "bytes": 11633,
+              "sha256": "dac05a9c3a2db5b063abc86f87c3025f9c3a7a06ce3dfae856e8921f0ce57b9d",
+              "library_file_id": "libfile_fde3_f-395f173e3dd48191852a4b2e0573d9e4_b09ab0a729cc8191aee68bd7ab923e80",
+              "file_id": "file_000000008bec81fd877d92e5ce97eb56",
+              "current_version_number": 0,
+              "saved": true
+            },
+            {
+              "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_EXT-R4-01_作者逐项处置_GPO-01_20261204.json",
+              "filename": "PLAN-R4_EXT-R4-01_作者逐项处置_GPO-01_20261204.json",
+              "bytes": 23551,
+              "sha256": "2337401a304381073ef6e7d1eca5f59b2e39dc182729f83986273c5976fd54ed",
+              "library_file_id": "libfile_fde3_f-222087b5bbd88191ae2ca75e0d937bf5_b09ab0a729cc8191aee68bd7ab923e80",
+              "file_id": "file_0000000062288212a6dcc35f1bfd9d24",
+              "current_version_number": 0,
+              "saved": true
+            },
+            {
+              "filename": "PLAN-R4_两报告作者复核资料_GPO-01_20261204.zip",
+              "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_两报告作者复核资料_GPO-01_20261204.zip",
+              "bytes": 1494727,
+              "sha256": "d208cdc5999bc2bc82e1261acf0f636c1bef9af3b25bac2d132a478ac342d6b9",
+              "library_file_id": "libfile_fde3_f-8dc16083fdbc8191857dda651ec47d81_b09ab0a729cc8191aee68bd7ab923e80",
+              "file_id": "file_00000000079881fba175e7e2d63cc097",
+              "current_version_number": 0,
+              "saved": true
+            }
+          ],
+          "new_full_design_version_created": false,
+          "amendments_ready_for_combined_integration": true,
+          "three_way_synthesis_complete": false,
+          "package_verification": {
+            "checked_at": "2026-12-04T00:50:22+08:00",
+            "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_两报告作者复核资料_GPO-01_20261204.zip",
+            "filename": "PLAN-R4_两报告作者复核资料_GPO-01_20261204.zip",
+            "bytes": 1494727,
+            "sha256": "d208cdc5999bc2bc82e1261acf0f636c1bef9af3b25bac2d132a478ac342d6b9",
+            "payload_count": 20,
+            "files_including_manifest": 21,
+            "all_payload_sizes_and_hashes_match": true,
+            "zip_crc_pass": true,
+            "duplicate_missing_extra_paths": 0,
+            "text_utf8_and_json_parse": true,
+            "nested_canonical_review_zip_byte_identical": true,
+            "not_product_tests": true
+          },
+          "author_activity_completed_at": "2026-12-04T00:51:10+08:00",
+          "process_evidence_supplement": {
+            "id": "EXT-R4-01-GPT-ANNEX-01",
+            "prior_gap": "GPO-01: GPT G.3 verification ZIP not received",
+            "resolved_at": "2026-12-04T01:03:19+08:00",
+            "status": "received_and_bounded_verification_complete",
+            "input_identity": {
+              "filename": "PLAN-R4_GPT审核核验附件_20261203(2).zip",
+              "path": "/workspace/scratch/19e3068e0570/upload/PLAN-R4_GPT审核核验附件_20261203(2).zip",
+              "bytes": 94813,
+              "sha256": "d47500cb68b939776f5c043fa718d7e7302bf32a13ad92c40e1c089939aefd8e",
+              "library_file_id": "libfile_fde3_f-1402c6bfb1a08191bfd3e9f1ce082e50_b09ab0a729cc8191aee68bd7ab923e80",
+              "channel": "GPT",
+              "kind": "process_evidence_annex",
+              "intake_recorded_at": "2026-12-04T00:57:45+08:00",
+              "received_at_exact_not_exposed": true
+            },
+            "artifacts": [
+              {
+                "filename": "PLAN-R4_GPT核验附件补收回执_20261204.md",
+                "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_GPT核验附件补收回执_20261204.md",
+                "bytes": 4195,
+                "sha256": "73489a5f0d74a2d9c186b08780cc966ec30120f204e48e8e9a9ae0763c46c14c",
+                "library_file_id": "libfile_fde3_f-e992a1d71d788191b2e8ff9ebf903694_b09ab0a729cc8191aee68bd7ab923e80",
+                "file_id": "file_00000000bed481fda6ca3f1c2c95d911",
+                "current_version_number": 0,
+                "saved": true
+              },
+              {
+                "filename": "PLAN-R4_GPT核验附件补收记录_20261204.json",
+                "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_GPT核验附件补收记录_20261204.json",
+                "bytes": 18351,
+                "sha256": "c3a1b8059bdef8a2ee3057dd1a80fd68063bbebcd56993a1eb517d095e36be73",
+                "library_file_id": "libfile_fde3_f-5fb1a4a365108191a1178304951064fa_b09ab0a729cc8191aee68bd7ab923e80",
+                "file_id": "file_000000006ca081fdabe2023c1c657790",
+                "current_version_number": 0,
+                "saved": true
+              }
+            ],
+            "remaining_limits": [
+              "Historical tool/read actions not independently replayed",
+              "Source receipts are reading-scope logs, not complete web captures"
+            ],
+            "author_decision_changed": false
+          }
+        }
+      ],
+      "integrated_design": {
+        "filename": "统一升级方案_作者修订稿_PLAN-R5_20261204.md",
+        "local_path": "/workspace/scratch/19e3068e0570/deliverables/统一升级方案_作者修订稿_PLAN-R5_20261204.md",
+        "bytes": 86487,
+        "sha256": "b35acee49f46accb5a7fc98933295b53797e192b4458d635a39d5337f3f2b183",
+        "library_file_id": "libfile_fde3_f-44d90cac0374819182b3df06420d6706_b09ab0a729cc8191aee68bd7ab923e80",
+        "file_id": "file_000000000150822fb77b39613b47b462",
+        "current_version_number": 0,
+        "saved": true
+      },
+      "current_design_scope": "Frozen same-version external review target remains PLAN-R4; successor author design is integrated_design PLAN-R5. Reviewers are not claimed to have reviewed R5."
+    }
+  ],
+  "role_transfer_history": [
+    {
+      "incoming_role": "author and sole coordinator",
+      "effective_when": "incoming session accepts this handoff and completes intake",
+      "outgoing_after_delivery": "read-only archive; no further dispatch",
+      "resume_old_tool_handles": false,
+      "simultaneous_coordinators_allowed": false,
+      "intake_completed": true,
+      "accepted_at": "2026-12-03T16:58:59+08:00",
+      "incoming_coordinator": "/root",
+      "outgoing_read_only_basis": "Explicit instruction in the user message requesting this handoff; no remote session control was attempted."
+    }
+  ],
+  "current_external_review_round": "EXT-R4-01",
+  "incoming_intake": {
+    "handoff_id": "CLT-AUTHOR-HANDOFF-20261203-R3",
+    "status": "completed",
+    "required_entry": "00_START_HERE.md",
+    "required_manifest": "MANIFEST.json",
+    "accepted_at": "2026-12-04T00:27:00+08:00",
+    "resumed_at": "2026-12-04T00:33:27+08:00",
+    "recovery_check": "/workspace/scratch/19e3068e0570/work/ext_r4_01_author/recovery_check.json"
+  },
+  "handoff_reading_map": "03_FILE_MAP.md",
+  "package_path_map": "SOURCE_FILE_MAP.json",
+  "current_package_paths": {
+    "review_input": "current/review_input",
+    "review_input_manifest": "current/review_input/MANIFEST.json",
+    "author_documents": "current/author",
+    "latest_channel_prompts": "current/prompts",
+    "published_repository_snapshot": "archive/outgoing_work/r4_opus_github_20261203/candidate_repo",
+    "github_publication_evidence": "archive/outgoing_work/r4_opus_github_20261203/publication_verify",
+    "original_uploads": "archive/received_files",
+    "all_outgoing_deliverables": "archive/outgoing_deliverables"
+  },
+  "handoff_control": {
+    "id": "CLT-AUTHOR-HANDOFF-20261203-R3",
+    "package_filename": "long_task_author_handoff_PLAN-R4_20261203_R3.zip",
+    "prompt_filename": "发给新作者会话的接手提示词_PLAN-R4_20261203_R3.txt",
+    "assessment": "Natural checkpoint before three new reports; long multi-stage history and multiple prompt/version scopes make fresh author context preferable. No exact context remaining percentage is available or claimed.",
+    "author_transition_only": true,
+    "design_version_unchanged": true,
+    "formal_implementation_started": false,
+    "no_new_report_received_in_this_session_for_EXT_R4_01": true,
+    "original_project_roots": [
+      {
+        "source_root": "upload",
+        "archive_root": "archive/received_files",
+        "files": 4,
+        "bytes": 17296202
+      },
+      {
+        "source_root": "work/author_handoff_R2",
+        "archive_root": "archive/previous_author_R2",
+        "files": 934,
+        "bytes": 63509892
+      },
+      {
+        "source_root": "work/intake_20261203_R2",
+        "archive_root": "archive/outgoing_work/intake_20261203_R2",
+        "files": 2,
+        "bytes": 87420
+      },
+      {
+        "source_root": "work/gemini_synthesis_20261203",
+        "archive_root": "archive/outgoing_work/gemini_synthesis_20261203",
+        "files": 28,
+        "bytes": 646605
+      },
+      {
+        "source_root": "work/opus_synthesis_20261203",
+        "archive_root": "archive/outgoing_work/opus_synthesis_20261203",
+        "files": 71,
+        "bytes": 1952335
+      },
+      {
+        "source_root": "work/r4_external_review_20261203",
+        "archive_root": "archive/outgoing_work/r4_external_review_20261203",
+        "files": 583,
+        "bytes": 87495462
+      },
+      {
+        "source_root": "work/r4_opus_github_20261203",
+        "archive_root": "archive/outgoing_work/r4_opus_github_20261203",
+        "files": 1929,
+        "bytes": 159599836
+      },
+      {
+        "source_root": "deliverables",
+        "archive_root": "archive/outgoing_deliverables",
+        "files": 20,
+        "bytes": 6699413
+      }
+    ],
+    "source_file_count": 3571,
+    "source_bytes": 337287165,
+    "archive_policy": "Complete preserve of all captured project roots, including superseded drafts and original ZIPs; only current/ and root state govern current work.",
+    "saved_state_lineage": "Existing persistent author state ID retained. Filename ending R2 is historical naming, not an instruction to restore R2. Check actual latest metadata/version before replacing in a new environment.",
+    "no_automatic_new_chat_created": true,
+    "prepared_at": "2026-12-03T23:54:32+08:00",
+    "bounded_checks": [
+      {
+        "worker": "/root/r4_handoff_inventory",
+        "status": "completed_and_accepted",
+        "receipt": "checks/material_inventory.md"
+      },
+      {
+        "worker": "/root/r4_handoff_state_consistency",
+        "status": "completed_and_accepted",
+        "receipt": "checks/entry_final_check.md"
+      }
+    ],
+    "source_identity_verification": {
+      "sources": 3571,
+      "package_copies_checked": 3854,
+      "all_source_copies_byte_identical": true,
+      "previous_R2_933_payloads_verified": true,
+      "canonical_267_payloads_verified": true,
+      "R4_and_latest_prompt_verified": true
+    },
+    "historical_only": true,
+    "scope_note": "Describes outgoing handoff preparation on 2026-12-03, not the current received-report status."
+  },
+  "archive_source_scope": "archive_source_files/bytes describe the R2 original archive only (906 files); this R3 handoff totals are in handoff_control and SOURCE_FILE_MAP.json.",
+  "new_external_reports": [
+    {
+      "filename": "PLAN-R4_独立审核报告_GPT_20261203(1).md",
+      "path": "/workspace/scratch/19e3068e0570/upload/PLAN-R4_独立审核报告_GPT_20261203(1).md",
+      "bytes": 45757,
+      "sha256": "04989e3aaf7605f9eb3d5230bf1896826b07b2831d42fa2b08d3dee69b14954c",
+      "library_file_id": "libfile_fde3_f-14cd1b11c34081919371a57ac2d7d5ef_b09ab0a729cc8191aee68bd7ab923e80",
+      "intake_recorded_at": "2026-12-04T00:33:27+08:00",
+      "received_at_exact_not_exposed": true,
+      "channel": "GPT",
+      "kind": "main_report",
+      "author_adjudication_id": "GPO-01",
+      "author_disposition_status": "completed"
+    },
+    {
+      "filename": "PLAN-R4_独立审核报告_Opus_20261203.md",
+      "path": "/workspace/scratch/19e3068e0570/upload/PLAN-R4_独立审核报告_Opus_20261203.md",
+      "bytes": 54157,
+      "sha256": "e786abc0d0edea7cd3bde4ea510a7b0a1245c18299079cfb0331a639cdb11cba",
+      "library_file_id": "libfile_fde3_f-690d7c59e0008191bc2dc172f5907423_b09ab0a729cc8191aee68bd7ab923e80",
+      "intake_recorded_at": "2026-12-04T00:33:27+08:00",
+      "received_at_exact_not_exposed": true,
+      "channel": "Opus",
+      "kind": "main_report",
+      "author_adjudication_id": "GPO-01",
+      "author_disposition_status": "completed"
+    },
+    {
+      "filename": "PLAN-R4_独立审核报告_Opus_20261203_逐项.json",
+      "path": "/workspace/scratch/19e3068e0570/upload/PLAN-R4_独立审核报告_Opus_20261203_逐项.json",
+      "bytes": 6836,
+      "sha256": "fead3e36b27ad76c60e7f4af0d029eefd7fe7b72aac3b315e907b26fd1e0e3a2",
+      "library_file_id": "libfile_fde3_f-201b566cce3c81918dfa1daedf5e9453_b09ab0a729cc8191aee68bd7ab923e80",
+      "intake_recorded_at": "2026-12-04T00:33:27+08:00",
+      "received_at_exact_not_exposed": true,
+      "channel": "Opus",
+      "kind": "structured_companion",
+      "author_adjudication_id": "GPO-01",
+      "author_disposition_status": "completed"
+    },
+    {
+      "filename": "PLAN-R4_GPT审核核验附件_20261203(2).zip",
+      "path": "/workspace/scratch/19e3068e0570/upload/PLAN-R4_GPT审核核验附件_20261203(2).zip",
+      "bytes": 94813,
+      "sha256": "d47500cb68b939776f5c043fa718d7e7302bf32a13ad92c40e1c089939aefd8e",
+      "library_file_id": "libfile_fde3_f-1402c6bfb1a08191bfd3e9f1ce082e50_b09ab0a729cc8191aee68bd7ab923e80",
+      "channel": "GPT",
+      "kind": "process_evidence_annex",
+      "intake_recorded_at": "2026-12-04T00:57:45+08:00",
+      "received_at_exact_not_exposed": true,
+      "verification_status": "completed",
+      "verification_receipt_id": "EXT-R4-01-GPT-ANNEX-01"
+    },
+    {
+      "filename": "PLAN-R4_独立审核报告_Gemini_20261203.md",
+      "path": "/workspace/scratch/19e3068e0570/upload/PLAN-R4_独立审核报告_Gemini_20261203.md",
+      "bytes": 81461,
+      "sha256": "44a4d071fef8d3d0c1df02a5bd01bbbe7bb84790703c507c40888d478d6d16ad",
+      "library_file_id": "libfile_fde3_f-fa8defd4279c81919ac1195ba8499481_b09ab0a729cc8191aee68bd7ab923e80",
+      "intake_recorded_at": "2026-12-04T01:22:41+08:00",
+      "received_at_exact_not_exposed": true,
+      "report_self_date": "2026-12-04 Asia/Shanghai (filename baseline 2026-12-03)",
+      "channel": "Gemini",
+      "kind": "main_report"
+    }
+  ],
+  "current_updated_at": "2026-12-04T01:46:50+08:00",
+  "handoff_record_date": "2026-12-03",
+  "activity_history": [
+    {
+      "id": "EXT-R4-01-GPT-OPUS-AUTHOR-01",
+      "status": "completed",
+      "author_coordinator": "/root",
+      "started_at": "2026-12-04T00:33:27+08:00",
+      "objective": "Preserve and adjudicate new GPT and Opus R4 reports; compare Opus MD/JSON; prepare precise amendments where warranted; await Gemini; no implementation.",
+      "inputs": [
+        {
+          "filename": "PLAN-R4_独立审核报告_GPT_20261203(1).md",
+          "path": "/workspace/scratch/19e3068e0570/upload/PLAN-R4_独立审核报告_GPT_20261203(1).md",
+          "bytes": 45757,
+          "sha256": "04989e3aaf7605f9eb3d5230bf1896826b07b2831d42fa2b08d3dee69b14954c",
+          "library_file_id": "libfile_fde3_f-14cd1b11c34081919371a57ac2d7d5ef_b09ab0a729cc8191aee68bd7ab923e80",
+          "intake_recorded_at": "2026-12-04T00:33:27+08:00",
+          "received_at_exact_not_exposed": true,
+          "channel": "GPT",
+          "kind": "main_report"
+        },
+        {
+          "filename": "PLAN-R4_独立审核报告_Opus_20261203.md",
+          "path": "/workspace/scratch/19e3068e0570/upload/PLAN-R4_独立审核报告_Opus_20261203.md",
+          "bytes": 54157,
+          "sha256": "e786abc0d0edea7cd3bde4ea510a7b0a1245c18299079cfb0331a639cdb11cba",
+          "library_file_id": "libfile_fde3_f-690d7c59e0008191bc2dc172f5907423_b09ab0a729cc8191aee68bd7ab923e80",
+          "intake_recorded_at": "2026-12-04T00:33:27+08:00",
+          "received_at_exact_not_exposed": true,
+          "channel": "Opus",
+          "kind": "main_report"
+        },
+        {
+          "filename": "PLAN-R4_独立审核报告_Opus_20261203_逐项.json",
+          "path": "/workspace/scratch/19e3068e0570/upload/PLAN-R4_独立审核报告_Opus_20261203_逐项.json",
+          "bytes": 6836,
+          "sha256": "fead3e36b27ad76c60e7f4af0d029eefd7fe7b72aac3b315e907b26fd1e0e3a2",
+          "library_file_id": "libfile_fde3_f-201b566cce3c81918dfa1daedf5e9453_b09ab0a729cc8191aee68bd7ab923e80",
+          "intake_recorded_at": "2026-12-04T00:33:27+08:00",
+          "received_at_exact_not_exposed": true,
+          "channel": "Opus",
+          "kind": "structured_companion"
+        }
+      ],
+      "batches": [
+        {
+          "id": "FORMAT",
+          "attempt_id": "FORMAT-01",
+          "status": "completed_and_accepted",
+          "output": "/workspace/scratch/19e3068e0570/work/ext_r4_01_author/format_and_scope.md",
+          "worker": "/root/format_scope",
+          "accepted_at": "2026-12-04T00:50:22+08:00",
+          "receipt_identity": {
+            "local_path": "/workspace/scratch/19e3068e0570/work/ext_r4_01_author/format_and_scope.md",
+            "filename": "format_and_scope.md",
+            "bytes": 12011,
+            "sha256": "1980d354a1dc61251a1caa2100ee3565d247ad590967e8d0598414ad0d2121c7"
+          },
+          "acceptance_basis": "Root read full receipt and checked material claims against original reports, R4 and targeted sources; accepted bounded static work only, not a model vote or product runtime result."
+        },
+        {
+          "id": "OPU123",
+          "attempt_id": "OPU123-01",
+          "status": "completed_and_accepted",
+          "output": "/workspace/scratch/19e3068e0570/work/ext_r4_01_author/opus_001_003.md",
+          "worker": "/root/opus_123",
+          "accepted_at": "2026-12-04T00:50:22+08:00",
+          "receipt_identity": {
+            "local_path": "/workspace/scratch/19e3068e0570/work/ext_r4_01_author/opus_001_003.md",
+            "filename": "opus_001_003.md",
+            "bytes": 26481,
+            "sha256": "0dc3dba8062dd72f9428752c0956f2f438dbc6666f2859f1fa1f84d3364c28e8"
+          },
+          "acceptance_basis": "Root read full receipt and checked material claims against original reports, R4 and targeted sources; accepted bounded static work only, not a model vote or product runtime result."
+        },
+        {
+          "id": "OPU456",
+          "attempt_id": "OPU456-01",
+          "status": "completed_and_accepted",
+          "output": "/workspace/scratch/19e3068e0570/work/ext_r4_01_author/opus_004_006.md",
+          "worker": "/root/opus_456",
+          "accepted_at": "2026-12-04T00:50:22+08:00",
+          "receipt_identity": {
+            "local_path": "/workspace/scratch/19e3068e0570/work/ext_r4_01_author/opus_004_006.md",
+            "filename": "opus_004_006.md",
+            "bytes": 27626,
+            "sha256": "ad3eed8dd54f91700bd09e0a8504ff0e70b8d9b0da7c03320675e086e381e7a3"
+          },
+          "acceptance_basis": "Root read full receipt and checked material claims against original reports, R4 and targeted sources; accepted bounded static work only, not a model vote or product runtime result."
+        }
+      ],
+      "substantive_completed_at": "2026-12-04T00:50:22+08:00",
+      "substantive_stop_condition_satisfied": true,
+      "decision_id": "GPO-01",
+      "decision": "Retain R4 route; accept scope correction and bounded clarifications; no generic default final reviewer, no four-category-only content deletion, no automatic split release.",
+      "numbered_items": 7,
+      "amendment_groups": 8,
+      "counts_are_defects_or_tests": false,
+      "reading_scope_receipt": "evidence/root_read_scope.json",
+      "source_receipts": "evidence/source_receipts.json",
+      "design_artifacts": [
+        {
+          "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_GPT与Opus本轮报告_作者裁定_GPO-01_20261204.md",
+          "filename": "PLAN-R4_GPT与Opus本轮报告_作者裁定_GPO-01_20261204.md",
+          "bytes": 21608,
+          "sha256": "66b98ce4a5065ddd8eb8bf354469d92a36501fbcf3287e75fef9ef60cb5c0179",
+          "library_file_id": "libfile_fde3_f-adb5b98d33448191a441cbd6a5a1876d_b09ab0a729cc8191aee68bd7ab923e80",
+          "file_id": "file_00000000d00482129267bfcdb8935370",
+          "current_version_number": 0,
+          "saved": true
+        },
+        {
+          "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_拟合入修订条款_GPO-01_20261204.md",
+          "filename": "PLAN-R4_拟合入修订条款_GPO-01_20261204.md",
+          "bytes": 11633,
+          "sha256": "dac05a9c3a2db5b063abc86f87c3025f9c3a7a06ce3dfae856e8921f0ce57b9d",
+          "library_file_id": "libfile_fde3_f-395f173e3dd48191852a4b2e0573d9e4_b09ab0a729cc8191aee68bd7ab923e80",
+          "file_id": "file_000000008bec81fd877d92e5ce97eb56",
+          "current_version_number": 0,
+          "saved": true
+        },
+        {
+          "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_EXT-R4-01_作者逐项处置_GPO-01_20261204.json",
+          "filename": "PLAN-R4_EXT-R4-01_作者逐项处置_GPO-01_20261204.json",
+          "bytes": 23551,
+          "sha256": "2337401a304381073ef6e7d1eca5f59b2e39dc182729f83986273c5976fd54ed",
+          "library_file_id": "libfile_fde3_f-222087b5bbd88191ae2ca75e0d937bf5_b09ab0a729cc8191aee68bd7ab923e80",
+          "file_id": "file_0000000062288212a6dcc35f1bfd9d24",
+          "current_version_number": 0,
+          "saved": true
+        },
+        {
+          "filename": "PLAN-R4_两报告作者复核资料_GPO-01_20261204.zip",
+          "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_两报告作者复核资料_GPO-01_20261204.zip",
+          "bytes": 1494727,
+          "sha256": "d208cdc5999bc2bc82e1261acf0f636c1bef9af3b25bac2d132a478ac342d6b9",
+          "library_file_id": "libfile_fde3_f-8dc16083fdbc8191857dda651ec47d81_b09ab0a729cc8191aee68bd7ab923e80",
+          "file_id": "file_00000000079881fba175e7e2d63cc097",
+          "current_version_number": 0,
+          "saved": true
+        }
+      ],
+      "process_gaps": [
+        "GPT G.3 promised verification ZIP not received; complete process audit unavailable.",
+        "Opus raw command asset not separately received; companion JSON is a compressed issue index."
+      ],
+      "baseline_unchanged": true,
+      "product_runtime_tests_run": false,
+      "formal_implementation_started": false,
+      "three_way_synthesis_complete": false,
+      "remaining_external_input": "Gemini new EXT-R4-01 report",
+      "worker_receipts_all_accepted": true,
+      "completed_at": "2026-12-04T00:51:10+08:00",
+      "stop_condition_satisfied": true,
+      "delivery_files_saved": true,
+      "package_verification": {
+        "checked_at": "2026-12-04T00:50:22+08:00",
+        "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_两报告作者复核资料_GPO-01_20261204.zip",
+        "filename": "PLAN-R4_两报告作者复核资料_GPO-01_20261204.zip",
+        "bytes": 1494727,
+        "sha256": "d208cdc5999bc2bc82e1261acf0f636c1bef9af3b25bac2d132a478ac342d6b9",
+        "payload_count": 20,
+        "files_including_manifest": 21,
+        "all_payload_sizes_and_hashes_match": true,
+        "zip_crc_pass": true,
+        "duplicate_missing_extra_paths": 0,
+        "text_utf8_and_json_parse": true,
+        "nested_canonical_review_zip_byte_identical": true,
+        "not_product_tests": true
+      },
+      "next_action": "Await and adjudicate the new EXT-R4-01 Gemini report, then integrate the three channels; no new instruction needed to resume."
+    },
+    {
+      "id": "EXT-R4-01-GPT-ANNEX-01",
+      "status": "completed",
+      "author_coordinator": "/root",
+      "started_at": "2026-12-04T00:57:45+08:00",
+      "objective": "Identify and verify the supplied GPT process annex; close only the missing-annex gap; reopen GPO-01 solely if material new evidence requires it. No new full review or implementation.",
+      "inputs": [
+        {
+          "filename": "PLAN-R4_GPT审核核验附件_20261203(2).zip",
+          "path": "/workspace/scratch/19e3068e0570/upload/PLAN-R4_GPT审核核验附件_20261203(2).zip",
+          "bytes": 94813,
+          "sha256": "d47500cb68b939776f5c043fa718d7e7302bf32a13ad92c40e1c089939aefd8e",
+          "library_file_id": "libfile_fde3_f-1402c6bfb1a08191bfd3e9f1ce082e50_b09ab0a729cc8191aee68bd7ab923e80",
+          "channel": "GPT",
+          "kind": "process_evidence_annex",
+          "intake_recorded_at": "2026-12-04T00:57:45+08:00",
+          "received_at_exact_not_exposed": true
+        }
+      ],
+      "batches": [
+        {
+          "id": "ANNEX-SCOPE",
+          "attempt_id": "ANNEX-SCOPE-01",
+          "status": "completed_and_accepted",
+          "worker": "/root/format_scope",
+          "output": "/workspace/scratch/19e3068e0570/work/ext_r4_01_gpt_annex/scope_check.md",
+          "accepted_at": "2026-12-04T01:03:19+08:00",
+          "receipt_identity": {
+            "filename": "scope_check.md",
+            "local_path": "/workspace/scratch/19e3068e0570/work/ext_r4_01_gpt_annex/scope_check.md",
+            "bytes": 4118,
+            "sha256": "30404828f1d3a9781c9cad3c67d415784e028e44b4623407f96acece043e676b"
+          },
+          "acceptance_basis": "Root read full bounded receipt, directly checked report identity and key memo sentences, and independently recomputed artifact identities. No authentication of every historical read action and no product runtime acceptance."
+        },
+        {
+          "id": "ANNEX-MEMOS",
+          "attempt_id": "ANNEX-MEMOS-01",
+          "status": "completed_and_accepted",
+          "worker": "/root/opus_123",
+          "output": "/workspace/scratch/19e3068e0570/work/ext_r4_01_gpt_annex/memos_check.md",
+          "accepted_at": "2026-12-04T01:03:19+08:00",
+          "receipt_identity": {
+            "filename": "memos_check.md",
+            "local_path": "/workspace/scratch/19e3068e0570/work/ext_r4_01_gpt_annex/memos_check.md",
+            "bytes": 5836,
+            "sha256": "dd08c229587ff6040da7abce265c4a2bbcca048cd28771862c8347d6e7a427aa"
+          },
+          "acceptance_basis": "Root read full bounded receipt, directly checked report identity and key memo sentences, and independently recomputed artifact identities. No authentication of every historical read action and no product runtime acceptance."
+        }
+      ],
+      "root_identity_checks": {
+        "activity": "EXT-R4-01-GPT-ANNEX-01",
+        "checked_at": "2026-12-04T00:58:50+08:00",
+        "checks": [
+          {
+            "check": "annex_internal_15_payloads_plus_receipt",
+            "passed": true,
+            "payloads": 15,
+            "files": 16
+          },
+          {
+            "check": "exact_previously_received_GPT_report_identity",
+            "passed": true,
+            "sha256": "04989e3aaf7605f9eb3d5230bf1896826b07b2831d42fa2b08d3dee69b14954c",
+            "bytes": 45757,
+            "lines": 382
+          },
+          {
+            "check": "canonical_input_zip_identity",
+            "passed": true
+          },
+          {
+            "check": "independently_recomputed_267_annex_identity_rows_against_canonical_files",
+            "passed": true,
+            "payloads": 267
+          },
+          {
+            "check": "GPT_prompt_common_body_and_reconstructed_R3_R4_diff",
+            "passed": true,
+            "diff_hunks": 12
+          },
+          {
+            "check": "268_reading_register_identities_and_declared_scope_counts",
+            "passed": true,
+            "declared_scope_counts": {
+              "full": 36,
+              "partial": 5,
+              "identity_only": 226,
+              "metadata_parsed": 1
+            },
+            "counts_verify_register_not_historical_reading_actions": true
+          },
+          {
+            "check": "numbered_findings_match_original_GPT_and_GPO_01",
+            "passed": true,
+            "findings": [
+              "R4-GPT-001"
+            ]
+          }
+        ],
+        "limits": [
+          "Historical review actions are documented by supplied logs, not independently witnessed or replayed.",
+          "Web read records provide URLs and ranges, not full retrieved source bodies.",
+          "No attachment/product/candidate scripts run; identity and text checks are not functional tests."
+        ]
+      },
+      "completed_at": "2026-12-04T01:03:19+08:00",
+      "stop_condition_satisfied": true,
+      "decision": "Expected GPT process annex confirmed. Missing-annex status resolved; supplied records internally consistent and match canonical inputs; no material change to GPO-01. Historical process actions not independently replayed.",
+      "GPO_01_reopened": false,
+      "artifacts": [
+        {
+          "filename": "PLAN-R4_GPT核验附件补收回执_20261204.md",
+          "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_GPT核验附件补收回执_20261204.md",
+          "bytes": 4195,
+          "sha256": "73489a5f0d74a2d9c186b08780cc966ec30120f204e48e8e9a9ae0763c46c14c",
+          "library_file_id": "libfile_fde3_f-e992a1d71d788191b2e8ff9ebf903694_b09ab0a729cc8191aee68bd7ab923e80",
+          "file_id": "file_00000000bed481fda6ca3f1c2c95d911",
+          "current_version_number": 0,
+          "saved": true
+        },
+        {
+          "filename": "PLAN-R4_GPT核验附件补收记录_20261204.json",
+          "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_GPT核验附件补收记录_20261204.json",
+          "bytes": 18351,
+          "sha256": "c3a1b8059bdef8a2ee3057dd1a80fd68063bbebcd56993a1eb517d095e36be73",
+          "library_file_id": "libfile_fde3_f-5fb1a4a365108191a1178304951064fa_b09ab0a729cc8191aee68bd7ab923e80",
+          "file_id": "file_000000006ca081fdabe2023c1c657790",
+          "current_version_number": 0,
+          "saved": true
+        }
+      ],
+      "new_Gemini_report_received": false,
+      "formal_implementation_started": false,
+      "product_runtime_tests_run": false
+    }
+  ],
+  "process_gap_resolutions": [
+    {
+      "id": "EXT-R4-01-GPT-ANNEX-01",
+      "prior_gap": "GPO-01: GPT G.3 verification ZIP not received",
+      "resolved_at": "2026-12-04T01:03:19+08:00",
+      "status": "received_and_bounded_verification_complete",
+      "input_identity": {
+        "filename": "PLAN-R4_GPT审核核验附件_20261203(2).zip",
+        "path": "/workspace/scratch/19e3068e0570/upload/PLAN-R4_GPT审核核验附件_20261203(2).zip",
+        "bytes": 94813,
+        "sha256": "d47500cb68b939776f5c043fa718d7e7302bf32a13ad92c40e1c089939aefd8e",
+        "library_file_id": "libfile_fde3_f-1402c6bfb1a08191bfd3e9f1ce082e50_b09ab0a729cc8191aee68bd7ab923e80",
+        "channel": "GPT",
+        "kind": "process_evidence_annex",
+        "intake_recorded_at": "2026-12-04T00:57:45+08:00",
+        "received_at_exact_not_exposed": true
+      },
+      "artifacts": [
+        {
+          "filename": "PLAN-R4_GPT核验附件补收回执_20261204.md",
+          "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_GPT核验附件补收回执_20261204.md",
+          "bytes": 4195,
+          "sha256": "73489a5f0d74a2d9c186b08780cc966ec30120f204e48e8e9a9ae0763c46c14c",
+          "library_file_id": "libfile_fde3_f-e992a1d71d788191b2e8ff9ebf903694_b09ab0a729cc8191aee68bd7ab923e80",
+          "file_id": "file_00000000bed481fda6ca3f1c2c95d911",
+          "current_version_number": 0,
+          "saved": true
+        },
+        {
+          "filename": "PLAN-R4_GPT核验附件补收记录_20261204.json",
+          "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_GPT核验附件补收记录_20261204.json",
+          "bytes": 18351,
+          "sha256": "c3a1b8059bdef8a2ee3057dd1a80fd68063bbebcd56993a1eb517d095e36be73",
+          "library_file_id": "libfile_fde3_f-5fb1a4a365108191a1178304951064fa_b09ab0a729cc8191aee68bd7ab923e80",
+          "file_id": "file_000000006ca081fdabe2023c1c657790",
+          "current_version_number": 0,
+          "saved": true
+        }
+      ],
+      "remaining_limits": [
+        "Historical tool/read actions not independently replayed",
+        "Source receipts are reading-scope logs, not complete web captures"
+      ],
+      "author_decision_changed": false
+    }
+  ],
+  "current_design_substantive_completed_at": "2026-12-04T01:46:50+08:00",
+  "TGR_package_paths": {
+    "current": "01_CURRENT",
+    "raw_reports_and_R4": "02_INPUTS",
+    "prior_author": "03_PRIOR_AUTHOR",
+    "evidence": "04_EVIDENCE",
+    "canonical_baseline": "05_BASELINE",
+    "state": "STATE_EXPORT.json"
+  },
+  "current_package_paths_scope": "The current_package_paths map above belongs to the original CLT-AUTHOR-HANDOFF-20261203-R3 archive, not the TGR package. Use TGR_package_paths for this deliverable.",
+  "TGR_package_state_export_scope": "Immutable pre-final-save export. Content complete and primary files saved; package own identity/final delivery commit appear only in the sole authoritative successor to avoid circular hashes."
+}

@@ -1,0 +1,765 @@
+{
+  "review_id": "GSR-20261203-01",
+  "title": "Gemini新增综合报告：作者逐项处置",
+  "date": "2026-12-03",
+  "timezone": "Asia/Shanghai",
+  "author_coordinator": "/root",
+  "status": "analysis_complete_design_candidates_only",
+  "scope": "New Gemini synthesis only, with targeted original-source and PLAN-R3 comparison. Not a new full audit of 272 inherited entries.",
+  "input": {
+    "name": "Gemini_4_Carbon_High_四报告复核与防跑偏独立调研_20261203.md",
+    "bytes": 136326,
+    "sha256": "2aa955194b171f9910126e734822c08c62277e13335e51d0ba8b914f3c44c06b",
+    "lines": 608,
+    "reported_baseline": "EXT-DRIFT-01",
+    "reviewed_PLAN_R3_by_Gemini": false
+  },
+  "current_status": {
+    "formal_skill": "1.0",
+    "task_schema": 1,
+    "experience_schema": 1,
+    "current_author_design": "PLAN-R3",
+    "additional_Opus_report_received": false,
+    "formal_implementation_started": false,
+    "source_materials_modified": false
+  },
+  "count_note": "16 C主题、8 D候选、12交叉说明；主题相互重叠，均不是独立缺陷数、测试数或通过率。",
+  "themes": [
+    {
+      "id": "G-C-01",
+      "section": "C",
+      "source_lines": [
+        106
+      ],
+      "topic": "稳定逻辑批次与规格版本",
+      "original_ids": "G-F01；OA-F19；OB-6.1；C-§5.2",
+      "baseline_verdict": "部分成立",
+      "disposition": "部分采纳",
+      "baseline_assessment": "原位 spec_version 可减轻替代节点维护；原方案已有替代/重验出口，不能说所有改标均死锁或整链产物报废。",
+      "r3_coverage": "R3 §3.1、§5.2 已采用稳定逻辑 ID 与不可变规格，并保留拆并来源/投入。",
+      "action": "保留依赖随规格冻结；具体 replaces/repair_for/budget_group 字段可简化，但等价来源与预算历史不可删除。",
+      "unverified": "无候选实现；200 行节省为报告估计。",
+      "requirements": [
+        "R1",
+        "R4",
+        "R9"
+      ],
+      "worker_refs": [
+        "ST-01",
+        "ST-11"
+      ]
+    },
+    {
+      "id": "G-C-02",
+      "section": "C",
+      "source_lines": [
+        107
+      ],
+      "topic": "单一验收事实、指定目标撤回与双输入来源",
+      "original_ids": "OB-H2；OA-F15/DP3；C-P0-1",
+      "baseline_verdict": "成立",
+      "disposition": "采纳",
+      "baseline_assessment": "双存状态、迟到撤回与重验篡改生产历史是有效问题；追加式日志和双输入方向合理。",
+      "r3_coverage": "R3 §4.1—4.2、§5.3 已覆盖。",
+      "action": "沿用目标验收身份、稳定请求/等价身份、先处理重放，再检查当前版本；使 last-event 读取器与 revoke(a1) 不伤 a2 的承诺一致。",
+      "unverified": "伪码不完整不等于已运行误撤；grant-repair 必须随同一请求幂等。",
+      "requirements": [
+        "R4",
+        "R6"
+      ],
+      "worker_refs": [
+        "ST-02",
+        "ST-10"
+      ]
+    },
+    {
+      "id": "G-C-03",
+      "section": "C",
+      "source_lines": [
+        108
+      ],
+      "topic": "同路径演进、N-01 与摘要 cutoff",
+      "original_ids": "G-F02；OB-H3；OA-F3/DP3；C-P1-5；N-01",
+      "baseline_verdict": "部分成立",
+      "disposition": "部分采纳",
+      "baseline_assessment": "同路径合法改进与重跑覆盖下游风险成立；默认 cutoff 和拓扑最新写者不足以证明当前可接纳。",
+      "r3_coverage": "R3 §3.2、§4.2—4.3、§6.3 已明确可取回版本、不用通用 latest_owner、不默认 cutoff。",
+      "action": "吸收 N-01 为具体样例，扩到 amend/needs-review 和未验收写者；保留消费者取得绑定版本、受控共享写序与显式重验。",
+      "unverified": "静态反例，未执行候选；备份参数须关联实际可读版本。",
+      "requirements": [
+        "R4",
+        "R5",
+        "R6"
+      ],
+      "worker_refs": [
+        "ST-03",
+        "ST-04"
+      ]
+    },
+    {
+      "id": "G-C-04",
+      "section": "C",
+      "source_lines": [
+        109
+      ],
+      "topic": "原报告归档与独立裁决",
+      "original_ids": "OA-F6/DP2/DP11；OB-6.4；C-P1-1；OA-F2",
+      "baseline_verdict": "成立",
+      "disposition": "采纳",
+      "baseline_assessment": "v1 拒绝非当前尝试及混合报告/状态确有源码依据；一个 CLI 可承载两种事实。",
+      "r3_coverage": "R3 §4.3、§5.3 已允许一次协调命令完成归档与独立裁决。",
+      "action": "保留原始报告、拒收理由、迟到归档与 archive-only；固定报告路径和可重建 packet 可用作接口具体化。",
+      "unverified": "报告不合格也可归档；归档不能释放依赖；false_completion 先为候选。",
+      "requirements": [
+        "R4",
+        "R6",
+        "R7"
+      ],
+      "worker_refs": [
+        "ST-05",
+        "ST-15"
+      ]
+    },
+    {
+      "id": "G-C-05",
+      "section": "C",
+      "source_lines": [
+        110
+      ],
+      "topic": "resolve 转换守卫",
+      "original_ids": "OA-F2 K1/K2；G-F08 P05；C-§5.2",
+      "baseline_verdict": "成立",
+      "disposition": "部分采纳",
+      "baseline_assessment": "已工作尝试误改 not-started、uncertain 后不能追加 running 观察，原源码支持。",
+      "r3_coverage": "R3 §6.2 与 §5.1 已有观察、控制与执行事实区别。",
+      "action": "采纳严格状态转换；未 bind/无报告只是筛选条件，仍需宿主未受理证据；保留原报告及新运行观察。",
+      "unverified": "MV-01 Windows 原始日志未随附；不得写成本轮 Windows 复现。",
+      "requirements": [
+        "R4"
+      ],
+      "worker_refs": [
+        "ST-08"
+      ]
+    },
+    {
+      "id": "G-C-06",
+      "section": "C",
+      "source_lines": [
+        111
+      ],
+      "topic": "孤儿、隔离与外部效果",
+      "original_ids": "G-F07；OA-F4/DP4；OB-H4；C-P0-3",
+      "baseline_verdict": "成立",
+      "disposition": "部分采纳",
+      "baseline_assessment": "固定路径可找回报告；进程静止与外部效果结清必须分开。",
+      "r3_coverage": "R3 §6.2—6.3 已覆盖隔离、可查回身份、未知效果不重复。",
+      "action": "保留报告探测与效果区分；local_isolated 必须有实际访问/发布约束；报告、worktree 名称和超时都不能单独证明静止或隔离。",
+      "unverified": "目标宿主行为未知；完成报告不等于所有写者已停。",
+      "requirements": [
+        "R4",
+        "R10"
+      ],
+      "worker_refs": [
+        "ST-08",
+        "ST-09"
+      ]
+    },
+    {
+      "id": "G-C-07",
+      "section": "C",
+      "source_lines": [
+        112
+      ],
+      "topic": "协调者 epoch 与文件锁",
+      "original_ids": "OA-F1/DP1；OA-F17 K5/K6；C-P0-2；G-F08",
+      "baseline_verdict": "成立",
+      "disposition": "部分采纳",
+      "baseline_assessment": "短写锁不能排除两个协调者轮流发令；epoch 能拒绝同权威状态上的旧写。",
+      "r3_coverage": "R3 §5.1、§5.3、§6.1—6.2、§9 已覆盖边界。",
+      "action": "采纳状态写代际与安全锁；保留实际派发/发布入口约束；静默期只触发核对，不能证明取得安全执行权。",
+      "unverified": "远端无条件写/无执行侧 fencing 时仍需降级；约30行非成本证明。",
+      "requirements": [
+        "R2",
+        "R4"
+      ],
+      "worker_refs": [
+        "ST-09",
+        "ST-10",
+        "ST-17"
+      ]
+    },
+    {
+      "id": "G-C-08",
+      "section": "C",
+      "source_lines": [
+        113
+      ],
+      "topic": "拒绝、工作与返工预算",
+      "original_ids": "OA-F5/DP5 K3；OB-M4；C-P1-2；G-F03",
+      "baseline_verdict": "部分成立",
+      "disposition": "部分采纳",
+      "baseline_assessment": "区分实际工作与拒绝、限制实质返工合理；三次派发耗尽符合旧政策，原规则已有有据调额出口。",
+      "r3_coverage": "R3 §3.1、§5.2—5.3 保留三次派发口径与逻辑投入继承。",
+      "action": "3/5/2 仅列策略候选，不替换现行预算；保留同 repair 指令可重放身份、拆并/换名投入、未知受理不得免费退额。",
+      "unverified": "不同理由文字不等于新证据；阈值无本项目校准。",
+      "requirements": [
+        "R4",
+        "R9"
+      ],
+      "worker_refs": [
+        "ST-10",
+        "ST-11"
+      ]
+    },
+    {
+      "id": "G-C-09",
+      "section": "C",
+      "source_lines": [
+        114
+      ],
+      "topic": "固定核心与活动 v1 收尾",
+      "original_ids": "OB-H1/M7；OA-F7/DP7；C-P0-5；G-F10",
+      "baseline_verdict": "部分成立",
+      "disposition": "部分采纳",
+      "baseline_assessment": "旧任务固定旧核心收尾是合理默认；复制两个脚本不能保证完整规则物理不变。",
+      "r3_coverage": "R3 §8 已采用旧任务收尾、新 v2 隔离、共享库写端切换。",
+      "action": "可暂缓通用活动任务迁移器；固定实际规则、引用、配置及可取回版本；未知历史不得因删命令而消失。",
+      "unverified": "未做真实迁移/旧写端切换；32KB/250行与100%保证未证。",
+      "requirements": [
+        "R8",
+        "R9"
+      ],
+      "worker_refs": [
+        "ST-16"
+      ]
+    },
+    {
+      "id": "G-C-10",
+      "section": "C",
+      "source_lines": [
+        115
+      ],
+      "topic": "经验存储、pending、容量与失效",
+      "original_ids": "G-F04；OA-F6/DP11；C-P1-3/P1-4；OA-F12/F13；OB-L2",
+      "baseline_verdict": "部分成立",
+      "disposition": "部分采纳",
+      "baseline_assessment": "存储解耦、缺库初始化、对称写入上限有价值；移出 state 不消除跨提交恢复要求。",
+      "r3_coverage": "R3 §7.1、§7.3、§8 已有单一权威库、稳定待提交修订、容量与保守冲突。",
+      "action": "沿用稳定 event/record/预期父叶、确认保存后销项；最小墓碑与 redact 暂缓独立设计；既有目标 init 不覆盖。",
+      "unverified": "实际持久能力未核；无已证明容量/删除需求；不把删除文本当完整隐私擦除。",
+      "requirements": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "worker_refs": [
+        "ST-16"
+      ]
+    },
+    {
+      "id": "G-C-11",
+      "section": "C",
+      "source_lines": [
+        116
+      ],
+      "topic": "经验检索、反证与排除条件",
+      "original_ids": "OA-F11/F19/DP9/X9；OB-M3/L5；C-§6.2；G-F09",
+      "baseline_verdict": "成立",
+      "disposition": "部分采纳",
+      "baseline_assessment": "字面检索漏义、排除条件截断和反证遗漏风险成立。",
+      "r3_coverage": "R3 §7.2 已有严格 query、明确 discover、同组反证、采用前全文与当前叶。",
+      "action": "保留 issue/text 规范化及有界反证；不自动混入跨 task_kind 结果；输出超限减少项或引用全文，不能同时承诺任意 exclusions 全文和固定总量。",
+      "unverified": "12KB/代表槽配置需验证；同范围有反证不代表其结论必真。",
+      "requirements": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "worker_refs": []
+    },
+    {
+      "id": "G-C-12",
+      "section": "C",
+      "source_lines": [
+        117
+      ],
+      "topic": "Windows 编码与 Codex 兼容",
+      "original_ids": "G-F05/F06；OA-F20；C-§4",
+      "baseline_verdict": "部分成立",
+      "disposition": "部分采纳",
+      "baseline_assessment": "BOM、重复键、编码分支有静态及旧 Linux 注入证据；当前 Windows 实机全量通过未获原始日志。",
+      "r3_coverage": "R3 §9、§10 已覆盖严格 JSON、UTF-8、实际生效配置与目标宿主验证。",
+      "action": "保留机制与两技能实际加载核验；非零退出可能发生于写入之后，先读回再决定重放。",
+      "unverified": "不宣称扫清全部 Windows 落地问题；历史 Codex 限制不能泛化到现版。",
+      "requirements": [
+        "R5",
+        "R10"
+      ],
+      "worker_refs": [
+        "ST-17"
+      ]
+    },
+    {
+      "id": "G-C-13",
+      "section": "C",
+      "source_lines": [
+        118
+      ],
+      "topic": "双 Skill、轻重分流与路线锁定",
+      "original_ids": "OA-F8/DP12/X8；OB-M2a/M2b；C-§4；G-F06/候选4",
+      "baseline_verdict": "部分成立",
+      "disposition": "部分采纳",
+      "baseline_assessment": "单一可写状态、执行者角色边界合理；步数阈值和禁全部重评不由风险推出。",
+      "r3_coverage": "R3 §0、§2.1—2.2、§3.3/3.6—3.7 已按语义选择记录方式。",
+      "action": "可在实现时用两处最小接口说明；不采用<=3步/≥4批硬分档，不把 AWE 缩成只在开工/三种条件下使用。",
+      "unverified": "未改任一正式 Skill；保留合理方法判断和已授权内必要诊断。",
+      "requirements": [
+        "R1",
+        "R3",
+        "R9"
+      ],
+      "worker_refs": [
+        "ST-14"
+      ]
+    },
+    {
+      "id": "G-C-14",
+      "section": "C",
+      "source_lines": [
+        119
+      ],
+      "topic": "用户停点、取消、final 与上下文恢复",
+      "original_ids": "C-P0-4；OA-F10/F16/F22/DP6/DP10；OB-M1/M8/L1/L3；G-F10/候选1",
+      "baseline_verdict": "成立",
+      "disposition": "部分采纳",
+      "baseline_assessment": "真实停点、当前产物确认、停止与完成区别、恢复有效目标均有必要。",
+      "r3_coverage": "R3 §3.6、§4.4、§5.1 已覆盖。",
+      "action": "保留当前控制/确认版本及真实用户来源；取消重开不能只靠非空指令；final 覆盖原必要结果、未细化必需项与可读持久交付。",
+      "unverified": "NG 附录已承诺范围变化使 final 失效，不能说其完全未考虑；具体谓词须兑现全文。",
+      "requirements": [
+        "R2",
+        "R4",
+        "R6",
+        "R10"
+      ],
+      "worker_refs": [
+        "ST-10",
+        "ST-12",
+        "ST-15"
+      ]
+    },
+    {
+      "id": "G-C-15",
+      "section": "C",
+      "source_lines": [
+        120
+      ],
+      "topic": "宿主前置、验证运行、并行与输出预算",
+      "original_ids": "OA-U0 H1—H6；OB-M5；C-§9/P2；OA-F9/F14/F21/X4",
+      "baseline_verdict": "部分成立",
+      "disposition": "部分采纳",
+      "baseline_assessment": "宿主事实早核、紧凑投影及避免存储重写合理；否定一种 verify 建模不能消除在途验证问题。",
+      "r3_coverage": "R3 §4.3、§6、§10 已有验证身份、宿主前置和分层验证。",
+      "action": "保留真实验证对象/版本/运行/预算/回报；补清 H4—H6 的相应核验分配；硬字节限改为可展开视图；并行按写域/依赖。",
+      "unverified": "U0约15分钟无保证；所需宿主事实取决于当前恢复路径；不自动创建巡检。",
+      "requirements": [
+        "R3",
+        "R9",
+        "R10"
+      ],
+      "worker_refs": [
+        "ST-06",
+        "ST-15",
+        "ST-17"
+      ]
+    },
+    {
+      "id": "G-C-16",
+      "section": "C",
+      "source_lines": [
+        121
+      ],
+      "topic": "N-02 支线挤占、空改计划与范围越界",
+      "original_ids": "N-02；用户新增防跑偏问题1—4",
+      "baseline_verdict": "成立",
+      "disposition": "部分采纳",
+      "baseline_assessment": "相对原共同输入，结构与用途约束不足值得补充；该报告未见 R3，不称其误报。",
+      "r3_coverage": "R3 §3.3—3.7、§10 GD-01—GD-14 已全面覆盖目标/用途/检测/纠偏/恢复方向。",
+      "action": "吸收具体风险案例、暂存契约、足迹核查和正反例；不采纳未验证硬阈值、全历史 support 当前化或接纳标签代替实际进展。",
+      "unverified": "D-V1—D-V6 未运行；机械字段不能证明语义对齐。",
+      "requirements": [
+        "R1",
+        "R4",
+        "R5",
+        "R9"
+      ],
+      "worker_refs": [
+        "ST-13",
+        "ST-18"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "G-D-C1",
+      "section": "D.3",
+      "source_lines": [
+        173
+      ],
+      "original_id": "C1",
+      "topic": "版本化当前目标、边界与已排除路线",
+      "baseline_verdict": "成立",
+      "disposition": "采纳",
+      "r3_coverage": "R3 §3.3、§3.6 已有当前目标、有效用户变更与恢复核对。",
+      "action": "保留原要求来源与 AI 解释区分； rejected_routes 加适用条件、否决证据与可重启条件，不永久封死方法。",
+      "unverified": "源案例支持风险；成本极低/防住三类故障是待测预期。",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "requirements": [
+        "用户新增防跑偏要求",
+        "R9"
+      ]
+    },
+    {
+      "id": "G-D-C2",
+      "section": "D.3",
+      "source_lines": [
+        174
+      ],
+      "original_id": "C2",
+      "topic": "发现分界与零调查暂存",
+      "baseline_verdict": "部分成立",
+      "disposition": "部分采纳",
+      "r3_coverage": "R3 §3.3、§3.7 已允许可选想法进现有待办。",
+      "action": "仅对不影响当前必要结果的旁支，使用已有坐标记录；不为补笔记额外研究；旧缺陷若阻塞交付仍属当前必要工作。",
+      "unverified": "sidenote 原用途是用户明确暂存；issue 不是模型心理实验。",
+      "sources": [
+        "S6",
+        "S7"
+      ],
+      "requirements": [
+        "用户新增防跑偏要求",
+        "R9"
+      ]
+    },
+    {
+      "id": "G-D-C3",
+      "section": "D.3",
+      "source_lines": [
+        175
+      ],
+      "original_id": "C3",
+      "topic": "主辅分类、解锁关系与连续两项硬限",
+      "baseline_verdict": "部分成立",
+      "disposition": "部分采纳",
+      "r3_coverage": "R3 §3.3—3.5 已要求用途、为何现在、退出与返回条件。",
+      "action": "保留辅助用途和连续无实质进展信号；拒绝万能2项阈值与全历史未完成关系；第三项必要准备可在原授权/总预算内有据继续。",
+      "unverified": "D-V3只测1项必要准备；零误伤/完美区分未经实测。",
+      "sources": [],
+      "requirements": [
+        "用户新增防跑偏要求",
+        "R9"
+      ]
+    },
+    {
+      "id": "G-D-C4",
+      "section": "D.3",
+      "source_lines": [
+        176
+      ],
+      "original_id": "C4",
+      "topic": "连续空改计划限制",
+      "baseline_verdict": "部分成立",
+      "disposition": "部分采纳",
+      "r3_coverage": "R3 §3.4 已检查换名、重排而原问题不变。",
+      "action": "以实际新执行/新证据核对进展；计数只作信号；claim意图不算已执行；不在第三次必要修订时自动请用户。",
+      "unverified": "OpenClaw个案没有阈值对照；无5行/零开销的实测。",
+      "sources": [
+        "S4"
+      ],
+      "requirements": [
+        "用户新增防跑偏要求",
+        "R9"
+      ]
+    },
+    {
+      "id": "G-D-C5",
+      "section": "D.3",
+      "source_lines": [
+        177
+      ],
+      "original_id": "C5",
+      "topic": "范围足迹核对",
+      "baseline_verdict": "成立",
+      "disposition": "部分采纳",
+      "r3_coverage": "R3 §3.4、§4.3、§6.3 已有真实产物、范围和版本核对。",
+      "action": "文件任务用可信前后差异与写域比较，区分协调者/其他写者；模型自报 touched_paths 仅线索。研究用内容和证据贡献验收。",
+      "unverified": "路径内也可做无关工作；只读检索中途可能不可见。",
+      "sources": [],
+      "requirements": [
+        "用户新增防跑偏要求",
+        "R9"
+      ]
+    },
+    {
+      "id": "G-D-C6",
+      "section": "D.3",
+      "source_lines": [
+        178
+      ],
+      "original_id": "C6",
+      "topic": "跑偏后强制重开上下文",
+      "baseline_verdict": "部分成立",
+      "disposition": "部分采纳",
+      "r3_coverage": "R3 §3.5—3.6 与 C-02 允许有界纠偏、恢复与新上下文。",
+      "action": "重开作为重复偏离/原地纠偏无效/上下文不足时的候选；保留已确认输入与失败证据，先处理旧写者与未知效果，再选最小有效动作。",
+      "unverified": "论文未比较本项目repair与reset；D-V5尚未运行，不能先判reset唯一优解。",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "requirements": [
+        "用户新增防跑偏要求",
+        "R9"
+      ]
+    },
+    {
+      "id": "G-D-C7",
+      "section": "D.3",
+      "source_lines": [
+        179
+      ],
+      "original_id": "C7",
+      "topic": "固定每N步注入Todo",
+      "baseline_verdict": "部分成立",
+      "disposition": "不采纳",
+      "r3_coverage": "R3 §3.4 使用实际变化、可观察成果与批次边界，不默认定频注入。",
+      "action": "维持不默认新增机制；理由改为宿主能力与收益未证，保留长批次可观察时的中途核对。",
+      "unverified": "Cline弃用原因是新harness基准未见额外收益，不是所引issue证明小模型复读；边界提醒足够未证。",
+      "sources": [
+        "S3"
+      ],
+      "requirements": [
+        "用户新增防跑偏要求",
+        "R9"
+      ]
+    },
+    {
+      "id": "G-D-C8",
+      "section": "D.3",
+      "source_lines": [
+        180
+      ],
+      "original_id": "C8",
+      "topic": "常驻逐步LLM裁判",
+      "baseline_verdict": "证据不足",
+      "disposition": "暂缓",
+      "r3_coverage": "R3 §3.4 已允许争议/高代价时有界独立核验，无常驻监督器。",
+      "action": "暂缓新组件；用项目需要、真实可见性、部署和预算作理由，保留必要独立核验。",
+      "unverified": "ShadowMem不证明成本/时延必然倍增；也不证明脚本近零成本覆盖同等风险。",
+      "sources": [
+        "S5"
+      ],
+      "requirements": [
+        "用户新增防跑偏要求",
+        "R9"
+      ]
+    }
+  ],
+  "cross_cutting_findings": [
+    {
+      "id": "G-X-01",
+      "topic": "覆盖口径",
+      "assessment": "部分成立",
+      "disposition": "修正表述",
+      "reason": "主要问题编号覆盖；附录64合并行不等于原文全部编号逐项100%。OA五项A用例补充未独立索引，C§7的33历史裁定未逐编号映射。272旧表含作者派生定位标签，不能据此算漏审率。",
+      "source_lines": [
+        25,
+        483,
+        569
+      ],
+      "evidence": "workers/evidence_coverage.md",
+      "kind": "cross_cutting_not_independent_bug_count"
+    },
+    {
+      "id": "G-X-02",
+      "topic": "新增实测证据",
+      "assessment": "证据不足",
+      "disposition": "保留报告方自述",
+      "reason": "MV-01—03主要技术机制有源码/旧Linux证据；新Windows30次调用的预测、脚本、results.json只有不可取用的外部本地路径。没有把缺日志推成造假。",
+      "source_lines": [
+        31,
+        59,
+        598,
+        606
+      ],
+      "evidence": "workers/evidence_coverage.md",
+      "kind": "cross_cutting_not_independent_bug_count"
+    },
+    {
+      "id": "G-X-03",
+      "topic": "取消批次claim",
+      "assessment": "成立",
+      "disposition": "补齐守卫",
+      "reason": "B=cancelled_in_plan、任务active、无验收/尝试/前置且预算足时，eval=none满足!=valid，明列守卫缺活动范围。静态契约反例，非已运行bug。",
+      "source_lines": [
+        344,
+        348,
+        362,
+        374
+      ],
+      "evidence": "workers/state_review.md#st-07",
+      "kind": "cross_cutting_not_independent_bug_count"
+    },
+    {
+      "id": "G-X-04",
+      "topic": "已完成support误挡amend",
+      "assessment": "成立",
+      "disposition": "修改全量断言",
+      "reason": "S1解锁B1且B1 valid后，对无关B2 amend会因任何support指向未valid主线的断言被拒；应只核新增/待执行辅助项并保留历史用途。",
+      "source_lines": [
+        359
+      ],
+      "evidence": "workers/state_review.md#st-13",
+      "kind": "cross_cutting_not_independent_bug_count"
+    },
+    {
+      "id": "G-X-05",
+      "topic": "撤回、控制与增额重放",
+      "assessment": "部分成立",
+      "disposition": "兑现现有承诺",
+      "reason": "报告有revoke不伤新验收的承诺，末事件算法须与之合拢；真实旧resume出处不能覆盖后来的cancel；grant-repair须随同一请求幂等。",
+      "source_lines": [
+        345,
+        347,
+        378,
+        380
+      ],
+      "evidence": "workers/state_review.md#st-02",
+      "kind": "cross_cutting_not_independent_bug_count"
+    },
+    {
+      "id": "G-X-06",
+      "topic": "final语义",
+      "assessment": "部分成立",
+      "disposition": "沿用R3完整判定",
+      "reason": "报告附录已有范围变化使final失效，不能判完全遗漏；active-mainline遍历仍需落实原必要结果、未细化工作、版本覆盖和持久可读交付。",
+      "source_lines": [
+        364,
+        545
+      ],
+      "evidence": "workers/state_review.md#st-12",
+      "kind": "cross_cutting_not_independent_bug_count"
+    },
+    {
+      "id": "G-X-07",
+      "topic": "在途验证及原C逻辑键",
+      "assessment": "成立",
+      "disposition": "保留原问题/限定",
+      "reason": "OA F9是验证派出后中断恢复问题，不等于必须kind=verify；C P0-3原文仅对不可安全重复动作使用稳定键，不能概括为全面铺开后再否定。",
+      "source_lines": [
+        79,
+        120,
+        499
+      ],
+      "evidence": "workers/evidence_coverage.md",
+      "kind": "cross_cutting_not_independent_bug_count"
+    },
+    {
+      "id": "G-X-08",
+      "topic": "预算跨拆分及repair重放",
+      "assessment": "成立",
+      "disposition": "保留等价语义",
+      "reason": "新报告采纳C P1-2但未给拆到新batch后的投入继承与同repair请求重放等价守卫；不同证据字符串不能替代新事实或请求身份。",
+      "source_lines": [
+        113,
+        277,
+        281,
+        377,
+        548
+      ],
+      "evidence": "workers/evidence_coverage.md",
+      "kind": "cross_cutting_not_independent_bug_count"
+    },
+    {
+      "id": "G-X-09",
+      "topic": "经验迁移身份与查询边界",
+      "assessment": "部分成立",
+      "disposition": "保留R3限定",
+      "reason": "legacy:<root_id>缺稳定库命名空间；跨任务自动补足改变严格query语义；两个合法2000中文字符exclusions已约12KB，不计信封就挤满默认总限，需减项或全文引用。",
+      "source_lines": [
+        387,
+        394,
+        395
+      ],
+      "evidence": "R3 §7.2—7.3、§8",
+      "kind": "cross_cutting_not_independent_bug_count"
+    },
+    {
+      "id": "G-X-10",
+      "topic": "U0范围承诺",
+      "assessment": "部分成立",
+      "disposition": "明确分配",
+      "reason": "称采纳H1—H6，U0清单仅4项，未明确分配重叠巡检、两会话保存、新会话查询/停止旧worker；先测当前路径必需事实，不为凑清单自动创建外部活动。",
+      "source_lines": [
+        120,
+        414,
+        452,
+        508
+      ],
+      "evidence": "workers/evidence_coverage.md",
+      "kind": "cross_cutting_not_independent_bug_count"
+    },
+    {
+      "id": "G-X-11",
+      "topic": "量化与充分性措辞",
+      "assessment": "证据不足",
+      "disposition": "删除未测保证",
+      "reason": "100%、零误伤、成本极低、近零额外Token、15分钟、减少200/250行、增小于80行都不能当本项目验证结果；正文有待验证声明但不能抵消局部强保证。",
+      "source_lines": [
+        106,
+        114,
+        121,
+        175,
+        180,
+        414,
+        453
+      ],
+      "evidence": "workers/source_check.md",
+      "kind": "cross_cutting_not_independent_bug_count"
+    },
+    {
+      "id": "G-X-12",
+      "topic": "CLI数量",
+      "assessment": "成立",
+      "disposition": "口径更正",
+      "reason": "11表格行包含一行3入口，实际13个命令名（不重复计别名）；仅是编辑修正，不据此判断架构优劣。",
+      "source_lines": [
+        366,
+        370,
+        380
+      ],
+      "evidence": "workers/evidence_coverage.md",
+      "kind": "cross_cutting_not_independent_bug_count"
+    }
+  ],
+  "references": {
+    "NG": "inputs/Gemini_4_Carbon_High_四报告复核与防跑偏独立调研_20261203.md",
+    "R3": "baseline/统一升级方案_作者修订稿_PLAN-R3_20261203.md",
+    "R3_C": "baseline/PLAN-R3_有界一致性复核记录.md",
+    "original_reports": "原四报告的身份与路径见原交接包；定位核查见workers/evidence_coverage.md。",
+    "requirements": "R1—R10沿用Gemini报告映射，新增防跑偏要求以原交接包07为准；不生成新用户授权。"
+  },
+  "runtime_verification": {
+    "candidate_tests_run": false,
+    "new_windows_tests_run": false,
+    "GD_01_to_GD_14": "unrun inherited",
+    "DV_1_to_DV_6": "unrun external design",
+    "counterexamples": "static contract traces, not runtime reproduction"
+  },
+  "disposition_policy": "主张的问题判断与修法处置分开；采纳表示作者分析结论，不表示已修改PLAN-R3或正式Skill。拟写入的增量另存候选条款，待与Opus新增报告统一收敛。",
+  "preserved_C01": "证据不足只限制受影响动作/接纳；已有授权内有界补证与无影响工作可以继续。",
+  "preserved_C02": "必要隔离和最小修正后，可先执行有界纠偏/回归取得证据，再销项。"
+}

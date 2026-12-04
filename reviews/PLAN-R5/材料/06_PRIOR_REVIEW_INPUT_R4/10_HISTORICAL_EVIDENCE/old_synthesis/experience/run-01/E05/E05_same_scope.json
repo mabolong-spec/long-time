@@ -1,0 +1,28 @@
+{
+  "record_id": "corrected",
+  "issue_key": "issue",
+  "task_kind": "research",
+  "environment": "any",
+  "symptom": "合成案例：金额不一致",
+  "evidence": [
+    "fixture://observation"
+  ],
+  "cause": {
+    "status": "hypothesis",
+    "text": "合成原因假设"
+  },
+  "action": "合成本地动作",
+  "outcome": "更正结果",
+  "applicability": "只适用于明确列出的合成条件",
+  "exclusions": "不适用于真实项目或因果结论",
+  "proposal": "",
+  "validation": {
+    "status": "supported",
+    "evidence": [
+      "fixture://validation"
+    ]
+  },
+  "core_version": "1.0",
+  "tags": [],
+  "corrects": "old"
+}

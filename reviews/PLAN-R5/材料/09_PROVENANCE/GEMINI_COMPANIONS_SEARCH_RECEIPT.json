@@ -1,0 +1,26 @@
+{
+  "checked_at_client_date": "2026-12-04",
+  "timezone": "Asia/Shanghai",
+  "queries": [
+    {
+      "q": "\"PLAN-R4_只读核验回执_Gemini_20261203.json\"",
+      "search_title_only": true
+    },
+    {
+      "q": "\"PLAN-R4_逐项审查记录_Gemini_20261203.json\"",
+      "search_title_only": true
+    }
+  ],
+  "top_k": 10,
+  "exact_title_matches": [],
+  "returned_titles": [
+    "PLAN-R4_作者换代交接核验回执_20261203_R3.md",
+    "PLAN-R4_独立审核报告_Opus_20261203_逐项.json",
+    "PLAN-R4_GitHub提交后核验回执_20261203.md",
+    "PLAN-R4_GPT核验附件补收回执_20261204.md",
+    "PLAN-R4_独立审核报告_Gemini_20261203.md"
+  ],
+  "next_cursor": null,
+  "scope": "A title search of currently accessible attached/library files returned no exact filename matches. This is not proof that no original exists elsewhere. Both companions remain not received in the author's available evidence; declared hashes in the Gemini Markdown are not independently verified file identities.",
+  "no_companion_bytes_obtained": true
+}

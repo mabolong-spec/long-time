@@ -1,0 +1,125 @@
+{
+  "lines": 356,
+  "ranges": [
+    [
+      1,
+      75
+    ],
+    [
+      76,
+      170
+    ],
+    [
+      171,
+      248
+    ],
+    [
+      249,
+      356
+    ]
+  ],
+  "all_report_sections_and_appendix_read": true,
+  "display_truncation": false,
+  "current_R4_full_read": {
+    "lines": 452,
+    "ranges": [
+      [
+        1,
+        106
+      ],
+      [
+        107,
+        236
+      ],
+      [
+        237,
+        356
+      ],
+      [
+        357,
+        452
+      ]
+    ],
+    "display_truncation": false
+  },
+  "current_R5_full_read": {
+    "identity": {
+      "filename": "统一升级方案_作者修订稿_PLAN-R5_20261204.md",
+      "local_path": "/workspace/scratch/19e3068e0570/deliverables/统一升级方案_作者修订稿_PLAN-R5_20261204.md",
+      "bytes": 86487,
+      "sha256": "b35acee49f46accb5a7fc98933295b53797e192b4458d635a39d5337f3f2b183"
+    },
+    "lines": 551,
+    "ranges": [
+      [
+        1,
+        124
+      ],
+      [
+        125,
+        242
+      ],
+      [
+        243,
+        332
+      ],
+      [
+        333,
+        422
+      ],
+      [
+        423,
+        551
+      ]
+    ],
+    "full_read": true,
+    "display_truncation": false
+  },
+  "worker_receipts_full_read": [
+    {
+      "filename": "gem_001_005.md",
+      "local_path": "/workspace/scratch/19e3068e0570/work/ext_r4_01_threeway/gem_001_005.md",
+      "bytes": 14579,
+      "sha256": "8e982fa196d925ac64a416b74b21a51afad33c074da75ef78df7b9f74af1678c",
+      "full_read": true
+    },
+    {
+      "filename": "gem_002_003.md",
+      "local_path": "/workspace/scratch/19e3068e0570/work/ext_r4_01_threeway/gem_002_003.md",
+      "bytes": 23431,
+      "sha256": "c9e095019f6ac3e085634faa61cfa53804004b5f09aee347860cc20ad1c21020",
+      "full_read": true
+    },
+    {
+      "filename": "gem_004.md",
+      "local_path": "/workspace/scratch/19e3068e0570/work/ext_r4_01_threeway/gem_004.md",
+      "bytes": 28402,
+      "sha256": "883a1ac5d67eceeaf814a3afe96cce86a9bb493beba3a756fa5930b013e04b47",
+      "full_read": true
+    },
+    {
+      "filename": "r5_delta_sources.md",
+      "local_path": "/workspace/scratch/19e3068e0570/work/ext_r4_01_threeway/r5_delta_sources.md",
+      "bytes": 1589,
+      "sha256": "eb879393209987dd30a2249cebd51bfc36970051222ddb2624501700133f61f1",
+      "full_read": true
+    },
+    {
+      "filename": "r5_delta_guards.md",
+      "local_path": "/workspace/scratch/19e3068e0570/work/ext_r4_01_threeway/r5_delta_guards.md",
+      "bytes": 2265,
+      "sha256": "1f96670f3ba45d6f423e8526fb0c9d137083ec39865684aa8b9dcc99b1e5feaf",
+      "full_read": true
+    },
+    {
+      "filename": "r5_delta_io.md",
+      "local_path": "/workspace/scratch/19e3068e0570/work/ext_r4_01_threeway/r5_delta_io.md",
+      "bytes": 927,
+      "sha256": "fcc5ca0619e248114dbd9d15f324506343f8a1cd5323518b1c330d47f1331987",
+      "full_read": true
+    }
+  ],
+  "historical_reading": "GPT/Opus and GPO full reading retained from prior activity; 272 historical dispositions and all historical source URLs not reaudited.",
+  "truncated_attempts_not_counted": "Any oversized combined outputs were not used to claim additional full reading; material receipt ranges were retrieved separately without truncation.",
+  "product_or_historical_script_execution": false
+}

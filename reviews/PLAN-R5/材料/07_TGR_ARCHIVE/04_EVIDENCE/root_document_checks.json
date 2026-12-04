@@ -1,0 +1,184 @@
+{
+  "id": "TGR-01-DOCUMENT-CHECK",
+  "checked_at": "2026-12-04T01:43:18+08:00",
+  "scope": "Author-created deliverable identity, reconstruction, trace coverage and bounded design integration only; not candidate/product execution.",
+  "checks": [
+    {
+      "name": "frozen_R4_identity_unchanged",
+      "passed": true,
+      "identity": {
+        "filename": "统一升级方案_作者修订稿_PLAN-R4_20261203.md",
+        "local_path": "/workspace/scratch/19e3068e0570/baseline/handoff_R3/current/author/统一升级方案_作者修订稿_PLAN-R4_20261203.md",
+        "bytes": 63815,
+        "sha256": "28cd40382b156614231e32f0b47f3c5d4e88766f68304f2c77a98b3dd4119334"
+      }
+    },
+    {
+      "name": "34_exact_changes_reconstruct_R5_bytes",
+      "passed": true,
+      "changes": 34
+    },
+    {
+      "name": "unified_diff_exactly_matches_R4_to_R5",
+      "passed": true
+    },
+    {
+      "name": "complete_sections_0_to_14_and_GD01_to_GD18_present",
+      "passed": true
+    },
+    {
+      "name": "all_12_unique_numbered_opinions_in_full_design_report_and_index",
+      "passed": true
+    },
+    {
+      "name": "five_input_and_five_prior_author_files_unchanged",
+      "passed": true,
+      "files": [
+        {
+          "filename": "PLAN-R4_独立审核报告_GPT_20261203(1).md",
+          "local_path": "/workspace/scratch/19e3068e0570/upload/PLAN-R4_独立审核报告_GPT_20261203(1).md",
+          "bytes": 45757,
+          "sha256": "04989e3aaf7605f9eb3d5230bf1896826b07b2831d42fa2b08d3dee69b14954c"
+        },
+        {
+          "filename": "PLAN-R4_独立审核报告_Opus_20261203.md",
+          "local_path": "/workspace/scratch/19e3068e0570/upload/PLAN-R4_独立审核报告_Opus_20261203.md",
+          "bytes": 54157,
+          "sha256": "e786abc0d0edea7cd3bde4ea510a7b0a1245c18299079cfb0331a639cdb11cba"
+        },
+        {
+          "filename": "PLAN-R4_独立审核报告_Opus_20261203_逐项.json",
+          "local_path": "/workspace/scratch/19e3068e0570/upload/PLAN-R4_独立审核报告_Opus_20261203_逐项.json",
+          "bytes": 6836,
+          "sha256": "fead3e36b27ad76c60e7f4af0d029eefd7fe7b72aac3b315e907b26fd1e0e3a2"
+        },
+        {
+          "filename": "PLAN-R4_GPT审核核验附件_20261203(2).zip",
+          "local_path": "/workspace/scratch/19e3068e0570/upload/PLAN-R4_GPT审核核验附件_20261203(2).zip",
+          "bytes": 94813,
+          "sha256": "d47500cb68b939776f5c043fa718d7e7302bf32a13ad92c40e1c089939aefd8e"
+        },
+        {
+          "filename": "PLAN-R4_独立审核报告_Gemini_20261203.md",
+          "local_path": "/workspace/scratch/19e3068e0570/upload/PLAN-R4_独立审核报告_Gemini_20261203.md",
+          "bytes": 81461,
+          "sha256": "44a4d071fef8d3d0c1df02a5bd01bbbe7bb84790703c507c40888d478d6d16ad"
+        },
+        {
+          "filename": "PLAN-R4_GPT与Opus本轮报告_作者裁定_GPO-01_20261204.md",
+          "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_GPT与Opus本轮报告_作者裁定_GPO-01_20261204.md",
+          "bytes": 21608,
+          "sha256": "66b98ce4a5065ddd8eb8bf354469d92a36501fbcf3287e75fef9ef60cb5c0179"
+        },
+        {
+          "filename": "PLAN-R4_拟合入修订条款_GPO-01_20261204.md",
+          "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_拟合入修订条款_GPO-01_20261204.md",
+          "bytes": 11633,
+          "sha256": "dac05a9c3a2db5b063abc86f87c3025f9c3a7a06ce3dfae856e8921f0ce57b9d"
+        },
+        {
+          "filename": "PLAN-R4_EXT-R4-01_作者逐项处置_GPO-01_20261204.json",
+          "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_EXT-R4-01_作者逐项处置_GPO-01_20261204.json",
+          "bytes": 23551,
+          "sha256": "2337401a304381073ef6e7d1eca5f59b2e39dc182729f83986273c5976fd54ed"
+        },
+        {
+          "filename": "PLAN-R4_GPT核验附件补收回执_20261204.md",
+          "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_GPT核验附件补收回执_20261204.md",
+          "bytes": 4195,
+          "sha256": "73489a5f0d74a2d9c186b08780cc966ec30120f204e48e8e9a9ae0763c46c14c"
+        },
+        {
+          "filename": "PLAN-R4_GPT核验附件补收记录_20261204.json",
+          "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_GPT核验附件补收记录_20261204.json",
+          "bytes": 18351,
+          "sha256": "c3a1b8059bdef8a2ee3057dd1a80fd68063bbebcd56993a1eb517d095e36be73"
+        }
+      ]
+    },
+    {
+      "name": "canonical_R4_input_zip_unchanged",
+      "passed": true,
+      "identity": {
+        "filename": "PLAN-R4_三方独立审核完整输入包_EXT-R4-01_20261203.zip",
+        "local_path": "/workspace/scratch/19e3068e0570/baseline/handoff_R3/archive/outgoing_deliverables/PLAN-R4_三方独立审核完整输入包_EXT-R4-01_20261203.zip",
+        "bytes": 1450108,
+        "sha256": "454439e0587bae9f9d3f25e236a973749cf1d9c28f0b6e945224346cb2f5b968"
+      }
+    },
+    {
+      "name": "strict_JSON_UTF8_and_heading_spacing",
+      "passed": true
+    },
+    {
+      "name": "three_bounded_delta_receipts_for_exact_final_design_identity",
+      "passed": true,
+      "receipts": [
+        {
+          "filename": "r5_delta_sources.md",
+          "local_path": "/workspace/scratch/19e3068e0570/work/ext_r4_01_threeway/r5_delta_sources.md",
+          "bytes": 1589,
+          "sha256": "eb879393209987dd30a2249cebd51bfc36970051222ddb2624501700133f61f1"
+        },
+        {
+          "filename": "r5_delta_guards.md",
+          "local_path": "/workspace/scratch/19e3068e0570/work/ext_r4_01_threeway/r5_delta_guards.md",
+          "bytes": 2265,
+          "sha256": "1f96670f3ba45d6f423e8526fb0c9d137083ec39865684aa8b9dcc99b1e5feaf"
+        },
+        {
+          "filename": "r5_delta_io.md",
+          "local_path": "/workspace/scratch/19e3068e0570/work/ext_r4_01_threeway/r5_delta_io.md",
+          "bytes": 927,
+          "sha256": "fcc5ca0619e248114dbd9d15f324506343f8a1cd5323518b1c330d47f1331987"
+        }
+      ]
+    },
+    {
+      "name": "root_full_read_and_semantic_acceptance",
+      "passed": true,
+      "basis": "Root fully read R5 and all six worker receipts; verified source/authorization, default budget, C-01/C-02, request identity/IO and final completion boundaries against original R4 and GPO. This is a bounded design assessment, not a proof of runtime behavior."
+    },
+    {
+      "name": "formal_versions_unrun_validation_and_process_gaps_not_overstated",
+      "passed": true
+    }
+  ],
+  "deliverables": [
+    {
+      "filename": "统一升级方案_作者修订稿_PLAN-R5_20261204.md",
+      "local_path": "/workspace/scratch/19e3068e0570/deliverables/统一升级方案_作者修订稿_PLAN-R5_20261204.md",
+      "bytes": 86487,
+      "sha256": "b35acee49f46accb5a7fc98933295b53797e192b4458d635a39d5337f3f2b183"
+    },
+    {
+      "filename": "PLAN-R4_三方审核综合裁定_TGR-01_20261204.md",
+      "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_三方审核综合裁定_TGR-01_20261204.md",
+      "bytes": 25585,
+      "sha256": "bc0ef03faca15152eb3e353863c544c117aaed944aabafedb96b20af90c228a8"
+    },
+    {
+      "filename": "PLAN-R5_三方意见处置与验证映射_TGR-01_20261204.json",
+      "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R5_三方意见处置与验证映射_TGR-01_20261204.json",
+      "bytes": 61367,
+      "sha256": "e9c3c743f96355846a17db253b9ca66144b5726f8ddf64049c808d578bf74d4f"
+    },
+    {
+      "filename": "PLAN-R4_to_PLAN-R5_20261204.diff",
+      "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_to_PLAN-R5_20261204.diff",
+      "bytes": 55811,
+      "sha256": "bcaf44cc90aa7798e147c0e1639f168748ae1d1fcae417d2d061a68e6fdf4859"
+    }
+  ],
+  "document_size_change": {
+    "R4_bytes": 63815,
+    "R5_bytes": 86487,
+    "increase_bytes": 22672,
+    "reference_design_not_runtime_prompt": true,
+    "net_runtime_cost_improvement_measured": false
+  },
+  "product_runtime_tests_run": 0,
+  "historical_scripts_run": 0,
+  "U1_U5_started": false,
+  "stop": "Bounded checks sufficient; no additional optional full review or testing."
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "path": "/workspace/scratch/3d7661f5293b/long_task_handoff_20261203/source_snapshots/continue-long-tasks/scripts/task_state.py",
+    "sha256": "4df596e54c1f1ba3291547f757a9c2528cf57242e8cc4d6610490bfa5c6692e2",
+    "matches_before": true
+  },
+  {
+    "path": "/workspace/scratch/3d7661f5293b/long_task_handoff_20261203/source_snapshots/continue-long-tasks/scripts/experience.py",
+    "sha256": "790919f4f1be1718b13567dd32c4ceada3f495c0667830733d548f45b80bf974",
+    "matches_before": true
+  },
+  {
+    "path": "/workspace/scratch/3d7661f5293b/long_task_handoff_20261203/source_snapshots/continue-long-tasks/memory/experience.json",
+    "sha256": "20d4b0f1173e411e5a3d1ccaa77461870a26d38a336a51820cbd632a9353097a",
+    "matches_before": true
+  },
+  {
+    "path": "/workspace/scratch/3d7661f5293b/upload/long_task_1.1_independent_design_review.md",
+    "bytes": 97420,
+    "lines": 670,
+    "sha256": "f259bd2a3d22374398fad544c60ebd5985b744e5ce8f04d2b2a5a5b4274d46a2"
+  }
+]

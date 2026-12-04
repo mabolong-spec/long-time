@@ -1,0 +1,117 @@
+{
+  "schema_version": 2,
+  "revision": 4,
+  "plan_revision": 2,
+  "task_id": "proj-2026-001",
+  "task_control": {
+    "status": "active",
+    "updated_at": "2026-12-03T00:00:00+00:00",
+    "reason": "initial",
+    "user_instruction_ref": null
+  },
+  "core_digest": "sha256-of-SKILL-references-and-scripts",
+  "created_at": "2026-12-03T00:00:00+00:00",
+  "updated_at": "2026-12-03T00:10:00+00:00",
+  "plan": {
+    "goal": "项目总体可核验目标",
+    "constraints": [
+      "全局硬约束"
+    ],
+    "authorization": [
+      "已有明确授权范围"
+    ],
+    "core_version": "1.1",
+    "plan_ref": "state-self-contained",
+    "runtime": {
+      "dispatch_mode": "subagent",
+      "worker_query_scope": "same_session",
+      "wake_mode": "session_goal",
+      "state_store": "持久化状态文件绝对或项目相对路径"
+    },
+    "budgets": {
+      "max_work_attempts_per_batch": 3,
+      "max_dispatch_rejections_per_batch": 5
+    },
+    "batches": [
+      {
+        "id": "B1",
+        "spec_version": 1,
+        "status": "active_plan",
+        "depends_on": [],
+        "objective": "批次目标",
+        "inputs": [
+          "输入路径"
+        ],
+        "outputs": [
+          "src/app.py"
+        ],
+        "criteria": [
+          {
+            "id": "C1",
+            "text": "可核验通过标准"
+          }
+        ],
+        "max_work_attempts": null
+      }
+    ]
+  },
+  "plan_history": [
+    {
+      "plan_revision": 2,
+      "at": "2026-12-03T00:05:00+00:00",
+      "reason": "补充边界条件验收",
+      "evidence": "B3 联调发现空输入未覆盖",
+      "changes_summary": [
+        "B1.spec_version 1 -> 2"
+      ]
+    }
+  ],
+  "batches": {
+    "B1": {
+      "status": "completed",
+      "spec_history": [],
+      "acceptance": {
+        "acceptance_id": "acc-uuid",
+        "status": "valid",
+        "origin": "verified",
+        "attempt_id": "att-uuid",
+        "spec_version": 1,
+        "spec_digest": "sha256...",
+        "input_acceptances": {},
+        "artifact_snapshots": [
+          {
+            "path": "src/app.py",
+            "sha256": "abc...",
+            "bytes": 1240
+          }
+        ],
+        "verified_at": "2026-12-03T00:08:00+00:00",
+        "evidence": "pytest 12 passed"
+      },
+      "acceptance_changes": [],
+      "attempts": [
+        {
+          "id": "att-uuid",
+          "dispatch_key": "att-uuid",
+          "spec_version": 1,
+          "spec_digest": "sha256...",
+          "input_acceptances": {},
+          "status": "completed",
+          "observation": {
+            "state": "quiescent",
+            "source": "finish_receipt",
+            "observed_at": "2026-12-03T00:08:00+00:00"
+          },
+          "worker": "worker-id-or-inline",
+          "claimed_at": "...",
+          "bound_at": "...",
+          "finished_at": "...",
+          "retry_evidence": null,
+          "receipt_open": false,
+          "resolutions": [],
+          "receipts": []
+        }
+      ]
+    }
+  }
+}

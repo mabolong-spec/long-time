@@ -1,0 +1,56 @@
+{
+  "prepared_at": "2026-12-04T02:22:23+08:00",
+  "review_round": "EXT-R5-01",
+  "current_design": {
+    "filename": "统一升级方案_作者修订稿_PLAN-R5_20261204.md",
+    "bytes": 86487,
+    "sha256": "b35acee49f46accb5a7fc98933295b53797e192b4458d635a39d5337f3f2b183"
+  },
+  "source_archives": [
+    {
+      "filename": "PLAN-R5_完整方案与三方综合复核资料_TGR-01_20261204.zip",
+      "bytes": 1818133,
+      "sha256": "2c9cdb4b69d91eb249ce2d2e33b69cad6c569c06be1f0d86f052f74123d24f5b",
+      "canonical_expanded_root": "07_TGR_ARCHIVE",
+      "library_file_id": "libfile_fde3_f-a61a9c0e79a88191bdd7037fdf3cec4d_b09ab0a729cc8191aee68bd7ab923e80"
+    },
+    {
+      "filename": "PLAN-R4_两报告作者复核资料_GPO-01_20261204.zip",
+      "bytes": 1494727,
+      "sha256": "d208cdc5999bc2bc82e1261acf0f636c1bef9af3b25bac2d132a478ac342d6b9",
+      "canonical_expanded_root": "08_GPO_ARCHIVE",
+      "library_file_id": "libfile_fde3_f-8dc16083fdbc8191857dda651ec47d81_b09ab0a729cc8191aee68bd7ab923e80"
+    },
+    {
+      "filename": "PLAN-R4_GPT审核核验附件_20261203(2).zip",
+      "bytes": 94813,
+      "sha256": "d47500cb68b939776f5c043fa718d7e7302bf32a13ad92c40e1c089939aefd8e",
+      "canonical_expanded_root": "04_R4_EXTERNAL_REPORTS/GPT_VERIFICATION_ANNEX"
+    }
+  ],
+  "original_handoff": {
+    "filename": "PLAN-R4-handoff(1).zip",
+    "bytes": 62674422,
+    "sha256": "1a03e6c87bdb8c255d082c565a5dd9abd6e8f20220ab7402735b8185f702ccc5",
+    "library_file_id": "libfile_fde3_f-7be4709197cc8191a6c7add88df67eb7_b09ab0a729cc8191aee68bd7ab923e80",
+    "scope": "Historical complete handoff; canonical R4 review dependencies are included here. The 62MB outer handoff archive itself and unrelated duplicate delivery wrappers are not claimed to be included."
+  },
+  "frozen_author_state_snapshot": {
+    "source_version": 12,
+    "sole_writable_state_library_file_id": "libfile_fde3_f-08509a2f9ab48191b1ae7dd0dec39abb_b09ab0a729cc8191aee68bd7ab923e80",
+    "copied_file": "09_PROVENANCE/AUTHOR_STATE_AT_R5_FREEZE.json",
+    "read_only": true
+  },
+  "not_received": [
+    {
+      "filename": "PLAN-R4_只读核验回执_Gemini_20261203.json",
+      "declared_bytes": 3023,
+      "declared_sha256": "8b861a49ac2b8f51843ea15388bd515a233f054c3a8f05c39357df10b071febb"
+    },
+    {
+      "filename": "PLAN-R4_逐项审查记录_Gemini_20261203.json",
+      "declared_bytes": 15554,
+      "declared_sha256": "7c933c22a6fdb5307b289f960b721be3ef53028586e05f968ef11b17a483e6fb"
+    }
+  ]
+}

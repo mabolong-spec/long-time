@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-04",
+  "timezone": "Asia/Shanghai",
+  "purpose": "Bounded verification of R4-GEM-004 platform claims",
+  "sources": [
+    {
+      "repository": "python/cpython",
+      "ref": "v3.13.0",
+      "path": "Lib/genericpath.py",
+      "range": [
+        121,
+        126
+      ],
+      "method": "GitHub connector read-only fetch_file",
+      "blob_sha": "ba7b0a13c7f81d036d63dee626911ae48e7b7c93",
+      "url": "https://github.com/python/cpython/blob/v3.13.0/Lib/genericpath.py",
+      "finding": "samestat compares st_ino and st_dev only.",
+      "root_direct_read": true,
+      "executed": false
+    },
+    {
+      "repository": "python/cpython",
+      "ref": "v3.13.0",
+      "path": "Modules/posixmodule.c",
+      "range": [
+        5793,
+        5831
+      ],
+      "method": "GitHub connector read-only fetch_file",
+      "blob_sha": "51e34b5f4b74fc1d7a7ea405fb797d0dd390e4f4",
+      "url": "https://github.com/python/cpython/blob/v3.13.0/Modules/posixmodule.c",
+      "finding": "Windows internal_rename calls MoveFileExW; replace selects MOVEFILE_REPLACE_EXISTING.",
+      "root_direct_read": true,
+      "executed": false
+    },
+    {
+      "repository": "python/cpython",
+      "ref": "v3.13.0",
+      "path": "Modules/posixmodule.c",
+      "range": [
+        5907,
+        5912
+      ],
+      "method": "GitHub connector read-only fetch_file",
+      "blob_sha": "51e34b5f4b74fc1d7a7ea405fb797d0dd390e4f4",
+      "url": "https://github.com/python/cpython/blob/v3.13.0/Modules/posixmodule.c",
+      "finding": "os_replace_impl selects internal_rename(..., 1).",
+      "root_direct_read": true,
+      "executed": false
+    },
+    {
+      "repository": "python/cpython",
+      "ref": "v3.13.0",
+      "path": "Modules/_io/fileio.c",
+      "range": [
+        381,
+        411
+      ],
+      "method": "GitHub connector read-only fetch_file",
+      "blob_sha": "b5129ffcbffdcf512086764f38cb3712e89cd882",
+      "url": "https://github.com/python/cpython/blob/v3.13.0/Modules/_io/fileio.c",
+      "finding": "Windows default FileIO opener uses _wopen.",
+      "root_direct_read": true,
+      "executed": false
+    },
+    {
+      "repository": "python/cpython",
+      "ref": "v3.13.0",
+      "path": "PC/errmap.h",
+      "range": [
+        76,
+        106
+      ],
+      "method": "GitHub connector read-only fetch_file",
+      "blob_sha": "a064ecb80b1ed93112ad9c275b6ac4037e7de423",
+      "url": "https://github.com/python/cpython/blob/v3.13.0/PC/errmap.h",
+      "finding": "Several Windows errors, including 5, 32 and 33, map to EACCES; PermissionError alone does not identify a transient sharing conflict.",
+      "root_direct_read": true,
+      "executed": false
+    },
+    {
+      "url": "https://docs.python.org/3.13/library/tempfile.html",
+      "ref": "turn644121102view0",
+      "scope": "NamedTemporaryFile Windows reopening/delete-access conditions, lines 39–49",
+      "root_direct_read": true,
+      "finding": "Documented example identifies builtin open handles as not sharing delete access; close such handles before deletion. This supports a conditional sharing conflict, not its rate or the user's actual environment."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/windows/win32/api/fileapi/nf-fileapi-createfilew",
+      "ref": "turn644121102view1",
+      "scope": "dwShareMode and FILE_SHARE_DELETE, lines 66–93",
+      "root_direct_read": true,
+      "finding": "Sharing conditions remain while handles are open; delete access also covers rename, and incompatible sharing can fail."
+    }
+  ],
+  "failed_methods": [
+    "GitHub web page opens for genericpath.py and posixmodule.c failed; no web-text reading claimed for those URLs."
+  ],
+  "limits": [
+    "CPython v3.13.0 source and currently retrieved 3.13 documentation are evidence for these implementations, not an exact match to an unprobed user Windows environment.",
+    "No local Windows execution, filesystem reproduction, antivirus measurements, or attachment scripts executed.",
+    "No claimed universal exFAT zero inode or frequent ext4 inode reuse."
+  ]
+}

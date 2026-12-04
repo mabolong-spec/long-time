@@ -1,0 +1,104 @@
+{
+  "review_id": "OSR-20261203-01",
+  "date": "2026-12-03",
+  "timezone": "Asia/Shanghai",
+  "coordinator": "/root",
+  "purpose": "Targeted primary-source validation for material new claims, not repeat of all historical research",
+  "sources": [
+    {
+      "id": "ROOT-O-01",
+      "url": "https://metr.org/blog/2025-06-05-recent-reward-hacking/",
+      "refs": [
+        "turn550895365view0"
+      ],
+      "read_scope": "Introduction and public example descriptions, lines 37–108; no complete linked trajectories rerun.",
+      "result": "Supports protecting validation basis and checking actual execution; file hashes alone do not exclude runtime evaluation bypass; no general prevalence inference."
+    },
+    {
+      "id": "ROOT-O-02",
+      "url": "https://arxiv.org/abs/2610.29869",
+      "refs": [
+        "turn550895365view1"
+      ],
+      "read_scope": "Metadata and complete abstract only.",
+      "result": "Supports preserving actual message provenance across compression; source.type=user self-label is not authentication; full paper/attacks not reproduced."
+    },
+    {
+      "id": "ROOT-O-03",
+      "url": "https://factory.com/articles/long-running-coding-agent-control",
+      "refs": [
+        "turn550895365view3"
+      ],
+      "read_scope": "Article main text and FAQ.",
+      "result": "Engineering account supports observable contracts and closeout against requirements; not a controlled evaluation of this project's policy."
+    },
+    {
+      "id": "ROOT-O-04",
+      "url": "https://arxiv.org/html/2412.16682v1",
+      "refs": [
+        "turn894466400view0",
+        "turn181469029view0",
+        "turn181469029view1",
+        "turn181469029view2"
+      ],
+      "read_scope": "Abstract, metrics, Table 2, nearby results and limitations; not full experimental reproduction.",
+      "result": "Task Shield utility claim in Opus corrected. GPT-4o clean utility 69.07→73.20, attacked utility 50.08→69.79, mini clean utility 68.04 unchanged; computation overhead is distinct from task utility."
+    },
+    {
+      "id": "ROOT-O-05",
+      "url": "https://arxiv.org/html/2509.09677v3",
+      "refs": [
+        "turn894466400view1",
+        "turn138462120view0"
+      ],
+      "read_scope": "Versioned abstract and Appendix C/E relevant passages (319–345), plus surrounding setting.",
+      "result": "Thinking mitigates self-conditioning; self-verification mixed; sliding window advantage conditional on Markov task; no universal batch granularity. Does not validate summary-only handoff or fixed reset threshold."
+    },
+    {
+      "id": "ROOT-O-06",
+      "url": "https://arxiv.org/html/2411.04468v1",
+      "refs": [
+        "turn138462120view1"
+      ],
+      "read_scope": "Section 4.1 lines 122–159, with truncated initial output replaced by cached complete bounded text.",
+      "result": "Counter measures looping or no forward progress; outer replanning when counter exceeds 2, not second ordinary correction. Configurable termination remains."
+    },
+    {
+      "id": "ROOT-O-07",
+      "url": "https://github.com/zhangyh0426/PulseAgent/blob/ad3015bd5bb2f3dda40bd1d0e5de19af25b1ee39/src/pulse_agent/policy.py",
+      "refs": [],
+      "read_scope": "Web access failed, then official GitHub read-only connector fetched lines 75–155 at fixed commit.",
+      "commit": "ad3015bd5bb2f3dda40bd1d0e5de19af25b1ee39",
+      "blob_sha": "8ed0869e233d7f56e37acc888296e0695eb4660a",
+      "result": "ack_replan validates latest pending guidance/constraints event then hashes current plan and saves acknowledgment. It does not in this function require a changed plan or semantic incorporation. No runtime test."
+    },
+    {
+      "id": "ROOT-O-08",
+      "url": "https://github.com/lidangzzz/goal-driven/blob/main/readme_cn.md",
+      "refs": [
+        "turn138462120view3",
+        "turn405837468view0"
+      ],
+      "read_scope": "Rendered README body lines 168–261, including completion stop and stronger manual-stop wording.",
+      "result": "Has explicit criteria-achieved exit and conflicting strong persistence phrasing; no time/token cap. Five-minute template text is not scheduler proof."
+    }
+  ],
+  "failed_or_partial": [
+    {
+      "id": "S07",
+      "scope": "Worker attempted arXiv first-party body but failed; root did not independently verify reported 56.7→22.0."
+    },
+    {
+      "id": "S13",
+      "url": "https://arxiv.org/abs/2610.41803",
+      "root_ref": "turn550895365view2",
+      "root_status": "Direct open failed. Worker obtained primary-domain indexed abstract only, not full text. Not decisive for conclusions."
+    }
+  ],
+  "limitations": [
+    "Not all 38 sources reread",
+    "Worker QwenPaw selected PR diff accepted as bounded support, root did not independently audit all files",
+    "No paper experiments, external repositories or candidate code executed",
+    "R3 and GSR prior source receipts are reused with provenance"
+  ]
+}

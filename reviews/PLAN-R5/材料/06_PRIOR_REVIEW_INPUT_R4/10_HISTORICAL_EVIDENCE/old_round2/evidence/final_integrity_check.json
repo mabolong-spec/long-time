@@ -1,0 +1,1054 @@
+{
+  "check": "pre_delivery_baseline_integrity",
+  "date": "2026-12-03",
+  "manifest_entries": 141,
+  "passed": 141,
+  "missing": [],
+  "extra_files": [],
+  "source_snapshot_count": 17,
+  "review_document_count": 9,
+  "files": [
+    {
+      "path": "00_START_HERE.md",
+      "exists": true,
+      "bytes": 2800,
+      "sha256": "c876aa841fa2b44ce9b0cd3f4fd99e948f68cd2d3a4dcaa149b757d4ee9c76f9",
+      "passed": true
+    },
+    {
+      "path": "01_TASK_STATE.md",
+      "exists": true,
+      "bytes": 8901,
+      "sha256": "1d0f61c790ff53fc6bad85f7e9be6edb10e65f0a88c1c5d6a7633546837bdde6",
+      "passed": true
+    },
+    {
+      "path": "02_DECISIONS.md",
+      "exists": true,
+      "bytes": 5631,
+      "sha256": "9513a26b2f381a992967186d3af6b3baf9b2a66ef945b8d4e7b99f6df2d75ee1",
+      "passed": true
+    },
+    {
+      "path": "03_FILE_MAP.md",
+      "exists": true,
+      "bytes": 4553,
+      "sha256": "d30b9518ddaee111b0e78b5af37ffbdd44d58473952f52bf96114847dd4ef319",
+      "passed": true
+    },
+    {
+      "path": "04_RECEPTION_CHECK.md",
+      "exists": true,
+      "bytes": 2713,
+      "sha256": "31805da8c1148fabef6311c40f1e319f65cf0480930254269e71dcb78e77e631",
+      "passed": true
+    },
+    {
+      "path": "05_LIMITS_AND_HISTORY.md",
+      "exists": true,
+      "bytes": 5896,
+      "sha256": "6900b46b8da6eb7b3235f1521c810e17f007adb4d59ebff0ca0c70058eb5409f",
+      "passed": true
+    },
+    {
+      "path": "06_NEW_CHAT_PROMPT.txt",
+      "exists": true,
+      "bytes": 3120,
+      "sha256": "80b5ab2aa1798f99a3b5f4e1568ccac3f53ea09c2ba9045e428551574214ab5d",
+      "passed": true
+    },
+    {
+      "path": "07_USER_REQUIREMENTS.md",
+      "exists": true,
+      "bytes": 5502,
+      "sha256": "d2fdaaa0f86f76a8fe61b85f3dafcda4d1ea21c844efb40793578dff1af81fd8",
+      "passed": true
+    },
+    {
+      "path": "08_REVIEW_PROMPT_SCOPE.md",
+      "exists": true,
+      "bytes": 2597,
+      "sha256": "1ae9f9bb60fff3ae5a4911f54578ca5fca3b2af5487b0306155c54b9ec93d325",
+      "passed": true
+    },
+    {
+      "path": "archive/long_task_review_20261202.zip",
+      "exists": true,
+      "bytes": 216174,
+      "sha256": "7d8136305adcd5f6446720d3cb386c94379965f8bc1eac768a6042254daf5287",
+      "passed": true
+    },
+    {
+      "path": "archive/material_identities.json",
+      "exists": true,
+      "bytes": 6811,
+      "sha256": "6168ca46537cc96d61041ebccb2a335066892dff2ec25a9511e9dc813dc11f60",
+      "passed": true
+    },
+    {
+      "path": "checks/content_review.md",
+      "exists": true,
+      "bytes": 14249,
+      "sha256": "6a81f39244e2e6d8fa494599050a51ecb008ef9edd6b26d2f1e1251c2d6276a9",
+      "passed": true
+    },
+    {
+      "path": "checks/current_sources.json",
+      "exists": true,
+      "bytes": 25249,
+      "sha256": "8c25cfdb17df46323e22dab6724e8232ec117cdbe09c9fa4937892b6e2111a6e",
+      "passed": true
+    },
+    {
+      "path": "checks/receiver_rehearsal.md",
+      "exists": true,
+      "bytes": 21208,
+      "sha256": "663ce75d07cfa651e25f6ac690580faab37e34b9055ad6e5b8f057746d3a0b1d",
+      "passed": true
+    },
+    {
+      "path": "checks/source_verification.md",
+      "exists": true,
+      "bytes": 6598,
+      "sha256": "24cc285f18e13a1d10ccdbca80ce4ec671a11df3006fb22e6c4ccab90fe13e3a",
+      "passed": true
+    },
+    {
+      "path": "project_archive/audit_helpers/build_review.py",
+      "exists": true,
+      "bytes": 18991,
+      "sha256": "0efb49b58e2487c1e7c666ec8156e36f93f7a5206cf11a554efee236ec169762",
+      "passed": true
+    },
+    {
+      "path": "project_archive/audit_helpers/revision_baseline.json",
+      "exists": true,
+      "bytes": 123,
+      "sha256": "2af9ace53ec1c7a5c289492f71331867ace83f52e4e10b18f89ce829d8a9cacc",
+      "passed": true
+    },
+    {
+      "path": "project_archive/build_review_supplement.py",
+      "exists": true,
+      "bytes": 18151,
+      "sha256": "f7de41c3e7b9e4df862bf5c6376f88b986d741180fd81a817db9984d06d5ead7",
+      "passed": true
+    },
+    {
+      "path": "project_archive/deliverables/长任务持续推进_双审查综合复核与统一升级方案_20261201.md",
+      "exists": true,
+      "bytes": 52404,
+      "sha256": "a135e437c04fa5e2629edcf7dfd2327ddfcf214a297a1fe98b554bde962d9253",
+      "passed": true
+    },
+    {
+      "path": "project_archive/deliverables/长任务持续推进_同类方案调研_20261201.md",
+      "exists": true,
+      "bytes": 37542,
+      "sha256": "75205d8fd3958ccc3b9bc5a81c817771367b911580e1eb6dae3a92da343a33b2",
+      "passed": true
+    },
+    {
+      "path": "project_archive/deliverables/长任务持续推进_独立审查材料_v1.0_20261201.md",
+      "exists": true,
+      "bytes": 81415,
+      "sha256": "a1e052eb67bf58265e954f54752b129f07d6e115f2f5e88a078f8d0cf242c6dc",
+      "passed": true
+    },
+    {
+      "path": "project_archive/deliverables/长任务持续推进_综合复核可复跑证据_20261201.md",
+      "exists": true,
+      "bytes": 192440,
+      "sha256": "0d8e43e1febfa7e260c9863a459e342e10e9e3e4e12dff63c8583b07e8f04fcb",
+      "passed": true
+    },
+    {
+      "path": "project_archive/deliverables/长任务持续推进_补充审查包_安装快照与完整依赖_20261201.md",
+      "exists": true,
+      "bytes": 154793,
+      "sha256": "3a84a1f371f31bc78ea67d4f7226c87c518fbc8fe279816360349bc734e8a52d",
+      "passed": true
+    },
+    {
+      "path": "project_archive/deliverables/长任务持续推进_补充审查包_已安装快照与配合技能全文_20261201.md",
+      "exists": true,
+      "bytes": 154802,
+      "sha256": "52d26e7172d28fc1c34fccf56698afca5a3e78c67f2e87d6ea34bc91fd16069a",
+      "passed": true
+    },
+    {
+      "path": "project_archive/research_notes/learning.md",
+      "exists": true,
+      "bytes": 25407,
+      "sha256": "483a1696cdb005906ec62e224fa0c2c3565fe842e866c225dad15d3b1c26967b",
+      "passed": true
+    },
+    {
+      "path": "project_archive/review_supplement_manifest.json",
+      "exists": true,
+      "bytes": 8222,
+      "sha256": "0001807d2e10ef1b889f447c8cfad51ac5e1ae23af304b07562e388c06c72cf8",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis/build_evidence.py",
+      "exists": true,
+      "bytes": 14680,
+      "sha256": "abf7b0524d4b3ffb1dfaff45487f66d9d7a66f397535f7d0a0a49f4147d9e039",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis/final_source_manifest.json",
+      "exists": true,
+      "bytes": 5410,
+      "sha256": "ee84992d501e44be43004a6437a2015ee11fb5829952144e012b74301c88524d",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis/restore_evidence.py",
+      "exists": true,
+      "bytes": 1879,
+      "sha256": "4eb975fb3a1cb5ae4dcd82336743c7a0de69136bce677775f18ea637d696bb5b",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis/source_manifest.json",
+      "exists": true,
+      "bytes": 6848,
+      "sha256": "571bcdb3ae4de596e4585ba59678880eec9965997428d5d34429adc8b32108c6",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_experience/PLAN.md",
+      "exists": true,
+      "bytes": 2569,
+      "sha256": "5c834ce1bb86f8fb3d797dfb619bd0fb48196f444993818b2207b0541ddef17a",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_experience/artifact_manifest.json",
+      "exists": true,
+      "bytes": 1327,
+      "sha256": "b97de38f7fb56c9008c69a15896309ae045fb7796c4513809c0791f4e6ea319e",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_experience/review_experience.md",
+      "exists": true,
+      "bytes": 16881,
+      "sha256": "9be7f9a98f1355d1fee1ff9cd6306b5eb80cdb928a6fb050f70daafaa706e24a",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_experience/run-01/E01/experience.json",
+      "exists": true,
+      "bytes": 848,
+      "sha256": "9aedd6a11f94239a4408fb8205cfdec79e6a91c58072b75695b810cfbd6220d0",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_experience/run-01/E02/experience.json",
+      "exists": true,
+      "bytes": 3208,
+      "sha256": "15e4fd6bc73a7bbe61ecf40f05780d1d225325becf7ed8c6cac8d5ee68a367b6",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_experience/run-01/E03/experience.json",
+      "exists": true,
+      "bytes": 1361,
+      "sha256": "6ecd3e83414af15e49904a5aeefa9898765aba394c6e8d83329507a34e206520",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_experience/run-01/E04/experience.json",
+      "exists": true,
+      "bytes": 2304,
+      "sha256": "bcb68744165c95a9ed361edf88f2a5ac97b714d0c96615314aed6257fc5be39a",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_experience/run-01/E05/E05_environment.json",
+      "exists": true,
+      "bytes": 658,
+      "sha256": "47bf7a0fbf9fa215f3f1479e67981dabadc7c029eaa7db76e75485ed93d30259",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_experience/run-01/E05/E05_issue_key.json",
+      "exists": true,
+      "bytes": 661,
+      "sha256": "6647851f170b12c0c61de12ee9525653c1bd90b135f813364b595994f3707de3",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_experience/run-01/E05/E05_same_scope.json",
+      "exists": true,
+      "bytes": 646,
+      "sha256": "4fca049596456f96d7248241e89916216917c4424cf324e516fd624d68720b95",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_experience/run-01/E05/E05_task_kind.json",
+      "exists": true,
+      "bytes": 657,
+      "sha256": "c4290cac5e216e3c28e6aaee47c30d415fbf1a0511307de1f3636d5fea001940",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_experience/run-01/E05/experience.json",
+      "exists": true,
+      "bytes": 1554,
+      "sha256": "23006b24f8565c8e4c6a5ba0a82a5704952cb765972f8e4dd66ebbddd1f93a06",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_experience/run-01/E06/E06_v1_tombstone.json",
+      "exists": true,
+      "bytes": 714,
+      "sha256": "633f8d3925f6fbed3a8dbec59435206b242c3e98144bba4f49edea06bf8cb9e7",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_experience/run-01/E06/experience.json",
+      "exists": true,
+      "bytes": 1624,
+      "sha256": "e6a1f91a53d4c3af9b8d691e5296043b72fc6ae10c39e5294ef6e5097ca20850",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_experience/run-01/E07/E07_first.json",
+      "exists": true,
+      "bytes": 650,
+      "sha256": "8a0a90bcd7671c9e0ca296e34308509b5f7669007ff43df204ffeba1b70f64cc",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_experience/run-01/E07/E07_identical.json",
+      "exists": true,
+      "bytes": 650,
+      "sha256": "8a0a90bcd7671c9e0ca296e34308509b5f7669007ff43df204ffeba1b70f64cc",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_experience/run-01/E07/E07_new_id.json",
+      "exists": true,
+      "bytes": 650,
+      "sha256": "155ebeed8489f78b02b64951c253a944b1f903f90d1cd12559714b95cc93fe71",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_experience/run-01/E07/experience.json",
+      "exists": true,
+      "bytes": 1571,
+      "sha256": "ff29171ea25e08802cf98bbea69a031fa4f2b28f040641d9b0dca353e8dbd9da",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_experience/run-01/E08_branch/experience.json",
+      "exists": true,
+      "bytes": 2311,
+      "sha256": "962125d9ab679e31530a9825c39a728e490af20deff559c09b4b976b4415e48a",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_experience/run-01/E08_cycle/experience.json",
+      "exists": true,
+      "bytes": 1547,
+      "sha256": "cf7a2861c1ff1a15595d5b73a1513b51c55cc7a07a3082ef151826b037e2cd26",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_experience/run-01/E08_missing/experience.json",
+      "exists": true,
+      "bytes": 804,
+      "sha256": "aa356bdf0db1bf64769fd4275e0c8ff44d35398dac94ca3bf38eee0f37ecb498",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_experience/run-01/E09/E09_record.json",
+      "exists": true,
+      "bytes": 743,
+      "sha256": "7db4e4e7947149c904d35144bb6c161223b0c7e19db12df964da59aa9d5592ea",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_experience/run-01/E09/experience.json",
+      "exists": true,
+      "bytes": 901,
+      "sha256": "8df3a05fa23af0e9c4e7364e20b9677602d84c040dff3acb54e81739649a1650",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_experience/run-01/E10/E10_existing_lock.json",
+      "exists": true,
+      "bytes": 643,
+      "sha256": "11436c5cfd3281a20be35c446ba70d403a636ec5adb1c5b82a0f9a52b8768a9c",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_experience/run-01/E10/experience.json",
+      "exists": true,
+      "bytes": 43,
+      "sha256": "246f867f77cfbe61fd392297925d4f498946eff28bcf3d66f62a6e22ed3c8209",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_experience/run-01/E10/experience.json.lock",
+      "exists": true,
+      "bytes": 13,
+      "sha256": "25fa9b92641847e2968eb9944f315bf84d33fd76742ab95fc85774459cde55e6",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_experience/run-01/E11/experience.json",
+      "exists": true,
+      "bytes": 2089,
+      "sha256": "20d4b0f1173e411e5a3d1ccaa77461870a26d38a336a51820cbd632a9353097a",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_experience/run-01/command_log.json",
+      "exists": true,
+      "bytes": 44853,
+      "sha256": "450cb0269f79f275274cb63c159a90e30e09fed402c26a1c4795c8bbd142a42a",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_experience/run-01/observations.json",
+      "exists": true,
+      "bytes": 4430,
+      "sha256": "611179994e219199cc220893b97ae321d3f5fa51e61ab77ef6b7e0bd53f4df31",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_experience/run-01/result.json",
+      "exists": true,
+      "bytes": 5143,
+      "sha256": "1717110c606cfd4a2539a5c7fafc9d1197ea62c15950f3af830af26e2d96a0a1",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_experience/run_reproduction.py",
+      "exists": true,
+      "bytes": 13901,
+      "sha256": "7b4ebeef9a4cc4314d05bbf0a1fb45cd5cfd7266c38d6225301190d5ac7cbaa3",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_experience/snapshot/experience-baseline.json",
+      "exists": true,
+      "bytes": 2089,
+      "sha256": "20d4b0f1173e411e5a3d1ccaa77461870a26d38a336a51820cbd632a9353097a",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_experience/snapshot/experience.py",
+      "exists": true,
+      "bytes": 13085,
+      "sha256": "790919f4f1be1718b13567dd32c4ceada3f495c0667830733d548f45b80bf974",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_experience/source_manifest_after.json",
+      "exists": true,
+      "bytes": 1692,
+      "sha256": "b73ab7ab9ad5598f1ca90f14f40ca02a533a673ec5d18683f993400484978dc3",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_experience/source_manifest_before.json",
+      "exists": true,
+      "bytes": 1531,
+      "sha256": "5881937efdd7776170e7261541384e92f557eefdbc549fb9a7156f13356803d5",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/MINIMAL_DESIGN.md",
+      "exists": true,
+      "bytes": 14563,
+      "sha256": "075c4f80b88b086980ef22eea23ad326f4772657b24e2b6239856b8ae82416da",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/PREDICTIONS.md",
+      "exists": true,
+      "bytes": 1958,
+      "sha256": "d272ebc0fb1f811f65009ffd9ff72f65613f5b4ce4bfe43aec93960291febe29",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/STATE_REVIEW.md",
+      "exists": true,
+      "bytes": 12577,
+      "sha256": "5963aeef13629780a43728629fdd89d5c2d917129c97c33b2dd9c92473414b8b",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/probe.py",
+      "exists": true,
+      "bytes": 10643,
+      "sha256": "ba2deb4c47df11d4978b12156bc79d9e757959cfa355b0618695679e2a4f3417",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/run_001/S01_completed/A.txt",
+      "exists": true,
+      "bytes": 62,
+      "sha256": "60f20b4b9e98a2ee16f66b7c1ef78d169484622ea56d7f9f4eec2ee8fcec26e2",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/run_001/S01_completed/inspection.txt",
+      "exists": true,
+      "bytes": 51,
+      "sha256": "cbe0746de1709994680549ae3d572aa9ac7c974dcdf933c362e97389cc160b0f",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/run_001/S01_completed/plan.json",
+      "exists": true,
+      "bytes": 1248,
+      "sha256": "eebb5729e80b5a03f8f3673fa137c96754c7215edd657c68190a5f029b4c49f0",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/run_001/S01_completed/receipt-completed-0.json",
+      "exists": true,
+      "bytes": 577,
+      "sha256": "4f2d7c499c8be5af0b4726a0f43ff8bc1f4c141faef2aacb522083320523ea08",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/run_001/S01_completed/state.json",
+      "exists": true,
+      "bytes": 3137,
+      "sha256": "be6b016aca3b90d4c8988de28f63c600b8af6ccfe0b3af0f23d8dcef8b2e5507",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/run_001/S02_unknown/A.txt",
+      "exists": true,
+      "bytes": 62,
+      "sha256": "60f20b4b9e98a2ee16f66b7c1ef78d169484622ea56d7f9f4eec2ee8fcec26e2",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/run_001/S02_unknown/inspection.txt",
+      "exists": true,
+      "bytes": 51,
+      "sha256": "cbe0746de1709994680549ae3d572aa9ac7c974dcdf933c362e97389cc160b0f",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/run_001/S02_unknown/plan.json",
+      "exists": true,
+      "bytes": 1219,
+      "sha256": "6a8b457427a425a9352a1e07393b544745ba4048f7060cb75ce11b5cb03e7d27",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/run_001/S02_unknown/receipt-uncertain-0.json",
+      "exists": true,
+      "bytes": 574,
+      "sha256": "dacd0196e4c2b6ac11aeffc8675781363868796f6811403e4e28f2ece2e0a23d",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/run_001/S02_unknown/state.json",
+      "exists": true,
+      "bytes": 3729,
+      "sha256": "710708f2a60617c107249064f77ec6aa680a898058b788f33501abef5121fc10",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/run_001/S03_not_started_budget/plan.json",
+      "exists": true,
+      "bytes": 1293,
+      "sha256": "d30304b73182cbdec86e3549d940b2641bd10dc552dc744ce17f67158a7084fa",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/run_001/S03_not_started_budget/state.json",
+      "exists": true,
+      "bytes": 3577,
+      "sha256": "bf47af1d300010fb09cdaf9143a4fc486a572ea3ad994d1b5b6d6ef12a20e4ff",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/run_001/S04_recovery_view/A.txt",
+      "exists": true,
+      "bytes": 62,
+      "sha256": "60f20b4b9e98a2ee16f66b7c1ef78d169484622ea56d7f9f4eec2ee8fcec26e2",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/run_001/S04_recovery_view/inspection.txt",
+      "exists": true,
+      "bytes": 51,
+      "sha256": "cbe0746de1709994680549ae3d572aa9ac7c974dcdf933c362e97389cc160b0f",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/run_001/S04_recovery_view/plan.json",
+      "exists": true,
+      "bytes": 1249,
+      "sha256": "db782be5c31844a4faa1d7c53c4124dea91f82b0f795eed0bba0ad9475b198a4",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/run_001/S04_recovery_view/receipt-blocked-0.json",
+      "exists": true,
+      "bytes": 588,
+      "sha256": "21e501eab081a65b776b7a912d2a68ad3193b75564cdb31451f75b7f238e5a3b",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/run_001/S04_recovery_view/stale-state.json",
+      "exists": true,
+      "bytes": 2111,
+      "sha256": "1195a184a2edc96b8c6d3fefd55b5a303c462cab9b678723491ed5393896e654",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/run_001/S04_recovery_view/state.json",
+      "exists": true,
+      "bytes": 3248,
+      "sha256": "8a3ec22e2986fd955c106ce2134056c8093cc3484ea499e9c027c85c8c6d3336",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/run_001/S05_same_attempt_repairs/A.txt",
+      "exists": true,
+      "bytes": 62,
+      "sha256": "60f20b4b9e98a2ee16f66b7c1ef78d169484622ea56d7f9f4eec2ee8fcec26e2",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/run_001/S05_same_attempt_repairs/inspection.txt",
+      "exists": true,
+      "bytes": 51,
+      "sha256": "cbe0746de1709994680549ae3d572aa9ac7c974dcdf933c362e97389cc160b0f",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/run_001/S05_same_attempt_repairs/plan.json",
+      "exists": true,
+      "bytes": 1284,
+      "sha256": "8bb45f8e752d67cdd0e89e4e69ad682d876e5c9e36498fae8e9cdff1aa9c5c35",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/run_001/S05_same_attempt_repairs/receipt-needs_fix-0.json",
+      "exists": true,
+      "bytes": 613,
+      "sha256": "4e250b419c2d2a4297d46536e43fda343e5c8844ba6a1b7e1e52a649749170f2",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/run_001/S05_same_attempt_repairs/receipt-needs_fix-1.json",
+      "exists": true,
+      "bytes": 613,
+      "sha256": "be352a0cfbefde2848711fe253a973e5a745cfc07a05454d2f2eb262c9965527",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/run_001/S05_same_attempt_repairs/receipt-needs_fix-2.json",
+      "exists": true,
+      "bytes": 613,
+      "sha256": "13011523d999252ff81f89772c98f43a3d0c4b7e6c25cd69c526ba02c961b4e2",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/run_001/S05_same_attempt_repairs/receipt-needs_fix-3.json",
+      "exists": true,
+      "bytes": 613,
+      "sha256": "ff06ddb56250c7ac74bb914f2376e44386808a7db3b29e320b59e9cfaff12cea",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/run_001/S05_same_attempt_repairs/state.json",
+      "exists": true,
+      "bytes": 7133,
+      "sha256": "02f0ccc6548b49976f4e39122daa3a3c2c6c9aed0c44c511b936789d554c2557",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/run_001/S06_plan_and_manual_edit/A.txt",
+      "exists": true,
+      "bytes": 62,
+      "sha256": "60f20b4b9e98a2ee16f66b7c1ef78d169484622ea56d7f9f4eec2ee8fcec26e2",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/run_001/S06_plan_and_manual_edit/inspection.txt",
+      "exists": true,
+      "bytes": 51,
+      "sha256": "cbe0746de1709994680549ae3d572aa9ac7c974dcdf933c362e97389cc160b0f",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/run_001/S06_plan_and_manual_edit/manual-valid-state.json",
+      "exists": true,
+      "bytes": 3233,
+      "sha256": "523f7b302d4bb6ec1df35b0e691cd13c2519149c0940e8454dc903b62c72b871",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/run_001/S06_plan_and_manual_edit/plan.json",
+      "exists": true,
+      "bytes": 1284,
+      "sha256": "cf0c26a71fd9111578b4b28e4358da3bef1772ee8d61c996c7c185a810599c57",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/run_001/S06_plan_and_manual_edit/receipt-completed-0.json",
+      "exists": true,
+      "bytes": 610,
+      "sha256": "5942d529b06632a94174bf16dbe40e3e6caca9ab897d5eb711ea5fe97d956239",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/run_001/S06_plan_and_manual_edit/state.json",
+      "exists": true,
+      "bytes": 3202,
+      "sha256": "35144cb2f1bf9505a1abe27b3289042cb6fddc398d3b6ef9769cdcd17b7676b5",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/run_001/S06_plan_and_manual_edit/tampered-receipt-state.json",
+      "exists": true,
+      "bytes": 3209,
+      "sha256": "b1d43adba0b27d4ef62ec5eea21e2f7988ed184f48602cbfd172f088be400bb3",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/run_001/S07_lock/plan.json",
+      "exists": true,
+      "bytes": 1204,
+      "sha256": "33ef3b68a14a5b3cf34b90463b4c911e310b15fc2d05cbc31f6a04f4e502340c",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/run_001/S07_lock/state.json",
+      "exists": true,
+      "bytes": 1613,
+      "sha256": "6366c9100941a70fbb7d7cd333312af8072c3640b23c0a06ebe38c5f27d37b38",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/run_001/S07_lock/state.json.lock",
+      "exists": true,
+      "bytes": 69,
+      "sha256": "bf6a4186a9937ed9771424a00f07249cce6240364019eb145b97c99ad244129d",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/run_001/commands.json",
+      "exists": true,
+      "bytes": 42982,
+      "sha256": "2ea53f264e9f0ed66fe07126bae77ba97e45dd4121e92c36de68f8401f332763",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/run_001/observations.json",
+      "exists": true,
+      "bytes": 3731,
+      "sha256": "7245c555314cba805d8e28b50f5c4fc17f7560c1cb2f1a097e62c35a0bf2b70c",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/run_001/run_metadata.json",
+      "exists": true,
+      "bytes": 475,
+      "sha256": "996c6c1e6ba8d0cd3af4fdf9b6c384013a763d8b1333acfc3bc5469e017e79e1",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/snapshot/task_state.py",
+      "exists": true,
+      "bytes": 19231,
+      "sha256": "4df596e54c1f1ba3291547f757a9c2528cf57242e8cc4d6610490bfa5c6692e2",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_state/source_identity.json",
+      "exists": true,
+      "bytes": 737,
+      "sha256": "070e8f9aedb9ed94a041ca02f441f0bb6ec895cc8bd01c20146788746c5311a7",
+      "passed": true
+    },
+    {
+      "path": "project_archive/synthesis_workflow/combined_workflow_review.md",
+      "exists": true,
+      "bytes": 18656,
+      "sha256": "256b0fa5e33dbfe8c2ae57c5f1867d5415812c5b3dba78a45d1ebd80aa2d12d7",
+      "passed": true
+    },
+    {
+      "path": "project_archive/upload/长任务report.md",
+      "exists": true,
+      "bytes": 40248,
+      "sha256": "32f4df0a553688effb976b1c7a2a1809e57f666fe80d5985334e42e2480d6079",
+      "passed": true
+    },
+    {
+      "path": "project_archive/upload/长任务持续推进_本轮核查证据_20261201(1).md",
+      "exists": true,
+      "bytes": 72044,
+      "sha256": "3cde32ce75fb0298a4856ec26f7c3f328d963d7a1aef1218ad76655c6c8b3fa0",
+      "passed": true
+    },
+    {
+      "path": "project_archive/upload/长任务持续推进_独立审查与具体升级方案_20261201(1).md",
+      "exists": true,
+      "bytes": 42435,
+      "sha256": "95c12ae0cc986d93a7a45660f0cd533d968aa21c45affe3379b6020ab84df308",
+      "passed": true
+    },
+    {
+      "path": "review_materials/00_README_材料说明与校验清单.md",
+      "exists": true,
+      "bytes": 2733,
+      "sha256": "0438c3a6156e19ebf86dd8170ea512c153667374964754879108093f4530bbb0",
+      "passed": true
+    },
+    {
+      "path": "review_materials/审查材料/01_统一升级方案_核心审查对象.md",
+      "exists": true,
+      "bytes": 52404,
+      "sha256": "a135e437c04fa5e2629edcf7dfd2327ddfcf214a297a1fe98b554bde962d9253",
+      "passed": true
+    },
+    {
+      "path": "review_materials/审查材料/02_统一方案复核证据_可复跑.md",
+      "exists": true,
+      "bytes": 192440,
+      "sha256": "0d8e43e1febfa7e260c9863a459e342e10e9e3e4e12dff63c8583b07e8f04fcb",
+      "passed": true
+    },
+    {
+      "path": "review_materials/审查材料/03_原始需求与1.0源码审查材料.md",
+      "exists": true,
+      "bytes": 81415,
+      "sha256": "a1e052eb67bf58265e954f54752b129f07d6e115f2f5e88a078f8d0cf242c6dc",
+      "passed": true
+    },
+    {
+      "path": "review_materials/审查材料/04_两套Skill完整17文件源码快照.md",
+      "exists": true,
+      "bytes": 154802,
+      "sha256": "52d26e7172d28fc1c34fccf56698afca5a3e78c67f2e87d6ea34bc91fd16069a",
+      "passed": true
+    },
+    {
+      "path": "review_materials/审查材料/05_同类方案调研报告.md",
+      "exists": true,
+      "bytes": 37542,
+      "sha256": "75205d8fd3958ccc3b9bc5a81c817771367b911580e1eb6dae3a92da343a33b2",
+      "passed": true
+    },
+    {
+      "path": "review_materials/审查材料/06_Claude第一轮审查报告_历史参考.md",
+      "exists": true,
+      "bytes": 40248,
+      "sha256": "32f4df0a553688effb976b1c7a2a1809e57f666fe80d5985334e42e2480d6079",
+      "passed": true
+    },
+    {
+      "path": "review_materials/审查材料/07_GPT第一轮审查报告_历史参考.md",
+      "exists": true,
+      "bytes": 42435,
+      "sha256": "95c12ae0cc986d93a7a45660f0cd533d968aa21c45affe3379b6020ab84df308",
+      "passed": true
+    },
+    {
+      "path": "review_materials/审查材料/08_GPT第一轮核查证据_历史参考.md",
+      "exists": true,
+      "bytes": 72044,
+      "sha256": "3cde32ce75fb0298a4856ec26f7c3f328d963d7a1aef1218ad76655c6c8b3fa0",
+      "passed": true
+    },
+    {
+      "path": "source_snapshots/advance-with-evidence/SKILL.md",
+      "exists": true,
+      "bytes": 23210,
+      "sha256": "52a6ea248887a2e3f5ab925bf97208aa025c0900f070746073fcb38eec99a573",
+      "passed": true
+    },
+    {
+      "path": "source_snapshots/advance-with-evidence/agents/openai.yaml",
+      "exists": true,
+      "bytes": 490,
+      "sha256": "f8fdbeafa5a3de8dba920fb62749f941dec57723c8a16f9085d416e46d6e7e22",
+      "passed": true
+    },
+    {
+      "path": "source_snapshots/advance-with-evidence/assets/icon.svg",
+      "exists": true,
+      "bytes": 667,
+      "sha256": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91",
+      "passed": true
+    },
+    {
+      "path": "source_snapshots/advance-with-evidence/references/codex-compatibility.md",
+      "exists": true,
+      "bytes": 3491,
+      "sha256": "517bce60e4a0ce41f0d58f4d7d3430dac1f82f81b0635a755938228da3b4c1e6",
+      "passed": true
+    },
+    {
+      "path": "source_snapshots/advance-with-evidence/references/codex-openai.yaml",
+      "exists": true,
+      "bytes": 452,
+      "sha256": "4bc878ddfef8670400ce0908677615529960dd7d5f5e766c334fa4b1c3c4d5e5",
+      "passed": true
+    },
+    {
+      "path": "source_snapshots/advance-with-evidence/references/cross-domain.md",
+      "exists": true,
+      "bytes": 6572,
+      "sha256": "e66e4f7219d8b9a4bf18795298bcf092f77c15d3eb95b97e88342179e0656dd1",
+      "passed": true
+    },
+    {
+      "path": "source_snapshots/advance-with-evidence/references/examples.md",
+      "exists": true,
+      "bytes": 12345,
+      "sha256": "98572b3fc0c274f0e3db1f5b14013b4e26175735fdf0f2f59e4cbf74cf55ad1a",
+      "passed": true
+    },
+    {
+      "path": "source_snapshots/advance-with-evidence/references/goal-execution.md",
+      "exists": true,
+      "bytes": 11827,
+      "sha256": "324ace9f4274a1da4c0dc68826d190eb810813edabce35045a7a75b9f20bb766",
+      "passed": true
+    },
+    {
+      "path": "source_snapshots/advance-with-evidence/references/method-catalog.md",
+      "exists": true,
+      "bytes": 7925,
+      "sha256": "b7a11d964fc56900bc087239b08224a0029afc44f8af01b2aea32d4c96056fb5",
+      "passed": true
+    },
+    {
+      "path": "source_snapshots/continue-long-tasks/SKILL.md",
+      "exists": true,
+      "bytes": 8786,
+      "sha256": "d3a050c1d8bad0fed67dae455136a7876edf91afabf64e0c13b380709b10455f",
+      "passed": true
+    },
+    {
+      "path": "source_snapshots/continue-long-tasks/agents/openai.yaml",
+      "exists": true,
+      "bytes": 464,
+      "sha256": "df2707aaec92989b9df2fe732939c175848746f4613f269f55f154930ea36b94",
+      "passed": true
+    },
+    {
+      "path": "source_snapshots/continue-long-tasks/assets/icon.svg",
+      "exists": true,
+      "bytes": 2922,
+      "sha256": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
+      "passed": true
+    },
+    {
+      "path": "source_snapshots/continue-long-tasks/memory/experience.json",
+      "exists": true,
+      "bytes": 2089,
+      "sha256": "20d4b0f1173e411e5a3d1ccaa77461870a26d38a336a51820cbd632a9353097a",
+      "passed": true
+    },
+    {
+      "path": "source_snapshots/continue-long-tasks/references/learning.md",
+      "exists": true,
+      "bytes": 6175,
+      "sha256": "828ad3c104739c0c99723aa5b367fc3bc465fcdf881483b660bebe553bc645ab",
+      "passed": true
+    },
+    {
+      "path": "source_snapshots/continue-long-tasks/references/operation.md",
+      "exists": true,
+      "bytes": 6821,
+      "sha256": "baed029574ee117565c911abaa29367bdbac65948ad48bb16c120e4c52e8012c",
+      "passed": true
+    },
+    {
+      "path": "source_snapshots/continue-long-tasks/scripts/experience.py",
+      "exists": true,
+      "bytes": 13085,
+      "sha256": "790919f4f1be1718b13567dd32c4ceada3f495c0667830733d548f45b80bf974",
+      "passed": true
+    },
+    {
+      "path": "source_snapshots/continue-long-tasks/scripts/task_state.py",
+      "exists": true,
+      "bytes": 19231,
+      "sha256": "4df596e54c1f1ba3291547f757a9c2528cf57242e8cc4d6610490bfa5c6692e2",
+      "passed": true
+    },
+    {
+      "path": "verify_package.py",
+      "exists": true,
+      "bytes": 2646,
+      "sha256": "4910f2495bb91819d4520e3d35f31a18a71848a056e3a76b2626c71fbe547abf",
+      "passed": true
+    }
+  ],
+  "original_zip": {
+    "bytes": 978259,
+    "sha256": "255448c7eedb6a9f9278f4206fbcf0a997e3ffd55759d9b0fa1582e1380b76c1",
+    "crc_test_error": null,
+    "file_entries": 142
+  },
+  "new_report_integrity": [
+    {
+      "file": "/workspace/scratch/3d7661f5293b/upload/09_Claude第二轮独立设计审查报告_完整版.md",
+      "bytes": 110112,
+      "sha256": "3d49576625813f6d74d22761378b1cb39620e54905a6d9d745172bd459a21d41",
+      "observed_bytes": 110112,
+      "observed_sha256": "3d49576625813f6d74d22761378b1cb39620e54905a6d9d745172bd459a21d41",
+      "utf8_readable": true,
+      "passed": true
+    },
+    {
+      "file": "/workspace/scratch/3d7661f5293b/upload/long_task_1.1_independent_design_review.md",
+      "bytes": 97420,
+      "sha256": "f259bd2a3d22374398fad544c60ebd5985b744e5ce8f04d2b2a5a5b4274d46a2",
+      "observed_bytes": 97420,
+      "observed_sha256": "f259bd2a3d22374398fad544c60ebd5985b744e5ce8f04d2b2a5a5b4274d46a2",
+      "utf8_readable": true,
+      "passed": true
+    },
+    {
+      "file": "/workspace/scratch/3d7661f5293b/upload/长任务持续推进1.1_实施前设计审查报告_20261202.md",
+      "bytes": 42504,
+      "sha256": "621773e8c57dac70b54fbba745e754b0616e9273e638875fef39448e3af78b93",
+      "observed_bytes": 42504,
+      "observed_sha256": "621773e8c57dac70b54fbba745e754b0616e9273e638875fef39448e3af78b93",
+      "utf8_readable": true,
+      "passed": true
+    },
+    {
+      "file": "/workspace/scratch/3d7661f5293b/upload/长任务持续推进_1.1_实施前独立设计审查与实施规格.md",
+      "bytes": 71317,
+      "sha256": "0653a2cbdd52318de40f990e1540daf5ee9966d94d34f0750305a66f7bf1b1ea",
+      "observed_bytes": 71317,
+      "observed_sha256": "0653a2cbdd52318de40f990e1540daf5ee9966d94d34f0750305a66f7bf1b1ea",
+      "utf8_readable": true,
+      "passed": true
+    }
+  ],
+  "readability": {
+    "review_documents": {
+      "files": 9,
+      "utf8_readable": 9
+    },
+    "source_snapshots": {
+      "files": 17,
+      "utf8_readable": 17
+    },
+    "note": "Encoding/readability check is distinct from semantic reading coverage described in the report."
+  }
+}

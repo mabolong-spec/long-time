@@ -1,0 +1,27 @@
+{
+  "review_round": "EXT-R5-01",
+  "source_round": "EXT-R4-01",
+  "recorded_at": "2026-12-04T13:29:03+08:00",
+  "frozen_R5_zip": {
+    "filename": "PLAN-R5_三方独立审核完整输入包_EXT-R5-01_20261204.zip",
+    "bytes": 5264467,
+    "sha256": "9aa744e72943fcb636b3b6554ea4176b2352ed4e077d065557450e2a4cde2553"
+  },
+  "payloads": [
+    {
+      "path": "00_补件说明与核验回执.md",
+      "bytes": 4913,
+      "sha256": "21d19bbd2c91ae010e8aec8f6b7602e8f8a8770a4a9175441f7e1115f13d653c"
+    },
+    {
+      "path": "PLAN-R4_只读核验回执_Gemini_20261203.json",
+      "bytes": 3023,
+      "sha256": "8b861a49ac2b8f51843ea15388bd515a233f054c3a8f05c39357df10b071febb"
+    },
+    {
+      "path": "PLAN-R4_逐项审查记录_Gemini_20261203.json",
+      "bytes": 15554,
+      "sha256": "7c933c22a6fdb5307b289f960b721be3ef53028586e05f968ef11b17a483e6fb"
+    }
+  ]
+}

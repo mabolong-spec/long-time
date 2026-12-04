@@ -1,0 +1,73 @@
+{
+  "task_id": "long-task-handoff-20261203-r1",
+  "batch_id": "OB-01",
+  "adjudication_count": 68,
+  "report": {
+    "path": "/workspace/scratch/3d7661f5293b/upload/长任务持续推进1.1_实施前设计审查报告_20261202.md",
+    "bytes": 42504,
+    "lines": 492,
+    "sha256": "621773e8c57dac70b54fbba745e754b0616e9273e638875fef39448e3af78b93"
+  },
+  "files": [
+    {
+      "path": "adjudications.json",
+      "bytes": 48672,
+      "sha256": "44c787610b2bf36cce5be608a405f138e8af925709da5b38177cc16d4c2ac8f2"
+    },
+    {
+      "path": "analysis.md",
+      "bytes": 26352,
+      "sha256": "85c61cb5efd092a5f99e8689a74074e181a4eddbc78f0f62210a030156782468"
+    },
+    {
+      "path": "probe.py",
+      "bytes": 3526,
+      "sha256": "045773389139769819431374db91131b2c133c1aa7bb4a092053532cad3800c7"
+    },
+    {
+      "path": "probe_plan.md",
+      "bytes": 962,
+      "sha256": "4470ec2a4b45ab2a1feda7f81c4cc8e8d54e274c7c27c64eeafe1b2d14c0d254"
+    },
+    {
+      "path": "probe_run/command_log.json",
+      "bytes": 4708,
+      "sha256": "5766be49e2f1fa56f84e56469cca09d8d34e5822db97ad4fa3322bd49edfcd8b"
+    },
+    {
+      "path": "probe_run/experience.py",
+      "bytes": 13085,
+      "sha256": "790919f4f1be1718b13567dd32c4ceada3f495c0667830733d548f45b80bf974"
+    },
+    {
+      "path": "probe_run/experience_v1.json",
+      "bytes": 43,
+      "sha256": "246f867f77cfbe61fd392297925d4f498946eff28bcf3d66f62a6e22ed3c8209"
+    },
+    {
+      "path": "probe_run/experience_v2.json",
+      "bytes": 43,
+      "sha256": "41ded0adc8ff8a0b0337a151c4b61622cbb2db71d8877dacccfa31fc6fecf91b"
+    },
+    {
+      "path": "probe_run/plan.json",
+      "bytes": 741,
+      "sha256": "1724e7896d1b0e24ebbd5c2baab2962e2dadd990fb0eb1a3cde80a43cb695eaa"
+    },
+    {
+      "path": "probe_run/state.json",
+      "bytes": 1660,
+      "sha256": "23c4cfa57136f8e5b4a84ce427014cd0085ffa8b10223029000941e6c3a62c87"
+    },
+    {
+      "path": "probe_run/summary.json",
+      "bytes": 607,
+      "sha256": "fb15f88d95e2667588850b7f92270f0b87ad8b6e7430befa3e0bdb0767002efb"
+    },
+    {
+      "path": "probe_run/task_state.py",
+      "bytes": 19231,
+      "sha256": "4df596e54c1f1ba3291547f757a9c2528cf57242e8cc4d6610490bfa5c6692e2"
+    }
+  ]
+}

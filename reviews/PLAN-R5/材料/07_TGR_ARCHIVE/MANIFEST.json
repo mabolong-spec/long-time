@@ -1,0 +1,184 @@
+{
+  "package_id": "TGR-01",
+  "prepared_at": "2026-12-04T01:46:50+08:00",
+  "purpose": "Complete PLAN-R5 design and three-way author adjudication evidence; not an installer or runtime candidate.",
+  "self_excluded": true,
+  "payload_count": 35,
+  "files": [
+    {
+      "path": "00_START_HERE.md",
+      "bytes": 3463,
+      "sha256": "1c718325e1445095a89e15da14d30d58f140a999c9e17209bb318ff0d4b4a5bb"
+    },
+    {
+      "path": "01_CURRENT/PLAN-R4_to_PLAN-R5_20261204.diff",
+      "bytes": 55811,
+      "sha256": "bcaf44cc90aa7798e147c0e1639f168748ae1d1fcae417d2d061a68e6fdf4859"
+    },
+    {
+      "path": "01_CURRENT/PLAN-R4_三方审核综合裁定_TGR-01_20261204.md",
+      "bytes": 25585,
+      "sha256": "bc0ef03faca15152eb3e353863c544c117aaed944aabafedb96b20af90c228a8"
+    },
+    {
+      "path": "01_CURRENT/PLAN-R5_三方意见处置与验证映射_TGR-01_20261204.json",
+      "bytes": 61367,
+      "sha256": "e9c3c743f96355846a17db253b9ca66144b5726f8ddf64049c808d578bf74d4f"
+    },
+    {
+      "path": "01_CURRENT/统一升级方案_作者修订稿_PLAN-R5_20261204.md",
+      "bytes": 86487,
+      "sha256": "b35acee49f46accb5a7fc98933295b53797e192b4458d635a39d5337f3f2b183"
+    },
+    {
+      "path": "02_INPUTS/PLAN-R4_GPT审核核验附件_20261203(2).zip",
+      "bytes": 94813,
+      "sha256": "d47500cb68b939776f5c043fa718d7e7302bf32a13ad92c40e1c089939aefd8e"
+    },
+    {
+      "path": "02_INPUTS/PLAN-R4_独立审核报告_GPT_20261203(1).md",
+      "bytes": 45757,
+      "sha256": "04989e3aaf7605f9eb3d5230bf1896826b07b2831d42fa2b08d3dee69b14954c"
+    },
+    {
+      "path": "02_INPUTS/PLAN-R4_独立审核报告_Gemini_20261203.md",
+      "bytes": 81461,
+      "sha256": "44a4d071fef8d3d0c1df02a5bd01bbbe7bb84790703c507c40888d478d6d16ad"
+    },
+    {
+      "path": "02_INPUTS/PLAN-R4_独立审核报告_Opus_20261203.md",
+      "bytes": 54157,
+      "sha256": "e786abc0d0edea7cd3bde4ea510a7b0a1245c18299079cfb0331a639cdb11cba"
+    },
+    {
+      "path": "02_INPUTS/PLAN-R4_独立审核报告_Opus_20261203_逐项.json",
+      "bytes": 6836,
+      "sha256": "fead3e36b27ad76c60e7f4af0d029eefd7fe7b72aac3b315e907b26fd1e0e3a2"
+    },
+    {
+      "path": "02_INPUTS/统一升级方案_作者修订稿_PLAN-R4_20261203.md",
+      "bytes": 63815,
+      "sha256": "28cd40382b156614231e32f0b47f3c5d4e88766f68304f2c77a98b3dd4119334"
+    },
+    {
+      "path": "03_PRIOR_AUTHOR/PLAN-R4_EXT-R4-01_作者逐项处置_GPO-01_20261204.json",
+      "bytes": 23551,
+      "sha256": "2337401a304381073ef6e7d1eca5f59b2e39dc182729f83986273c5976fd54ed"
+    },
+    {
+      "path": "03_PRIOR_AUTHOR/PLAN-R4_GPT与Opus本轮报告_作者裁定_GPO-01_20261204.md",
+      "bytes": 21608,
+      "sha256": "66b98ce4a5065ddd8eb8bf354469d92a36501fbcf3287e75fef9ef60cb5c0179"
+    },
+    {
+      "path": "03_PRIOR_AUTHOR/PLAN-R4_GPT核验附件补收回执_20261204.md",
+      "bytes": 4195,
+      "sha256": "73489a5f0d74a2d9c186b08780cc966ec30120f204e48e8e9a9ae0763c46c14c"
+    },
+    {
+      "path": "03_PRIOR_AUTHOR/PLAN-R4_GPT核验附件补收记录_20261204.json",
+      "bytes": 18351,
+      "sha256": "c3a1b8059bdef8a2ee3057dd1a80fd68063bbebcd56993a1eb517d095e36be73"
+    },
+    {
+      "path": "03_PRIOR_AUTHOR/PLAN-R4_拟合入修订条款_GPO-01_20261204.md",
+      "bytes": 11633,
+      "sha256": "dac05a9c3a2db5b063abc86f87c3025f9c3a7a06ce3dfae856e8921f0ce57b9d"
+    },
+    {
+      "path": "04_EVIDENCE/Gemini_input_identity.json",
+      "bytes": 590,
+      "sha256": "12300b184ee9d56a5cef7ad42dfb4f675fffd42d356dc3176b1bea1d6c2755bc"
+    },
+    {
+      "path": "04_EVIDENCE/exact_document_changes.json",
+      "bytes": 46006,
+      "sha256": "42772b0136e07f6144110af8ab6f40b34c1c7b4fa4369fe0a5c02f0108ec1ec3"
+    },
+    {
+      "path": "04_EVIDENCE/gem_001_005.md",
+      "bytes": 14579,
+      "sha256": "8e982fa196d925ac64a416b74b21a51afad33c074da75ef78df7b9f74af1678c"
+    },
+    {
+      "path": "04_EVIDENCE/gem_002_003.md",
+      "bytes": 23431,
+      "sha256": "c9e095019f6ac3e085634faa61cfa53804004b5f09aee347860cc20ad1c21020"
+    },
+    {
+      "path": "04_EVIDENCE/gem_004.md",
+      "bytes": 28402,
+      "sha256": "883a1ac5d67eceeaf814a3afe96cce86a9bb493beba3a756fa5930b013e04b47"
+    },
+    {
+      "path": "04_EVIDENCE/prior_GPO/format_and_scope.md",
+      "bytes": 12011,
+      "sha256": "1980d354a1dc61251a1caa2100ee3565d247ad590967e8d0598414ad0d2121c7"
+    },
+    {
+      "path": "04_EVIDENCE/prior_GPO/opus_001_003.md",
+      "bytes": 26481,
+      "sha256": "0dc3dba8062dd72f9428752c0956f2f438dbc6666f2859f1fa1f84d3364c28e8"
+    },
+    {
+      "path": "04_EVIDENCE/prior_GPO/opus_004_006.md",
+      "bytes": 27626,
+      "sha256": "ad3eed8dd54f91700bd09e0a8504ff0e70b8d9b0da7c03320675e086e381e7a3"
+    },
+    {
+      "path": "04_EVIDENCE/prior_GPO/root_read_scope.json",
+      "bytes": 2067,
+      "sha256": "07f26949502e4b5c0c73b388f1b1d2c653a17b227ca68c3fdb5d8f887097ae40"
+    },
+    {
+      "path": "04_EVIDENCE/prior_GPO/source_receipts.json",
+      "bytes": 1165,
+      "sha256": "b36d5a9fc6ace4c98a5d33ce45d4b94880bc6af8b597f4ed44b6a8a2da7b779c"
+    },
+    {
+      "path": "04_EVIDENCE/r5_delta_guards.md",
+      "bytes": 2265,
+      "sha256": "1f96670f3ba45d6f423e8526fb0c9d137083ec39865684aa8b9dcc99b1e5feaf"
+    },
+    {
+      "path": "04_EVIDENCE/r5_delta_io.md",
+      "bytes": 927,
+      "sha256": "fcc5ca0619e248114dbd9d15f324506343f8a1cd5323518b1c330d47f1331987"
+    },
+    {
+      "path": "04_EVIDENCE/r5_delta_sources.md",
+      "bytes": 1589,
+      "sha256": "eb879393209987dd30a2249cebd51bfc36970051222ddb2624501700133f61f1"
+    },
+    {
+      "path": "04_EVIDENCE/root_document_checks.json",
+      "bytes": 8186,
+      "sha256": "47b7e006c039bcc92bd6cbe87da5bae6b96c62ca7f13e7350b23f0ca0f022365"
+    },
+    {
+      "path": "04_EVIDENCE/root_primary_sources.json",
+      "bytes": 4078,
+      "sha256": "80ec6a418128e26cbad1079a802dc5e90ae7a329330167e6e3f240711a9f417c"
+    },
+    {
+      "path": "04_EVIDENCE/root_read_scope.json",
+      "bytes": 3266,
+      "sha256": "2d6155fe55f321de542b8dda07fa9bfa70f62df2e860e4710aa98a1a2a2deef7"
+    },
+    {
+      "path": "05_BASELINE/PLAN-R4_三方独立审核完整输入包_EXT-R4-01_20261203.zip",
+      "bytes": 1450108,
+      "sha256": "454439e0587bae9f9d3f25e236a973749cf1d9c28f0b6e945224346cb2f5b968"
+    },
+    {
+      "path": "05_BASELINE/SOURCE_LINEAGE.json",
+      "bytes": 3767,
+      "sha256": "d7f050b7d70a1f34d3bc5723117080d72dadff961f9672d64bedefd514abc2e4"
+    },
+    {
+      "path": "STATE_EXPORT.json",
+      "bytes": 160469,
+      "sha256": "ece5703a966df4423049b284155de5914a464eb9f5c6b2407c4f1c5fa84415b7"
+    }
+  ]
+}

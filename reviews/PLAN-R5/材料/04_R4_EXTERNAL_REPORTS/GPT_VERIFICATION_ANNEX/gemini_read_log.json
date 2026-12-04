@@ -1,0 +1,870 @@
+{
+  "review_id": "EXT-R4-01",
+  "date": "2026-12-03",
+  "timezone": "Asia/Shanghai",
+  "agent": "/root/gemini_integration",
+  "purpose": "Read-only integration review of prior Gemini report, GSR-01, R3/C-01/C-02 and R3-to-R4 changes; same GPT review auxiliary, not another independent vote.",
+  "code_execution": {
+    "package_scripts_imported": false,
+    "package_scripts_executed": false,
+    "probes_executed": false,
+    "product_tests_executed": false,
+    "source_files_modified": false,
+    "only_own_read_only_hash_parse_search_code_used": true
+  },
+  "reading_order": "Current R4, requirements, fixed baseline and original requirement/acceptance definitions were reviewed before forming and sending the initial judgment; historical report/synthesis reading followed.",
+  "identity_note": "Root independently verified the 267 payload hashes and sizes. This child computes hashes for the locally read subset as metadata only, not as functional verification.",
+  "files": [
+    {
+      "path": "00_START_HERE.md",
+      "status": "full",
+      "source": "inherited_complete_root_tool_output",
+      "ranges": [
+        [
+          1,
+          31
+        ]
+      ],
+      "total_lines": 31,
+      "bytes": 3240,
+      "sha256": "82005551df3497344a887105d3ecb882ffc60e78cbd5bab7a717f5a5a2784e14",
+      "note": "Read the complete visible text inherited in this child branch; not claiming an independent original tool retrieval."
+    },
+    {
+      "path": "01_CONTEXT_AND_SCOPE.md",
+      "status": "full",
+      "source": "inherited_complete_root_tool_output",
+      "ranges": [
+        [
+          1,
+          30
+        ]
+      ],
+      "total_lines": 30,
+      "bytes": 2845,
+      "sha256": "97e7d39ab64bdcd8bd5cb8855bac7c8062dd8564b586c038adbbed37398593ca",
+      "note": "Read the complete visible text inherited in this child branch; not claiming an independent original tool retrieval."
+    },
+    {
+      "path": "04_REPORT_TEMPLATE.md",
+      "status": "full",
+      "source": "inherited_complete_root_tool_output",
+      "ranges": [
+        [
+          1,
+          37
+        ]
+      ],
+      "total_lines": 37,
+      "bytes": 2332,
+      "sha256": "502e9ec2c6426533530868e5b6a37bbb65e9e9d5e00241978a92da38ac703520",
+      "note": "Read the complete visible text inherited in this child branch; not claiming an independent original tool retrieval."
+    },
+    {
+      "path": "05_KNOWN_LIMITS_AND_HISTORY.md",
+      "status": "full",
+      "source": "inherited_complete_root_tool_output",
+      "ranges": [
+        [
+          1,
+          41
+        ]
+      ],
+      "total_lines": 41,
+      "bytes": 3843,
+      "sha256": "159de45eab13e4564bf0fdff6eff055cf07ebe1d9e9fade3a3fc97008578b18b",
+      "note": "Read the complete visible text inherited in this child branch; not claiming an independent original tool retrieval."
+    },
+    {
+      "path": "01_CURRENT/统一升级方案_作者修订稿_PLAN-R4_20261203.md",
+      "status": "full",
+      "source": "inherited_complete_root_tool_output",
+      "ranges": [
+        [
+          1,
+          452
+        ]
+      ],
+      "total_lines": 452,
+      "bytes": 63815,
+      "sha256": "28cd40382b156614231e32f0b47f3c5d4e88766f68304f2c77a98b3dd4119334",
+      "note": "Read the complete visible text inherited in this child branch; not claiming an independent original tool retrieval."
+    },
+    {
+      "path": "02_REQUIREMENTS/02_用户新增问题与任务边界.md",
+      "status": "full",
+      "source": "inherited_complete_root_tool_output",
+      "ranges": [
+        [
+          1,
+          28
+        ]
+      ],
+      "total_lines": 28,
+      "bytes": 2054,
+      "sha256": "8051eefdf4513d8267966ce33a8bebdce77ea8dbde2d502613702ba1aef93fa4",
+      "note": "Read the complete visible text inherited in this child branch; not claiming an independent original tool retrieval."
+    },
+    {
+      "path": "02_REQUIREMENTS/历史交接时的用户要求整理.md",
+      "status": "full",
+      "source": "inherited_complete_root_tool_output",
+      "ranges": [
+        [
+          1,
+          46
+        ]
+      ],
+      "total_lines": 46,
+      "bytes": 4202,
+      "sha256": "ecabbce3548334562b56c5e6802848e3b91c2126c0c34a6ee69e3e304cc0a372",
+      "note": "Read the complete visible text inherited in this child branch; not claiming an independent original tool retrieval."
+    },
+    {
+      "path": "02_REQUIREMENTS/原用户关键原话摘录.md",
+      "status": "full",
+      "source": "inherited_complete_root_tool_output",
+      "ranges": [
+        [
+          1,
+          79
+        ]
+      ],
+      "total_lines": 79,
+      "bytes": 5502,
+      "sha256": "d2fdaaa0f86f76a8fe61b85f3dafcda4d1ea21c844efb40793578dff1af81fd8",
+      "note": "Read the complete visible text inherited in this child branch; not claiming an independent original tool retrieval."
+    },
+    {
+      "path": "02_FILE_MAP.md",
+      "status": "partial",
+      "source": "inherited_root_tool_output",
+      "ranges": [],
+      "total_lines": 298,
+      "bytes": 42780,
+      "sha256": "993f30d7f258ddf5c0b5825c433ad2a508a9d0084986b628d692a3053b2cc244",
+      "note": "Read opening reading instructions and first/second-layer mapping; long third-layer navigation output was truncated. Not claiming full file semantic reading."
+    },
+    {
+      "path": "03_COMMON_REVIEW_INSTRUCTIONS.md",
+      "status": "full",
+      "source": "direct_local_tool_read",
+      "ranges": [
+        [
+          1,
+          53
+        ]
+      ],
+      "total_lines": 53,
+      "bytes": 8297,
+      "sha256": "ffb88bb1a9dc3fec6833985e91b6ad32fecf9f5b8f5c14bf8cc9b1baabf25880",
+      "note": "Reviewed as common current instructions, not either of the ignored outer per-model prompts."
+    },
+    {
+      "path": "03_SOURCE_SNAPSHOTS/continue-long-tasks/SKILL.md",
+      "status": "full",
+      "source": "direct_local_tool_read",
+      "ranges": [
+        [
+          1,
+          80
+        ]
+      ],
+      "total_lines": 80,
+      "bytes": 8786,
+      "sha256": "d3a050c1d8bad0fed67dae455136a7876edf91afabf64e0c13b380709b10455f",
+      "note": ""
+    },
+    {
+      "path": "03_SOURCE_SNAPSHOTS/continue-long-tasks/references/operation.md",
+      "status": "full",
+      "source": "direct_local_tool_read",
+      "ranges": [
+        [
+          1,
+          104
+        ]
+      ],
+      "total_lines": 104,
+      "bytes": 6821,
+      "sha256": "baed029574ee117565c911abaa29367bdbac65948ad48bb16c120e4c52e8012c",
+      "note": ""
+    },
+    {
+      "path": "03_SOURCE_SNAPSHOTS/continue-long-tasks/references/learning.md",
+      "status": "full",
+      "source": "direct_local_tool_read",
+      "ranges": [
+        [
+          1,
+          71
+        ]
+      ],
+      "total_lines": 71,
+      "bytes": 6175,
+      "sha256": "828ad3c104739c0c99723aa5b367fc3bc465fcdf881483b660bebe553bc645ab",
+      "note": ""
+    },
+    {
+      "path": "03_SOURCE_SNAPSHOTS/continue-long-tasks/agents/openai.yaml",
+      "status": "full",
+      "source": "direct_local_tool_read",
+      "ranges": [
+        [
+          1,
+          13
+        ]
+      ],
+      "total_lines": 13,
+      "bytes": 464,
+      "sha256": "df2707aaec92989b9df2fe732939c175848746f4613f269f55f154930ea36b94",
+      "note": ""
+    },
+    {
+      "path": "03_SOURCE_SNAPSHOTS/continue-long-tasks/memory/experience.json",
+      "status": "full",
+      "source": "direct_local_tool_read",
+      "ranges": [
+        [
+          1,
+          37
+        ]
+      ],
+      "total_lines": 37,
+      "bytes": 2089,
+      "sha256": "20d4b0f1173e411e5a3d1ccaa77461870a26d38a336a51820cbd632a9353097a",
+      "note": ""
+    },
+    {
+      "path": "03_SOURCE_SNAPSHOTS/continue-long-tasks/scripts/task_state.py",
+      "status": "full",
+      "source": "direct_local_tool_read",
+      "ranges": [
+        [
+          1,
+          365
+        ]
+      ],
+      "total_lines": 365,
+      "bytes": 19231,
+      "sha256": "4df596e54c1f1ba3291547f757a9c2528cf57242e8cc4d6610490bfa5c6692e2",
+      "note": "Static text only; neither attached Python script was run or imported."
+    },
+    {
+      "path": "03_SOURCE_SNAPSHOTS/continue-long-tasks/scripts/experience.py",
+      "status": "full",
+      "source": "direct_local_tool_read",
+      "ranges": [
+        [
+          1,
+          313
+        ]
+      ],
+      "total_lines": 313,
+      "bytes": 13085,
+      "sha256": "790919f4f1be1718b13567dd32c4ceada3f495c0667830733d548f45b80bf974",
+      "note": "Static text only; neither attached Python script was run or imported."
+    },
+    {
+      "path": "03_SOURCE_SNAPSHOTS/advance-with-evidence/SKILL.md",
+      "status": "full",
+      "source": "direct_local_tool_read",
+      "ranges": [
+        [
+          1,
+          172
+        ]
+      ],
+      "total_lines": 172,
+      "bytes": 23210,
+      "sha256": "52a6ea248887a2e3f5ab925bf97208aa025c0900f070746073fcb38eec99a573",
+      "note": ""
+    },
+    {
+      "path": "03_SOURCE_SNAPSHOTS/advance-with-evidence/references/goal-execution.md",
+      "status": "full",
+      "source": "direct_local_tool_read",
+      "ranges": [
+        [
+          1,
+          106
+        ]
+      ],
+      "total_lines": 106,
+      "bytes": 11827,
+      "sha256": "324ace9f4274a1da4c0dc68826d190eb810813edabce35045a7a75b9f20bb766",
+      "note": ""
+    },
+    {
+      "path": "03_SOURCE_SNAPSHOTS/advance-with-evidence/references/cross-domain.md",
+      "status": "full",
+      "source": "direct_local_tool_read",
+      "ranges": [
+        [
+          1,
+          53
+        ]
+      ],
+      "total_lines": 53,
+      "bytes": 6572,
+      "sha256": "e66e4f7219d8b9a4bf18795298bcf092f77c15d3eb95b97e88342179e0656dd1",
+      "note": ""
+    },
+    {
+      "path": "03_SOURCE_SNAPSHOTS/advance-with-evidence/references/method-catalog.md",
+      "status": "full",
+      "source": "direct_local_tool_read",
+      "ranges": [
+        [
+          1,
+          71
+        ]
+      ],
+      "total_lines": 71,
+      "bytes": 7925,
+      "sha256": "b7a11d964fc56900bc087239b08224a0029afc44f8af01b2aea32d4c96056fb5",
+      "note": ""
+    },
+    {
+      "path": "03_SOURCE_SNAPSHOTS/advance-with-evidence/references/examples.md",
+      "status": "full",
+      "source": "direct_local_tool_read",
+      "ranges": [
+        [
+          1,
+          124
+        ]
+      ],
+      "total_lines": 124,
+      "bytes": 12345,
+      "sha256": "98572b3fc0c274f0e3db1f5b14013b4e26175735fdf0f2f59e4cbf74cf55ad1a",
+      "note": ""
+    },
+    {
+      "path": "03_SOURCE_SNAPSHOTS/advance-with-evidence/references/codex-compatibility.md",
+      "status": "full",
+      "source": "direct_local_tool_read",
+      "ranges": [
+        [
+          1,
+          25
+        ]
+      ],
+      "total_lines": 25,
+      "bytes": 3491,
+      "sha256": "517bce60e4a0ce41f0d58f4d7d3430dac1f82f81b0635a755938228da3b4c1e6",
+      "note": ""
+    },
+    {
+      "path": "03_SOURCE_SNAPSHOTS/advance-with-evidence/references/codex-openai.yaml",
+      "status": "full",
+      "source": "direct_local_tool_read",
+      "ranges": [
+        [
+          1,
+          8
+        ]
+      ],
+      "total_lines": 8,
+      "bytes": 452,
+      "sha256": "4bc878ddfef8670400ce0908677615529960dd7d5f5e766c334fa4b1c3c4d5e5",
+      "note": ""
+    },
+    {
+      "path": "03_SOURCE_SNAPSHOTS/advance-with-evidence/agents/openai.yaml",
+      "status": "full",
+      "source": "direct_local_tool_read",
+      "ranges": [
+        [
+          1,
+          13
+        ]
+      ],
+      "total_lines": 13,
+      "bytes": 490,
+      "sha256": "f8fdbeafa5a3de8dba920fb62749f941dec57723c8a16f9085d416e46d6e7e22",
+      "note": ""
+    },
+    {
+      "path": "03_SOURCE_SNAPSHOTS/advance-with-evidence/assets/icon.svg",
+      "status": "identity_only",
+      "source": "direct_byte_hash",
+      "ranges": [],
+      "total_lines": 10,
+      "bytes": 667,
+      "sha256": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91",
+      "note": "Bytes and SHA-256 checked against manifest. No semantic SVG reading; no UI render."
+    },
+    {
+      "path": "03_SOURCE_SNAPSHOTS/continue-long-tasks/assets/icon.svg",
+      "status": "identity_only",
+      "source": "direct_byte_hash",
+      "ranges": [],
+      "total_lines": 8,
+      "bytes": 2922,
+      "sha256": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
+      "note": "Bytes and SHA-256 checked against manifest. No semantic SVG reading; no UI render."
+    },
+    {
+      "path": "04_BASELINE_DOCUMENTS/03_原始需求与1.0源码审查材料.md",
+      "status": "partial",
+      "source": "direct_local_tool_read",
+      "ranges": [
+        [
+          20,
+          42
+        ]
+      ],
+      "total_lines": 1291,
+      "bytes": 81415,
+      "sha256": "a1e052eb67bf58265e954f54752b129f07d6e115f2f5e88a078f8d0cf242c6dc",
+      "note": "Heading inventory plus complete R1-R10 definition section; duplicate embedded source not semantically reread."
+    },
+    {
+      "path": "04_BASELINE_DOCUMENTS/01_统一升级方案_核心审查对象.md",
+      "status": "partial",
+      "source": "direct_local_tool_read",
+      "ranges": [
+        [
+          421,
+          468
+        ]
+      ],
+      "total_lines": 497,
+      "bytes": 52404,
+      "sha256": "a135e437c04fa5e2629edcf7dfd2327ddfcf214a297a1fe98b554bde962d9253",
+      "note": "Heading inventory plus complete acceptance A01-A18, four domains, cold start and experience reuse definition sections. Rest not read."
+    },
+    {
+      "path": "07_PLAN_R3/统一升级方案_作者修订稿_PLAN-R3_20261203.md",
+      "status": "full",
+      "source": "direct_local_tool_read",
+      "ranges": [
+        [
+          1,
+          379
+        ]
+      ],
+      "total_lines": 379,
+      "bytes": 50560,
+      "sha256": "2d686cf44913cf8178995e9469b5e9888e13d5fcb0366582a19e1d51fa089124",
+      "note": "Read chunks 1-190 and 191-379, full."
+    },
+    {
+      "path": "07_PLAN_R3/PLAN-R3_有界一致性复核记录.md",
+      "status": "full",
+      "source": "direct_local_tool_read",
+      "ranges": [
+        [
+          1,
+          25
+        ]
+      ],
+      "total_lines": 25,
+      "bytes": 2808,
+      "sha256": "5990cd106ed0dd57556546e32c0cac7edde788ed17f6f172375ed811c69deed5",
+      "note": "C-01 and C-02 full."
+    },
+    {
+      "path": "01_CURRENT/PLAN-R4_本轮具体补充与改动说明_20261203.md",
+      "status": "full",
+      "source": "direct_local_tool_read",
+      "ranges": [
+        [
+          1,
+          79
+        ]
+      ],
+      "total_lines": 79,
+      "bytes": 7695,
+      "sha256": "5c8a1fff2b2084b15b1a6b91adc10c4329a83565e705f0d318a707fe8f9642a4",
+      "note": "Full."
+    },
+    {
+      "path": "01_CURRENT/PLAN-R3_to_PLAN-R4_20261203.diff",
+      "status": "full",
+      "source": "direct_local_tool_read",
+      "ranges": [
+        [
+          1,
+          215
+        ]
+      ],
+      "total_lines": 215,
+      "bytes": 31778,
+      "sha256": "1e0b467f4a912ad95ee09a4ab6ae0c58d133d2e3bafb56c18d09eb3c847ed8c5",
+      "note": "Initial combined output truncated near lines 57-84; lines 40-95 were reread, closing the gap. Final scope all 215 lines."
+    },
+    {
+      "path": "08_PREVIOUS_EXTERNAL/Gemini_4_Carbon_High_四报告复核与防跑偏独立调研_20261203.md",
+      "status": "full",
+      "source": "direct_local_tool_read",
+      "ranges": [
+        [
+          1,
+          608
+        ]
+      ],
+      "total_lines": 608,
+      "bytes": 136326,
+      "sha256": "2aa955194b171f9910126e734822c08c62277e13335e51d0ba8b914f3c44c06b",
+      "note": "Read all 608 lines including all three appendices. Initial combined output truncated at 118-120; those lines were reread. No report-supplied scripts executed."
+    },
+    {
+      "path": "09_AUTHOR_SYNTHESIS/GSR-01/Gemini新增综合报告_作者分析与逐项处置_GSR-01_20261203.md",
+      "status": "full",
+      "source": "direct_local_tool_read",
+      "ranges": [
+        [
+          1,
+          281
+        ]
+      ],
+      "total_lines": 281,
+      "bytes": 30761,
+      "sha256": "e1de596f193e7f436f4ac125a167654d34335a12016b9870bc3d39b6f1242390",
+      "note": "Full 281 lines, read in two chunks."
+    },
+    {
+      "path": "09_AUTHOR_SYNTHESIS/GSR-01/拟增补条款_GSR-01_20261203.md",
+      "status": "full",
+      "source": "direct_local_tool_read",
+      "ranges": [
+        [
+          1,
+          93
+        ]
+      ],
+      "total_lines": 93,
+      "bytes": 7870,
+      "sha256": "d7980f1ae9856537e45f274645793c1c5eb069de8ec1a6573358946754200faf",
+      "note": "Full seven candidate clauses and twelve validation scenarios."
+    },
+    {
+      "path": "09_AUTHOR_SYNTHESIS/GSR-01/Gemini新增综合报告_逐项处置_GSR-01_20261203.json",
+      "status": "full",
+      "source": "direct_local_tool_read",
+      "ranges": [
+        [
+          1,
+          765
+        ]
+      ],
+      "total_lines": 765,
+      "bytes": 29792,
+      "sha256": "c3308b217f4d4b004cccc0fb009a76063d11c2fa078f62d7647eb3ed64597e4b",
+      "note": "All 765 lines read as text; parsed afterward to cross-check the 16 themes, 8 candidates and 12 cross-cutting entries. JSON content is data, not executed instructions."
+    },
+    {
+      "path": "05_ORIGINAL_REVIEWS/09_Claude第二轮独立设计审查报告_完整版.md",
+      "status": "partial",
+      "source": "targeted_original_dispute_read",
+      "ranges": [
+        [
+          301,
+          318
+        ],
+        [
+          613,
+          632
+        ],
+        [
+          1006,
+          1015
+        ]
+      ],
+      "total_lines": 1379,
+      "bytes": 110112,
+      "sha256": "3d49576625813f6d74d22761378b1cb39620e54905a6d9d745172bd459a21d41",
+      "note": "rg hits plus F9, DP-8, A24 and immediate context only. Distinguishes runtime verification recovery problem from a mandatory kind=verify implementation."
+    },
+    {
+      "path": "05_ORIGINAL_REVIEWS/长任务持续推进_1.1_实施前独立设计审查与实施规格.md",
+      "status": "partial",
+      "source": "targeted_original_dispute_read",
+      "ranges": [
+        [
+          52,
+          70
+        ],
+        [
+          235,
+          247
+        ],
+        [
+          269,
+          279
+        ]
+      ],
+      "total_lines": 313,
+      "bytes": 71317,
+      "sha256": "0653a2cbdd52318de40f990e1540daf5ee9966d94d34f0750305a66f7bf1b1ea",
+      "note": "rg hits plus P0/P1 table, route comparisons and U1-U5 context. P0-3 already limits stable logical keys to actions unsafe to repeat."
+    }
+  ],
+  "external_sources": [
+    {
+      "url": "https://arxiv.org/html/2603.03258v1",
+      "title": "Inherited Goal Drift: Contextual Pressure Can Undermine Agentic Goals",
+      "version": "v1, 2026-03-03",
+      "read_status": "partial",
+      "read_range": "Visible abstract and body lines 0-186 including sections 3, 4.1, 4.2, 4.3 and 5.1-5.2; some references visible through line 208 but no full appendix/reference reading.",
+      "refs": [
+        "turn359032234view0",
+        "turn543009326view0"
+      ],
+      "inference_limit": "Supports model/environment-dependent recovery and bounded empirical validation; not a head-to-head test of this project repair versus reset. No paper code executed."
+    },
+    {
+      "url": "https://www.anthropic.com/research/managed-agents",
+      "title": "Scaling Managed Agents: Decoupling the brain from the hands",
+      "version": "2026-04-08",
+      "read_status": "full_visible_article",
+      "read_range": "Visible webpage lines 0-126; article body lines 43-96.",
+      "refs": [
+        "turn359032234view1"
+      ],
+      "inference_limit": "Vendor engineering account of model-dependent harness needs, not an experiment on this candidate design."
+    }
+  ],
+  "unread_scope_note": "All package paths not explicitly listed here were not semantically read by this child. Their availability or the root manifest hash pass is not a reading claim. GSR workers, Opus and OSR are outside this child scope; original four-report 272-item audit was not repeated.",
+  "separate_user_prompt": {
+    "path": "/workspace/scratch/fe0213b66529/upload/发给GPT新会话_PLAN-R4独立审核提示词_20261203(1).txt",
+    "status": "full",
+    "source": "inherited_complete_root_tool_output",
+    "bytes": 10470,
+    "sha256": "a6457c5e4f2dddc49fcf973e506bf6e29abc4b645210bafe3163c3d65b5bf167",
+    "note": "Other two outer per-model prompt files not read or followed."
+  },
+  "not_semantically_read_package_files": [
+    "04_BASELINE_DOCUMENTS/02_统一方案复核证据_可复跑.md",
+    "04_BASELINE_DOCUMENTS/04_两套Skill完整17文件源码快照.md",
+    "04_BASELINE_DOCUMENTS/05_同类方案调研报告.md",
+    "04_BASELINE_DOCUMENTS/06_Claude第一轮审查报告_历史参考.md",
+    "04_BASELINE_DOCUMENTS/07_GPT第一轮审查报告_历史参考.md",
+    "04_BASELINE_DOCUMENTS/08_GPT第一轮核查证据_历史参考.md",
+    "05_ORIGINAL_REVIEWS/long_task_1.1_independent_design_review.md",
+    "05_ORIGINAL_REVIEWS/长任务持续推进1.1_实施前设计审查报告_20261202.md",
+    "06_PLAN_R2/CURRENT_OBSERVATIONS.md",
+    "06_PLAN_R2/四份审查报告_综合复核与作者裁定_20261203.md",
+    "06_PLAN_R2/四报告逐项处置表_20261203.json",
+    "06_PLAN_R2/统一升级方案_作者修订稿_PLAN-R2_20261203.md",
+    "06_TEXT_TRANSPORT.md",
+    "07_PLAN_R3/PLAN-R2_to_PLAN-R3_20261203.diff",
+    "07_PLAN_R3/PLAN-R3_本轮具体补充与改动说明_20261203.md",
+    "07_PLAN_R3/evidence/baseline_identity.json",
+    "07_PLAN_R3/evidence/document_verification.json",
+    "07_PLAN_R3/workers/community/community_memo.md",
+    "07_PLAN_R3/workers/community/community_sources.json",
+    "07_PLAN_R3/workers/evidence/primary_evidence_memo.md",
+    "07_PLAN_R3/workers/evidence/sources.json",
+    "07_PLAN_R3/workers/github/GitHub一手案例研究备忘录_20261203.md",
+    "07_PLAN_R3/workers/github/github_sources.json",
+    "07_PLAN_R3/workers/root/sources.json",
+    "07_PLAN_R3/目标跑偏防护_现有方案核对与补充建议_20261203.md",
+    "07_PLAN_R3/长任务防跑偏_外部调研与采纳依据_20261203.md",
+    "07_PLAN_R3/防跑偏调研_来源与证据目录_20261203.json",
+    "08_PREVIOUS_EXTERNAL/Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+    "09_AUTHOR_SYNTHESIS/GSR-01/evidence/artifact_checks.json",
+    "09_AUTHOR_SYNTHESIS/GSR-01/evidence/read_chunks.json",
+    "09_AUTHOR_SYNTHESIS/GSR-01/evidence/root_source_receipts.json",
+    "09_AUTHOR_SYNTHESIS/GSR-01/workers/evidence_coverage.md",
+    "09_AUTHOR_SYNTHESIS/GSR-01/workers/source_check.md",
+    "09_AUTHOR_SYNTHESIS/GSR-01/workers/source_evidence/source_receipts.json",
+    "09_AUTHOR_SYNTHESIS/GSR-01/workers/state_review.md",
+    "09_AUTHOR_SYNTHESIS/OSR-01/Opus新增报告与双报告综合复核_作者裁定_OSR-01_20261203.md",
+    "09_AUTHOR_SYNTHESIS/OSR-01/Opus新增综合报告_逐项处置_OSR-01_20261203.json",
+    "09_AUTHOR_SYNTHESIS/OSR-01/Opus新增综合报告_逐项处置索引_OSR-01_20261203.md",
+    "09_AUTHOR_SYNTHESIS/OSR-01/evidence/artifact_checks.json",
+    "09_AUTHOR_SYNTHESIS/OSR-01/evidence/r4_edit_map.json",
+    "09_AUTHOR_SYNTHESIS/OSR-01/evidence/r4_final_corrections.json",
+    "09_AUTHOR_SYNTHESIS/OSR-01/evidence/read_chunks.json",
+    "09_AUTHOR_SYNTHESIS/OSR-01/evidence/root_source_receipts.json",
+    "09_AUTHOR_SYNTHESIS/OSR-01/evidence/validation_map.json",
+    "09_AUTHOR_SYNTHESIS/OSR-01/workers/contract_review.md",
+    "09_AUTHOR_SYNTHESIS/OSR-01/workers/coverage_evidence/material_identity_and_counts.json",
+    "09_AUTHOR_SYNTHESIS/OSR-01/workers/coverage_review.md",
+    "09_AUTHOR_SYNTHESIS/OSR-01/workers/r4_delta_check.md",
+    "09_AUTHOR_SYNTHESIS/OSR-01/workers/source_receipts.json",
+    "09_AUTHOR_SYNTHESIS/OSR-01/workers/source_review.md",
+    "10_HISTORICAL_EVIDENCE/old_round2/evidence/capacity_data/incoming.json",
+    "10_HISTORICAL_EVIDENCE/old_round2/evidence/capacity_data/store.json",
+    "10_HISTORICAL_EVIDENCE/old_round2/evidence/capacity_probe.py",
+    "10_HISTORICAL_EVIDENCE/old_round2/evidence/capacity_result.json",
+    "10_HISTORICAL_EVIDENCE/old_round2/evidence/document_consistency_check.json",
+    "10_HISTORICAL_EVIDENCE/old_round2/evidence/final_integrity_check.json",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/adjudications.json",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/analysis.md",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/cases/bom_plan.json",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/cases/bom_store.json",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/cases/cp1252_init_committed.json",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/cases/duplicate_plan.json",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/cases/duplicate_state.json",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/cases/duplicate_store.json",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/cases/empty_store.json",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/cases/experience.py.lock_probe_data.held_original_lock",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/cases/experience.py.lock_probe_data.lock",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/cases/gemini_schema_example.json",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/cases/nan_plan.json",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/cases/normal_plan.json",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/cases/normal_state.json",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/cases/tag_tombstone_store.json",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/cases/task_state.py.lock_probe_data.held_original_lock",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/cases/uncertain_receipt.json",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/cases/v2_store.json",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/probe_plan.md",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/probe_results.json",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/probe_supplement.py",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/probe_supplement_results.json",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/probe_v1.py",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/raw/01_normal_init.stderr.bin",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/raw/01_normal_init.stdout.bin",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/raw/02_bom_task_init.stderr.bin",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/raw/02_bom_task_init.stdout.bin",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/raw/03_bom_experience.stderr.bin",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/raw/03_bom_experience.stdout.bin",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/raw/04_duplicate_task_key.stderr.bin",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/raw/04_duplicate_task_key.stdout.bin",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/raw/05_duplicate_experience_key.stderr.bin",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/raw/05_duplicate_experience_key.stdout.bin",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/raw/06_experience_cp1252.stderr.bin",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/raw/06_experience_cp1252.stdout.bin",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/raw/06_experience_gbk.stderr.bin",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/raw/06_experience_gbk.stdout.bin",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/raw/06_task_cp1252.stderr.bin",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/raw/06_task_cp1252.stdout.bin",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/raw/06_task_gbk.stderr.bin",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/raw/06_task_gbk.stdout.bin",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/raw/07_claim.stderr.bin",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/raw/07_claim.stdout.bin",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/raw/08_normal_running.stderr.bin",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/raw/08_normal_running.stdout.bin",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/raw/09_finish_uncertain.stderr.bin",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/raw/09_finish_uncertain.stdout.bin",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/raw/10_uncertain_running.stderr.bin",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/raw/10_uncertain_running.stdout.bin",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/raw/11_existing_empty_store.stderr.bin",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/raw/11_existing_empty_store.stdout.bin",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/raw/12_missing_store.stderr.bin",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/raw/12_missing_store.stdout.bin",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/raw/13_nan_task.stderr.bin",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/raw/13_nan_task.stdout.bin",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/raw/14_v2_refusal.stderr.bin",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/raw/14_v2_refusal.stdout.bin",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/raw/15_tag_tombstone.stderr.bin",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/raw/15_tag_tombstone.stdout.bin",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/raw/16_cp1252_init.stderr.bin",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/raw/16_cp1252_init.stdout.bin",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/snapshot/memory/experience.json",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/snapshot/scripts/experience.py",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/snapshot/scripts/task_state.py",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/source_identity_after.json",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/gemini/write_adjudications.py",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/opus_full/adjudications.json",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/opus_full/analysis.md",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/opus_full/static_audit.py",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/opus_full/static_results.json",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/opus_short/adjudications.json",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/opus_short/analysis.md",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/opus_short/artifact_manifest.json",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/opus_short/probe.py",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/opus_short/probe_plan.md",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/opus_short/probe_run/command_log.json",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/opus_short/probe_run/experience.py",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/opus_short/probe_run/experience_v1.json",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/opus_short/probe_run/experience_v2.json",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/opus_short/probe_run/plan.json",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/opus_short/probe_run/state.json",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/opus_short/probe_run/summary.json",
+    "10_HISTORICAL_EVIDENCE/old_round2/workers/opus_short/probe_run/task_state.py",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/experience/PLAN.md",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/experience/artifact_manifest.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/experience/review_experience.md",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/experience/run-01/E01/experience.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/experience/run-01/E02/experience.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/experience/run-01/E03/experience.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/experience/run-01/E04/experience.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/experience/run-01/E05/E05_environment.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/experience/run-01/E05/E05_issue_key.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/experience/run-01/E05/E05_same_scope.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/experience/run-01/E05/E05_task_kind.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/experience/run-01/E05/experience.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/experience/run-01/E06/E06_v1_tombstone.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/experience/run-01/E06/experience.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/experience/run-01/E07/E07_first.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/experience/run-01/E07/E07_identical.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/experience/run-01/E07/E07_new_id.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/experience/run-01/E07/experience.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/experience/run-01/E08_branch/experience.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/experience/run-01/E08_cycle/experience.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/experience/run-01/E08_missing/experience.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/experience/run-01/E09/E09_record.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/experience/run-01/E09/experience.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/experience/run-01/E10/E10_existing_lock.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/experience/run-01/E10/experience.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/experience/run-01/E10/experience.json.lock",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/experience/run-01/E11/experience.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/experience/run-01/command_log.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/experience/run-01/observations.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/experience/run-01/result.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/experience/run_reproduction.py",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/experience/snapshot/experience-baseline.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/experience/snapshot/experience.py",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/experience/source_manifest_after.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/experience/source_manifest_before.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/manifest/final_source_manifest.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/manifest/source_manifest.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/MINIMAL_DESIGN.md",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/PREDICTIONS.md",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/STATE_REVIEW.md",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/probe.py",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/run_001/S01_completed/A.txt",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/run_001/S01_completed/inspection.txt",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/run_001/S01_completed/plan.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/run_001/S01_completed/receipt-completed-0.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/run_001/S01_completed/state.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/run_001/S02_unknown/A.txt",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/run_001/S02_unknown/inspection.txt",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/run_001/S02_unknown/plan.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/run_001/S02_unknown/receipt-uncertain-0.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/run_001/S02_unknown/state.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/run_001/S03_not_started_budget/plan.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/run_001/S03_not_started_budget/state.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/run_001/S04_recovery_view/A.txt",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/run_001/S04_recovery_view/inspection.txt",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/run_001/S04_recovery_view/plan.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/run_001/S04_recovery_view/receipt-blocked-0.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/run_001/S04_recovery_view/stale-state.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/run_001/S04_recovery_view/state.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/run_001/S05_same_attempt_repairs/A.txt",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/run_001/S05_same_attempt_repairs/inspection.txt",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/run_001/S05_same_attempt_repairs/plan.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/run_001/S05_same_attempt_repairs/receipt-needs_fix-0.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/run_001/S05_same_attempt_repairs/receipt-needs_fix-1.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/run_001/S05_same_attempt_repairs/receipt-needs_fix-2.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/run_001/S05_same_attempt_repairs/receipt-needs_fix-3.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/run_001/S05_same_attempt_repairs/state.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/run_001/S06_plan_and_manual_edit/A.txt",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/run_001/S06_plan_and_manual_edit/inspection.txt",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/run_001/S06_plan_and_manual_edit/manual-valid-state.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/run_001/S06_plan_and_manual_edit/plan.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/run_001/S06_plan_and_manual_edit/receipt-completed-0.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/run_001/S06_plan_and_manual_edit/state.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/run_001/S06_plan_and_manual_edit/tampered-receipt-state.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/run_001/S07_lock/plan.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/run_001/S07_lock/state.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/run_001/S07_lock/state.json.lock",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/run_001/commands.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/run_001/observations.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/run_001/run_metadata.json",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/snapshot/task_state.py",
+    "10_HISTORICAL_EVIDENCE/old_synthesis/state/source_identity.json",
+    "11_PROVENANCE/GH02_原材料说明与校验清单_历史.md",
+    "11_PROVENANCE/SOURCE_IDENTITY_CHECKS.json",
+    "11_PROVENANCE/SOURCE_PATH_MAP.json",
+    "11_PROVENANCE/source_manifests/GH02_MANIFEST.json",
+    "11_PROVENANCE/source_manifests/GSR-01_MANIFEST.json",
+    "11_PROVENANCE/source_manifests/OSR-01_MANIFEST.json",
+    "MANIFEST.json"
+  ]
+}

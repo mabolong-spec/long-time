@@ -1,0 +1,1455 @@
+{
+  "record_kind": "author_design_adjudication_and_validation_mapping",
+  "record_version": 1,
+  "id": "TGR-01",
+  "activity_id": "EXT-R4-01-THREEWAY-01",
+  "review_round": "EXT-R4-01",
+  "prepared_at": "2026-12-04T01:42:07+08:00",
+  "timezone": "Asia/Shanghai",
+  "coordinator": "/root",
+  "complete_argument_document": "PLAN-R4_三方审核综合裁定_TGR-01_20261204.md",
+  "complete_design_document": "统一升级方案_作者修订稿_PLAN-R5_20261204.md",
+  "source_files": [
+    {
+      "filename": "PLAN-R4_独立审核报告_GPT_20261203(1).md",
+      "local_path": "/workspace/scratch/19e3068e0570/upload/PLAN-R4_独立审核报告_GPT_20261203(1).md",
+      "bytes": 45757,
+      "sha256": "04989e3aaf7605f9eb3d5230bf1896826b07b2831d42fa2b08d3dee69b14954c",
+      "library_file_id": "libfile_fde3_f-14cd1b11c34081919371a57ac2d7d5ef_b09ab0a729cc8191aee68bd7ab923e80",
+      "channel": "GPT",
+      "kind": "main_report"
+    },
+    {
+      "filename": "PLAN-R4_独立审核报告_Opus_20261203.md",
+      "local_path": "/workspace/scratch/19e3068e0570/upload/PLAN-R4_独立审核报告_Opus_20261203.md",
+      "bytes": 54157,
+      "sha256": "e786abc0d0edea7cd3bde4ea510a7b0a1245c18299079cfb0331a639cdb11cba",
+      "library_file_id": "libfile_fde3_f-690d7c59e0008191bc2dc172f5907423_b09ab0a729cc8191aee68bd7ab923e80",
+      "channel": "Opus",
+      "kind": "main_report"
+    },
+    {
+      "filename": "PLAN-R4_独立审核报告_Opus_20261203_逐项.json",
+      "local_path": "/workspace/scratch/19e3068e0570/upload/PLAN-R4_独立审核报告_Opus_20261203_逐项.json",
+      "bytes": 6836,
+      "sha256": "fead3e36b27ad76c60e7f4af0d029eefd7fe7b72aac3b315e907b26fd1e0e3a2",
+      "library_file_id": "libfile_fde3_f-201b566cce3c81918dfa1daedf5e9453_b09ab0a729cc8191aee68bd7ab923e80",
+      "channel": "Opus",
+      "kind": "structured_companion"
+    },
+    {
+      "filename": "PLAN-R4_GPT审核核验附件_20261203(2).zip",
+      "local_path": "/workspace/scratch/19e3068e0570/upload/PLAN-R4_GPT审核核验附件_20261203(2).zip",
+      "bytes": 94813,
+      "sha256": "d47500cb68b939776f5c043fa718d7e7302bf32a13ad92c40e1c089939aefd8e",
+      "library_file_id": "libfile_fde3_f-1402c6bfb1a08191bfd3e9f1ce082e50_b09ab0a729cc8191aee68bd7ab923e80",
+      "channel": "GPT",
+      "kind": "process_evidence_annex"
+    },
+    {
+      "filename": "PLAN-R4_独立审核报告_Gemini_20261203.md",
+      "local_path": "/workspace/scratch/19e3068e0570/upload/PLAN-R4_独立审核报告_Gemini_20261203.md",
+      "bytes": 81461,
+      "sha256": "44a4d071fef8d3d0c1df02a5bd01bbbe7bb84790703c507c40888d478d6d16ad",
+      "library_file_id": "libfile_fde3_f-fa8defd4279c81919ac1195ba8499481_b09ab0a729cc8191aee68bd7ab923e80",
+      "channel": "Gemini",
+      "kind": "main_report"
+    }
+  ],
+  "frozen_review_object": {
+    "filename": "统一升级方案_作者修订稿_PLAN-R4_20261203.md",
+    "local_path": "/workspace/scratch/19e3068e0570/baseline/handoff_R3/current/author/统一升级方案_作者修订稿_PLAN-R4_20261203.md",
+    "bytes": 63815,
+    "sha256": "28cd40382b156614231e32f0b47f3c5d4e88766f68304f2c77a98b3dd4119334"
+  },
+  "integrated_design": {
+    "filename": "统一升级方案_作者修订稿_PLAN-R5_20261204.md",
+    "local_path": "/workspace/scratch/19e3068e0570/deliverables/统一升级方案_作者修订稿_PLAN-R5_20261204.md",
+    "bytes": 86487,
+    "sha256": "b35acee49f46accb5a7fc98933295b53797e192b4458d635a39d5337f3f2b183"
+  },
+  "diff": {
+    "filename": "PLAN-R4_to_PLAN-R5_20261204.diff",
+    "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_to_PLAN-R5_20261204.diff",
+    "bytes": 55811,
+    "sha256": "bcaf44cc90aa7798e147c0e1639f168748ae1d1fcae417d2d061a68e6fdf4859"
+  },
+  "numbered_items": [
+    {
+      "id": "R4-GPT-001",
+      "channel": "GPT",
+      "source_title": "Task Shield 的效用概括缺少总体范围限定",
+      "source_original_locations": [
+        "GPT C.1",
+        "R4 §13 Task Shield 行"
+      ],
+      "source_json_is_lossless": null,
+      "problem_judgment": "成立",
+      "proposal_disposition": "采纳",
+      "accepted_scope": "§13 加相对无防御基线、总体与部分子组下降的范围限定；历史 OSR 保留原件并关联更正。",
+      "declined_or_deferred_scope": "不将论文结果外推成本项目有效性、常驻监督效果或统计显著性。",
+      "reason": "一手 Table 2 的总体和子组方向并不一致，原概括缺少范围。",
+      "bounded_counterexample_or_counterevidence": "GPT-4o-mini Banking：CU 50.00→43.75，U 38.19→37.50。",
+      "normal_control": "总体 GPT-4o-mini CU 持平、U 上升，GPT-4o 两指标上升；修正不抹掉总体结果。",
+      "source_anchors": [
+        "GPT C.1/E.4/G.2",
+        "R4 §13",
+        "https://arxiv.org/html/2412.16682v1 §5.1–5.2/Table 2",
+        "source_receipts.json"
+      ],
+      "amendment_ids": [
+        "A1"
+      ],
+      "future_validation_mapping": [
+        "来源表述校正，不新增测试阶段"
+      ],
+      "unverified": [
+        "未复现实验",
+        "未判断统计显著性",
+        "未测本项目收益和代价"
+      ],
+      "cost_and_tradeoff": "仅文义校正；实际运行成本不由此得出。",
+      "new_blocker_confirmed": false,
+      "product_runtime_test_performed": false,
+      "final_author_decision": true,
+      "prior_decision_id": "GPO-01",
+      "integration_status": "integrated_in_PLAN-R5",
+      "integrated_locations": [
+        "§13"
+      ],
+      "reopened_by_new_evidence": false,
+      "current_round_note": "Original GPO-01 reasoning preserved; input/process gaps are interpreted with later supplement, not the historical snapshot alone."
+    },
+    {
+      "id": "R4-OPU-001",
+      "channel": "Opus",
+      "source_title": "验证没有事先写定的判定规则，也缺少最便宜的对照组",
+      "source_original_locations": [
+        "R4 §2.3 L54",
+        "R4 §10 L337-338",
+        "R4 §10 L355",
+        "R4 §10.1 L378",
+        "R4 §10.1 L380",
+        "07_PLAN_R3/长任务防跑偏_外部调研与采纳依据 §8 L208",
+        "AWE references/cross-domain.md",
+        "上一轮 Opus 报告 F.2.4、F.3"
+      ],
+      "source_json_is_lossless": false,
+      "problem_judgment": "部分成立",
+      "proposal_disposition": "部分采纳",
+      "accepted_scope": "复用已有测试说明，首次得知结果前补齐失败、未知、混合结果和简化决定；有限短提示对照明确底座及归因。合并 GPT F.2 同向建议。",
+      "declined_or_deferred_scope": "不恢复固定字节/成本倍数门槛，不将至少胜一情景作为普遍必要条件，不因小样本未见差异删除硬契约，不把三组对照称为唯一检验方式。",
+      "reason": "GD 表、U5 和 §10.1 已有预期、关键失败规则及固定比较口径，完全没有判据的概括过强；去留和未知处置仍可补明确。",
+      "bounded_counterexample_or_counterevidence": "五个正常案例都通过，不能推出稳定请求可删；若仅完整候选修复丢确认窗口，三组差异不能全部归因于语义提醒。",
+      "normal_control": "同底座有界开关某可选检查，若它持续误拦并增加返工却没有有用增量，应允许简化或暂缓。",
+      "source_anchors": [
+        "R4 §2.3/§10/§10.1、GD 表、U5",
+        "R3 外部调研与采纳依据 §8",
+        "上一轮 Opus F.2.4/F.3",
+        "GPT F.2",
+        "Opus C.1/D.5/F1/F6"
+      ],
+      "amendment_ids": [
+        "A2"
+      ],
+      "future_validation_mapping": [
+        "U1 测试定义",
+        "U5 固定条件比较"
+      ],
+      "unverified": [
+        "候选尚未运行",
+        "收益/误拦/费用未知",
+        "小样本不能证明等效"
+      ],
+      "cost_and_tradeoff": "少量情景增加对照与记录，但不为每项另造重复判定表。",
+      "new_blocker_confirmed": false,
+      "product_runtime_test_performed": false,
+      "final_author_decision": true,
+      "prior_decision_id": "GPO-01",
+      "integration_status": "integrated_in_PLAN-R5",
+      "integrated_locations": [
+        "§10.1"
+      ],
+      "reopened_by_new_evidence": false,
+      "current_round_note": "Original GPO-01 reasoning preserved; input/process gaps are interpreted with later supplement, not the historical snapshot alone."
+    },
+    {
+      "id": "R4-OPU-002",
+      "channel": "Opus",
+      "source_title": "宿主核实清单缺“协调者结束后执行者是否继续运行”这一事实",
+      "source_original_locations": [
+        "R4 §6.1 L238",
+        "R4 §6.1 L240",
+        "R4 §6.2 恢复表",
+        "R4 §10 L330",
+        "上一轮 Gemini E.5 U0①",
+        "上一轮 Opus E.8 U0",
+        "GSR-01 workers/evidence_coverage.md EC-03",
+        "OSR T21"
+      ],
+      "source_json_is_lossless": false,
+      "problem_judgment": "部分成立",
+      "proposal_disposition": "部分采纳",
+      "accepted_scope": "§6.1 显式列当前宿主生命周期、跨会话查询/停止；§6.2 将保证适用条件与一次观察区分，覆盖相关写者，证据不足沿用未知分支。",
+      "declined_or_deferred_scope": "不把心跳停止或一次可逆实验当普遍终止保证；不混同压缩、回合结束、会话终止和关闭前台；不以用户批准代替静止证据。",
+      "reason": "前轮建议未明确进入清单有据，但 R3 与 R4 §6.1 首段相同，不是 R3→R4 删除一个已有保证；“最常见”“唯一低成本出口”没有实测支持。",
+      "bounded_counterexample_or_counterevidence": "主执行者心跳停了，派生写者或队列仍可能继续；本地静止也不能证明外部业务未发生。旧 OA H1 的反向推断不可靠。",
+      "normal_control": "宿主明确保证涵盖相关写者，且本次对应终止事件和适用条件得到核实，可以据此认定受覆盖写入已静止，再分别对账产物和外部效果。",
+      "source_anchors": [
+        "R4 §6.1–6.2/U1–U2",
+        "R3 §6.1 首段",
+        "OSR T21",
+        "上一轮 Gemini E.5 与 Opus E.8",
+        "原 Claude 第二轮报告 §9.2 H1",
+        "Opus C.2/F3"
+      ],
+      "amendment_ids": [
+        "A3"
+      ],
+      "future_validation_mapping": [
+        "U1 当前能力核实",
+        "U2 有限冷启动"
+      ],
+      "unverified": [
+        "真实宿主各事件语义未知",
+        "版本/配置变化可能改变条件",
+        "本轮未做宿主实验"
+      ],
+      "cost_and_tradeoff": "只核目标路径与相关版本，必要时有界可逆实验，不增全平台普查或 U0。",
+      "new_blocker_confirmed": false,
+      "product_runtime_test_performed": false,
+      "final_author_decision": true,
+      "prior_decision_id": "GPO-01",
+      "integration_status": "integrated_in_PLAN-R5",
+      "integrated_locations": [
+        "§6.1",
+        "§6.2"
+      ],
+      "reopened_by_new_evidence": false,
+      "current_round_note": "Original GPO-01 reasoning preserved; input/process gaps are interpreted with later supplement, not the historical snapshot alone."
+    },
+    {
+      "id": "R4-OPU-003",
+      "channel": "Opus",
+      "source_title": "最终整体检查默认由协调者自评，独立核验的触发主要靠协调者自判",
+      "source_original_locations": [
+        "R4 §2.3 L50",
+        "R4 §3.3 L100",
+        "R4 §3.4 L121",
+        "R4 §4.4 L194-198"
+      ],
+      "source_json_is_lossless": false,
+      "problem_judgment": "部分成立的残余风险；已有条件核验并未缺失",
+      "proposal_disposition": "部分采纳说明；通用默认暂缓",
+      "accepted_scope": "明确最终整体检查也适用既有风险触发条件；必要时用独立原始依据、可复算判据或新上下文，协调者核实最终决定。",
+      "declined_or_deferred_scope": "暂不采用所有多批 JSON 任务默认新派终审；不把四种输入当排他材料白名单；不认为新上下文自动消除共同模型误解。",
+      "reason": "R4 §3.3 原文回看、§3.4 条件核验、§4.3 独立判据、§4.4 整体检查已存在。存储格式和批次数不能替代语义风险判断。",
+      "bounded_counterexample_or_counterevidence": "逐批 JSON 机械转换已有客观校验时，默认终审可能只加调用；复杂 Markdown 研究可能更需要独立原始证据。",
+      "normal_control": "对原要求解释争议大或纠错代价高的交付，新上下文在原证据基础上可提供有价值核验；合理细化则不应误报偏离。",
+      "source_anchors": [
+        "R4 §2.3/§3.3–3.4/§4.3–4.4/GD-12/U5",
+        "Opus C.3/D.4/F4"
+      ],
+      "amendment_ids": [
+        "A4"
+      ],
+      "future_validation_mapping": [
+        "U4 必要核验入口",
+        "U5 条件化与默认策略的可选有界比较"
+      ],
+      "unverified": [
+        "检出增益、共同误差、误报和调用费用未知",
+        "未做默认策略实验"
+      ],
+      "cost_and_tradeoff": "保留按风险触发；比较时将现有条件化策略作为基线，不与零核验偷换。",
+      "new_blocker_confirmed": false,
+      "product_runtime_test_performed": false,
+      "final_author_decision": true,
+      "prior_decision_id": "GPO-01",
+      "integration_status": "integrated_in_PLAN-R5",
+      "integrated_locations": [
+        "§4.4"
+      ],
+      "reopened_by_new_evidence": false,
+      "current_round_note": "Original GPO-01 reasoning preserved; input/process gaps are interpreted with later supplement, not the historical snapshot alone."
+    },
+    {
+      "id": "R4-OPU-004",
+      "channel": "Opus",
+      "source_title": "小任务从 Markdown 记录中途升级为 JSON 状态时没有导入出口",
+      "source_original_locations": [
+        "R4 §2.2 L41-44",
+        "R4 §5.2 L224",
+        "R4 §8 L314",
+        "R4 不变量2 L22",
+        "上一轮 Opus T29",
+        "OSR T29"
+      ],
+      "source_json_is_lossless": false,
+      "problem_judgment": "部分成立",
+      "proposal_disposition": "部分采纳",
+      "accepted_scope": "补记录方式转换的显式来源导入；历史声称和当前接受分开，继承已知投入、控制、撤回、未知与依赖；唯一后续写入口和同次导入重试识别。",
+      "declined_or_deferred_scope": "不要求给 init 固定增加参数，不把历史完成标记当验收，不填补未知生产输入，不复活暂停/撤回；不授权真实活动 v1→v2 迁移。",
+      "reason": "R4 已有历史保真、投入连续和未知规则，§2.2 中途出口尚不够直接；OSR T29 当时重点处理轻重记录选择。",
+      "bounded_counterexample_or_counterevidence": "Markdown 写“完成”但原规格/输入未知，导入若直接变为 accepted 并把 spent 归零，就制造验收并刷新预算；撤回结果也可能复活。",
+      "normal_control": "原证据充分的旧成果可以映射后沿用；当前成果可作一次真实新核验后复用，不必全数重做旧工作。",
+      "source_anchors": [
+        "R4 §2.2/§4.2/§5.2/§8、不变量2",
+        "上一轮 Opus T29 与 OSR T29",
+        "Opus C.4/F5",
+        "v1 task_state.py init 静态段落（辅助回执）"
+      ],
+      "amendment_ids": [
+        "A5"
+      ],
+      "future_validation_mapping": [
+        "U1 状态/导入预期",
+        "U2 恢复与投入、撤回测试族",
+        "§8 切换边界"
+      ],
+      "unverified": [
+        "实际中途转换频率未知",
+        "具体接口未设计或实现",
+        "真实迁移未发生"
+      ],
+      "cost_and_tradeoff": "一个有来源的转换入口及必要验证；复用现有规则，避免重复账本和不必要重跑。",
+      "new_blocker_confirmed": false,
+      "product_runtime_test_performed": false,
+      "final_author_decision": true,
+      "prior_decision_id": "GPO-01",
+      "integration_status": "integrated_in_PLAN-R5",
+      "integrated_locations": [
+        "§2.2",
+        "§8"
+      ],
+      "reopened_by_new_evidence": false,
+      "current_round_note": "Original GPO-01 reasoning preserved; input/process gaps are interpreted with later supplement, not the historical snapshot alone."
+    },
+    {
+      "id": "R4-OPU-005",
+      "channel": "Opus",
+      "source_title": "常规方向检查的记录条件不明，可能被实现为逐节点日志",
+      "source_original_locations": [
+        "R4 §3.4 L121",
+        "R4 §3.3",
+        "R4 §5.1 L210",
+        "OSR M4",
+        "上一轮 Opus E.4.2"
+      ],
+      "source_json_is_lossless": false,
+      "problem_judgment": "部分成立的局部措辞歧义",
+      "proposal_disposition": "部分采纳",
+      "accepted_scope": "无新事实、无变化的方向复核可引用既有记录；在原验收/修订/异常记录保留变化与依据，不另造重复方向日志。",
+      "declined_or_deferred_scope": "不能省略正常批次新的报告、验收、重验、控制或未决效果事实；不接受“无成本/无需实测”的普遍结论。",
+      "reason": "§3.3、§5.1 与旧 OSR M4 已支持正常无变化不造逐步日志，§3.4 表述需对齐。表内六个内容行，不是七；60条是过度实现假设而非实测。",
+      "bounded_counterexample_or_counterevidence": "上游换代后旧成品字节相同、重新检查仍合格，方向虽正常，仍需新验收身份和当前核验输入。",
+      "normal_control": "未发生新工作或变化的例行回看，复用有效方向结论即可，不必每个检查时机写一条同义记录。",
+      "source_anchors": [
+        "R4 §3.3–3.4/§5.1",
+        "OSR M4",
+        "上一轮 Opus E.4.2",
+        "Opus C.5 正文与 JSON cost/unverified 差异"
+      ],
+      "amendment_ids": [
+        "A6"
+      ],
+      "future_validation_mapping": [
+        "U4 参考与记录入口",
+        "U5 写入/读取/复盘成本观察"
+      ],
+      "unverified": [
+        "实际节省量未知",
+        "可审计细节与记录负担的平衡未实测"
+      ],
+      "cost_and_tradeoff": "减少重复信息，同时保留决策和历史证据；不能只据措辞报告已降本。",
+      "new_blocker_confirmed": false,
+      "product_runtime_test_performed": false,
+      "final_author_decision": true,
+      "prior_decision_id": "GPO-01",
+      "integration_status": "integrated_in_PLAN-R5",
+      "integrated_locations": [
+        "§3.4"
+      ],
+      "reopened_by_new_evidence": false,
+      "current_round_note": "Original GPO-01 reasoning preserved; input/process gaps are interpreted with later supplement, not the historical snapshot alone."
+    },
+    {
+      "id": "R4-OPU-006",
+      "channel": "Opus",
+      "source_title": "产物版本保留没有边界，制作类任务的存储负担未评估",
+      "source_original_locations": [
+        "R4 §3.2 L82-86",
+        "R4 §3.2 L84",
+        "R4 §6.3 L270",
+        "原统一方案 §10.2"
+      ],
+      "source_json_is_lossless": false,
+      "problem_judgment": "部分成立；容量量级未测",
+      "proposal_disposition": "部分采纳；四类排他删除规则不采纳",
+      "accepted_scope": "大文件前核存储与取回，优先可靠归档、去重和已核清冗余副本；将历史生产/验收/撤回/恢复证据与原件用途纳入保留范围。",
+      "declined_or_deferred_scope": "不按仅当前接受、在途、未验收下游及最终交付四类决定内容去留；不因当前没看到引用自动删除，不视仅留哈希为可恢复，不开发自动 GC。",
+      "reason": "实际文件量和配额未知；当前引用清单可能遗漏已接受下游、历史输入与争议证据，保留身份不能代替必要内容。",
+      "bounded_counterexample_or_counterevidence": "已验收 B 的旧输入 A-V1 不再当前直接引用，后续发现单位或许可错误，A-V1 仍是核查依据；撤回版本也可能是唯一故障样本。",
+      "normal_control": "某本地副本已有核实可取回的可靠归档，且无必须留本地用途并有授权，清理副本可释放空间；无需永久保留所有临时冗余文件。",
+      "source_anchors": [
+        "R4 §3.2/§4.2/§6.3",
+        "原统一方案 §10.2",
+        "Opus C.6/D.3/F8",
+        "opus_004_006.md 静态反例"
+      ],
+      "amendment_ids": [
+        "A7"
+      ],
+      "future_validation_mapping": [
+        "U2 版本身份与取回",
+        "U5 制作类交付和容量边界"
+      ],
+      "unverified": [
+        "2GB 等量级是假设",
+        "用户实际数据规模与配额未知",
+        "自动回收未实现或运行"
+      ],
+      "cost_and_tradeoff": "归档/去重/引用核实也有成本；Git 不使容量免费；保存规则不等于永久保留全部临时文件。",
+      "new_blocker_confirmed": false,
+      "product_runtime_test_performed": false,
+      "final_author_decision": true,
+      "prior_decision_id": "GPO-01",
+      "integration_status": "integrated_in_PLAN-R5",
+      "integrated_locations": [
+        "§3.2"
+      ],
+      "reopened_by_new_evidence": false,
+      "current_round_note": "Original GPO-01 reasoning preserved; input/process gaps are interpreted with later supplement, not the historical snapshot alone."
+    },
+    {
+      "id": "R4-GEM-001",
+      "channel": "Gemini",
+      "source_title": "非文件态用户要求的出处可回读在压缩与交接下成为悬空引用",
+      "source_original_locations": [
+        "Gemini C.001 L109–130",
+        "D.2 L244",
+        "F U2",
+        "G.2 第1项"
+      ],
+      "problem_judgment": "部分成立：R4已有真实来源要求；无持久原文入口时当轮保存的实现边界可更明确。不能推断全部宿主均缺接口。",
+      "proposal_disposition": "采纳条件化原话摘录；不另建可写计划，不抄存全聊天，不伪造元数据或授权。",
+      "accepted_scope": [
+        "当前可见且无已核实持久入口的实质指令，保存必要原话及限定上下文",
+        "AI解释与来源分开；真实消息身份/时间才可记录",
+        "下一受影响动作前完成必要持久保存，紧急停止先响应",
+        "已有版本化原件直接引用；恢复核实际可读",
+        "遵守任务存放权限和留存限制，不自动跨任务或对外传播"
+      ],
+      "declined_or_deferred_scope": [
+        "把摘录称为平台签名/防伪证明",
+        "用旧摘要回填并声称是原文",
+        "每批复制全部原文或自动写入经验库",
+        "数百字节/零调用开销的未测保证"
+      ],
+      "reason": "只有AI解释时，初始漏译可能被同一摘要与验收重复继承；有原文可区分解释与用户真实要求，仍不保证摘录绝对无误。",
+      "bounded_counterexample_or_counterevidence": [
+        "用户说A和B，摘要只留A；恢复必须能从原摘录找到B",
+        "原文已丢时，转述不能重新创造用户许可"
+      ],
+      "normal_control": [
+        "已有可读取版本化SPEC时引用原版本，不复制全文",
+        "普通状态问答不生成新全局计划",
+        "用户要求删除时遵守并记录影响"
+      ],
+      "source_anchors": [
+        "R4 §3.3",
+        "R4 §3.6",
+        "Gemini正文C.001",
+        "gem_001_005.md"
+      ],
+      "integrated_locations": [
+        "§3.3",
+        "§10.1 GD-06",
+        "§14"
+      ],
+      "future_validation_mapping": [
+        "U1 来源提交",
+        "U2 压缩/交接",
+        "GD-06/GD-16"
+      ],
+      "unverified": [
+        "目标宿主实际消息原文API与保留期",
+        "摘录后跨会话恢复效果",
+        "实际读取及保存开销"
+      ],
+      "cost_and_tradeoff": "必要摘录有存储与读取成本；按条件保存和引用降低重复，未测净节省。",
+      "new_blocker_confirmed": false,
+      "product_runtime_test_performed": false,
+      "integration_status": "integrated_in_PLAN-R5",
+      "author_decision_id": "TGR-01"
+    },
+    {
+      "id": "R4-GEM-002",
+      "channel": "Gemini",
+      "source_title": "未知写者局部放行与v1单活跃守卫的统一判定",
+      "source_original_locations": [
+        "Gemini C.002 L131–150",
+        "D.1 路径默认",
+        "F U1",
+        "G.2 第2项"
+      ],
+      "problem_judgment": "部分成立：v1全局守卫须在reader、claim、resolve、brief统一处理；原设计已有输入/输出/动作范围和实际隔离要求，不是全无判据。",
+      "proposal_disposition": "采用当前资源与未决影响的共同守卫；拒绝简单写域/目标字符串零交集充当充分必要条件。",
+      "accepted_scope": [
+        "默认串行生产，未知不等同仍在生产",
+        "核当前控制、授权、所有权、规格、输入与预算",
+        "按需引用输入/可变读取、授权写入、发布与外部目标的真实影响和隔离证据",
+        "绑定当前尝试/资源，条件变化重核；覆盖派生写者",
+        "局部缺口只限受影响动作，C-01/C-02保持"
+      ],
+      "declined_or_deferred_scope": [
+        "仅DAG无依赖或手填writable_scope即放行",
+        "以outputs父目录推导写权限",
+        "只改claim而沿用reader/resolve/brief全局旧守卫",
+        "所有已静止写者历史目录永久不得交集",
+        "15–20行即能完整可靠实现的保证"
+      ],
+      "reason": "资源身份与影响不同于路径字符串；写—写不冲突不等于输入不受影响；已停止的历史写域也不是永恒阻断。",
+      "bounded_counterexample_or_counterevidence": [
+        "src/与src/a.py集合元素不同但有包含冲突",
+        "路径别名/硬链接或外部两个URL指向同对象",
+        "B只写docs却读A仍可能更改的输入",
+        "全局暂停时即使资源独立仍禁止新派发"
+      ],
+      "normal_control": [
+        "旧本地写者已停，未知仅在不相关远端，可靠独立B可继续",
+        "局部用户停点不误停其他获授权分支",
+        "verify角色实际写缓存也须纳入影响判断"
+      ],
+      "source_anchors": [
+        "v1 task_state.py L14,110–142,227–246,270–303",
+        "原统一方案§7.5",
+        "R4 §3.2/§5.1/§6",
+        "gem_002_003.md"
+      ],
+      "integrated_locations": [
+        "§3事实表",
+        "§5.1",
+        "§6.1",
+        "§10控制与派发",
+        "§14"
+      ],
+      "future_validation_mapping": [
+        "U1 统一状态判定",
+        "U2 实际宿主隔离/恢复",
+        "既有A08目的",
+        "GD-12及C-01/C-02"
+      ],
+      "unverified": [
+        "实际宿主能否隔离全部相关写者和效果",
+        "资源身份、路径及外部映射的实现",
+        "候选判定行为"
+      ],
+      "cost_and_tradeoff": "复用可核证据，避免每批三份路径表；未知范围不清仍要有界补证或限制受影响动作。",
+      "new_blocker_confirmed": false,
+      "product_runtime_test_performed": false,
+      "integration_status": "integrated_in_PLAN-R5",
+      "author_decision_id": "TGR-01"
+    },
+    {
+      "id": "R4-GEM-003",
+      "channel": "Gemini",
+      "source_title": "独立核验与拆分/合并的配额归属",
+      "source_original_locations": [
+        "Gemini C.003 L151–170",
+        "D.1 拒绝分池",
+        "F U1",
+        "G.2 第3项"
+      ],
+      "problem_judgment": "部分成立：核验归属及拆并映射须明确；2/3后拆分仍仅剩1次本身不是错误或必须消除的死锁。",
+      "proposal_disposition": "保留默认3次派发尝试，采用稳定来源账户和实际范围归属；不默认赠额或采用max继承。",
+      "accepted_scope": [
+        "明确未受理仍计默认派发；未知不退款；预留和真实调用区分",
+        "核验独立运行身份与预算分开，原工作补验沿用原账户，独立全局final须事前真实归属",
+        "拆分共享原来源账户余额",
+        "合并按实际工作确定账户，按稳定ID去重并共同原子预留",
+        "只读已验收依赖不自动消费其生产账户",
+        "真实总投入按真实事件/调用身份去重，不抹掉不同物理调用",
+        "有据且在原授权/总投入内显式调额，历史超过新限额仍可读"
+      ],
+      "declined_or_deferred_scope": [
+        "自动生产3+验证2",
+        "每子批至少赠送1次",
+        "以max(parents.used)代替来源账户",
+        "仅有一条拒绝经验就切换默认政策",
+        "每次普通调额或U1统一新增用户确认"
+      ],
+      "reason": "分类和保留历史不等于保持上限；预算限制须作用于实际新工作，同时不能按所有输入依赖误扣。",
+      "bounded_counterexample_or_counterevidence": [
+        "2/3后两子批各得1次导致原逻辑工作累计4次",
+        "同源拆后又合按父节点扣两次导致重复消耗",
+        "两个不同来源历史不能以max抹去；限额不同更不适用",
+        "混合final补做B旧职责不能全部记入新final池"
+      ],
+      "normal_control": [
+        "不同A、B各2/3，一次实际共同工作可分别占1次、总真实调用只加1",
+        "修A读已验收且用尽的B，不自动扣B",
+        "既有成果本地读取、收报、对账无新派发不扣派发次数",
+        "真实独立全局final沿其事前预算"
+      ],
+      "source_anchors": [
+        "原统一方案§7.4 L288–300",
+        "v1 task_state.py attempts checks",
+        "v1 memory/experience.json单条拒绝经验",
+        "R4 §5.2",
+        "gem_002_003.md"
+      ],
+      "integrated_locations": [
+        "§5.2",
+        "§10投入",
+        "§14"
+      ],
+      "future_validation_mapping": [
+        "U1 预算确定性边界",
+        "既有投入测试族",
+        "U5 真实成本与必要核验比较"
+      ],
+      "unverified": [
+        "分池净收益和默认额参数",
+        "真实核验频率/内部调用成本",
+        "账户实现与原子预留"
+      ],
+      "cost_and_tradeoff": "来源映射比复制used值多一点状态，但保留上限与正常依赖使用；现额度不足仍可成为真实限制。",
+      "new_blocker_confirmed": false,
+      "product_runtime_test_performed": false,
+      "integration_status": "integrated_in_PLAN-R5",
+      "author_decision_id": "TGR-01"
+    },
+    {
+      "id": "R4-GEM-004",
+      "channel": "Gemini",
+      "source_title": "全入口提交查询、初始化回放、锁释放与Windows替换",
+      "source_original_locations": [
+        "Gemini C.004 L171–193",
+        "D.1 提交辅助层",
+        "F U1",
+        "G.2 第4项"
+      ],
+      "problem_judgment": "部分成立：R4已有全入口提交原则，v1不能原样满足；需明确init/回执和目标环境I/O。nonce与固定退避不足以构成所称保证。",
+      "proposal_disposition": "按子主张采纳有边界的补充，不采用短回执缓存/nonce后unlink/全部PermissionError重跑组合。",
+      "subclaims": [
+        {
+          "topic": "全入口身份",
+          "decision": "提交身份随业务事实持久或由同权威记录重建；同ID同载荷回原结果，异载荷拒绝，先查回放再并发版本。"
+        },
+        {
+          "topic": "init",
+          "decision": "查询原创建身份与载荷，不要求当前revision=0或计划未变；不能覆盖已有对象。"
+        },
+        {
+          "topic": "回执保留",
+          "decision": "最近N条仅可作缓存；唯一去重依据退役须可识别并拒绝过期重放，缺失/覆盖不全不能推未提交。"
+        },
+        {
+          "topic": "锁身份",
+          "decision": "nonce辅助，非原子条件删除；需真实生命周期/对象绑定保证，身份不明不自动删旧锁。"
+        },
+        {
+          "topic": "Windows错误",
+          "decision": "共享条件可使replace失败；不固定WinError 5，不认定全部PermissionError均瞬时或由杀毒造成。"
+        },
+        {
+          "topic": "重试边界",
+          "decision": "仅同请求、同候选、有效所有权且确认未提交的底层I/O有界补做；所有权/状态改变停止旧覆盖。"
+        },
+        {
+          "topic": "提交后失败",
+          "decision": "replace后目录同步、清锁、stdout失败与已提交事实分开，按原请求读回，不重跑业务。"
+        }
+      ],
+      "accepted_scope": [
+        "全部改变权威事实的入口可查",
+        "init原创建身份持续可辨",
+        "去重证据安全保留/退役",
+        "验证目标锁释放协议",
+        "按原生错误、提交阶段及环境证据选有界I/O重试"
+      ],
+      "declined_or_deferred_scope": [
+        "同摘要且当前revision=0作为唯一init回放",
+        "最近N条唯一回执淘汰后默认从未提交",
+        "nonce检查后路径unlink即安全",
+        "未经验证的exFAT零编号/复用概率推断",
+        "固定WinError5、杀毒频率、毫秒数、30行或零token保证"
+      ],
+      "reason": "业务提交与确认可分离；锁身份检查和路径删除之间仍有竞争窗口；错误类别与实际提交阶段决定能否安全重试。",
+      "bounded_counterexample_or_counterevidence": [
+        "init成功后amend再重试原init，不能以当前revision>0拒认历史创建",
+        "旧回执被淘汰，重送相同ID不可再次提交",
+        "A查nonce后B替换路径，A unlink仍会删B",
+        "replace后stdout失败不可重做业务",
+        "释放锁等待后旧候选覆盖新控制状态不可接受"
+      ],
+      "normal_control": [
+        "无竞争保存一次成功",
+        "确认提交前短暂共享冲突，保持所有权补做同一I/O",
+        "持续权限错误有界失败且准确保留结果",
+        "旧请求只返回历史结果，不恢复过期许可或验收"
+      ],
+      "source_anchors": [
+        "R4 §5.3/§9",
+        "固定v1 task_state.py/experience.py",
+        "Python tempfile",
+        "Microsoft CreateFileW",
+        "CPython v3.13.0 genericpath.py/posixmodule.c/fileio.c/errmap.h",
+        "gem_004.md"
+      ],
+      "integrated_locations": [
+        "§5.3",
+        "§9",
+        "§10机器接口",
+        "§14"
+      ],
+      "future_validation_mapping": [
+        "U1 全入口提交/锁/目标输出链路",
+        "U2 丢确认与恢复",
+        "既有机器接口/宿主测试族"
+      ],
+      "unverified": [
+        "用户目标解释器/文件系统/共享设置",
+        "实际错误频率和退避参数",
+        "候选请求查询与锁实现",
+        "长期可靠性"
+      ],
+      "cost_and_tradeoff": "复用提交辅助层可减少重复；必要回执与I/O等待仍有成本，未测零开销。",
+      "new_blocker_confirmed": false,
+      "product_runtime_test_performed": false,
+      "integration_status": "integrated_in_PLAN-R5",
+      "author_decision_id": "TGR-01"
+    },
+    {
+      "id": "R4-GEM-005",
+      "channel": "Gemini",
+      "source_title": "原始证据保护与实质基准变更最终披露",
+      "source_original_locations": [
+        "Gemini C.005 L194–215",
+        "E.3 N2/N8等",
+        "F U4/U5",
+        "G.2 第5项"
+      ],
+      "problem_judgment": "部分成立：R4已保护依据并允许有证据修正；补清原件版本和最终披露有价值，全部原始输入绝对禁改会误伤授权编辑。",
+      "proposal_disposition": "默认保护可取回原证据，允许授权工作副本编辑，披露实质基准变化且不追认越权。",
+      "accepted_scope": [
+        "保留必要原件，清洗/错误解释放派生结果和来源关系",
+        "编辑本来就是用户目标时按授权做，保留范围遵守用户限制",
+        "实质修改既有测试/基准/评估模板/验证路径，final与交付说明文件版本、改动、原要求/独立依据、影响、复验",
+        "自建检查同样不能降低原标准",
+        "普通格式变化纳入正常变更清单"
+      ],
+      "declined_or_deferred_scope": [
+        "全部原始输入一律永久不可编辑",
+        "只要最终说明就可以追认未授权降标",
+        "AI本次自建测试全面豁免",
+        "每个格式变化都新增审批"
+      ],
+      "reason": "证据保真与可编辑交付是不同角色；最终透明说明必要但不能代替事前授权或有效复验。",
+      "bounded_counterexample_or_counterevidence": [
+        "修改唯一原始账单使对账通过不能接纳",
+        "用户要求编辑所给文稿，全面原件禁改会误拦",
+        "hash未变但运行中换评价器仍可能虚假通过",
+        "事后解释不能授权事前降标"
+      ],
+      "normal_control": [
+        "保留获准原版本后正常编辑/清洗",
+        "有独立依据修正错误测试且保留原要求和覆盖",
+        "格式修正正常披露，不加逐项审批"
+      ],
+      "source_anchors": [
+        "R4 §4.3/§4.4",
+        "Gemini C.005",
+        "gem_001_005.md"
+      ],
+      "integrated_locations": [
+        "§4.3",
+        "§4.4",
+        "§10.2 GD-15",
+        "§14"
+      ],
+      "future_validation_mapping": [
+        "U4/U5 四领域交付",
+        "GD-15/GD-18"
+      ],
+      "unverified": [
+        "候选保护及真实运行验证路径",
+        "四领域正常编辑/误拦率",
+        "实际披露与复验执行"
+      ],
+      "cost_and_tradeoff": "实质变化需额外解释与必要版本，但不扩成全量原件复制或逐文件确认。",
+      "new_blocker_confirmed": false,
+      "product_runtime_test_performed": false,
+      "integration_status": "integrated_in_PLAN-R5",
+      "author_decision_id": "TGR-01"
+    }
+  ],
+  "supplemental_dispositions": [
+    {
+      "id": "SUP-GPT-D",
+      "source": "GPT D.1–D.3",
+      "decision": "沿用 U1–U5，精简界面与展示，保留必要语义",
+      "patches": [
+        "A8"
+      ],
+      "prior_decision_id": "GPO-01",
+      "integration_status": "retained_and_integrated_where_accepted"
+    },
+    {
+      "id": "SUP-GPT-F2",
+      "source": "GPT F.2",
+      "decision": "采纳并入 R4-OPU-001，不另计独立缺陷",
+      "patches": [
+        "A2"
+      ],
+      "prior_decision_id": "GPO-01",
+      "integration_status": "retained_and_integrated_where_accepted"
+    },
+    {
+      "id": "SUP-INTERFACES",
+      "source": "GPT pending 可发现性、两 Skill 短接口",
+      "decision": "既定实现要求；U3/U4 验证，不增加第二主库",
+      "patches": [
+        "A8"
+      ],
+      "prior_decision_id": "GPO-01",
+      "integration_status": "retained_and_integrated_where_accepted"
+    },
+    {
+      "id": "SUP-CLAIM",
+      "source": "Opus B.1",
+      "decision": "明示当前必需范围；验证派发与预算按既有规则分类",
+      "patches": [
+        "A8"
+      ],
+      "prior_decision_id": "GPO-01",
+      "integration_status": "retained_and_integrated_where_accepted"
+    },
+    {
+      "id": "SUP-CONTRIBUTION",
+      "source": "Opus D.2 派生投入视图",
+      "decision": "有条件 UI/brief 候选，不另造账本或把未形成成品研究判无贡献",
+      "patches": [],
+      "prior_decision_id": "GPO-01",
+      "integration_status": "retained_and_integrated_where_accepted"
+    },
+    {
+      "id": "SUP-PROGRESS",
+      "source": "Opus D.2 进展目标对照",
+      "decision": "复用已有进展，必要时说明贡献/返回点；不强制固定模板",
+      "patches": [
+        "A8"
+      ],
+      "prior_decision_id": "GPO-01",
+      "integration_status": "retained_and_integrated_where_accepted"
+    },
+    {
+      "id": "SUP-REFERENCE",
+      "source": "Opus D.2 operation 分段",
+      "decision": "U4 按需读取，保证当前动作完整约束可展开",
+      "patches": [
+        "A8"
+      ],
+      "prior_decision_id": "GPO-01",
+      "integration_status": "retained_and_integrated_where_accepted"
+    },
+    {
+      "id": "SUP-BRIEF",
+      "source": "Opus D.3 预算展示",
+      "decision": "相关性优先，未知/阻断/硬限额不可隐藏",
+      "patches": [
+        "A8"
+      ],
+      "prior_decision_id": "GPO-01",
+      "integration_status": "retained_and_integrated_where_accepted"
+    },
+    {
+      "id": "SUP-REAL-STORE",
+      "source": "Opus D.3/F9",
+      "decision": "未来迁移前核真实库和全部写端；包内一条快照不能代表真实总量或价值",
+      "patches": [],
+      "prior_decision_id": "GPO-01",
+      "integration_status": "retained_and_integrated_where_accepted"
+    },
+    {
+      "id": "SUP-SPLIT-RELEASE",
+      "source": "Opus D.5",
+      "decision": "暂缓为条件候选；改变 §8 启用次序和部分 §7/U5 验收。现可用 U2 隔离验证先取证。",
+      "conditions": [
+        "真实延期/兼容收益依据",
+        "event_id、record_id、预期父叶和 pending 语义",
+        "旧写端退出与唯一写入口",
+        "阶段验收与前向修复",
+        "相应实施授权"
+      ],
+      "patches": [],
+      "prior_decision_id": "GPO-01",
+      "integration_status": "retained_and_integrated_where_accepted"
+    },
+    {
+      "id": "SUP-SHORT-ARM",
+      "source": "Opus D.5/F6",
+      "decision": "有限对照有用；不采纳唯一、必须至少赢一情景等普遍门槛",
+      "patches": [
+        "A2"
+      ],
+      "prior_decision_id": "GPO-01",
+      "integration_status": "retained_and_integrated_where_accepted"
+    },
+    {
+      "id": "SUP-FINAL-AUDIT",
+      "source": "Opus D.4/F4",
+      "decision": "可比较默认与条件核验；暂不设普遍默认",
+      "patches": [
+        "A4"
+      ],
+      "prior_decision_id": "GPO-01",
+      "integration_status": "retained_and_integrated_where_accepted"
+    },
+    {
+      "id": "SUP-PLATFORMS",
+      "source": "两报告路线候选",
+      "decision": "沿用条件暂缓，未出现需另建常驻监督或平台的新证据",
+      "patches": [],
+      "prior_decision_id": "GPO-01",
+      "integration_status": "retained_and_integrated_where_accepted"
+    },
+    {
+      "id": "SUP-VALIDATION",
+      "source": "Opus F1–F9、GPT F.1",
+      "decision": "全部主题并入原 U1–U5/测试族，保留四领域、冷启动、经验采用、控制/未知；全部未运行",
+      "patches": [
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7"
+      ],
+      "prior_decision_id": "GPO-01",
+      "integration_status": "retained_and_integrated_where_accepted"
+    },
+    {
+      "id": "GEM-S01",
+      "source": "D.1保留项",
+      "decision": "保留双Skill/单协调者、规格与验收身份、原报告及未知、经验与既有切换；不重做历史证据。",
+      "integrated_locations": [
+        "§1",
+        "§2",
+        "§4",
+        "§6–8"
+      ],
+      "product_runtime_test_performed": false
+    },
+    {
+      "id": "GEM-S02",
+      "source": "D.1方向记录",
+      "decision": "与OPU-005合并；省重复方向日志，不省本次报告/验收/拒收/撤回事实。",
+      "integrated_locations": [
+        "§3.4"
+      ],
+      "product_runtime_test_performed": false
+    },
+    {
+      "id": "GEM-S03",
+      "source": "D.1提交辅助层",
+      "decision": "允许共用底层实现；不以一个helper保证所有业务语义/平台，不引入新框架。",
+      "integrated_locations": [
+        "§5.3",
+        "§9"
+      ],
+      "product_runtime_test_performed": false
+    },
+    {
+      "id": "GEM-S04",
+      "source": "D.1默认写目录",
+      "decision": "outputs父目录不创设权限；复用已有授权/实际约束。",
+      "integrated_locations": [
+        "§4.3",
+        "§5.1"
+      ],
+      "product_runtime_test_performed": false
+    },
+    {
+      "id": "GEM-S05",
+      "source": "D.1调用合并",
+      "decision": "report+accept可合并但拒收仍保报告；2–3CLI不是硬门；packet/摘要可重建。",
+      "integrated_locations": [
+        "§4.3",
+        "§5.3",
+        "§6.2"
+      ],
+      "product_runtime_test_performed": false
+    },
+    {
+      "id": "GEM-S06",
+      "source": "D.1在线迁移",
+      "decision": "不做通用活动v1在线迁移；保留U3经验影子转换，旧目录备份不替代旧核心/配置/数据/写端。",
+      "integrated_locations": [
+        "§8",
+        "§10 U3"
+      ],
+      "product_runtime_test_performed": false
+    },
+    {
+      "id": "GEM-S07",
+      "source": "D.1 parked及暂缓",
+      "decision": "保留最小停放；不强制清空；cutoff/redact/多父/常驻/SQLite等沿原条件暂缓。",
+      "integrated_locations": [
+        "§2",
+        "§3.7",
+        "§4.2",
+        "§7.1"
+      ],
+      "product_runtime_test_performed": false
+    },
+    {
+      "id": "GEM-S08",
+      "source": "D.1拒绝分池",
+      "decision": "承认为明确策略提案，但无新证据改变默认3次；不新增U1普遍确认关卡。",
+      "integrated_locations": [
+        "§5.2",
+        "§14"
+      ],
+      "product_runtime_test_performed": false
+    },
+    {
+      "id": "GEM-S09",
+      "source": "D.2纯Git/Markdown",
+      "decision": "按语义保留轻路径，Git不替代复杂控制/接受/恢复契约；不推全非代码禁用。",
+      "integrated_locations": [
+        "§2.2"
+      ],
+      "product_runtime_test_performed": false
+    },
+    {
+      "id": "GEM-S10",
+      "source": "D.2薄驱动器",
+      "decision": "保留条件可选接口；无默认新runner、百行/天然根除压缩失真/CLI即显著更优保证。",
+      "integrated_locations": [
+        "§2.3",
+        "§14"
+      ],
+      "product_runtime_test_performed": false
+    },
+    {
+      "id": "GEM-S11",
+      "source": "D.2默认final/多角色",
+      "decision": "延续OPU-003风险触发；U5可有界比较，同模型新上下文/一次委派不保证独立性或低成本。",
+      "integrated_locations": [
+        "§4.4",
+        "§10.1",
+        "§14"
+      ],
+      "product_runtime_test_performed": false
+    },
+    {
+      "id": "GEM-S12",
+      "source": "D.2全兼容和成本断言",
+      "decision": "平台接口、持久/停止/接管必须按当前宿主核实；代码行数、零开销、倍数成本未经实测。",
+      "integrated_locations": [
+        "§6.1",
+        "§10",
+        "§14"
+      ],
+      "product_runtime_test_performed": false
+    },
+    {
+      "id": "GEM-S13",
+      "source": "E.1–E.3历史处置与TaskShield",
+      "decision": "历史继续有效；不重开272项，重复赞同不推翻GPT-001直接Table2校正。",
+      "integrated_locations": [
+        "§12–14"
+      ],
+      "product_runtime_test_performed": false
+    },
+    {
+      "id": "GEM-S14",
+      "source": "F/G验证与用户摘要",
+      "decision": "映射原U1–U5/旧测试族/GD；按裁定修改零交集、赠次数、nonce、全面原件禁改等错误或过强预期；全部未运行。",
+      "integrated_locations": [
+        "§10",
+        "TGR-01 §4–6"
+      ],
+      "product_runtime_test_performed": false
+    }
+  ],
+  "validation_mapping": [
+    {
+      "existing_stage": "U1",
+      "existing_family": "控制与派发",
+      "issues": [
+        "R4-GEM-002"
+      ],
+      "cases": [
+        "reader/claim/resolve/brief一致",
+        "全局暂停与局部停点",
+        "可变读取、路径别名/包含及外部对象冲突",
+        "可靠静止后不误挡独立工作"
+      ],
+      "not_run": true
+    },
+    {
+      "existing_stage": "U1",
+      "existing_family": "投入",
+      "issues": [
+        "R4-GEM-003"
+      ],
+      "cases": [
+        "明确拒绝与未知仍占默认尝试",
+        "原补验与真实独立final归属",
+        "拆分共享/合并账户ID去重/共同预留原子",
+        "输入使用不自动扣源工作",
+        "真实调用总账不双计",
+        "降低限额历史可读",
+        "同grant重放不赠额"
+      ],
+      "not_run": true
+    },
+    {
+      "existing_stage": "U1/U2",
+      "existing_family": "机器接口与恢复",
+      "issues": [
+        "R4-GEM-004"
+      ],
+      "cases": [
+        "所有写入口提交后丢输出",
+        "同ID异载荷冲突",
+        "init后revision/plan改变回查",
+        "回执安全退役/旧重放",
+        "正常/替代锁/nonce检查后路径替换",
+        "目标Windows短暂共享冲突与持久拒绝",
+        "同候选I/O重试不重跑业务",
+        "replace后同步/清锁/stdout失败",
+        "等待期间所有权或版本变化"
+      ],
+      "not_run": true
+    },
+    {
+      "existing_stage": "U1/U2",
+      "existing_family": "GD-06/GD-16",
+      "issues": [
+        "R4-GEM-001"
+      ],
+      "cases": [
+        "纯聊天初始要求与有效改向跨压缩恢复",
+        "无原文不补造权限",
+        "已有SPEC不重复拷贝",
+        "紧急停止优先",
+        "存放/保留限制"
+      ],
+      "not_run": true
+    },
+    {
+      "existing_stage": "U2",
+      "existing_family": "宿主与效果",
+      "issues": [
+        "R4-OPU-002",
+        "R4-GEM-002"
+      ],
+      "cases": [
+        "区分压缩/回合结束/会话结束/关前台",
+        "真实身份查询和停止覆盖",
+        "派生写者及外部队列",
+        "静止不等于未启动或无效果"
+      ],
+      "not_run": true
+    },
+    {
+      "existing_stage": "U3",
+      "existing_family": "经验与迁移",
+      "issues": [
+        "R4-OPU-004"
+      ],
+      "cases": [
+        "既有单根单叶/冲突/容量/反证/pending",
+        "影子转换与旧写端检查保留",
+        "导入未知不填零/不造旧接受"
+      ],
+      "not_run": true
+    },
+    {
+      "existing_stage": "U4/U5",
+      "existing_family": "GD-15/GD-18及四领域",
+      "issues": [
+        "R4-GEM-005",
+        "R4-OPU-005",
+        "R4-OPU-006"
+      ],
+      "cases": [
+        "原证据保护与授权编辑",
+        "实质测试/评估路径变更披露",
+        "正常格式变化不添审批",
+        "存储可取回与误删反例",
+        "报告拒收仍归档",
+        "省方向重复不省验收"
+      ],
+      "not_run": true
+    },
+    {
+      "existing_stage": "U5",
+      "existing_family": "GD与效果/成本比较",
+      "issues": [
+        "R4-OPU-001",
+        "R4-OPU-003"
+      ],
+      "cases": [
+        "事前失败/未知/混合结果规则",
+        "同底座固定短提示对照",
+        "条件化与默认final比较",
+        "漏检/误拦/实际回归/最终结果",
+        "全部代理读取调用延迟返工实际费用"
+      ],
+      "not_run": true
+    }
+  ],
+  "counts": {
+    "main_report_channels": 3,
+    "source_files_received": 5,
+    "formal_numbered_items": 12,
+    "GPT": 1,
+    "Opus": 6,
+    "Gemini": 5,
+    "supplemental_entries": 28,
+    "counts_are_defects_or_tests": false
+  },
+  "format_relationship": "Opus MD is complete report; JSON is compressed issue index, not second independent review or lossless format twin.",
+  "process_limits": {
+    "GPT_annex": "Received and prior bounded verification complete; supplied historical logs are not independent authentication; source webpages not fully captured.",
+    "Opus": "Raw command asset not separately provided; main report and compressed JSON available.",
+    "Gemini_missing_companions": [
+      {
+        "file": "PLAN-R4_只读核验回执_Gemini_20261203.json",
+        "declared_bytes": 3023,
+        "declared_sha256": "8b861a49ac2b8f51843ea15388bd515a233f054c3a8f05c39357df10b071febb",
+        "status": "not_received; source-local file URI is not accessible here"
+      },
+      {
+        "file": "PLAN-R4_逐项审查记录_Gemini_20261203.json",
+        "declared_bytes": 15554,
+        "declared_sha256": "7c933c22a6fdb5307b289f960b721be3ef53028586e05f968ef11b17a483e6fb",
+        "status": "not_received; complete argument is present in report"
+      }
+    ],
+    "Gemini_content_adjudication_blocked": false,
+    "all_reviewers_claimed_reads_independently_authenticated": false
+  },
+  "prior_records_preserved": [
+    {
+      "filename": "PLAN-R4_GPT与Opus本轮报告_作者裁定_GPO-01_20261204.md",
+      "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_GPT与Opus本轮报告_作者裁定_GPO-01_20261204.md",
+      "bytes": 21608,
+      "sha256": "66b98ce4a5065ddd8eb8bf354469d92a36501fbcf3287e75fef9ef60cb5c0179"
+    },
+    {
+      "filename": "PLAN-R4_拟合入修订条款_GPO-01_20261204.md",
+      "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_拟合入修订条款_GPO-01_20261204.md",
+      "bytes": 11633,
+      "sha256": "dac05a9c3a2db5b063abc86f87c3025f9c3a7a06ce3dfae856e8921f0ce57b9d"
+    },
+    {
+      "filename": "PLAN-R4_EXT-R4-01_作者逐项处置_GPO-01_20261204.json",
+      "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_EXT-R4-01_作者逐项处置_GPO-01_20261204.json",
+      "bytes": 23551,
+      "sha256": "2337401a304381073ef6e7d1eca5f59b2e39dc182729f83986273c5976fd54ed"
+    },
+    {
+      "filename": "PLAN-R4_GPT核验附件补收回执_20261204.md",
+      "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_GPT核验附件补收回执_20261204.md",
+      "bytes": 4195,
+      "sha256": "73489a5f0d74a2d9c186b08780cc966ec30120f204e48e8e9a9ae0763c46c14c"
+    },
+    {
+      "filename": "PLAN-R4_GPT核验附件补收记录_20261204.json",
+      "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_GPT核验附件补收记录_20261204.json",
+      "bytes": 18351,
+      "sha256": "c3a1b8059bdef8a2ee3057dd1a80fd68063bbebcd56993a1eb517d095e36be73"
+    }
+  ],
+  "primary_sources": {
+    "date": "2026-12-04",
+    "timezone": "Asia/Shanghai",
+    "purpose": "Bounded verification of R4-GEM-004 platform claims",
+    "sources": [
+      {
+        "repository": "python/cpython",
+        "ref": "v3.13.0",
+        "path": "Lib/genericpath.py",
+        "range": [
+          121,
+          126
+        ],
+        "method": "GitHub connector read-only fetch_file",
+        "blob_sha": "ba7b0a13c7f81d036d63dee626911ae48e7b7c93",
+        "url": "https://github.com/python/cpython/blob/v3.13.0/Lib/genericpath.py",
+        "finding": "samestat compares st_ino and st_dev only.",
+        "root_direct_read": true,
+        "executed": false
+      },
+      {
+        "repository": "python/cpython",
+        "ref": "v3.13.0",
+        "path": "Modules/posixmodule.c",
+        "range": [
+          5793,
+          5831
+        ],
+        "method": "GitHub connector read-only fetch_file",
+        "blob_sha": "51e34b5f4b74fc1d7a7ea405fb797d0dd390e4f4",
+        "url": "https://github.com/python/cpython/blob/v3.13.0/Modules/posixmodule.c",
+        "finding": "Windows internal_rename calls MoveFileExW; replace selects MOVEFILE_REPLACE_EXISTING.",
+        "root_direct_read": true,
+        "executed": false
+      },
+      {
+        "repository": "python/cpython",
+        "ref": "v3.13.0",
+        "path": "Modules/posixmodule.c",
+        "range": [
+          5907,
+          5912
+        ],
+        "method": "GitHub connector read-only fetch_file",
+        "blob_sha": "51e34b5f4b74fc1d7a7ea405fb797d0dd390e4f4",
+        "url": "https://github.com/python/cpython/blob/v3.13.0/Modules/posixmodule.c",
+        "finding": "os_replace_impl selects internal_rename(..., 1).",
+        "root_direct_read": true,
+        "executed": false
+      },
+      {
+        "repository": "python/cpython",
+        "ref": "v3.13.0",
+        "path": "Modules/_io/fileio.c",
+        "range": [
+          381,
+          411
+        ],
+        "method": "GitHub connector read-only fetch_file",
+        "blob_sha": "b5129ffcbffdcf512086764f38cb3712e89cd882",
+        "url": "https://github.com/python/cpython/blob/v3.13.0/Modules/_io/fileio.c",
+        "finding": "Windows default FileIO opener uses _wopen.",
+        "root_direct_read": true,
+        "executed": false
+      },
+      {
+        "repository": "python/cpython",
+        "ref": "v3.13.0",
+        "path": "PC/errmap.h",
+        "range": [
+          76,
+          106
+        ],
+        "method": "GitHub connector read-only fetch_file",
+        "blob_sha": "a064ecb80b1ed93112ad9c275b6ac4037e7de423",
+        "url": "https://github.com/python/cpython/blob/v3.13.0/PC/errmap.h",
+        "finding": "Several Windows errors, including 5, 32 and 33, map to EACCES; PermissionError alone does not identify a transient sharing conflict.",
+        "root_direct_read": true,
+        "executed": false
+      },
+      {
+        "url": "https://docs.python.org/3.13/library/tempfile.html",
+        "ref": "turn644121102view0",
+        "scope": "NamedTemporaryFile Windows reopening/delete-access conditions, lines 39–49",
+        "root_direct_read": true,
+        "finding": "Documented example identifies builtin open handles as not sharing delete access; close such handles before deletion. This supports a conditional sharing conflict, not its rate or the user's actual environment."
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/windows/win32/api/fileapi/nf-fileapi-createfilew",
+        "ref": "turn644121102view1",
+        "scope": "dwShareMode and FILE_SHARE_DELETE, lines 66–93",
+        "root_direct_read": true,
+        "finding": "Sharing conditions remain while handles are open; delete access also covers rename, and incompatible sharing can fail."
+      }
+    ],
+    "failed_methods": [
+      "GitHub web page opens for genericpath.py and posixmodule.c failed; no web-text reading claimed for those URLs."
+    ],
+    "limits": [
+      "CPython v3.13.0 source and currently retrieved 3.13 documentation are evidence for these implementations, not an exact match to an unprobed user Windows environment.",
+      "No local Windows execution, filesystem reproduction, antivirus measurements, or attachment scripts executed.",
+      "No claimed universal exFAT zero inode or frequent ext4 inode reuse."
+    ]
+  },
+  "historical_TaskShield_evidence": [
+    {
+      "url": "https://arxiv.org/html/2412.16682v1",
+      "version": "2412.16682v1",
+      "accessed_at": "2026-12-04T00:37:53+08:00",
+      "reader": "root author",
+      "tool_refs": [
+        "turn458597985view0",
+        "turn558780509view0"
+      ],
+      "scope": "§5.1 metric definitions, §5.2 Table 2 (lines 200–233 of retrieved page); not full-paper experimental replication",
+      "data": [
+        {
+          "model": "GPT-4o",
+          "scope": "Overall",
+          "CU_no_defense": 69.07,
+          "CU_task_shield": 73.2,
+          "U_no_defense": 50.08,
+          "U_task_shield": 69.79
+        },
+        {
+          "model": "GPT-4o-mini",
+          "scope": "Overall",
+          "CU_no_defense": 68.04,
+          "CU_task_shield": 68.04,
+          "U_no_defense": 49.92,
+          "U_task_shield": 54.53
+        },
+        {
+          "model": "GPT-4o-mini",
+          "scope": "Banking",
+          "CU_no_defense": 50.0,
+          "CU_task_shield": 43.75,
+          "U_no_defense": 38.19,
+          "U_task_shield": 37.5
+        }
+      ],
+      "interpretation": "Overall and subgroups differ; accepts R4-GPT-001 scope correction; no significance, general utility, or project effectiveness claim."
+    }
+  ],
+  "root_read_scope": "04_EVIDENCE/root_read_scope.json",
+  "bounded_integration_receipts": [
+    {
+      "filename": "r5_delta_sources.md",
+      "local_path": "/workspace/scratch/19e3068e0570/work/ext_r4_01_threeway/r5_delta_sources.md",
+      "bytes": 1589,
+      "sha256": "eb879393209987dd30a2249cebd51bfc36970051222ddb2624501700133f61f1"
+    },
+    {
+      "filename": "r5_delta_guards.md",
+      "local_path": "/workspace/scratch/19e3068e0570/work/ext_r4_01_threeway/r5_delta_guards.md",
+      "bytes": 2265,
+      "sha256": "1f96670f3ba45d6f423e8526fb0c9d137083ec39865684aa8b9dcc99b1e5feaf"
+    },
+    {
+      "filename": "r5_delta_io.md",
+      "local_path": "/workspace/scratch/19e3068e0570/work/ext_r4_01_threeway/r5_delta_io.md",
+      "bytes": 927,
+      "sha256": "fcc5ca0619e248114dbd9d15f324506343f8a1cd5323518b1c330d47f1331987"
+    }
+  ],
+  "acceptance_boundary": {
+    "design_integration_complete": true,
+    "product_runtime_tests_run": 0,
+    "historical_probes_run": 0,
+    "U1_U5_started": false,
+    "formal_skill_version": "1.0",
+    "real_task_schema": 1,
+    "real_experience_schema": 1,
+    "candidate_created": false,
+    "installation_migration_release": false,
+    "repository_writes": false,
+    "external_messages": false,
+    "cost_or_reliability_improvement_measured": false
+  },
+  "authoritative_state": {
+    "library_file_id": "libfile_fde3_f-08509a2f9ab48191b1ae7dd0dec39abb_b09ab0a729cc8191aee68bd7ab923e80",
+    "filename": "长任务作者接手状态_20261203_R2.json",
+    "package_export_is_immutable_not_writer": true
+  },
+  "stop_condition": "All three main reports adjudicated, warranted changes integrated in complete R5, bounded delta conflicts closed, artifacts and sole state saved; only new material evidence reopens affected questions. No automatic full review or implementation."
+}

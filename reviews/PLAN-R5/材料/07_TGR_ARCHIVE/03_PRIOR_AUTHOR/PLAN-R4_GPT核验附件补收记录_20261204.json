@@ -1,0 +1,230 @@
+{
+  "activity_id": "EXT-R4-01-GPT-ANNEX-01",
+  "review_round": "EXT-R4-01",
+  "prepared_at": "2026-12-04T01:03:04+08:00",
+  "record_kind": "bounded_annex_receipt",
+  "input": {
+    "filename": "PLAN-R4_GPT审核核验附件_20261203(2).zip",
+    "path": "/workspace/scratch/19e3068e0570/upload/PLAN-R4_GPT审核核验附件_20261203(2).zip",
+    "bytes": 94813,
+    "sha256": "d47500cb68b939776f5c043fa718d7e7302bf32a13ad92c40e1c089939aefd8e",
+    "library_file_id": "libfile_fde3_f-1402c6bfb1a08191bfd3e9f1ce082e50_b09ab0a729cc8191aee68bd7ab923e80",
+    "channel": "GPT",
+    "kind": "process_evidence_annex",
+    "intake_recorded_at": "2026-12-04T00:57:45+08:00",
+    "received_at_exact_not_exposed": true
+  },
+  "annex_files": [
+    {
+      "name": "README.md",
+      "bytes": 1696,
+      "sha256": "25633f56b8863f01979e8cc4fa07d48dafac1dcb9a99de04691d5e4f9340bf27"
+    },
+    {
+      "name": "contract_memo.md",
+      "bytes": 14931,
+      "sha256": "6ca129a47ead684c380f69ae7d501a893eb84a08f581014497a480393bc41707"
+    },
+    {
+      "name": "contract_read_log.json",
+      "bytes": 8662,
+      "sha256": "7f7850e136d0b57ab6eb2e55266ebe5c3b2d8d0a05c3b9e29b556862bb15cec4"
+    },
+    {
+      "name": "gemini_integration_memo.md",
+      "bytes": 22148,
+      "sha256": "7d0674ea747e456e48754918f9be65c6c22838f3232138894ee4ad788202b8d0"
+    },
+    {
+      "name": "gemini_read_log.json",
+      "bytes": 38635,
+      "sha256": "3feac93029e747341fae0d3f977440abf2bb8271aaa075b4b54ad5cc14140e90"
+    },
+    {
+      "name": "identity_checks.json",
+      "bytes": 102931,
+      "sha256": "24151c169b8f489f8cd0ddda615755fffbc564e7f136cedc037acf20bde921d3"
+    },
+    {
+      "name": "opus_integration_memo.md",
+      "bytes": 23564,
+      "sha256": "0c662e4840878b1c5af81a0432ee1fc8b74f3be349ca45764c9372b1564adf6d"
+    },
+    {
+      "name": "opus_read_log.json",
+      "bytes": 19219,
+      "sha256": "f4c2a89e6945a14f996763961446dee293b03fdfde49e0b9b3767b334dbae058"
+    },
+    {
+      "name": "prompt_and_diff_checks.json",
+      "bytes": 581,
+      "sha256": "43b5fac4b510636abb58fa664c4d07357412970057bc9cf89c0cba4edb9edb40"
+    },
+    {
+      "name": "root_initial_judgment.md",
+      "bytes": 1060,
+      "sha256": "0408bdab73e72abae2709dbfba25fc3161c8bd440a5777b8e8ff6935779b726a"
+    },
+    {
+      "name": "root_read_log.json",
+      "bytes": 11303,
+      "sha256": "7fd921a83570a82eed8291683d1317db9a19ca38b835f62fc1b8e8ebbb169fcc"
+    },
+    {
+      "name": "一手来源实际读取记录.json",
+      "bytes": 3420,
+      "sha256": "3ecca2ff2643e6e04783323748f1982a87ea7a3db3e2bb5f345b0cccc2d6b27b"
+    },
+    {
+      "name": "交付与最终核对.json",
+      "bytes": 3502,
+      "sha256": "5ea92844e5d73867f6f3f8316bd20cab200a2c779a6997a15dfdf740aa6fce5b"
+    },
+    {
+      "name": "全部文件读取与身份登记.json",
+      "bytes": 150211,
+      "sha256": "d9b2fc1b01bb1fa4c33d870c057e0aeb04dd861866a2dfb582cfef29439b2ba8"
+    },
+    {
+      "name": "全部文件读取清单.md",
+      "bytes": 34969,
+      "sha256": "4b28c4e7d55202503c85f68bb67513cbefa6ada43a038addd6b10e78d908f32f"
+    },
+    {
+      "name": "实质问题逐项.json",
+      "bytes": 1463,
+      "sha256": "b0dabb6e8a5be3892d49a773cedb97c0acf983744ff3985aef628a684f460a3f"
+    }
+  ],
+  "root_checks": {
+    "activity": "EXT-R4-01-GPT-ANNEX-01",
+    "checked_at": "2026-12-04T00:58:50+08:00",
+    "checks": [
+      {
+        "check": "annex_internal_15_payloads_plus_receipt",
+        "passed": true,
+        "payloads": 15,
+        "files": 16
+      },
+      {
+        "check": "exact_previously_received_GPT_report_identity",
+        "passed": true,
+        "sha256": "04989e3aaf7605f9eb3d5230bf1896826b07b2831d42fa2b08d3dee69b14954c",
+        "bytes": 45757,
+        "lines": 382
+      },
+      {
+        "check": "canonical_input_zip_identity",
+        "passed": true
+      },
+      {
+        "check": "independently_recomputed_267_annex_identity_rows_against_canonical_files",
+        "passed": true,
+        "payloads": 267
+      },
+      {
+        "check": "GPT_prompt_common_body_and_reconstructed_R3_R4_diff",
+        "passed": true,
+        "diff_hunks": 12
+      },
+      {
+        "check": "268_reading_register_identities_and_declared_scope_counts",
+        "passed": true,
+        "declared_scope_counts": {
+          "full": 36,
+          "partial": 5,
+          "identity_only": 226,
+          "metadata_parsed": 1
+        },
+        "counts_verify_register_not_historical_reading_actions": true
+      },
+      {
+        "check": "numbered_findings_match_original_GPT_and_GPO_01",
+        "passed": true,
+        "findings": [
+          "R4-GPT-001"
+        ]
+      }
+    ],
+    "limits": [
+      "Historical review actions are documented by supplied logs, not independently witnessed or replayed.",
+      "Web read records provide URLs and ranges, not full retrieved source bodies.",
+      "No attachment/product/candidate scripts run; identity and text checks are not functional tests."
+    ]
+  },
+  "bounded_reading_receipts": [
+    {
+      "name": "scope_check.md",
+      "bytes": 4118,
+      "sha256": "30404828f1d3a9781c9cad3c67d415784e028e44b4623407f96acece043e676b",
+      "text": "# ANNEX-SCOPE-01：GPT 补件读取范围核对\n\n日期：2026-12-04（Asia/Shanghai）。\n\n**结论：本范围未发现实质矛盾，无需重开 GPO。** 补件的逐文件登记、Markdown 清单、四份读取日志与 GPT 正文 A.3／A.4 的阅读责任及能力边界相符；没有把仅核身份升级为全文阅读，也没有把静态阅读或身份检查计为运行测试。\n\n## 实际核对范围\n\n程序完整解析“全部文件读取与身份登记.json”、root_read_log.json、contract_read_log.json、gemini_read_log.json、opus_read_log.json；逐行解析“全部文件读取清单.md”的全部 268 条文件记录。人工核对各日志的来源／范围说明及例外，并回读原 GPT 正文 L44—115。基线原件仅用于路径、字节身份及行数核对，没有扩展成历史原件全面语义审核；未联网，未执行附件代码。\n\n| 核对项 | 结果 |\n| --- | --- |\n| 登记与 Markdown 清单 | 均为 268 个规范路径，无重复、缺项或多项；范围等级及所显示的阅读者一致 |\n| 四份日志 | root 43 条、current_contract 24 条、gemini_integration 39 条、opus_integration 33 条，共 139 条；与汇总登记中的阅读者、范围及来源一一对应 |\n| 文件范围等级 | 全文 36、局部 5、仅身份 226、元数据解析 1；与阅读者记录推导结果一致。“全文”表示至少一位阅读者完成全文／全字段，不表示主审全部独自重读 |\n| 数字行号 | 121 段行号均落在对应原件范围内；日志所列文件总行数与原件一致，无无法解释的全文覆盖缺口 |\n| 阅读来源 | 12 条全文、1 条局部记录明确来自继承的父上下文输出；未改称分工独立取回原件，亦未计成新增外审渠道 |\n\n## 与正文声明的关键对应\n\n- 正文 A.3 L76—96：15 份功能／配置／数据原件由主审全文阅读，契约分工直接复核；两个 SVG 仅核身份。登记和日志一致。\n- 正文 A.3 L67—74：上一轮 Gemini、Opus 报告分别由对应整合分工全文阅读，主审为局部复查；GSR／OSR 逐项 JSON 的完整阅读责任归相应分工。汇总没有把分工全文冒称主审全文。\n- 正文 A.3 L98—100：原 OA／Codex 材料为争议段落回读，其余历史源文件、探针、日志和容量样本仅核身份。登记的五份局部文件与此相符；MANIFEST 单列为元数据解析。\n- 正文 A.4 L109—113：各日志一致声明未执行附件、探针或产品测试；汇总 attachment_code_executed=false、candidate_or_product_test_runs=0。补件没有新增运行通过证据，也未补成早前外审自述测试的原始运行资产。\n\n## 三处应按原说明理解的表达\n\n1. root 的 18 条全文记录（3 份需求、15 份基线功能文件）使用 scope=full 加总行数 lines，汇总的 ranges 留空；原总行数均正确。它们是全文阅读声明，不能误当成逐段工具原始回执。\n2. Markdown 清单 L82 将 OSR 逐项 JSON 列为“全文”，并显示 778—799。opus_read_log.json 对应条目的 read_mode=full_semantic_json_parse，note 明确区分“全部字段分段显示阅读”与“原始排版局部行号”；正文 A.3 L46、L73 同样作了区分。因此不能仅凭这一局部行号判为全文声明冲突，Markdown 单表也不足以表达全部阅读方式。\n3. gemini_read_log.json 对 02_FILE_MAP.md 只标 partial，ranges 为空，note 说明读取入口／映射、长导航输出曾截断；正文 A.3 L52 也没有声称全文。属于未给精确行号的局部阅读声明，没有范围升级。\n\n本核对能证明现有记录在路径、范围等级、分工归属及边界表述上自洽。自述阅读日志不能独立证明当时实际显示了哪些工具输出、是否确已阅读理解、初判形成的先后顺序，或外部网页的原始获取过程；“未运行”在原审查层面仍是正文与日志一致的声明。无需为这些已明示的证据边界重新打开内容裁定。\n\n本文件只记录补件核对结果，未修改原件、主状态或既有 GPO 文件。\n"
+    },
+    {
+      "name": "memos_check.md",
+      "bytes": 5836,
+      "sha256": "dd08c229587ff6040da7abce265c4a2bbcca048cd28771862c8347d6e7a427aa",
+      "text": "# ANNEX-MEMOS-01：GPT 核验附件三份备忘录补件核对\n\n日期：2026-12-04（Asia/Shanghai）。性质：作者会话的有界辅助核对，不是新的 R4 全审。\n\n## 结论\n\n**三份备忘录的实质判断均可在已收到的 GPT 正文中找到对应。未发现正文遗漏的实质结论、新阻断项，或足以改变 GPO-01 的相反证据。** 它们补齐同一次 GPT 审查的论证和原编号映射，不能另算三份外审、三张模型选票或任何候选运行通过。\n\n两处细节应按层级处理：contract_memo 的条件性幂等入口优化没有逐句进入正文，但属于现有契约下的实现选择；opus_integration_memo 对 OSR 改句的早期建议，已由 GPT 正文收束为“保留历史原件、在新处置关联更正”。二者均不要求重开已作裁定。\n\n## 逐份对照\n\n| 备忘录及主要内容 | GPT 正文对应 | 对 GPO-01 的影响 |\n|---|---|---|\n| contract_memo.md：排除旧撤回、生产／核验输入、纠偏自锁、证据不足全停、未知重派、目录假隔离等误报；列宿主事实、同 attempt 返工、跨任务 pending、事前判据、两 Skill 接口等实施事项（L19—88） | B.1—B.4、C.2 L192—208、D.1—D.3、F.1—F.2；跨任务 pending 在 L205、L331、L336 明确展开，事前取舍在 L342—344 明确保留 | 与 GPO-01 §3.2、§3.3、第四节 L140—142、L153 一致。没有漏掉需要另立问题的新结论；不得将其“落实事项”升级为新阻断 |\n| gemini_integration_memo.md：上一轮 Gemini→GSR→R3/R4 的 P-01—P-07、C1—C8、16 主题、12 跨主题点及 V01—V12 映射；C-01/C-02 无回退；在途验证／业务键须保留；强制重开与固定次数没有净收益证明（L38—163） | E.1—E.2 L248—281、E.4 L307—314、F.1；Inherited Goal Drift 与 Managed Agents 的来源边界已在 E.4／G.2 L373—374 呈现 | 支持维持既有取舍，不反驳 GPO-01 的局部澄清。GPO-01 §3.3 补明确生命周期，也没有与该 memo 的“按当前路径核宿主”冲突 |\n| opus_integration_memo.md：60 个 T/N/M 条目与 30 个测试编号的历史整合映射；来源、版本、控制、投入、真实隔离和 C-01/C-02；E-TS 的 Task Shield 总体与子组范围（L21—170） | E.3 L283—305；C.1 R4-GPT-001 L168—190；正文明确映射数量不是独立缺陷数，修正过强旧预期，不把未运行案例当通过 | E-TS 正是已采纳的 R4-GPT-001，没有第二个新问题。总体／子组限定及不外推项目效果与 GPO-01 §3.1 一致 |\n\nGPT 正文 A.1 L24 已声明这三个同一 GPT 审查内的并行分工，A.3 L100 写明主审完整读取三份 memo，G.3 L380 把它们列为核验附件的追溯内容。附件内容与这些指向相符；本次核对没有独立认证其生成时序、工具执行过程或此前读取日志中的全部过程声明。\n\n## 两处需要保留的细节\n\n1. **条件性直接回放，不是新增恢复保证。** contract_memo L107 建议：实际权威入口已经具备稳定请求身份、精确载荷与原子幂等结果时，可直接返回原提交结果，减少一次单独查回；不可外推到真实外部派发，不能在去重范围未知时盲重送，成本也未测。GPT 正文没有逐字展开“少一次查回”，但 D.1 L220 的事务／命令合并、F.1 L328 的同稳定请求返回原结果已承接相关原则。GPO-01 L140 允许精简命令和展示而保留事实区别。它是可选实现细化，没有足以改变设计裁定的新增事实。\n\n2. **以正式正文的历史保留方式为准。** opus_integration_memo L162 曾建议将 R4 与 OSR 对应一句统一改写；GPT 正文 C.1 L182 已明确历史 OSR 原件留档、在新处置关联更正。GPO-01 L70、L159 同样保留原件。因此不得借附件中较早的建议回改 OSR，也无需因这处写法差异撤回已经核准的来源范围修正。\n\n## 渠道和授权不能误读\n\n- gemini_integration_memo 标题及 L5 明确是对**上一轮 Gemini 历史外审及 GSR**的整合分工，且是同一次 GPT 审查的助手；不是 EXT-R4-01 的 Gemini 新首版报告。不能据此将 GPO-01 的“Gemini 本轮尚未实收”改成已收到。\n- opus_integration_memo L3 也明确是 GPT 主审内的并行助手，不是新的 Opus 模型报告。\n- memo 中“可以继续 U1—U5”等建议只说明设计可作为实施输入，不产生新的实施授权。三份均声明未运行候选或产品；不改变正式 1.0／v1、不安装、不迁移、不发布的状态。\n- GPO-01 L62、L173 所述核验 ZIP 当时未收到，属于原裁定时点的过程缺口；本次补件使这三份 memo 的内容现在可追溯，应新增接收／补核记录，不回写成原裁定时已收到。其他附件过程资产是否已补齐由对应批次核定。\n\n## 实际读取范围与限制\n\n以下均已全文读取，含末尾；首次工具输出截断的两份整合 memo 已分段补齐。路径以 /workspace/scratch/19e3068e0570 为根。\n\n| 文件 | 本次读取范围 |\n|---|---|\n| work/ext_r4_01_gpt_annex/source/contract_memo.md | 全文 L1—118 |\n| work/ext_r4_01_gpt_annex/source/gemini_integration_memo.md | 全文 L1—164 |\n| work/ext_r4_01_gpt_annex/source/opus_integration_memo.md | 全文 L1—170 |\n| upload/PLAN-R4_独立审核报告_GPT_20261203(1).md | 全文 L1—382 |\n| deliverables/PLAN-R4_GPT与Opus本轮报告_作者裁定_GPO-01_20261204.md | 全文 L1—179 |\n\n本次只核附件 memo 与正式正文／作者裁定的内容关系，没有重做 R4 全审、历史 272 项或来源研究；没有重新打开外部论文，不能将 memo 的网页读取声明改成本次亲读。没有执行附件、候选或产品代码，没有修改状态、原报告、GPO-01 或其他原件；仅写本回执。\n"
+    }
+  ],
+  "author_read_scope": {
+    "full_direct_reads": [
+      "README.md",
+      "交付与最终核对.json",
+      "root_initial_judgment.md",
+      "prompt_and_diff_checks.json",
+      "实质问题逐项.json",
+      "一手来源实际读取记录.json",
+      "scope_check.md",
+      "memos_check.md"
+    ],
+    "direct_original_report_checks": [
+      "GPT A.3/A.4",
+      "GPT C.1"
+    ],
+    "direct_annex_memo_checks": [
+      "opus_integration_memo.md 150–169",
+      "contract_memo.md 98–112"
+    ],
+    "programmatic_all_record_checks": [
+      "15 annex file sizes/SHA-256",
+      "267 canonical input identities",
+      "268 reading register identities/scope counts",
+      "prompt/common-body identities",
+      "R3→R4 exact rebuilt diff"
+    ],
+    "not_claimed": "Root personally reread every historical source or every original memo in full; complete memo reading is assigned and identified in the bounded receipts."
+  },
+  "resolution": {
+    "is_expected_GPT_annex": true,
+    "report_matches_previously_received_bytes": true,
+    "missing_annex_gap_closed": true,
+    "GPO_01_reopened": false,
+    "GPO_01_numbered_decisions_changed": false,
+    "R4_bytes_changed": false,
+    "new_blocker_confirmed": false,
+    "new_Gemini_report_received": false,
+    "implementation_started": false,
+    "formal_skill": "1.0",
+    "real_task_schema": 1,
+    "real_experience_schema": 1
+  },
+  "material_notes": [
+    "The Opus integration memo proposed correcting an OSR sentence; the final GPT C.1 instead preserves historical originals and records a linked correction. GPO-01 already follows the final report.",
+    "Atomic idempotent replay is a conditional implementation optimization, not a new mandatory defect or demonstrated cost saving.",
+    "The Gemini integration memo belongs to this GPT reviewer and checks the previous Gemini/GSR material; it is not a new Gemini EXT-R4-01 report."
+  ],
+  "remaining_evidence_limits": [
+    "The supplied review/read logs are retained process records; they do not independently replay or authenticate every historical tool action.",
+    "Primary-source records provide URLs and accessed scopes, not full captured source bodies.",
+    "No attachment, historical probe, candidate, migration, installation or product runtime tests were executed in this annex check."
+  ],
+  "canonical_input_original_zip": {
+    "sha256": "454439e0587bae9f9d3f25e236a973749cf1d9c28f0b6e945224346cb2f5b968",
+    "bytes": 1450108,
+    "also_preserved_in_GPO_archive_library_id": "libfile_fde3_f-8dc16083fdbc8191857dda651ec47d81_b09ab0a729cc8191aee68bd7ab923e80"
+  },
+  "persistent_state_lineage_id": "libfile_fde3_f-08509a2f9ab48191b1ae7dd0dec39abb_b09ab0a729cc8191aee68bd7ab923e80",
+  "prior_state_version": 9,
+  "historical_GPO_files_remain_unchanged": true,
+  "meaning_of_this_receipt": "Updates the prior missing-process-annex status only; not a new full independent review or design release."
+}

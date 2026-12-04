@@ -1,0 +1,449 @@
+[
+  {
+    "path": "00_START_HERE.md",
+    "reader": "root",
+    "scope": "full",
+    "source": "root_direct_tool_read",
+    "note": "全文分段实际读取；diff显示截断处已补读；非运行测试。",
+    "ranges": [
+      [
+        1,
+        31
+      ]
+    ]
+  },
+  {
+    "path": "01_CONTEXT_AND_SCOPE.md",
+    "reader": "root",
+    "scope": "full",
+    "source": "root_direct_tool_read",
+    "note": "全文分段实际读取；diff显示截断处已补读；非运行测试。",
+    "ranges": [
+      [
+        1,
+        30
+      ]
+    ]
+  },
+  {
+    "path": "01_CURRENT/PLAN-R3_to_PLAN-R4_20261203.diff",
+    "reader": "root",
+    "scope": "full",
+    "source": "root_direct_tool_read",
+    "note": "全文分段实际读取；diff显示截断处已补读；非运行测试。",
+    "ranges": [
+      [
+        1,
+        215
+      ]
+    ]
+  },
+  {
+    "path": "01_CURRENT/PLAN-R4_本轮具体补充与改动说明_20261203.md",
+    "reader": "root",
+    "scope": "full",
+    "source": "root_direct_tool_read",
+    "note": "全文分段实际读取；diff显示截断处已补读；非运行测试。",
+    "ranges": [
+      [
+        1,
+        79
+      ]
+    ]
+  },
+  {
+    "path": "01_CURRENT/统一升级方案_作者修订稿_PLAN-R4_20261203.md",
+    "reader": "root",
+    "scope": "full",
+    "ranges": [
+      [
+        1,
+        120
+      ],
+      [
+        121,
+        265
+      ],
+      [
+        266,
+        452
+      ]
+    ]
+  },
+  {
+    "path": "02_FILE_MAP.md",
+    "reader": "root",
+    "scope": "partial",
+    "source": "root_direct_tool_read",
+    "note": "入口阅读顺序、分层要求及第一/第二层映射；长第三层路径表仅导航，不声称全文语义阅读。",
+    "ranges": [
+      [
+        1,
+        25
+      ]
+    ]
+  },
+  {
+    "path": "02_REQUIREMENTS/02_用户新增问题与任务边界.md",
+    "reader": "root",
+    "scope": "full",
+    "lines": 28
+  },
+  {
+    "path": "02_REQUIREMENTS/历史交接时的用户要求整理.md",
+    "reader": "root",
+    "scope": "full",
+    "lines": 46
+  },
+  {
+    "path": "02_REQUIREMENTS/原用户关键原话摘录.md",
+    "reader": "root",
+    "scope": "full",
+    "lines": 79
+  },
+  {
+    "path": "03_COMMON_REVIEW_INSTRUCTIONS.md",
+    "reader": "root",
+    "scope": "full",
+    "source": "root_direct_tool_read",
+    "note": "全文分段实际读取；diff显示截断处已补读；非运行测试。",
+    "ranges": [
+      [
+        1,
+        53
+      ]
+    ]
+  },
+  {
+    "path": "03_SOURCE_SNAPSHOTS/advance-with-evidence/SKILL.md",
+    "reader": "root",
+    "scope": "full",
+    "lines": 172,
+    "note": "静态读取，不执行；SVG只核身份"
+  },
+  {
+    "path": "03_SOURCE_SNAPSHOTS/advance-with-evidence/agents/openai.yaml",
+    "reader": "root",
+    "scope": "full",
+    "lines": 13,
+    "note": "静态读取，不执行；SVG只核身份"
+  },
+  {
+    "path": "03_SOURCE_SNAPSHOTS/advance-with-evidence/assets/icon.svg",
+    "reader": "root",
+    "scope": "identity_only",
+    "lines": 10,
+    "note": "静态读取，不执行；SVG只核身份"
+  },
+  {
+    "path": "03_SOURCE_SNAPSHOTS/advance-with-evidence/references/codex-compatibility.md",
+    "reader": "root",
+    "scope": "full",
+    "lines": 25,
+    "note": "静态读取，不执行；SVG只核身份"
+  },
+  {
+    "path": "03_SOURCE_SNAPSHOTS/advance-with-evidence/references/codex-openai.yaml",
+    "reader": "root",
+    "scope": "full",
+    "lines": 8,
+    "note": "静态读取，不执行；SVG只核身份"
+  },
+  {
+    "path": "03_SOURCE_SNAPSHOTS/advance-with-evidence/references/cross-domain.md",
+    "reader": "root",
+    "scope": "full",
+    "lines": 53,
+    "note": "静态读取，不执行；SVG只核身份"
+  },
+  {
+    "path": "03_SOURCE_SNAPSHOTS/advance-with-evidence/references/examples.md",
+    "reader": "root",
+    "scope": "full",
+    "lines": 124,
+    "note": "静态读取，不执行；SVG只核身份"
+  },
+  {
+    "path": "03_SOURCE_SNAPSHOTS/advance-with-evidence/references/goal-execution.md",
+    "reader": "root",
+    "scope": "full",
+    "lines": 106,
+    "note": "静态读取，不执行；SVG只核身份"
+  },
+  {
+    "path": "03_SOURCE_SNAPSHOTS/advance-with-evidence/references/method-catalog.md",
+    "reader": "root",
+    "scope": "full",
+    "lines": 71,
+    "note": "静态读取，不执行；SVG只核身份"
+  },
+  {
+    "path": "03_SOURCE_SNAPSHOTS/continue-long-tasks/SKILL.md",
+    "reader": "root",
+    "scope": "full",
+    "lines": 80,
+    "note": "静态读取，不执行；SVG只核身份"
+  },
+  {
+    "path": "03_SOURCE_SNAPSHOTS/continue-long-tasks/agents/openai.yaml",
+    "reader": "root",
+    "scope": "full",
+    "lines": 13,
+    "note": "静态读取，不执行；SVG只核身份"
+  },
+  {
+    "path": "03_SOURCE_SNAPSHOTS/continue-long-tasks/assets/icon.svg",
+    "reader": "root",
+    "scope": "identity_only",
+    "lines": 8,
+    "note": "静态读取，不执行；SVG只核身份"
+  },
+  {
+    "path": "03_SOURCE_SNAPSHOTS/continue-long-tasks/memory/experience.json",
+    "reader": "root",
+    "scope": "full",
+    "lines": 37,
+    "note": "静态读取，不执行；SVG只核身份"
+  },
+  {
+    "path": "03_SOURCE_SNAPSHOTS/continue-long-tasks/references/learning.md",
+    "reader": "root",
+    "scope": "full",
+    "lines": 71,
+    "note": "静态读取，不执行；SVG只核身份"
+  },
+  {
+    "path": "03_SOURCE_SNAPSHOTS/continue-long-tasks/references/operation.md",
+    "reader": "root",
+    "scope": "full",
+    "lines": 104,
+    "note": "静态读取，不执行；SVG只核身份"
+  },
+  {
+    "path": "03_SOURCE_SNAPSHOTS/continue-long-tasks/scripts/experience.py",
+    "reader": "root",
+    "scope": "full",
+    "lines": 313,
+    "note": "静态读取，不执行；SVG只核身份"
+  },
+  {
+    "path": "03_SOURCE_SNAPSHOTS/continue-long-tasks/scripts/task_state.py",
+    "reader": "root",
+    "scope": "full",
+    "lines": 365,
+    "note": "静态读取，不执行；SVG只核身份"
+  },
+  {
+    "path": "04_BASELINE_DOCUMENTS/01_统一升级方案_核心审查对象.md",
+    "reader": "root",
+    "scope": "partial",
+    "ranges": [
+      [
+        421,
+        468
+      ]
+    ],
+    "note": "第10.1—10.3节完整"
+  },
+  {
+    "path": "04_BASELINE_DOCUMENTS/03_原始需求与1.0源码审查材料.md",
+    "reader": "root",
+    "scope": "partial",
+    "source": "root_direct_tool_read",
+    "note": "第一节R1—R10与相邻语境；非旧材料全文。",
+    "ranges": [
+      [
+        20,
+        44
+      ]
+    ]
+  },
+  {
+    "path": "04_REPORT_TEMPLATE.md",
+    "reader": "root",
+    "scope": "full",
+    "source": "root_direct_tool_read",
+    "note": "全文分段实际读取；diff显示截断处已补读；非运行测试。",
+    "ranges": [
+      [
+        1,
+        37
+      ]
+    ]
+  },
+  {
+    "path": "05_KNOWN_LIMITS_AND_HISTORY.md",
+    "reader": "root",
+    "scope": "full",
+    "source": "root_direct_tool_read",
+    "note": "全文分段实际读取；diff显示截断处已补读；非运行测试。",
+    "ranges": [
+      [
+        1,
+        41
+      ]
+    ]
+  },
+  {
+    "path": "05_ORIGINAL_REVIEWS/09_Claude第二轮独立设计审查报告_完整版.md",
+    "reader": "root",
+    "scope": "partial",
+    "source": "root_direct_tool_read",
+    "note": "直接核OA-F9原文与相邻语境；DP-8/A24由并行分工定向回读。",
+    "ranges": [
+      [
+        301,
+        318
+      ]
+    ]
+  },
+  {
+    "path": "05_ORIGINAL_REVIEWS/长任务持续推进_1.1_实施前独立设计审查与实施规格.md",
+    "reader": "root",
+    "scope": "partial",
+    "source": "root_direct_tool_read",
+    "note": "直接核P0-3限定范围及相邻P0/P1表；其余并行分工按争议定向回读。",
+    "ranges": [
+      [
+        52,
+        70
+      ]
+    ]
+  },
+  {
+    "path": "07_PLAN_R3/PLAN-R3_有界一致性复核记录.md",
+    "reader": "root",
+    "scope": "full",
+    "source": "root_direct_tool_read",
+    "note": "全文分段实际读取；diff显示截断处已补读；非运行测试。",
+    "ranges": [
+      [
+        1,
+        25
+      ]
+    ]
+  },
+  {
+    "path": "07_PLAN_R3/统一升级方案_作者修订稿_PLAN-R3_20261203.md",
+    "reader": "root",
+    "scope": "full",
+    "source": "root_direct_tool_read",
+    "note": "全文分段实际读取；diff显示截断处已补读；非运行测试。",
+    "ranges": [
+      [
+        1,
+        379
+      ]
+    ]
+  },
+  {
+    "path": "08_PREVIOUS_EXTERNAL/Gemini_4_Carbon_High_四报告复核与防跑偏独立调研_20261203.md",
+    "reader": "root",
+    "scope": "partial",
+    "source": "root_direct_tool_read",
+    "note": "主审直接读上述范围；全文及附录由本次并行Gemini整合分工阅读，不把其备忘录当作主审全文原件读取。",
+    "ranges": [
+      [
+        100,
+        121
+      ],
+      [
+        165,
+        183
+      ]
+    ]
+  },
+  {
+    "path": "08_PREVIOUS_EXTERNAL/Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+    "reader": "root",
+    "scope": "partial",
+    "source": "root_direct_tool_read",
+    "note": "另按T02/T06/T13/N1/N6/D3/M10/S12等争议检索原句，非全文；全文及附录由Opus整合分工阅读。",
+    "ranges": [
+      [
+        540,
+        612
+      ],
+      [
+        643,
+        675
+      ],
+      [
+        728,
+        747
+      ]
+    ]
+  },
+  {
+    "path": "09_AUTHOR_SYNTHESIS/GSR-01/Gemini新增综合报告_作者分析与逐项处置_GSR-01_20261203.md",
+    "reader": "root",
+    "scope": "full",
+    "source": "root_direct_tool_read",
+    "note": "全文分段实际读取；diff显示截断处已补读；非运行测试。",
+    "ranges": [
+      [
+        1,
+        281
+      ]
+    ]
+  },
+  {
+    "path": "09_AUTHOR_SYNTHESIS/GSR-01/拟增补条款_GSR-01_20261203.md",
+    "reader": "root",
+    "scope": "full",
+    "source": "root_direct_tool_read",
+    "note": "全文分段实际读取；diff显示截断处已补读；非运行测试。",
+    "ranges": [
+      [
+        1,
+        93
+      ]
+    ]
+  },
+  {
+    "path": "09_AUTHOR_SYNTHESIS/OSR-01/Opus新增报告与双报告综合复核_作者裁定_OSR-01_20261203.md",
+    "reader": "root",
+    "scope": "full",
+    "source": "root_direct_tool_read",
+    "note": "全文分段实际读取；diff显示截断处已补读；非运行测试。",
+    "ranges": [
+      [
+        1,
+        185
+      ]
+    ]
+  },
+  {
+    "path": "09_AUTHOR_SYNTHESIS/OSR-01/Opus新增综合报告_逐项处置_OSR-01_20261203.json",
+    "reader": "root",
+    "scope": "partial",
+    "source": "root_direct_tool_read",
+    "note": "主审只直接读取M10及相邻原句；全字段读取由Opus整合分工完成。",
+    "ranges": [
+      [
+        778,
+        799
+      ]
+    ]
+  },
+  {
+    "path": "09_AUTHOR_SYNTHESIS/OSR-01/Opus新增综合报告_逐项处置索引_OSR-01_20261203.md",
+    "reader": "root",
+    "scope": "full",
+    "source": "root_direct_tool_read",
+    "note": "全文分段实际读取；diff显示截断处已补读；非运行测试。",
+    "ranges": [
+      [
+        1,
+        81
+      ]
+    ]
+  },
+  {
+    "path": "MANIFEST.json",
+    "reader": "root",
+    "scope": "metadata_parsed",
+    "source": "root_direct_tool_read",
+    "note": "全记录解析并核验267载荷，非内容语义审查。"
+  }
+]

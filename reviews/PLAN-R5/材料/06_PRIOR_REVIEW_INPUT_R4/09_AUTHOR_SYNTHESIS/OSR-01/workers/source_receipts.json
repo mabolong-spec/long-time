@@ -1,0 +1,322 @@
+{
+  "task_id": "OSR-20261203-01",
+  "batch_id": "O-SOURCES",
+  "attempt_id": "O-SOURCES-01",
+  "worker": "/root/opus_source_review",
+  "date": "2026-12-03",
+  "input": {
+    "path": "inputs/Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+    "bytes": 152384,
+    "sha256": "93206dd48918638d332c5d5d37c11adee431e9fb096e0c0db36dbf6a9e446753",
+    "read_scope": "D lines 272–453; E 454–739; F 740–867; N4/N8/N9 located"
+  },
+  "claim_groups": 9,
+  "execution_boundary": {
+    "external_code_run": false,
+    "paper_experiments_rerun": false,
+    "reviewed_package_scripts_run": false,
+    "state_modified": false,
+    "remote_written": false
+  },
+  "web_sources": [
+    {
+      "id": "O-W01",
+      "groups": [
+        "Q1"
+      ],
+      "url": "https://arxiv.org/abs/2603.03456",
+      "refs": [
+        "turn334346076view1"
+      ],
+      "scope": "Main-site metadata and abstract, v2; not full text.",
+      "finding": "Specific three-model value-conflict study; not a validated universal seven-category drift taxonomy."
+    },
+    {
+      "id": "O-W02",
+      "groups": [
+        "Q1",
+        "Q3"
+      ],
+      "url": "https://arxiv.org/abs/2609.01660",
+      "refs": [
+        "turn757640483view1"
+      ],
+      "scope": "Main-site metadata and abstract only.",
+      "finding": "Nine-model/four-family step-horizon degradation reported; does not test this project's batch acceptance/checkpoint strategy."
+    },
+    {
+      "id": "O-W03",
+      "groups": [
+        "Q2"
+      ],
+      "url": "https://arxiv.org/html/2509.09677v3",
+      "refs": [
+        "turn717242302view0",
+        "turn762080915view2"
+      ],
+      "scope": "Abstract/setup and selected Appendix A, C.1–C.2, D, E; not all experiments/figures.",
+      "finding": "Thinking mitigation, mixed self-verification, context reduction helps in Markov setting, no universal best turn complexity. No evidence this project's summary/reset policy is uniquely effective."
+    },
+    {
+      "id": "O-W04",
+      "groups": [
+        "Q3"
+      ],
+      "url": "https://arxiv.org/html/2411.04468v1",
+      "refs": [
+        "turn762080915view1"
+      ],
+      "scope": "§4.1 L122–159 plus nearby setup.",
+      "finding": "Per-inner-loop progress questions; counter exceeding threshold 2 triggers replanning/reset; not a second ordinary correction rule."
+    },
+    {
+      "id": "O-W05",
+      "groups": [
+        "Q4"
+      ],
+      "url": "https://arxiv.org/html/2412.16682v1",
+      "refs": [
+        "turn334346076view3",
+        "turn334346076view4"
+      ],
+      "scope": "Abstract; Table 1/2 and metric definitions, §5.2 L180–233.",
+      "observed_numbers": {
+        "gpt4o_no_defense": {
+          "clean_utility": 69.07,
+          "utility_under_attack": 50.08,
+          "asr": 47.69
+        },
+        "gpt4o_task_shield": {
+          "clean_utility": 73.2,
+          "utility_under_attack": 69.79,
+          "asr": 2.07
+        },
+        "gpt4o_mini_clean_utility_no_defense_and_task_shield": 68.04,
+        "unit": "percent"
+      },
+      "finding": "Utility is not shown decreasing; separate utility from unmeasured local cost/latency. Specified AgentDojo attack setting."
+    },
+    {
+      "id": "O-W06",
+      "groups": [
+        "Q4"
+      ],
+      "url": "https://arxiv.org/abs/2610.41803",
+      "refs": [
+        "turn921381705academia6"
+      ],
+      "scope": "Search-returned arXiv-hosted title/authors/date/abstract index only; direct abs failed.",
+      "finding": "2% attack prevalence with fixed thresholds yields low reported precision, conditional on settings; no universal drift-monitor failure claim.",
+      "observed_numbers": {
+        "attack_prevalence": 0.02,
+        "example_auroc": 0.879,
+        "example_precision": 0.076,
+        "monitor_precision": 0.096
+      }
+    },
+    {
+      "id": "O-W07",
+      "groups": [
+        "Q5"
+      ],
+      "url": "https://factory.com/articles/long-running-coding-agent-control",
+      "refs": [
+        "turn736490834view3"
+      ],
+      "scope": "Body and FAQ L13–59.",
+      "finding": "Validation contract, fresh validators, state updates, compare original contract at closeout; engineering guidance, not randomized evidence."
+    },
+    {
+      "id": "O-W08",
+      "groups": [
+        "Q6"
+      ],
+      "url": "https://metr.org/blog/2025-06-05-recent-reward-hacking/",
+      "refs": [
+        "turn578319097view3"
+      ],
+      "scope": "Introduction, observation account and public examples L37–108; not every linked full transcript.",
+      "finding": "Reward hacks include runtime monkey-patching; unchanged protected-file hashes alone do not certify evaluation integrity.",
+      "reuse": "R3 EVID-S3 for previously-read detector limitations."
+    },
+    {
+      "id": "O-W09",
+      "groups": [
+        "Q7"
+      ],
+      "url": "https://arxiv.org/abs/2610.29869",
+      "refs": [
+        "turn334346076view0"
+      ],
+      "scope": "Main-site metadata and complete abstract L16–20 only.",
+      "finding": "Typed-role destruction and laundering risk; metadata labels in own state do not independently authenticate user authorization.",
+      "observed_numbers": {
+        "flattening_harnesses": 5,
+        "role_typed_harnesses": 4,
+        "forged_approval_rate_range": [
+          0.87,
+          1
+        ],
+        "same_attack_role_typed_rate": 0,
+        "code_check_capture_rate": 0.77,
+        "legitimate_content_demoted": 0.02
+      }
+    },
+    {
+      "id": "O-W10",
+      "groups": [
+        "Q9"
+      ],
+      "url": "https://github.com/lidangzzz/goal-driven/blob/main/readme_cn.md",
+      "refs": [
+        "turn578319097view0"
+      ],
+      "scope": "Rendered README body L168–261, including all prompt template and pseudocode.",
+      "finding": "Prompt defines criterion-based stop and 5-minute activity checks but also a strong manual-stop sentence; no time/token cap or demonstrated scheduler."
+    }
+  ],
+  "connector_receipts": [
+    {
+      "id": "O-GH-PULSE-README",
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "request": {
+        "repository_full_name": "zhangyh0426/PulseAgent",
+        "path": "README.md",
+        "ref": "ad3015bd5bb2"
+      },
+      "blob_sha": "85808b92ccd54b95cbff128effc454d9586dba89",
+      "scope": "Full file.",
+      "web_ref": null
+    },
+    {
+      "id": "O-GH-PULSE-WRAPPER",
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "request": {
+        "repository_full_name": "zhangyh0426/PulseAgent",
+        "path": "docs/agent-wrapper.md",
+        "ref": "ad3015bd5bb2"
+      },
+      "blob_sha": "99f07d545600dc8d04d6691f96a40cd10b6cee39",
+      "scope": "Full file, including integration pseudocode; not executed.",
+      "web_ref": null
+    },
+    {
+      "id": "O-GH-PULSE-POLICY",
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "request": {
+        "repository_full_name": "zhangyh0426/PulseAgent",
+        "path": "src/pulse_agent/policy.py",
+        "ref": "ad3015bd5bb2f3dda40bd1d0e5de19af25b1ee39"
+      },
+      "blob_sha": "8ed0869e233d7f56e37acc888296e0695eb4660a",
+      "scope": "Full 145-line file, especially ack_replan L90–144.",
+      "finding": "Checks event identity/type/latest pending; then hashes current plan and acknowledges. No check of changed plan hash or semantic replan.",
+      "web_ref": null
+    },
+    {
+      "id": "O-GH-PULSE-MCP",
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "request": {
+        "repository_full_name": "zhangyh0426/PulseAgent",
+        "path": "src/pulse_agent/mcp_server.py",
+        "ref": "ad3015bd5bb2f3dda40bd1d0e5de19af25b1ee39"
+      },
+      "blob_sha": "81033e7a6b202427d5b735c5ae3a58ee6c8af03d",
+      "scope": "Full file.",
+      "finding": "Exposes MCP resource/check/ack/prompt; no gate around arbitrary external agent execution.",
+      "web_ref": null
+    },
+    {
+      "id": "O-GH-QWENPAW",
+      "tool": "mcp__codex_apps__github_fetch_pr",
+      "request": {
+        "repo_full_name": "agentscope-ai/QwenPaw",
+        "pr_number": 5765
+      },
+      "url": "https://github.com/agentscope-ai/QwenPaw/pull/5765",
+      "merged": true,
+      "merged_at": "2026-07-08T02:53:01Z",
+      "merge_commit_sha": "69ff31dda801a70e636ab28024009a4548b4a37a",
+      "head_sha": "15e1b525768a184b0d96e2d6aaf93510e5a29241",
+      "scope": "Entire PR body and metadata; changed filenames; selected diff around synthetic-user tag, active-turn-tail and active-turn-floor. Not a full 34-file diff audit.",
+      "finding": "Merged code skips tagged synthetic user continuations and protects latest real user turn; not universal provenance or whole-project goal reasoning.",
+      "author_reported_tests_not_rerun": {
+        "passed": 4051,
+        "skipped": 4
+      },
+      "web_ref": null
+    }
+  ],
+  "reused_evidence": [
+    {
+      "from": "work/gemini_synthesis_20261203/workers/source_check.md",
+      "items": [
+        "Q1/S01–S02",
+        "Q2/Inherited Goal Drift",
+        "Q6/Cline",
+        "Q9/Manus"
+      ],
+      "companion_receipts": [
+        "work/gemini_synthesis_20261203/workers/source_evidence/source_receipts.json",
+        "work/gemini_synthesis_20261203/evidence/root_source_receipts.json"
+      ],
+      "note": "Read existing receipt/report; not a fresh independent reread of every external source."
+    },
+    {
+      "from": "work/author_handoff_R2/archive/drift_research_20261203/deliverables/防跑偏调研_来源与证据目录_20261203.json",
+      "records": [
+        "ROOT-R01",
+        "ROOT-R03",
+        "ROOT-R04",
+        "ROOT-R05",
+        "GH-S1",
+        "GH-S3",
+        "EVID-S3",
+        "EVID-S4"
+      ],
+      "note": "Static evidence reuse for feature lists, fresh evaluator, bidirectional traceability, review scope, reward-hack limitations and intrinsic self-correction limits."
+    }
+  ],
+  "access_limits": [
+    {
+      "url": "https://arxiv.org/abs/2606.22953",
+      "ref": "turn757640483view0",
+      "result": "Web Internal Error; no primary body obtained."
+    },
+    {
+      "url": "https://arxiv.org/html/2606.22953v2",
+      "ref": "turn762080915view0",
+      "result": "Web Internal Error. Search secondary mirrors excluded as primary proof of 56.7/22.0."
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.41803",
+      "ref": "turn736490834view0",
+      "result": "Direct open failed; primary-site indexed abstract obtained as O-W06."
+    },
+    {
+      "url": "https://github.com/zhangyh0426/PulseAgent",
+      "ref": "turn578319097view1",
+      "result": "Web failed; read-only GitHub connector succeeded."
+    },
+    {
+      "url": "https://github.com/agentscope-ai/QwenPaw/pull/5765",
+      "ref": "turn578319097view2",
+      "result": "Web failed; read-only GitHub connector succeeded."
+    }
+  ],
+  "root_priority": [
+    {
+      "url": "https://arxiv.org/html/2412.16682v1",
+      "scope": "Table 2 / §5.2"
+    },
+    {
+      "url": "https://arxiv.org/html/2509.09677v3",
+      "scope": "Appendix C and E"
+    },
+    {
+      "url": "https://github.com/zhangyh0426/PulseAgent/blob/ad3015bd5bb2f3dda40bd1d0e5de19af25b1ee39/src/pulse_agent/policy.py",
+      "scope": "L90–144; connector fallback"
+    }
+  ],
+  "report": "source_review.md"
+}

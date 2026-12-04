@@ -1,0 +1,109 @@
+{
+  "scope": "All file payloads in this GPO-01 archive except MANIFEST.json itself.",
+  "created_at": "2026-12-04T00:50:22+08:00",
+  "review_round": "EXT-R4-01",
+  "decision_id": "GPO-01",
+  "payload_count": 20,
+  "files": [
+    {
+      "path": "00_README.md",
+      "bytes": 2564,
+      "sha256": "ce183060f06bd1d7d8480c05e7b211fed9278ec1f584f20615a7e93347d1a099"
+    },
+    {
+      "path": "STATE_EXPORT.json",
+      "bytes": 113212,
+      "sha256": "9627e87218a8097ab7e4a81cb3fbb10c932a5aa8afcc16ed307a7c19a5eb1142"
+    },
+    {
+      "path": "author/PLAN-R4_EXT-R4-01_作者逐项处置_GPO-01_20261204.json",
+      "bytes": 23551,
+      "sha256": "2337401a304381073ef6e7d1eca5f59b2e39dc182729f83986273c5976fd54ed"
+    },
+    {
+      "path": "author/PLAN-R4_GPT与Opus本轮报告_作者裁定_GPO-01_20261204.md",
+      "bytes": 21608,
+      "sha256": "66b98ce4a5065ddd8eb8bf354469d92a36501fbcf3287e75fef9ef60cb5c0179"
+    },
+    {
+      "path": "author/PLAN-R4_拟合入修订条款_GPO-01_20261204.md",
+      "bytes": 11633,
+      "sha256": "dac05a9c3a2db5b063abc86f87c3025f9c3a7a06ce3dfae856e8921f0ce57b9d"
+    },
+    {
+      "path": "baseline/PLAN-R4_三方独立审核完整输入包_EXT-R4-01_20261203.zip",
+      "bytes": 1450108,
+      "sha256": "454439e0587bae9f9d3f25e236a973749cf1d9c28f0b6e945224346cb2f5b968"
+    },
+    {
+      "path": "evidence/build_dispositions.py",
+      "bytes": 16028,
+      "sha256": "509d1f41286f2728f7d79d8a7c0608f3edc5ed87f802ac5baad5cf6a85e77edb"
+    },
+    {
+      "path": "evidence/deliverable_checks.json",
+      "bytes": 1681,
+      "sha256": "e793e1f7703ecd01776a53700cd1e8a0c9afbae0486d53851f9f5c811d83409a"
+    },
+    {
+      "path": "evidence/format_and_scope.md",
+      "bytes": 12011,
+      "sha256": "1980d354a1dc61251a1caa2100ee3565d247ad590967e8d0598414ad0d2121c7"
+    },
+    {
+      "path": "evidence/input_identity.json",
+      "bytes": 1610,
+      "sha256": "dbf020257905b26cdf11160735cc3055c48227d6a0cfedddfd5d6bf6fadf37af"
+    },
+    {
+      "path": "evidence/opus_001_003.md",
+      "bytes": 26481,
+      "sha256": "0dc3dba8062dd72f9428752c0956f2f438dbc6666f2859f1fa1f84d3364c28e8"
+    },
+    {
+      "path": "evidence/opus_004_006.md",
+      "bytes": 27626,
+      "sha256": "ad3eed8dd54f91700bd09e0a8504ff0e70b8d9b0da7c03320675e086e381e7a3"
+    },
+    {
+      "path": "evidence/recovery_check.json",
+      "bytes": 204,
+      "sha256": "8c3a5ccc5a02a4b72b94e85f7e3ed6d02ead4ce666ba1739a3b8c9bf7d295180"
+    },
+    {
+      "path": "evidence/root_read_scope.json",
+      "bytes": 2067,
+      "sha256": "07f26949502e4b5c0c73b388f1b1d2c653a17b227ca68c3fdb5d8f887097ae40"
+    },
+    {
+      "path": "evidence/source_receipts.json",
+      "bytes": 1165,
+      "sha256": "b36d5a9fc6ace4c98a5d33ce45d4b94880bc6af8b597f4ed44b6a8a2da7b779c"
+    },
+    {
+      "path": "evidence/upload_documents_receipt.json",
+      "bytes": 1763,
+      "sha256": "1bd5df8052005b82113a69538c7e1dc7a9117bda6894d82becaacea6e477ab36"
+    },
+    {
+      "path": "provenance.json",
+      "bytes": 4192,
+      "sha256": "886d6a9063c6d2ae5221b682ded1777db172da0fc7c32e767bea5a990cae550a"
+    },
+    {
+      "path": "received/PLAN-R4_独立审核报告_GPT_20261203(1).md",
+      "bytes": 45757,
+      "sha256": "04989e3aaf7605f9eb3d5230bf1896826b07b2831d42fa2b08d3dee69b14954c"
+    },
+    {
+      "path": "received/PLAN-R4_独立审核报告_Opus_20261203.md",
+      "bytes": 54157,
+      "sha256": "e786abc0d0edea7cd3bde4ea510a7b0a1245c18299079cfb0331a639cdb11cba"
+    },
+    {
+      "path": "received/PLAN-R4_独立审核报告_Opus_20261203_逐项.json",
+      "bytes": 6836,
+      "sha256": "fead3e36b27ad76c60e7f4af0d029eefd7fe7b72aac3b315e907b26fd1e0e3a2"
+    }
+  ]
+}

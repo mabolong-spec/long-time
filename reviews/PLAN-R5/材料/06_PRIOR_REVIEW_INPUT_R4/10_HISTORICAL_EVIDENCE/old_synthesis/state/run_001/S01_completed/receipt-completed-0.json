@@ -1,0 +1,19 @@
+{
+  "task_id": "S01_completed",
+  "batch_id": "A",
+  "attempt_id": "c9e8507b-7ece-4ef1-971f-f6776688049a",
+  "status": "completed",
+  "summary": "Synthetic outcome completed, iteration 0",
+  "artifacts": [
+    "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S01_completed/A.txt"
+  ],
+  "checks": [
+    {
+      "id": "C1",
+      "result": "pass",
+      "evidence": "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S01_completed/inspection.txt"
+    }
+  ],
+  "side_effects": [],
+  "next_action": "Inspect the actual evidence before following a dependent batch"
+}

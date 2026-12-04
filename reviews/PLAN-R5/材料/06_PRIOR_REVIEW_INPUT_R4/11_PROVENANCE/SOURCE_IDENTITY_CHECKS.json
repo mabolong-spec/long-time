@@ -1,0 +1,81 @@
+{
+  "package_id": "EXT-R4-01",
+  "date": "2026-12-03",
+  "timezone": "Asia/Shanghai",
+  "coordinator_recomputed_all_284_source_identities": true,
+  "all_source_bytes_and_hashes_match_dependency_inventory": true,
+  "helper_original_package_manifest_checks": [
+    {
+      "package": "OSR-01",
+      "root": "work/opus_synthesis_20261203/package",
+      "listed_payloads": 43,
+      "actual_files_including_manifest": 44,
+      "mismatches": [],
+      "unlisted_nonmanifest": []
+    },
+    {
+      "package": "GH02",
+      "root": "work/author_handoff_R2/archive/long_time_reuse_20261203/planned_repository",
+      "listed_payloads": 36,
+      "actual_files_including_manifest": 37,
+      "mismatches": [],
+      "unlisted_nonmanifest": []
+    },
+    {
+      "package": "GSR-01",
+      "root": "work/gemini_synthesis_20261203/package",
+      "listed_payloads": 14,
+      "actual_files_including_manifest": 15,
+      "mismatches": [],
+      "unlisted_nonmanifest": []
+    }
+  ],
+  "helper_manifest_checks_are_separate_from_coordinator_copy_hash_checks": true,
+  "source_snapshot_files": 17,
+  "round2_worker_assets": 84,
+  "round2_evidence_assets": 6,
+  "original_synthesis_assets": 82,
+  "original_synthesis_asset_count_is_not_cli_call_count": true,
+  "all_original_bytes_preserved": true,
+  "new_design_review_performed_for_packaging": false,
+  "historical_or_product_scripts_executed": false,
+  "formal_implementation_started": false,
+  "inputs_unchanged": true,
+  "known_unavailable": [
+    {
+      "item": "原视频本体",
+      "status": "现有交接没有原视频；已确认R1—R10可用",
+      "basis": "GH02/baseline/07_USER_REQUIREMENTS.md §原视频分析要求；原01§2"
+    },
+    {
+      "item": "完整逐字聊天记录",
+      "status": "现有材料为需求摘录及整理，不是完整聊天导出",
+      "basis": "GH02/baseline/07_USER_REQUIREMENTS.md 第3行"
+    },
+    {
+      "item": "新增Opus P1—P7/20次CLI原始资产",
+      "status": "只收到Markdown中的自述与哈希，未收到预测、脚本、commands、observations原件",
+      "basis": "OSR作者裁定§2；不能用旧Linux探针代替该次实验"
+    },
+    {
+      "item": "新增Gemini Windows Python 3.14.2/30次CLI原始资产",
+      "status": "报告中本地路径所指预测、脚本、results.json未收到",
+      "basis": "GSR作者分析§2；旧Linux Python3.12.16编码注入不是该次Windows实验"
+    },
+    {
+      "item": "第一轮Claude所称19项状态与10项经验测试原始资产",
+      "status": "首轮报告没有随附原始脚本和回执",
+      "basis": "GH02原01第50行"
+    },
+    {
+      "item": "PLAN-R4对应的1.1候选代码、schema v2迁移与实际宿主验收结果",
+      "status": "尚未实施；完整17源文件是1.0与配合Skill基线，不能当R4实现",
+      "basis": "R4首部与§10.2、§11"
+    },
+    {
+      "item": "全部外部来源的全文本地镜像",
+      "status": "并非全部已获取；S07一手正文未取回，S13只取得一手索引摘要，部分知乎全文未读；现有来源URL/读取回执可随包提供",
+      "basis": "OSR作者裁定来源边界；R3来源目录与各worker回执"
+    }
+  ]
+}

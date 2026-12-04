@@ -1,0 +1,117 @@
+{
+  "report": "PLAN-R4_独立审核报告_Opus_20261203.md",
+  "review_round": "EXT-R4-01",
+  "delivery_id": "EXT-R4-01-GH-01",
+  "channel": "Opus",
+  "repository": "https://github.com/mabolong-spec/long-time",
+  "commit_read": "0655c7c1d3a747755499607e2ce7542da4fe4074",
+  "review_object": {
+    "path": "reviews/PLAN-R4/input/01_CURRENT/统一升级方案_作者修订稿_PLAN-R4_20261203.md",
+    "bytes": 63815,
+    "sha256": "28cd40382b156614231e32f0b47f3c5d4e88766f68304f2c77a98b3dd4119334",
+    "hash_computed_by_reviewer": true
+  },
+  "input_manifest": {
+    "path": "reviews/PLAN-R4/input/MANIFEST.json",
+    "sha256": "0bd8939fe3aae3d64c536dab482ff8d314b7b7ce62933a42e63e462188a22171",
+    "payloads_verified": "267/267",
+    "files_in_input_dir": 268
+  },
+  "model": "Claude Opus 5.5",
+  "mode": "Kiro Web, Vibe",
+  "reasoning_settings": "unknown",
+  "blocking_issues": 0,
+  "overall": "R4 可以作为进入 U1 的实施设计（仍需用户实施授权）；未发现阻断项；建议在 U1 开始时补 R4-OPU-001 与 R4-OPU-002。",
+  "runtime_verification": {
+    "candidate_or_GD_scenarios_run": false,
+    "package_scripts_executed": false,
+    "real_host_tested": false
+  },
+  "items": [
+    {
+      "id": "R4-OPU-001",
+      "title": "验证没有事先写定的判定规则，也缺少最便宜的对照组",
+      "locations": ["R4 §2.3 L54", "R4 §10 L337-338", "R4 §10 L355", "R4 §10.1 L378", "R4 §10.1 L380", "07_PLAN_R3/长任务防跑偏_外部调研与采纳依据 §8 L208", "AWE references/cross-domain.md", "上一轮 Opus 报告 F.2.4、F.3"],
+      "judgment": "部分成立",
+      "evidence_type": "条款缺失为文本核对；后果为静态推演",
+      "blocking": false,
+      "when_to_fix": "U1 开始时（测试先写）",
+      "minimal_fix": "§10.1 加三句：事先写预期、不通过条件与比较组；少数关键情景加“1.0+短提示入口”对照组；无收益的新增机制简化或暂缓，成本增加逐项对应收益，发布仍由作者和用户决定",
+      "cost": "少数情景多一组运行；写判定表",
+      "unverified": "样本小，只看方向；短提示组须事先固定",
+      "not_a_reraise_of": "固定字节门槛或相对 1.0 倍数（R4 §2.3 已有据拒绝）"
+    },
+    {
+      "id": "R4-OPU-002",
+      "title": "宿主核实清单缺“协调者结束后执行者是否继续运行”这一事实",
+      "locations": ["R4 §6.1 L238", "R4 §6.1 L240", "R4 §6.2 恢复表", "R4 §10 L330", "上一轮 Gemini E.5 U0①", "上一轮 Opus E.8 U0", "GSR-01 workers/evidence_coverage.md EC-03", "OSR T21"],
+      "judgment": "部分成立",
+      "evidence_type": "清单缺项为文本核对；后果为静态推演；宿主行为未知",
+      "blocking": false,
+      "when_to_fix": "U1 前置宿主核实",
+      "minimal_fix": "§6.1 清单加执行者生命周期与跨会话查询/停止；U1 做一次可逆小实验；§6.2 写明经核实的终止语义只作本地效果的静止证据",
+      "cost": "一次小实验；版本变化需复核",
+      "unverified": "目标宿主是否提供该保证及其稳定性",
+      "integration_loss": true
+    },
+    {
+      "id": "R4-OPU-003",
+      "title": "最终整体检查默认由协调者自评，独立核验的触发主要靠协调者自判",
+      "locations": ["R4 §2.3 L50", "R4 §3.3 L100", "R4 §3.4 L121", "R4 §4.4 L194-198"],
+      "judgment": "部分成立",
+      "evidence_type": "静态推演；R4 自述风险；R4 所引外部工程材料（本轮未重读）",
+      "blocking": false,
+      "when_to_fix": "实施中；按 R4-OPU-001 的对照结果决定去留",
+      "minimal_fix": "多批 JSON 任务在宿主支持时，最终整体检查默认委派一次新上下文核验，只给原要求出处、有效变更、AI 解释清单和实际交付物；协调者作最终决定，分歧按 GD-12",
+      "cost": "每个多批任务多一次独立调用；可能误报",
+      "unverified": "检出增益、误报率、费用"
+    },
+    {
+      "id": "R4-OPU-004",
+      "title": "小任务从 Markdown 记录中途升级为 JSON 状态时没有导入出口",
+      "locations": ["R4 §2.2 L41-44", "R4 §5.2 L224", "R4 §8 L314", "R4 不变量2 L22", "上一轮 Opus T29", "OSR T29"],
+      "judgment": "部分成立",
+      "evidence_type": "文本核对与静态推演",
+      "blocking": false,
+      "when_to_fix": "实施中",
+      "minimal_fix": "记录方式升级作为显式导入：已完成工作作为历史事实导入，输入不明标 identity-unknown，投入计入，当前接受按 §4.2 核验或写明沿用依据",
+      "cost": "init 多一种导入方式与一个测试",
+      "unverified": "中途升级频率",
+      "integration_loss": true
+    },
+    {
+      "id": "R4-OPU-005",
+      "title": "常规方向检查的记录条件不明，可能被实现为逐节点日志",
+      "locations": ["R4 §3.4 L121", "R4 §3.3", "R4 §5.1 L210", "OSR M4", "上一轮 Opus E.4.2"],
+      "judgment": "部分成立（措辞层面）",
+      "evidence_type": "文本核对与静态推演",
+      "blocking": false,
+      "when_to_fix": "实施中",
+      "minimal_fix": "仅在“需调整/证据不足”或节点涉及新事实、改路线、扩大投入时单独记录；“符合当前目标”附在当次验收或修订记录中",
+      "cost": "无",
+      "unverified": "无需实测",
+      "integration_loss": true
+    },
+    {
+      "id": "R4-OPU-006",
+      "title": "产物版本保留没有边界，制作类任务的存储负担未评估",
+      "locations": ["R4 §3.2 L82-86", "R4 §3.2 L84", "R4 §6.3 L270", "原统一方案 §10.2"],
+      "judgment": "部分成立（代价量级未测）",
+      "evidence_type": "文本核对与静态推演",
+      "blocking": false,
+      "when_to_fix": "实施中",
+      "minimal_fix": "只保留被当前接受、在途尝试输入、未验收下游引用的版本与最终交付版本的内容；其余保留身份与记录并标“内容未保留”；不可逆删除按既有授权处理",
+      "cost": "派生引用关系；一个测试",
+      "unverified": "用户实际文件规模与宿主配额"
+    }
+  ],
+  "route_recommendation": {
+    "keep": "R4 第二条路线与全部关键语义",
+    "optional_route_B": "经验 v2 与任务状态 v2 解耦、分两次发布；建议在 U2 结束时由作者与用户决定",
+    "validation_arm": "“只加短提示入口”作为对照组，不作为替代方案"
+  },
+  "external_sources_read": [
+    {"url": "https://arxiv.org/html/2412.16682v1", "scope": "§4.2、§5.1-5.2、局限（选择性读取；表格数值未提取）", "date": "2026-12-03"},
+    {"url": "https://arxiv.org/html/2411.04468v1", "scope": "§4.1 停滞计数与计划更新段落（选择性读取）", "date": "2026-12-03"}
+  ]
+}

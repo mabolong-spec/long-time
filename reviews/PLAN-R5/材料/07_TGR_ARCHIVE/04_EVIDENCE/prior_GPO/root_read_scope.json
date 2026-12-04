@@ -1,0 +1,99 @@
+{
+  "root_reads": [
+    {
+      "path": "upload/PLAN-R4_独立审核报告_GPT_20261203(1).md",
+      "lines": 382,
+      "ranges": [
+        [
+          1,
+          116
+        ],
+        [
+          117,
+          245
+        ],
+        [
+          246,
+          382
+        ]
+      ],
+      "full": true
+    },
+    {
+      "path": "upload/PLAN-R4_独立审核报告_Opus_20261203.md",
+      "lines": 432,
+      "ranges": [
+        [
+          1,
+          108
+        ],
+        [
+          109,
+          264
+        ],
+        [
+          265,
+          432
+        ]
+      ],
+      "full": true
+    },
+    {
+      "path": "upload/PLAN-R4_独立审核报告_Opus_20261203_逐项.json",
+      "lines": 117,
+      "full": true
+    },
+    {
+      "path": "baseline/handoff_R3/current/author/统一升级方案_作者修订稿_PLAN-R4_20261203.md",
+      "lines": 452,
+      "ranges": [
+        [
+          1,
+          161
+        ],
+        [
+          140,
+          161
+        ],
+        [
+          162,
+          245
+        ],
+        [
+          246,
+          326
+        ],
+        [
+          246,
+          273
+        ],
+        [
+          327,
+          452
+        ]
+      ],
+      "full": true,
+      "supplemented_display_truncation": true
+    }
+  ],
+  "not_claimed": "Full re-review of 268 source files or 3878 handoff payload semantics; no running of supplied/candidate/historical product scripts. Full byte/hash reads are identity checks only. Prior author intake and historical adjudications inherited as history.",
+  "supplemental_root_checks": [
+    {
+      "path": "baseline/handoff_R3/current/review_input/05_ORIGINAL_REVIEWS/09_Claude第二轮独立设计审查报告_完整版.md",
+      "scope": "§9.2 H1，实际读取 980–995 行",
+      "full": false
+    },
+    {
+      "path": "work/ext_r4_01_author/format_and_scope.md",
+      "full": true
+    },
+    {
+      "path": "work/ext_r4_01_author/opus_001_003.md",
+      "full": true
+    },
+    {
+      "path": "work/ext_r4_01_author/opus_004_006.md",
+      "full": true
+    }
+  ]
+}

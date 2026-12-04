@@ -1,0 +1,50 @@
+[
+  {
+    "part": 1,
+    "start": 1,
+    "end": 89,
+    "chars": 9884
+  },
+  {
+    "part": 2,
+    "start": 90,
+    "end": 115,
+    "chars": 9559
+  },
+  {
+    "part": 3,
+    "start": 116,
+    "end": 163,
+    "chars": 9759
+  },
+  {
+    "part": 4,
+    "start": 164,
+    "end": 279,
+    "chars": 9985
+  },
+  {
+    "part": 5,
+    "start": 280,
+    "end": 395,
+    "chars": 9790
+  },
+  {
+    "part": 6,
+    "start": 396,
+    "end": 494,
+    "chars": 9959
+  },
+  {
+    "part": 7,
+    "start": 495,
+    "end": 582,
+    "chars": 9940
+  },
+  {
+    "part": 8,
+    "start": 583,
+    "end": 608,
+    "chars": 8448
+  }
+]

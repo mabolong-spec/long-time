@@ -1,0 +1,49 @@
+{
+  "scope": {
+    "task_kind": "skill-development",
+    "environment": "chatgpt-collaboration"
+  },
+  "summary_only": true,
+  "groups": [
+    {
+      "issue_key": "worker-capacity-exhausted",
+      "active_count": 1,
+      "omitted_count": 0,
+      "distinct_conclusion_count": 1,
+      "has_other_conclusions": false,
+      "omitted_record_ids": [],
+      "records": [
+        {
+          "record_id": "creation-2026-12-01-worker-slot-limit",
+          "scope_match": {
+            "task_kind": "exact",
+            "environment": "exact"
+          },
+          "action_excerpt": "未把其他正在工作的批次当作失败；等经验辅助执行者发出完成结果后，再次提交同一项尚未被接受的派发请求。",
+          "outcome_excerpt": "随后一次派发成功，获得 /root/resume_summary_project 的真实执行者标识。",
+          "applicability_excerpt": "同一 collaboration 运行环境在 Skill 制作或验证中明确返回名额用满，且这次派发没有被接受。等待已有执行者结束后可再尝试；其他任…",
+          "exclusions_excerpt": "不能用于调用超时、回执丢失或任务是否已创建未知的情形；这些情况必须先查询真实状态。",
+          "cause": {
+            "status": "supported",
+            "text_excerpt": "当时执行者名额已用满；依据是派发接口的明确限额错误。此结论不涵盖普通超时或未知提交结果。"
+          },
+          "observation": {
+            "evidence_excerpt": [
+              "2026-12-01 本次制作会话：collaboration.spawn_agent(task_name=resume_summary_project) 返回 collab spawn failed: agent thread limit reached。"
+            ],
+            "evidence_count": 2
+          },
+          "validation": {
+            "evidence_excerpt": [
+              "本次观察顺序：明确容量拒绝 → 已有执行者完成 → 新派发成功；仅验证这一实例，未验证后台或跨环境行为。"
+            ],
+            "evidence_count": 1,
+            "status": "supported"
+          }
+        }
+      ]
+    }
+  ],
+  "matched_groups": 1,
+  "omitted_groups": 0
+}

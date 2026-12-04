@@ -1,0 +1,85 @@
+{
+  "review_round": "EXT-R4-01",
+  "decision_id": "GPO-01",
+  "source_handoff_zip": {
+    "library_file_id": "libfile_fde3_f-7be4709197cc8191a6c7add88df67eb7_b09ab0a729cc8191aee68bd7ab923e80",
+    "filename": "PLAN-R4-handoff(1).zip",
+    "bytes": 62674422,
+    "sha256": "1a03e6c87bdb8c255d082c565a5dd9abd6e8f20220ab7402735b8185f702ccc5",
+    "all_3878_payloads_verified_on_resume": true,
+    "full_handoff_not_duplicated_in_this_bounded_archive": true
+  },
+  "authoritative_persistent_state_id": "libfile_fde3_f-08509a2f9ab48191b1ae7dd0dec39abb_b09ab0a729cc8191aee68bd7ab923e80",
+  "input_identity": [
+    {
+      "filename": "PLAN-R4_独立审核报告_GPT_20261203(1).md",
+      "path": "/workspace/scratch/19e3068e0570/upload/PLAN-R4_独立审核报告_GPT_20261203(1).md",
+      "bytes": 45757,
+      "sha256": "04989e3aaf7605f9eb3d5230bf1896826b07b2831d42fa2b08d3dee69b14954c",
+      "library_file_id": "libfile_fde3_f-14cd1b11c34081919371a57ac2d7d5ef_b09ab0a729cc8191aee68bd7ab923e80",
+      "intake_recorded_at": "2026-12-04T00:33:27+08:00",
+      "received_at_exact_not_exposed": true,
+      "channel": "GPT",
+      "kind": "main_report"
+    },
+    {
+      "filename": "PLAN-R4_独立审核报告_Opus_20261203.md",
+      "path": "/workspace/scratch/19e3068e0570/upload/PLAN-R4_独立审核报告_Opus_20261203.md",
+      "bytes": 54157,
+      "sha256": "e786abc0d0edea7cd3bde4ea510a7b0a1245c18299079cfb0331a639cdb11cba",
+      "library_file_id": "libfile_fde3_f-690d7c59e0008191bc2dc172f5907423_b09ab0a729cc8191aee68bd7ab923e80",
+      "intake_recorded_at": "2026-12-04T00:33:27+08:00",
+      "received_at_exact_not_exposed": true,
+      "channel": "Opus",
+      "kind": "main_report"
+    },
+    {
+      "filename": "PLAN-R4_独立审核报告_Opus_20261203_逐项.json",
+      "path": "/workspace/scratch/19e3068e0570/upload/PLAN-R4_独立审核报告_Opus_20261203_逐项.json",
+      "bytes": 6836,
+      "sha256": "fead3e36b27ad76c60e7f4af0d029eefd7fe7b72aac3b315e907b26fd1e0e3a2",
+      "library_file_id": "libfile_fde3_f-201b566cce3c81918dfa1daedf5e9453_b09ab0a729cc8191aee68bd7ab923e80",
+      "intake_recorded_at": "2026-12-04T00:33:27+08:00",
+      "received_at_exact_not_exposed": true,
+      "channel": "Opus",
+      "kind": "structured_companion"
+    }
+  ],
+  "new_documents_saved": [
+    {
+      "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_GPT与Opus本轮报告_作者裁定_GPO-01_20261204.md",
+      "filename": "PLAN-R4_GPT与Opus本轮报告_作者裁定_GPO-01_20261204.md",
+      "bytes": 21608,
+      "sha256": "66b98ce4a5065ddd8eb8bf354469d92a36501fbcf3287e75fef9ef60cb5c0179",
+      "library_file_id": "libfile_fde3_f-adb5b98d33448191a441cbd6a5a1876d_b09ab0a729cc8191aee68bd7ab923e80",
+      "file_id": "file_00000000d00482129267bfcdb8935370",
+      "current_version_number": 0,
+      "saved": true
+    },
+    {
+      "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_拟合入修订条款_GPO-01_20261204.md",
+      "filename": "PLAN-R4_拟合入修订条款_GPO-01_20261204.md",
+      "bytes": 11633,
+      "sha256": "dac05a9c3a2db5b063abc86f87c3025f9c3a7a06ce3dfae856e8921f0ce57b9d",
+      "library_file_id": "libfile_fde3_f-395f173e3dd48191852a4b2e0573d9e4_b09ab0a729cc8191aee68bd7ab923e80",
+      "file_id": "file_000000008bec81fd877d92e5ce97eb56",
+      "current_version_number": 0,
+      "saved": true
+    },
+    {
+      "local_path": "/workspace/scratch/19e3068e0570/deliverables/PLAN-R4_EXT-R4-01_作者逐项处置_GPO-01_20261204.json",
+      "filename": "PLAN-R4_EXT-R4-01_作者逐项处置_GPO-01_20261204.json",
+      "bytes": 23551,
+      "sha256": "2337401a304381073ef6e7d1eca5f59b2e39dc182729f83986273c5976fd54ed",
+      "library_file_id": "libfile_fde3_f-222087b5bbd88191ae2ca75e0d937bf5_b09ab0a729cc8191aee68bd7ab923e80",
+      "file_id": "file_0000000062288212a6dcc35f1bfd9d24",
+      "current_version_number": 0,
+      "saved": true
+    }
+  ],
+  "published_repo_commit": "0655c7c1d3a747755499607e2ce7542da4fe4074",
+  "remote_reverified_this_turn": false,
+  "canonical_original_review_zip_included": true,
+  "current_R4_unchanged": true,
+  "all_real_skill_and_schema_versions_unchanged": true
+}

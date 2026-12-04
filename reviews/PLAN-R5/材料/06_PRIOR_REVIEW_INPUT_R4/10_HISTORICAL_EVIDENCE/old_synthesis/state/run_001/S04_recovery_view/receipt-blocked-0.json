@@ -1,0 +1,19 @@
+{
+  "task_id": "S04_recovery_view",
+  "batch_id": "A",
+  "attempt_id": "3fdca379-ae7d-4169-9c8f-1f96dfcf53d9",
+  "status": "blocked",
+  "summary": "Synthetic outcome blocked, iteration 0",
+  "artifacts": [
+    "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S04_recovery_view/A.txt"
+  ],
+  "checks": [
+    {
+      "id": "C1",
+      "result": "unknown",
+      "evidence": "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S04_recovery_view/inspection.txt"
+    }
+  ],
+  "side_effects": [],
+  "next_action": "Inspect the actual evidence before following a dependent batch"
+}

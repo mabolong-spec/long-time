@@ -1,0 +1,35 @@
+[
+  {
+    "filename": "PLAN-R4_独立审核报告_GPT_20261203(1).md",
+    "path": "/workspace/scratch/19e3068e0570/upload/PLAN-R4_独立审核报告_GPT_20261203(1).md",
+    "bytes": 45757,
+    "sha256": "04989e3aaf7605f9eb3d5230bf1896826b07b2831d42fa2b08d3dee69b14954c",
+    "library_file_id": "libfile_fde3_f-14cd1b11c34081919371a57ac2d7d5ef_b09ab0a729cc8191aee68bd7ab923e80",
+    "intake_recorded_at": "2026-12-04T00:33:27+08:00",
+    "received_at_exact_not_exposed": true,
+    "channel": "GPT",
+    "kind": "main_report"
+  },
+  {
+    "filename": "PLAN-R4_独立审核报告_Opus_20261203.md",
+    "path": "/workspace/scratch/19e3068e0570/upload/PLAN-R4_独立审核报告_Opus_20261203.md",
+    "bytes": 54157,
+    "sha256": "e786abc0d0edea7cd3bde4ea510a7b0a1245c18299079cfb0331a639cdb11cba",
+    "library_file_id": "libfile_fde3_f-690d7c59e0008191bc2dc172f5907423_b09ab0a729cc8191aee68bd7ab923e80",
+    "intake_recorded_at": "2026-12-04T00:33:27+08:00",
+    "received_at_exact_not_exposed": true,
+    "channel": "Opus",
+    "kind": "main_report"
+  },
+  {
+    "filename": "PLAN-R4_独立审核报告_Opus_20261203_逐项.json",
+    "path": "/workspace/scratch/19e3068e0570/upload/PLAN-R4_独立审核报告_Opus_20261203_逐项.json",
+    "bytes": 6836,
+    "sha256": "fead3e36b27ad76c60e7f4af0d029eefd7fe7b72aac3b315e907b26fd1e0e3a2",
+    "library_file_id": "libfile_fde3_f-201b566cce3c81918dfa1daedf5e9453_b09ab0a729cc8191aee68bd7ab923e80",
+    "intake_recorded_at": "2026-12-04T00:33:27+08:00",
+    "received_at_exact_not_exposed": true,
+    "channel": "Opus",
+    "kind": "structured_companion"
+  }
+]

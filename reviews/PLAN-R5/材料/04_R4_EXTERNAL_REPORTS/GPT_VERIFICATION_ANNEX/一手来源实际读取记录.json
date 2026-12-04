@@ -1,0 +1,80 @@
+{
+  "access_date": "2026-12-03",
+  "timezone": "Asia/Shanghai",
+  "reader": "root",
+  "note": "读取范围记录，不是全文网页镜像；不含运行或复现实验。",
+  "sources": [
+    {
+      "title": "The Task Shield",
+      "url": "https://arxiv.org/html/2412.16682v1",
+      "version": "v1",
+      "publication_date": "2024-12-21",
+      "root_read": "Section 5.1 metrics and 5.2 including Table 2; tool lines 201–220, relevant nearby text",
+      "full_document_read": false,
+      "tool_ref": "turn264385514view0",
+      "use": "Overall/subgroup scope qualification only; no reproduction or cost inference"
+    },
+    {
+      "title": "Magentic-One",
+      "url": "https://arxiv.org/html/2411.04468v1",
+      "version": "v1",
+      "publication_date": "2024-11-07",
+      "root_read": "Section 4.1; approximately lines 120–157",
+      "full_document_read": false,
+      "tool_ref": "turn204122951view2",
+      "use": "Loop/no-progress count greater than 2, not all plan edits"
+    },
+    {
+      "title": "METR Recent Frontier Models Are Reward Hacking",
+      "url": "https://metr.org/blog/2025-06-05-recent-reward-hacking/",
+      "publication_date": "2025-06-05",
+      "root_read": "Intro/runtime evaluator examples, detection/limitations paragraphs; approximately lines 25–60 and 279–339",
+      "full_document_read": false,
+      "tool_refs": [
+        "turn454931613view2",
+        "turn204122951view3"
+      ],
+      "use": "File integrity alone does not establish verification integrity; no project rate estimate"
+    },
+    {
+      "title": "LangGraph Persistence",
+      "url": "https://docs.langchain.com/oss/python/langgraph/persistence",
+      "version": "dynamic official docs; access 2026-12-03",
+      "root_read": "Main page body, approximately lines 77–145; not linked documentation",
+      "full_document_read": false,
+      "tool_ref": "turn454931613view3",
+      "use": "Persistence layers and volatile in-memory storage boundary"
+    },
+    {
+      "title": "LangGraph Fault tolerance",
+      "url": "https://docs.langchain.com/oss/python/langgraph/fault-tolerance",
+      "version": "dynamic official docs; access 2026-12-03",
+      "root_read": "Retry/idempotence/external side effects, approximately lines 212–260",
+      "full_document_read": false,
+      "tool_ref": "turn204122951view0",
+      "use": "Node retries do not imply external exactly-once effects"
+    },
+    {
+      "title": "Inherited Goal Drift",
+      "url": "https://arxiv.org/html/2603.03258v1",
+      "version": "v1",
+      "publication_date": "2026-03-03",
+      "root_read": "Abstract and visible body sections 3–5.2, approximately lines 42–185; no complete appendices",
+      "full_document_read": false,
+      "tool_refs": [
+        "turn329335577view0",
+        "turn146864616view1"
+      ],
+      "use": "Conditional recovery by model/environment; not project-specific reset comparison"
+    },
+    {
+      "title": "Scaling Managed Agents: Decoupling the brain from the hands",
+      "url": "https://www.anthropic.com/research/managed-agents",
+      "publication_date": "2026-04-08",
+      "root_read": "Main article approximately lines 43–96; no linked-article expansion",
+      "full_document_read": false,
+      "tool_ref": "turn329335577view1",
+      "use": "Vendor engineering observation about resets and persistent session design; not a causal project evaluation"
+    }
+  ]
+}

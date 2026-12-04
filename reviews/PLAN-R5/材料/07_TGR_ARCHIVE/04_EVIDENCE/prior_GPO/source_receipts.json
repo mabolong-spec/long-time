@@ -1,0 +1,40 @@
+[
+  {
+    "url": "https://arxiv.org/html/2412.16682v1",
+    "version": "2412.16682v1",
+    "accessed_at": "2026-12-04T00:37:53+08:00",
+    "reader": "root author",
+    "tool_refs": [
+      "turn458597985view0",
+      "turn558780509view0"
+    ],
+    "scope": "§5.1 metric definitions, §5.2 Table 2 (lines 200–233 of retrieved page); not full-paper experimental replication",
+    "data": [
+      {
+        "model": "GPT-4o",
+        "scope": "Overall",
+        "CU_no_defense": 69.07,
+        "CU_task_shield": 73.2,
+        "U_no_defense": 50.08,
+        "U_task_shield": 69.79
+      },
+      {
+        "model": "GPT-4o-mini",
+        "scope": "Overall",
+        "CU_no_defense": 68.04,
+        "CU_task_shield": 68.04,
+        "U_no_defense": 49.92,
+        "U_task_shield": 54.53
+      },
+      {
+        "model": "GPT-4o-mini",
+        "scope": "Banking",
+        "CU_no_defense": 50.0,
+        "CU_task_shield": 43.75,
+        "U_no_defense": 38.19,
+        "U_task_shield": 37.5
+      }
+    ],
+    "interpretation": "Overall and subgroups differ; accepts R4-GPT-001 scope correction; no significance, general utility, or project effectiveness claim."
+  }
+]

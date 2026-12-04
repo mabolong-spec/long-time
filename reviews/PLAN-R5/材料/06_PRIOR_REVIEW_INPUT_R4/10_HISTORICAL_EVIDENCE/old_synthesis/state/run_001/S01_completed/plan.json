@@ -1,0 +1,53 @@
+{
+  "task_id": "S01_completed",
+  "goal": "Synthetic state review only",
+  "core_version": "1.0",
+  "plan_ref": "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S01_completed/plan.json",
+  "constraints": [
+    "No real workers or external effects"
+  ],
+  "authorization": [
+    "Write this isolated fixture directory"
+  ],
+  "runtime": {
+    "mode": "synthetic-only",
+    "state_store": "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S01_completed/state.json"
+  },
+  "budgets": {
+    "max_attempts_per_batch": 3
+  },
+  "batches": [
+    {
+      "id": "A",
+      "objective": "Synthetic A",
+      "inputs": [],
+      "outputs": [
+        "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S01_completed/A.txt"
+      ],
+      "depends_on": [],
+      "criteria": [
+        {
+          "id": "C1",
+          "text": "Synthetic structure only"
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "objective": "Synthetic B",
+      "inputs": [],
+      "outputs": [
+        "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S01_completed/B.txt"
+      ],
+      "depends_on": [
+        "A"
+      ],
+      "criteria": [
+        {
+          "id": "C1",
+          "text": "Synthetic structure only"
+        }
+      ]
+    }
+  ]
+}

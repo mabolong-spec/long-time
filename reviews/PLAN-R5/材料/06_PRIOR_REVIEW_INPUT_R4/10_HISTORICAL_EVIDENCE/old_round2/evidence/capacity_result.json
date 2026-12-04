@@ -1,0 +1,29 @@
+{
+  "test_id": "ROOT-CAPACITY-01",
+  "scope": "current v1 helper with generated data; no installed skill or real memory changed",
+  "prediction": "update succeeds above the reader cap, then the same reader rejects its own saved store",
+  "python": "3.12.16",
+  "platform": "Linux",
+  "source_sha256": "790919f4f1be1718b13567dd32c4ceada3f495c0667830733d548f45b80bf974",
+  "reader_limit_bytes": 33554432,
+  "before": {
+    "bytes": 33542405,
+    "sha256": "006d31f1d2e1b0347492016063f9ea86b95767a32e655a555ed91b3d91c49229",
+    "records": 1070
+  },
+  "update_result": {
+    "status": "updated",
+    "added": 1,
+    "records": 1071
+  },
+  "after": {
+    "bytes": 33573753,
+    "sha256": "b359bd245313e3848205399e6cc8a8359bcd142cb613119dfa34f6234d4b8041",
+    "read_result": {
+      "accepted": false,
+      "exception": "ValueError",
+      "message": "/workspace/scratch/3d7661f5293b/review_round2/evidence/capacity_data/store.json: input exceeds size limit"
+    }
+  },
+  "prediction_confirmed": true
+}

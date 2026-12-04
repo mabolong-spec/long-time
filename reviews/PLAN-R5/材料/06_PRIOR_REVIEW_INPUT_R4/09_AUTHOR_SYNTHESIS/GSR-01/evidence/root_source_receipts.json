@@ -1,0 +1,91 @@
+{
+  "review_id": "GSR-20261203-01",
+  "read_policy": "Targeted primary-source checks. No experiment reruns or blanket full-text claim.",
+  "coordinator_sources": [
+    {
+      "id": "S1",
+      "url": "https://arxiv.org/html/2603.03258v1",
+      "refs": [
+        "turn749828141view0",
+        "turn669882340view2"
+      ],
+      "scope": "Abstract/setup and relevant §3, §4.1, §4.3; recovery under retained history.",
+      "finding": "Risk of inherited drift is supported; mandatory reset as unique remedy is not established."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.anthropic.com/research/managed-agents",
+      "refs": [
+        "turn749828141view1"
+      ],
+      "scope": "Relevant context anxiety/reset engineering account.",
+      "finding": "Need for resets changed across models in the authors' account."
+    },
+    {
+      "id": "S3",
+      "url": "https://github.com/cline/cline/issues/13216",
+      "refs": [
+        "turn749828141view2"
+      ],
+      "scope": "Issue body and maintenance explanation.",
+      "finding": "Deprecation explanation concerns absent additional benchmark benefits with the new harness, not the claimed small-model repetition cause."
+    },
+    {
+      "id": "S4",
+      "url": "https://github.com/openclaw/openclaw/issues/67434",
+      "refs": [
+        "turn372045840view0"
+      ],
+      "scope": "User's issue description, numbers and eventual completion.",
+      "finding": "554 total update_plan, 290 maximum consecutive, 27m56s are reported; no threshold comparison or independent log recomputation."
+    },
+    {
+      "id": "S5",
+      "url": "https://arxiv.org/html/2605.03228v2",
+      "refs": [
+        "turn372045840view1",
+        "turn936765323view0",
+        "turn936765323view1"
+      ],
+      "scope": "Metadata and §6.2.3 overhead details.",
+      "finding": "Specific local-model design and token overhead; no universal claim of doubled cost/latency."
+    },
+    {
+      "id": "S6",
+      "url": "https://github.com/clawnify/greybeard/blob/main/skills/sidenote/SKILL.md",
+      "tool": "mcp__codex_apps__github_fetch_file",
+      "request": {
+        "repository_full_name": "clawnify/greybeard",
+        "path": "skills/sidenote/SKILL.md",
+        "ref": "main"
+      },
+      "blob_sha": "deba093262dd61fb356e55d0fb7e43e5535ce3a4",
+      "scope": "Entire sidenote file via read-only connector; not wrap or LICENSE.",
+      "finding": "No added investigation for explicitly parked user sidenotes; broad automatic parking is a new design generalization.",
+      "web_ref": null
+    },
+    {
+      "id": "S7",
+      "url": "https://github.com/anthropics/claude-code/issues/112120",
+      "tool": "mcp__codex_apps__github_fetch_issue",
+      "request": {
+        "repository_full_name": "anthropics/claude-code",
+        "issue_number": 112120
+      },
+      "scope": "Entire issue body, not all comments.",
+      "finding": "User's concern about losing findings; not a causal experiment on model psychology.",
+      "web_ref": null
+    },
+    {
+      "id": "S8",
+      "url": "https://www.w3.org/TR/prov-primer/",
+      "refs": [
+        "turn669882340view1"
+      ],
+      "scope": "Basic provenance/entity/activity/responsibility explanation.",
+      "finding": "Method inspiration for evidence indexing only; no added runtime system."
+    }
+  ],
+  "worker_receipts": "workers/source_evidence/source_receipts.json",
+  "note": "Worker-only refs are not presented as coordinator-opened refs. Direct connector reads have no web ref; none invented."
+}

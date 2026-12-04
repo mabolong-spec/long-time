@@ -1,0 +1,19 @@
+{
+  "task_id": "S02_unknown",
+  "batch_id": "A",
+  "attempt_id": "50c9d251-fb2c-4fc9-af09-183929ad9385",
+  "status": "uncertain",
+  "summary": "Synthetic outcome uncertain, iteration 0",
+  "artifacts": [
+    "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S02_unknown/A.txt"
+  ],
+  "checks": [
+    {
+      "id": "C1",
+      "result": "unknown",
+      "evidence": "/workspace/scratch/1cdcacfb484b/synthesis_state/run_001/S02_unknown/inspection.txt"
+    }
+  ],
+  "side_effects": [],
+  "next_action": "Inspect the actual evidence before following a dependent batch"
+}

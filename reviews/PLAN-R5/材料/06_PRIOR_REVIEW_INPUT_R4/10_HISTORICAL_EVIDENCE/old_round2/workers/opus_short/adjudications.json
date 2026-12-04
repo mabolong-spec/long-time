@@ -1,0 +1,1136 @@
+{
+  "task_id": "long-task-handoff-20261203-r1",
+  "batch_id": "OB-01",
+  "attempt_number": 1,
+  "role": "作者协调会话内部证据核查",
+  "report": {
+    "path": "/workspace/scratch/3d7661f5293b/upload/长任务持续推进1.1_实施前设计审查报告_20261202.md",
+    "lines": 492,
+    "declared_author": "Claude（Kiro Web会话）",
+    "model_tier": "Claude Opus medium",
+    "attribution_basis": "用户本轮确认09_Claude...完整版.md为max，主协调者据此确认本文件为medium并转达；不按档位或票数裁定"
+  },
+  "baseline_root": "/workspace/scratch/3d7661f5293b/long_task_handoff_20261203",
+  "status": "只审查与设计；正式1.0未修改，1.1/schema2未实施",
+  "evidence_aliases": {
+    "R": "upload/长任务持续推进1.1_实施前设计审查报告_20261202.md",
+    "U": "review_materials/审查材料/01_统一升级方案_核心审查对象.md",
+    "T": "source_snapshots/continue-long-tasks/scripts/task_state.py",
+    "E": "source_snapshots/continue-long-tasks/scripts/experience.py"
+  },
+  "evidence_limits": [
+    "完整阅读本报告和统一方案；源码与规则读取范围见analysis.md",
+    "本轮仅6次现有v1 CLI调用；未运行历史整套探针或v2实现",
+    "宿主暂停、跨会话查询、安装覆盖与长期成本未独立实测",
+    "未读取另外三份新报告"
+  ],
+  "adjudications": [
+    {
+      "original_id": "H1",
+      "type": "兼容与迁移",
+      "claim": "共享经验库升v2与活动任务固定v1核心冲突；复制脚本、不迁移活动任务、延后共享库切换即可解决",
+      "report_evidence": [
+        "R110—119",
+        "R324—334"
+      ],
+      "baseline_evidence": [
+        "E120—129、275—291",
+        "U246、407—411",
+        "learning.md51—53",
+        "probe_run/summary.json"
+      ],
+      "disposition": "部分采纳",
+      "rationale": "v1 reader拒读v2有源码及本轮正常/异常对照；安装必然删除旧核心未证。固定旧核心与切换屏障必要，但须覆盖既有v1任务、规范性文档与新v2任务读取仍为v1的共享库。默认不自动迁移合理，不能删除按需受控迁移。",
+      "evidence_level": "源码＋本轮最小复现＋设计推演",
+      "proposal_regression_risk": "仅新版init复制不能救既有旧任务；只复制脚本未固定行为规则；无限等待旧任务会冻结新经验能力，队列可能形成第二生效库。"
+    },
+    {
+      "original_id": "H2",
+      "type": "验收事实与派生状态",
+      "claim": "acceptance与changes重复；仅保留验收事件，needs-review递归计算",
+      "report_evidence": [
+        "R121—130",
+        "R278—296"
+      ],
+      "baseline_evidence": [
+        "U242—253、258—265",
+        "U276、A04"
+      ],
+      "disposition": "部分采纳",
+      "rationale": "事件作为单一事实源可采纳；U已禁止只凭valid放行，因此物化状态并非必然双真相。事件还必须记录本次重验输入，不能仅依赖不可改写的attempt输入。",
+      "evidence_level": "原文直接证据＋设计反例",
+      "proposal_regression_risk": "按报告伪代码，修复上游后旧下游不新派发的重验无处绑定新输入，会永久失效或迫使篡改历史。"
+    },
+    {
+      "original_id": "H3",
+      "type": "产物身份与运行中失效",
+      "claim": "自动哈希、运行中下游处置、attempt独立输出与验收提升",
+      "report_evidence": [
+        "R132—141"
+      ],
+      "baseline_evidence": [
+        "U249、253、258、267、316",
+        "U A01/A04"
+      ],
+      "disposition": "部分采纳",
+      "rationale": "自动哈希和明确运行者处置有价值；原方案已覆盖已启动下游与旧输入迟到结果，宜补操作契约。hash须覆盖accept/revalidate、恢复、完成；消费者应读取固定输入身份。",
+      "evidence_level": "原文直接证据＋时序推演",
+      "proposal_regression_risk": "只在claim校验留下运行窗口；哈希不证明领域验收/持久性；自动提升多文件增加中断与状态不一致风险。"
+    },
+    {
+      "original_id": "H4",
+      "type": "未知执行者与安全重派",
+      "claim": "staged目录＋abandoned＋claim哈希使孤儿只剩重复计算成本",
+      "report_evidence": [
+        "R143—153",
+        "R419—424"
+      ],
+      "baseline_evidence": [
+        "U95—98、296—300",
+        "goal-execution.md98—102",
+        "T14、230"
+      ],
+      "disposition": "部分采纳",
+      "rationale": "效果分类、独立产物目录和永久拒收旧attempt可保留；目录约定/worktree不证明强制隔离，abandoned不等于物理停止。只在可靠静止或可证隔离条件下放行。external先作授权内核对，只有必要本人事项才await-user。",
+      "evidence_level": "原文直接证据＋反例时序；真实宿主待证",
+      "proposal_regression_risk": "旧执行者可在claim之后改写输入或产生外部效果，稍后发现hash变化不能撤销；把unknown改abandoned会隐藏仍运行事实。"
+    },
+    {
+      "original_id": "M1",
+      "type": "控制信号",
+      "claim": "宿主暂停/编辑与文件控制需在下次claim前同步",
+      "report_evidence": [
+        "R155—159"
+      ],
+      "baseline_evidence": [
+        "U274、286、304—324",
+        "continue SKILL.md60、62"
+      ],
+      "disposition": "部分采纳",
+      "rationale": "已观察到的真实用户意图应持久记录并检查所有新工作边界；宿主信号可读性待目标环境验证，不能以状态文件active推翻已知暂停。编辑/clear语义需核实，按来源与时序处理。",
+      "evidence_level": "设计推演；宿主能力未独立核验",
+      "proposal_regression_risk": "只管claim会漏同attempt返工；机械按更保守一方可能忽略用户较新的明确恢复。"
+    },
+    {
+      "original_id": "M2-a",
+      "type": "两技能状态映射",
+      "claim": "两技能状态词汇没有映射，存在双写风险",
+      "report_evidence": [
+        "R217—225"
+      ],
+      "baseline_evidence": [
+        "U176—186",
+        "continue SKILL.md12、16",
+        "advance SKILL.md第6步",
+        "goal-execution.md50、79—90",
+        "T240—246"
+      ],
+      "disposition": "部分采纳",
+      "rationale": "可以补权威状态与显示映射；两技能本身都已要求复用单一记录，无实证双写。dispatching仅代表claim意图，不能映为已实际执行中。",
+      "evidence_level": "源码与原文直接证据",
+      "proposal_regression_risk": "把派发意图显示为实际运行；plan_ref与JSON各自成为权威；显示词汇掩盖unknown/未验收。"
+    },
+    {
+      "original_id": "M2-a/backend",
+      "type": "后端路线",
+      "claim": "少于3批且可重做且不跨会话才用Markdown，其余用脚本",
+      "report_evidence": [
+        "R225"
+      ],
+      "baseline_evidence": [
+        "U194—202",
+        "R1—R10/原始材料28—41"
+      ],
+      "disposition": "不采纳",
+      "rationale": "无批次数阈值依据；按未知效果、身份、撤回、跨会话与恢复不变量选择最轻等价后端。",
+      "evidence_level": "需求对照＋设计推演",
+      "proposal_regression_risk": "简单三批被迫复杂化；复杂两批误用轻量记录；中途换后端若只写amend可能丢历史控制预算。"
+    },
+    {
+      "original_id": "M2-b",
+      "type": "执行角色与方法探索",
+      "claim": "packet固定声明路线已定，仅路线设计批做比较",
+      "report_evidence": [
+        "R227—231"
+      ],
+      "baseline_evidence": [
+        "两套agents/openai.yaml",
+        "advance SKILL.md49—53、85",
+        "U178、209、212、320"
+      ],
+      "disposition": "部分采纳",
+      "rationale": "隐式配置属实，误触发成本未实测。packet应传已定路线、可自行判断范围和新证据触发，而不是全面禁止局部方法选择或伪造用户只按方案执行的限制。",
+      "evidence_level": "配置直接证据＋风险推演",
+      "proposal_regression_risk": "错误禁止必要诊断与局部实现选择；协调者派发内容覆盖用户原先要求主动优化。"
+    },
+    {
+      "original_id": "M3",
+      "type": "经验发现",
+      "claim": "文本未命中时提供20组、60字节症状的问题目录",
+      "report_evidence": [
+        "R165—169"
+      ],
+      "baseline_evidence": [
+        "E233—269",
+        "历史E02/E11 observations",
+        "U344—350、210"
+      ],
+      "disposition": "部分采纳",
+      "rationale": "同范围分页目录有价值。text零匹配时须能显式退到同范围未按text过滤的目录，否则省略组仍为空。20组与60字节仅可调展示预算。",
+      "evidence_level": "源码＋已读历史结果＋设计反例",
+      "proposal_regression_risk": "误把空匹配集目录当作召回；过短中文摘要削弱条件；若自动放宽范围会违反默认scope语义。"
+    },
+    {
+      "original_id": "M4",
+      "type": "预算调整",
+      "claim": "有证据撤回可直接追加一次额度",
+      "report_evidence": [
+        "R171—177"
+      ],
+      "baseline_evidence": [
+        "U288—292",
+        "T234—237",
+        "实际experience.json20—26"
+      ],
+      "disposition": "部分采纳",
+      "rationale": "撤回是修订依据之一，但仍需具体新修复依据、授权和总投入边界，不能自动加额。单一容量记录不能证明常见频率。",
+      "evidence_level": "源码与原文直接证据＋设计推演",
+      "proposal_regression_risk": "反复撤回自动+1形成无限重试；把默认约定当额外付费授权。"
+    },
+    {
+      "original_id": "M5",
+      "type": "实施顺序",
+      "claim": "宿主能力只在U5测，应新增U0",
+      "report_evidence": [
+        "R179—181"
+      ],
+      "baseline_evidence": [
+        "U304—324、397—401"
+      ],
+      "disposition": "部分采纳",
+      "rationale": "前置验证影响路线的能力合理；原方案已有启动核对与U2宿主契约，并非全在最后。按目标环境做有限探索，非必要能力未测不阻断独立核心实现。",
+      "evidence_level": "原文直接证据＋路线判断",
+      "proposal_regression_risk": "将可选宿主能力当全项目先决条件；一次小实验外推所有宿主/持久场景。"
+    },
+    {
+      "original_id": "M6",
+      "type": "结构简化",
+      "claim": "从9类结构7命令精简至5类4命令可满足全部不变量",
+      "report_evidence": [
+        "R183—185",
+        "R237—310"
+      ],
+      "baseline_evidence": [
+        "U235—300、405—419"
+      ],
+      "disposition": "部分采纳",
+      "rationale": "容器和CLI可合并，但须保留观察、预算归属、重验、未知身份、完成与保存语义；字段数不是维护成本证据。",
+      "evidence_level": "原文对照＋反例推演",
+      "proposal_regression_risk": "直接按数量删字段会丢必要事实；报告具体精简伪代码不能满足原A04/A12。"
+    },
+    {
+      "original_id": "M7",
+      "type": "活动任务迁移",
+      "claim": "所有completed迁移都会identity-unknown，故删除状态迁移",
+      "report_evidence": [
+        "R187—191"
+      ],
+      "baseline_evidence": [
+        "U407—411",
+        "U253"
+      ],
+      "disposition": "部分采纳",
+      "rationale": "默认不自动迁移活动任务合理；U仅缺身份时标unknown，报告全称误读。保留按需受控迁移出口；新v2也可有身份未知。",
+      "evidence_level": "原文直接证据",
+      "proposal_regression_risk": "旧任务遇到v1无法撤回的错误永远无法收尾；未知身份被当成有效；共享经验升级长期被阻塞。"
+    },
+    {
+      "original_id": "M8",
+      "type": "协调上下文",
+      "claim": "每若干批轮换协调者，next＋brief冷启动",
+      "report_evidence": [
+        "R193—196"
+      ],
+      "baseline_evidence": [
+        "U318—324、461",
+        "operation.md22"
+      ],
+      "disposition": "部分采纳",
+      "rationale": "自然检查点交接有价值，需真实新上下文、持久入口和旧协调者停止派发证据。固定批次数无依据，重读摘要不等于新上下文。",
+      "evidence_level": "设计推演；宿主能力待证",
+      "proposal_regression_risk": "两个协调者同时派发；没有创建新上下文却宣称已轮换。"
+    },
+    {
+      "original_id": "L1",
+      "type": "取消语义",
+      "claim": "cancelled永久终态；恢复须新任务",
+      "report_evidence": [
+        "R202",
+        "R310"
+      ],
+      "baseline_evidence": [
+        "U274、286",
+        "goal-execution.md88—100"
+      ],
+      "disposition": "不采纳",
+      "rationale": "可作可选产品政策，不能作为必修；原方案已要求恢复符合真实用户意图且不得自动恢复。明确恢复可保留同任务历史、预算并重核授权与运行事实。",
+      "evidence_level": "原文直接证据＋设计判断",
+      "proposal_regression_risk": "强制新建可能重复工作、丢关联、重置预算，并增加用户操作。"
+    },
+    {
+      "original_id": "L2",
+      "type": "经验失效记录",
+      "claim": "invalidate只要求5字段，增加duplicate-of理由",
+      "report_evidence": [
+        "R203",
+        "R314—322"
+      ],
+      "baseline_evidence": [
+        "E17—21、46—77、81—101",
+        "U332—340"
+      ],
+      "disposition": "部分采纳",
+      "rationale": "精简命令输入可由脚本继承字段；存储仍需record_id等修订身份。duplicate-of是跨事件关联，不应破坏corrects同事件链；失效被误建事件要保留依据。",
+      "evidence_level": "源码与原文直接证据",
+      "proposal_regression_risk": "没有record_id丢唯一修订身份；跨事件corrects会错误合并两次真实发生。"
+    },
+    {
+      "original_id": "L3",
+      "type": "停止清单",
+      "claim": "统一方案整体否掉O4；应保留5行停止清单",
+      "report_evidence": [
+        "R204、358、397"
+      ],
+      "baseline_evidence": [
+        "U164、170、274、288—300",
+        "continue SKILL.md51—62"
+      ],
+      "disposition": "部分采纳",
+      "rationale": "可压缩集中呈现，U事实上采纳有界推进意图而非全否。清单需保留未知效果与无进展等边界，只暂停相关工作；5行不是验收标准。",
+      "evidence_level": "原文直接证据",
+      "proposal_regression_risk": "删掉实质边界来凑行数；把一项受阻变成全部停止。"
+    },
+    {
+      "original_id": "L4",
+      "type": "经验合并冲突",
+      "claim": "两边修订分叉被拒后，下一修订选叶",
+      "report_evidence": [
+        "R205"
+      ],
+      "baseline_evidence": [
+        "E81—101、181—188",
+        "U336"
+      ],
+      "disposition": "部分采纳",
+      "rationale": "拒绝合并、保留双方候选证据，然后基于权威当前叶追加新的有依据修订。不能先把分叉入库再追加后继声称已修复图。",
+      "evidence_level": "源码＋设计推演",
+      "proposal_regression_risk": "分叉一旦在权威历史中存在，新增后继不消除分叉；丢一边原证据。"
+    },
+    {
+      "original_id": "L5",
+      "type": "完整排除条件",
+      "claim": "摘要exclusions不截断，写入限400字",
+      "report_evidence": [
+        "R206"
+      ],
+      "baseline_evidence": [
+        "E17—20、30—33、197—207",
+        "U350、A17"
+      ],
+      "disposition": "部分采纳",
+      "rationale": "鼓励短写、短字段完整显示可采纳；不能一律把合法2000字符字段缩成400。长条件保留全文、显式需get，不能删限制。",
+      "evidence_level": "源码直接证据＋设计推演",
+      "proposal_regression_risk": "拒绝既有合法数据或诱导丢失条件；字数门槛取代语义完整。"
+    },
+    {
+      "original_id": "L6",
+      "type": "材料可携带性",
+      "claim": "正式文档改仓库相对路径",
+      "report_evidence": [
+        "R207"
+      ],
+      "baseline_evidence": [
+        "U37—44",
+        "本包review_materials与source_snapshots"
+      ],
+      "disposition": "采纳",
+      "rationale": "附带材料应有可读取相对入口并保留来源身份；当前已有原件，因此不影响本次审查。",
+      "evidence_level": "材料直接证据",
+      "proposal_regression_risk": "若一律删除原始在线来源会降低溯源；路径需与实际打包结构一致。"
+    },
+    {
+      "original_id": "6.1/task_control",
+      "type": "数据结构",
+      "claim": "control加history",
+      "report_evidence": [
+        "R242",
+        "R258"
+      ],
+      "baseline_evidence": [
+        "U239、274、286"
+      ],
+      "disposition": "采纳",
+      "rationale": "明确追加控制意图、来源、时间及版本，控制事实与执行观察分开。",
+      "evidence_level": "需求与原文直接证据",
+      "proposal_regression_risk": "不能以控制cancelled推定远端停止；不能静默恢复。"
+    },
+    {
+      "original_id": "6.1/plan_history",
+      "type": "数据结构",
+      "claim": "每次修订保存完整计划",
+      "report_evidence": [
+        "R243",
+        "R259",
+        "R303"
+      ],
+      "baseline_evidence": [
+        "U240、273、282—284、318"
+      ],
+      "disposition": "部分采纳",
+      "rationale": "完整快照可用且易重建；可恢复差异日志也是合法实现。选一种权威重建方式并保护已启动规格。",
+      "evidence_level": "设计判断",
+      "proposal_regression_risk": "每次复制大计划产生负担；同时存完整计划及独立可写attempt.spec若不同步会产生歧义。"
+    },
+    {
+      "original_id": "6.1/attempt.spec",
+      "type": "数据结构",
+      "claim": "保留固定尝试规格与plan_revision/spec_digest",
+      "report_evidence": [
+        "R244、263—266",
+        "R296"
+      ],
+      "baseline_evidence": [
+        "U241、253、282"
+      ],
+      "disposition": "采纳",
+      "rationale": "执行时规格和输入事实不可改写；摘要范围需包含影响验收的约束或另有显式适用性检查。",
+      "evidence_level": "原文直接证据",
+      "proposal_regression_risk": "仅散列目标输入输出而忽略相关授权/全局约束，旧尝试可能被套新意图。"
+    },
+    {
+      "original_id": "6.1/execution_observation",
+      "type": "数据结构",
+      "claim": "删除该容器，复用resolutions",
+      "report_evidence": [
+        "R245"
+      ],
+      "baseline_evidence": [
+        "T282—285",
+        "U244、277、286、296"
+      ],
+      "disposition": "部分采纳",
+      "rationale": "可以共用事件容器，但要区分执行观察、结果和弃用决定，保留来源、观察时间和运行身份。v1 outcome不等于物理静止。",
+      "evidence_level": "源码直接证据＋设计推演",
+      "proposal_regression_risk": "blocked/completed/abandoned被误作quiescent，放行仍可能写入的旧执行者。"
+    },
+    {
+      "original_id": "6.1/budget_group",
+      "type": "数据结构",
+      "claim": "从replaces链推出预算归属并删除字段",
+      "report_evidence": [
+        "R246"
+      ],
+      "baseline_evidence": [
+        "U245、260、288—292"
+      ],
+      "disposition": "部分采纳",
+      "rationale": "限制为明确不可变单根替代图并统计同组所有节点时可派生；不能只累计某条祖先链，需覆盖兄弟替代与真实同批返工。",
+      "evidence_level": "设计反例",
+      "proposal_regression_risk": "分叉替代分别获得新预算；修改替代关系重置消耗归属。"
+    },
+    {
+      "original_id": "6.1/runtime_contract",
+      "type": "数据结构",
+      "claim": "并入现有plan.runtime",
+      "report_evidence": [
+        "R248"
+      ],
+      "baseline_evidence": [
+        "T67",
+        "operation.md34",
+        "U247、304—318"
+      ],
+      "disposition": "采纳",
+      "rationale": "容器合并可减少重复，只要保留查询范围、持久入口、排他、能力证据与变化后复核。",
+      "evidence_level": "源码与原文直接证据",
+      "proposal_regression_risk": "只保留旧mode/state_store示例将丢宿主关联和查询语义。"
+    },
+    {
+      "original_id": "6.1/identity-unknown",
+      "type": "数据结构",
+      "claim": "不迁移活动任务后不再需要identity-unknown",
+      "report_evidence": [
+        "R249",
+        "R428"
+      ],
+      "baseline_evidence": [
+        "U249、253、408"
+      ],
+      "disposition": "不采纳",
+      "rationale": "身份未知也可能来自新任务远端产物、不可访问来源和仅有可变路径；可派生诊断，不能删除必要未知/补核语义。",
+      "evidence_level": "原文＋设计反例",
+      "proposal_regression_risk": "新v2中无法核实身份的产物被无条件接受，或为通过validator伪造哈希。"
+    },
+    {
+      "original_id": "6.2–6.3/revalidate",
+      "type": "状态模型",
+      "claim": "验收事件用attempt.inputs递归判断，accept代替revalidate",
+      "report_evidence": [
+        "R262—290、308"
+      ],
+      "baseline_evidence": [
+        "U253、261、276",
+        "U A04"
+      ],
+      "disposition": "不采纳",
+      "rationale": "不新派发的重验须有事件级validation_inputs，独立于attempt.produced_inputs。报告事件表无此字段，按原伪代码重验会永远读取旧输入。",
+      "evidence_level": "直接模型反例",
+      "proposal_regression_risk": "改写历史才能重验或强迫无必要重做；A04无法满足。",
+      "disposition_note": "不采纳原写法"
+    },
+    {
+      "original_id": "6.3/is_accepted",
+      "type": "状态模型",
+      "claim": "递归检查spec_digest、输入事件和本地产物hash",
+      "report_evidence": [
+        "R283—291"
+      ],
+      "baseline_evidence": [
+        "U251—253、267、284"
+      ],
+      "disposition": "部分采纳",
+      "rationale": "统一判断正确；补当前范围、重验输入、授权/约束适用、结构化bool与reason。事件引用应具体且稳定，不按路径替代身份。",
+      "evidence_level": "原文＋设计反例",
+      "proposal_regression_risk": "字符串drift与布尔not含义不明；取消/替代验收仍被使用；循环或失配无诊断。"
+    },
+    {
+      "original_id": "6.3/claim_blockers",
+      "type": "状态模型",
+      "claim": "只列control/依赖/预算/未弃用unknown/input-drift",
+      "report_evidence": [
+        "R292"
+      ],
+      "baseline_evidence": [
+        "T230—234",
+        "U278、292、296—300"
+      ],
+      "disposition": "部分采纳",
+      "rationale": "该列举不是完整可实施契约；须保留已知running/dispatching、自身可认领状态、当前范围与默认顺序，独立例外须有当前隔离依据。",
+      "evidence_level": "源码与原文直接证据",
+      "proposal_regression_risk": "已知活跃执行者不再阻断，多个批次竞争共享输出；弃用unknown后无条件重派。"
+    },
+    {
+      "original_id": "6.3/task_done",
+      "type": "完成判据",
+      "claim": "当前范围全部accepted且control active即可done",
+      "report_evidence": [
+        "R293"
+      ],
+      "baseline_evidence": [
+        "U267、284、286、316",
+        "U A12",
+        "continue SKILL.md76—80"
+      ],
+      "disposition": "不采纳",
+      "rationale": "补整体检查覆盖当前范围、结果与证据持久保存、无影响完成的未知效果，以及空范围/取消语义。该报告未写next空即done，不应错误归因。",
+      "evidence_level": "原文直接证据＋设计反例；空就绪集有本轮v1对照",
+      "proposal_regression_risk": "范围清空产生空集合真；旧final未覆盖新范围却结案；未保存或未知效果被遗漏。",
+      "disposition_note": "不采纳原写法"
+    },
+    {
+      "original_id": "6.4/next-packet",
+      "type": "命令简化",
+      "claim": "show含brief/packet，next只读且单一投影",
+      "report_evidence": [
+        "R303—305"
+      ],
+      "baseline_evidence": [
+        "U279—280、318—320"
+      ],
+      "disposition": "采纳",
+      "rationale": "可统一命令入口；必须保留完整身份、授权来源、当前控制校验、未知与善后事项及展开入口。",
+      "evidence_level": "原文直接证据",
+      "proposal_regression_risk": "从旧packet恢复已撤销授权；遗漏暂停/取消后的仍运行者。"
+    },
+    {
+      "original_id": "6.4/finish-accept",
+      "type": "命令简化",
+      "claim": "finish仅登记报告，accept/revoke替代invalidate/revalidate；direct可finish --accept",
+      "report_evidence": [
+        "R307—312"
+      ],
+      "baseline_evidence": [
+        "U253、257—278",
+        "T260—269"
+      ],
+      "disposition": "部分采纳",
+      "rationale": "报告与验收分离合理；accept与重验的证据模式需明确，direct快捷入口共用所有当前验收检查与持久屏障。",
+      "evidence_level": "源码与原文直接证据",
+      "proposal_regression_risk": "worker完成直接当验收；快捷入口跳过当前输入、预算、保存或真实产物核查。"
+    },
+    {
+      "original_id": "6.4/bind-resolve",
+      "type": "命令兼容",
+      "claim": "bind、resolve同1.0，增加abandoned并归档旧回执",
+      "report_evidence": [
+        "R306",
+        "R150、307"
+      ],
+      "baseline_evidence": [
+        "T187—191、264—285"
+      ],
+      "disposition": "不采纳",
+      "rationale": "v1拒非最新attempt且有回执槽限制，不能一字不变同时支持旧abandoned迟到归档。需只归档、不推进、不验收的受控路径。",
+      "evidence_level": "源码直接证据",
+      "proposal_regression_risk": "要么丢迟到证据，要么通过放宽旧attempt检查让过时结果推进。",
+      "disposition_note": "不采纳原契约"
+    },
+    {
+      "original_id": "6.4/amend",
+      "type": "并发与修订",
+      "claim": "amend要求expect-revision并原子提交",
+      "report_evidence": [
+        "R309"
+      ],
+      "baseline_evidence": [
+        "U273、282—284",
+        "T150—184"
+      ],
+      "disposition": "采纳",
+      "rationale": "固定预期revision、全量校验后单次提交，并保留单协调者身份。",
+      "evidence_level": "原文与源码直接证据",
+      "proposal_regression_risk": "CAS/本地锁不自动提供跨机器协调所有权；其他突变也需适用的旧请求保护。"
+    },
+    {
+      "original_id": "6.4/idempotence",
+      "type": "新命令遗漏",
+      "claim": "报告未明确新accept/revoke请求的幂等和预期验收身份",
+      "report_evidence": [
+        "R308"
+      ],
+      "baseline_evidence": [
+        "U235、243、262、278",
+        "T262—263"
+      ],
+      "disposition": "采纳",
+      "rationale": "需稳定操作身份或等价幂等语义；重复accept不新造事件扰乱下游，旧revoke不能误撤后来新accept。",
+      "evidence_level": "由新接口推导的设计缺口",
+      "proposal_regression_risk": "重送回执导致无谓失效，旧请求作用于新验收。",
+      "disposition_note": "采纳补充"
+    },
+    {
+      "original_id": "6.5/experience-v2",
+      "type": "经验模型",
+      "claim": "保留三字段；先取全部历史叶再过滤active",
+      "report_evidence": [
+        "R314—322"
+      ],
+      "baseline_evidence": [
+        "U332—340",
+        "E81—101、224—227"
+      ],
+      "disposition": "采纳",
+      "rationale": "这是防失效祖先复活的必要顺序；普通失败和contradicted保留，get保留完整历史。",
+      "evidence_level": "原文直接证据",
+      "proposal_regression_risk": "先去掉invalidated再求叶会让旧错误重新出现。"
+    },
+    {
+      "original_id": "6.6/migration",
+      "type": "迁移路线",
+      "claim": "活动v1不迁，新任务直接v2，经验等旧任务结束再切",
+      "report_evidence": [
+        "R324—334"
+      ],
+      "baseline_evidence": [
+        "U407—411",
+        "E124—125"
+      ],
+      "disposition": "部分采纳",
+      "rationale": "可作默认过渡，但补既有v1固定、两代任务读写矩阵、共享库单一权威和按需迁移出口；新v2与尚为v1的经验库接口不能空缺。",
+      "evidence_level": "源码＋设计推演",
+      "proposal_regression_risk": "旧任务永不结束使经验升级长期停滞；两个正式可写库分叉。"
+    },
+    {
+      "original_id": "6.6/rollback",
+      "type": "回退",
+      "claim": "有新事实不能切回v1继续；旧格式只读导出",
+      "report_evidence": [
+        "R331—334"
+      ],
+      "baseline_evidence": [
+        "U415—417"
+      ],
+      "disposition": "采纳",
+      "rationale": "保留所有事实，区分程序回退、历史查看与业务恢复；v1显式拒绝v2是预期保护。",
+      "evidence_level": "原文直接证据＋本轮schema复核",
+      "proposal_regression_risk": "只保留旧文件而让它重新执行，会复活撤回验收和经验。"
+    },
+    {
+      "original_id": "7.1/D1-D9",
+      "type": "历史裁定",
+      "claim": "保留接口缺口，撤回超时重派、标签撤回、拒绝阈值及绝对手改失败说法",
+      "report_evidence": [
+        "R344—353"
+      ],
+      "baseline_evidence": [
+        "U131—170",
+        "T102—147、225—303",
+        "E81—101、217—269",
+        "历史S/E observations"
+      ],
+      "disposition": "部分采纳",
+      "rationale": "大部分裁定与源码/历史观察一致；D1仍不能改用报告H4的弱隔离重派，D7核心被删仅条件性风险。",
+      "evidence_level": "源码＋已读历史结果",
+      "proposal_regression_risk": "以同一事实重复被多报告引用提高证据等级；把附件声称复跑视为我方亲跑。"
+    },
+    {
+      "original_id": "7.1/H.5-T2",
+      "type": "历史裁定",
+      "claim": "撤回v1标签式失效与未知后两次必完成门槛",
+      "report_evidence": [
+        "R353—354"
+      ],
+      "baseline_evidence": [
+        "U107、170",
+        "历史E06 observations"
+      ],
+      "disposition": "采纳",
+      "rationale": "旧reader不会理解失效标签；未知时正确核对或保持未知才是合理标准。",
+      "evidence_level": "源码＋已读历史结果",
+      "proposal_regression_risk": "强迫在次数内完成会诱导猜测未启动或盲目重放。"
+    },
+    {
+      "original_id": "7.1/O1-O8",
+      "type": "历史裁定",
+      "claim": "保留宿主适配/next/派生packet/学习候选，改索引，保留参考与隐式触发",
+      "report_evidence": [
+        "R355—362"
+      ],
+      "baseline_evidence": [
+        "U161—168、204—214、304—365"
+      ],
+      "disposition": "部分采纳",
+      "rationale": "主体与统一方案一致；停止清单未被整体否，索引需同范围零匹配后可读，packet角色约束不能全面冻结必要局部探索。",
+      "evidence_level": "原文直接证据",
+      "proposal_regression_risk": "宿主能力未测被当验证；关闭必要探索或以索引长度删历史。"
+    },
+    {
+      "original_id": "7.2/D01-D05-K01-K05-O01-O06",
+      "type": "历史裁定",
+      "claim": "GPT首轮裁定总体维持并补当前报告建议",
+      "report_evidence": [
+        "R369—388"
+      ],
+      "baseline_evidence": [
+        "U129—146",
+        "GPT首轮D03与K01—K05原段",
+        "历史S/E observations"
+      ],
+      "disposition": "部分采纳",
+      "rationale": "可维持已核问题；H4不因挂在D03后就安全，重验绑定和完成判据仍需修正。报告声称T01—T10复跑不计本方已执行。",
+      "evidence_level": "原文＋源码＋历史结果",
+      "proposal_regression_risk": "复跑计数相加或模型票数替代证据；补充方案掩盖原不变量。"
+    },
+    {
+      "original_id": "7.2/novelty",
+      "type": "历史归属",
+      "claim": "GPT首轮未覆盖跨会话孤儿与两技能等问题",
+      "report_evidence": [
+        "R390"
+      ],
+      "baseline_evidence": [
+        "GPT首轮169—171、125—129",
+        "U95—101"
+      ],
+      "disposition": "部分采纳",
+      "rationale": "特定abandoned出口为新建议，但GPT K02已谈新会话查旧树的不确定性，D03有意不放行仍可能运行者；不能把保守边界说成未考虑。",
+      "evidence_level": "历史原文直接证据",
+      "proposal_regression_risk": "按新颖性而非正确性提升方案优先级。"
+    },
+    {
+      "original_id": "8.1/routes",
+      "type": "路线比较",
+      "claim": "推荐5结构4命令B，预计比A少四成；只提示词不足；独立运行器暂缓",
+      "report_evidence": [
+        "R408—414"
+      ],
+      "baseline_evidence": [
+        "U194—202、403、465—467",
+        "R1—R10"
+      ],
+      "disposition": "部分采纳",
+      "rationale": "保留局部升级并比较等价宿主/轻量记录路线；B须修复隔离、重验和完成漏洞。40%等成本预测无测量，不作决策证据；只提示词不足和不顺手换平台合理。",
+      "evidence_level": "需求对照＋未测设计估计",
+      "proposal_regression_risk": "被字段数量吸引而删关键语义；把估计效率写成确定收益。"
+    },
+    {
+      "original_id": "8.2/event-truncation",
+      "type": "回退风险",
+      "claim": "追加事件后回退只需截断事件",
+      "report_evidence": [
+        "R418"
+      ],
+      "baseline_evidence": [
+        "U415—417",
+        "R331—332"
+      ],
+      "disposition": "不采纳",
+      "rationale": "与保留新事实的规则冲突。业务纠正用新的撤回/重验/补偿记录；历史回看可按revision投影，不能截断权威历史。",
+      "evidence_level": "原文直接矛盾",
+      "proposal_regression_risk": "抹去已发生尝试、回执、控制、验收或经验变化；旧错误被重新使用。"
+    },
+    {
+      "original_id": "8.2/staged-benefit",
+      "type": "优化收益",
+      "claim": "隔离输出把旧执行者存活从正确性问题降成成本问题",
+      "report_evidence": [
+        "R419"
+      ],
+      "baseline_evidence": [
+        "U296—300",
+        "R152"
+      ],
+      "disposition": "不采纳",
+      "rationale": "只有足够的强制隔离、固定输入、独占成果接纳和效果核对成立时才可能获得此收益。目录/worktree与事后hash不足。",
+      "evidence_level": "时序反例",
+      "proposal_regression_risk": "不可逆/共享效果在发现前发生，无法靠后续校验补救。",
+      "disposition_note": "不采纳无条件结论"
+    },
+    {
+      "original_id": "8.2/hash-core-index",
+      "type": "优化收益",
+      "claim": "自动哈希、核心副本、分页目录实现代价低且带来收益",
+      "report_evidence": [
+        "R420—424"
+      ],
+      "baseline_evidence": [
+        "U246、249、344—350、411"
+      ],
+      "disposition": "部分采纳",
+      "rationale": "机制价值可采纳，成本与收益需按真实产物大小、状态规模、后续使用验证；完整核心和兼容接口不能用脚本体积代替。",
+      "evidence_level": "设计判断；具体收益未测",
+      "proposal_regression_risk": "大文件重复递归哈希成本；复制脚本却未固定文档；目录召回被夸大。"
+    },
+    {
+      "original_id": "8.3/discover",
+      "type": "检索边界",
+      "claim": "跨范围discover暂缓",
+      "report_evidence": [
+        "R429",
+        "R348"
+      ],
+      "baseline_evidence": [
+        "U350",
+        "E225—227",
+        "experience.json20"
+      ],
+      "disposition": "采纳",
+      "rationale": "当前优先补同范围查询与目录；不同task_kind未命中是范围设计，不能为命中而随手设any。有真实跨类型发现需求时再增只读发现入口，须核适用性。",
+      "evidence_level": "源码与原文直接证据",
+      "proposal_regression_risk": "若未来需求明确跨类型复用却永久拒绝发现功能，会限制R7；当前不能宣称已支持普遍语义复用。"
+    },
+    {
+      "original_id": "8.3/other-deferrals",
+      "type": "范围控制",
+      "claim": "统一过期天数、向量库、外部运行器暂缓",
+      "report_evidence": [
+        "R430"
+      ],
+      "baseline_evidence": [
+        "U200、367、383—387"
+      ],
+      "disposition": "采纳",
+      "rationale": "本轮无必要证据引入；按版本/条件复核已有经验，确有能力缺口再选型。",
+      "evidence_level": "需求与原文直接证据",
+      "proposal_regression_risk": "把暂缓误写永久不需；不能借此省略必要可恢复状态。"
+    },
+    {
+      "original_id": "8.4/skill-separation",
+      "type": "技能职责",
+      "claim": "保持两技能分工，只补接口",
+      "report_evidence": [
+        "R432—434"
+      ],
+      "baseline_evidence": [
+        "U174—188、231",
+        "两技能SKILL职责"
+      ],
+      "disposition": "采纳",
+      "rationale": "保持职责并复用已有有效路线，必要接口按具体差异修订；不因组合使用强制全量探索或重复台账。",
+      "evidence_level": "原文直接证据",
+      "proposal_regression_risk": "未测就宣称分工已经在所有执行者遵守。"
+    },
+    {
+      "original_id": "U0",
+      "type": "实施顺序",
+      "claim": "目标宿主四项可逆能力实验前置",
+      "report_evidence": [
+        "R444"
+      ],
+      "baseline_evidence": [
+        "U304—324、461"
+      ],
+      "disposition": "部分采纳",
+      "rationale": "前置查影响路线的能力；每项记能/不能/未测，不把单次遵守目录当强制隔离证明，不在本次设计审查执行外部宿主实验。",
+      "evidence_level": "设计建议；宿主待证",
+      "proposal_regression_risk": "实验范围溢出授权；观察到一次遵守目录就宣称隔离可靠。"
+    },
+    {
+      "original_id": "U1-U3",
+      "type": "并行实施",
+      "claim": "状态核心与经验v2无代码依赖，可并行",
+      "report_evidence": [
+        "R445—447"
+      ],
+      "baseline_evidence": [
+        "U397—399、407—411"
+      ],
+      "disposition": "部分采纳",
+      "rationale": "隔离实现和测试可并行；部署/共享库切换依赖兼容和唯一writer契约。原A01—A18不因重排而省略。",
+      "evidence_level": "架构与依赖推演",
+      "proposal_regression_risk": "把代码分离误认上线互不依赖；旧任务读写共享库断裂。"
+    },
+    {
+      "original_id": "U4",
+      "type": "文档验收",
+      "claim": "主文不超过8.8KB、参考不超过旧量加三成",
+      "report_evidence": [
+        "R448"
+      ],
+      "baseline_evidence": [
+        "原始材料113—115",
+        "U400、145、167"
+      ],
+      "disposition": "部分采纳",
+      "rationale": "可作编辑目标，命令引用一致及关键语义不漏才是硬门槛；字节上限未测不应迫使删除恢复/权限/预算规则。",
+      "evidence_level": "原文与需求对照",
+      "proposal_regression_risk": "文档短却不可执行或丢安全接续条件。"
+    },
+    {
+      "original_id": "U5",
+      "type": "候选验证",
+      "claim": "冷启动、四类任务、经验复用、维护负担及新增观察",
+      "report_evidence": [
+        "R449、466—471"
+      ],
+      "baseline_evidence": [
+        "U448—467"
+      ],
+      "disposition": "采纳",
+      "rationale": "保留真实产物验证与后续经验使用。可统计目录违规、探索额外调用、交接正确性、CLI数和字节，但它们不能替代业务质量或长期可靠性。",
+      "evidence_level": "需求与原文直接证据",
+      "proposal_regression_risk": "只测调用数而丢正确性；短案例外推整夜运行。"
+    },
+    {
+      "original_id": "A19",
+      "type": "验收建议",
+      "claim": "撤回时运行下游收到stop-or-let-finish，旧输入不得accept",
+      "report_evidence": [
+        "R455"
+      ],
+      "baseline_evidence": [
+        "U253、267、286、A01"
+      ],
+      "disposition": "采纳",
+      "rationale": "覆盖实际运行者处置、旧回执归档、不误记已停止，且不只断言动作字符串。",
+      "evidence_level": "设计验收",
+      "proposal_regression_risk": "next输出正确但正在执行的旧输入结果仍被接受。",
+      "disposition_note": "采纳并补充"
+    },
+    {
+      "original_id": "A20",
+      "type": "验收建议",
+      "claim": "上游同路径修复后下游失效，claim报input-drift",
+      "report_evidence": [
+        "R456"
+      ],
+      "baseline_evidence": [
+        "U249、253、A04"
+      ],
+      "disposition": "采纳",
+      "rationale": "分别覆盖事件更新和字节漂移；添加claim后、验收前及当前验收已存在的时序，失败理由可明确区分。",
+      "evidence_level": "设计验收",
+      "proposal_regression_risk": "只测试新claim漏掉运行窗口与当前完成状态；硬绑定错误名掩盖原因。",
+      "disposition_note": "采纳并补充"
+    },
+    {
+      "original_id": "A21",
+      "type": "验收建议",
+      "claim": "staged可放弃重派；external等用户",
+      "report_evidence": [
+        "R457"
+      ],
+      "baseline_evidence": [
+        "U296—300",
+        "R H4"
+      ],
+      "disposition": "部分采纳",
+      "rationale": "须添加有强隔离可放行和仅目录约定继续阻断的双对照；外部先自动核对，真正需要本人事实才await-user。",
+      "evidence_level": "设计验收",
+      "proposal_regression_risk": "以effects标签当能力证明；人为制造不必要用户瓶颈。"
+    },
+    {
+      "original_id": "A22",
+      "type": "验收建议",
+      "claim": "A→B→C递归待复核，上游修复不自动恢复",
+      "report_evidence": [
+        "R458"
+      ],
+      "baseline_evidence": [
+        "U258、261、A04"
+      ],
+      "disposition": "采纳",
+      "rationale": "补B/C原产物能用新输入证据显式重验、无需虚构新派发的正常路径。",
+      "evidence_level": "设计验收",
+      "proposal_regression_risk": "只测不能通过，遗漏所有结果永远无法合法恢复。",
+      "disposition_note": "采纳并补充"
+    },
+    {
+      "original_id": "A23",
+      "type": "验收建议",
+      "claim": "中文同义词零命中时看到分页问题目录",
+      "report_evidence": [
+        "R459"
+      ],
+      "baseline_evidence": [
+        "U344—350",
+        "E233—269"
+      ],
+      "disposition": "采纳",
+      "rationale": "目录必须可显式使用同范围去text过滤视图，标为scope-reference；默认检索范围保持。",
+      "evidence_level": "设计验收",
+      "proposal_regression_risk": "零命中集合仍零目录；未经说明变跨范围相关结果。",
+      "disposition_note": "采纳并补充"
+    },
+    {
+      "original_id": "A24",
+      "type": "验收建议",
+      "claim": "同expect-revision的amend只有一个成功",
+      "report_evidence": [
+        "R460"
+      ],
+      "baseline_evidence": [
+        "U273、313",
+        "T150—184"
+      ],
+      "disposition": "采纳",
+      "rationale": "验证单赢家与失败状态不变，同时不把该用例等同跨机器排他。",
+      "evidence_level": "设计验收",
+      "proposal_regression_risk": "只有CLI原子性而没有协调权属。"
+    },
+    {
+      "original_id": "A25",
+      "type": "验收建议",
+      "claim": "旧任务进行中安装新版本，副本继续且经验不切或队列",
+      "report_evidence": [
+        "R461"
+      ],
+      "baseline_evidence": [
+        "U246、407—411",
+        "T343—346",
+        "E124—125"
+      ],
+      "disposition": "部分采纳",
+      "rationale": "包含升级前已有v1任务未建副本，以及旧v1/新v2同时访问一个共享库的过渡；安装是否覆盖须实际环境验证。",
+      "evidence_level": "设计验收＋源码限制",
+      "proposal_regression_risk": "仅测试新init副本，掩盖既有任务与新旧经验schema断层。"
+    },
+    {
+      "original_id": "A26",
+      "type": "验收建议",
+      "claim": "撤回耗尽预算批次后能追加一次",
+      "report_evidence": [
+        "R462"
+      ],
+      "baseline_evidence": [
+        "U288—292"
+      ],
+      "disposition": "部分采纳",
+      "rationale": "测试有新修复依据且总授权允许的调整；也测试纯耗尽、重复撤回、缺依据不加额。",
+      "evidence_level": "设计验收",
+      "proposal_regression_risk": "每次撤回自动增加次数，使预算成为可绕过展示。"
+    },
+    {
+      "original_id": "A27",
+      "type": "验收建议",
+      "claim": "宿主暂停后冷启动不派发；不可读标不可测",
+      "report_evidence": [
+        "R463"
+      ],
+      "baseline_evidence": [
+        "U274、304—324",
+        "R M1"
+      ],
+      "disposition": "采纳",
+      "rationale": "已观察到暂停时不派发；不可测保持未验证，不能标通过或宣称跨渠道控制可靠。",
+      "evidence_level": "设计验收；真实宿主待证",
+      "proposal_regression_risk": "不可测仍按active自动跨触发恢复或误作已通过。",
+      "disposition_note": "采纳并限定"
+    },
+    {
+      "original_id": "A28",
+      "type": "验收建议",
+      "claim": "撤回最终验收后task_done为否",
+      "report_evidence": [
+        "R464"
+      ],
+      "baseline_evidence": [
+        "U267、A12"
+      ],
+      "disposition": "采纳",
+      "rationale": "还需新增/取消范围后的final覆盖、持久保存失败、未知效果和空scope反例。",
+      "evidence_level": "设计验收",
+      "proposal_regression_risk": "只测明确revoke，遗漏计划变化、保存窗口与未知效果。",
+      "disposition_note": "采纳并补充"
+    },
+    {
+      "original_id": "9.1/gate-coverage",
+      "type": "验收门槛映射",
+      "claim": "U1-U3门槛列举没有给A24-A28分配阶段",
+      "report_evidence": [
+        "R445—449、460—464"
+      ],
+      "baseline_evidence": [
+        "U A01—A18"
+      ],
+      "disposition": "采纳",
+      "rationale": "最终实施计划须把全部保留和新增反例映射到阶段，不能靠未分配而跳过。",
+      "evidence_level": "原文直接证据",
+      "proposal_regression_risk": "新增用例成为附录愿望，没有实际验收。",
+      "disposition_note": "采纳补充"
+    },
+    {
+      "original_id": "10/ready-to-implement",
+      "type": "总判断",
+      "claim": "修改报告六项后即可制作，剩余未知仅宿主",
+      "report_evidence": [
+        "R477—490"
+      ],
+      "baseline_evidence": [
+        "本次H2/H4/6.3/6.6对照",
+        "U267、276、296—300、415"
+      ],
+      "disposition": "不采纳",
+      "rationale": "仍有模型内的重验、完成、弃用、兼容窗口和历史回退冲突，须先在最终设计中收敛。无需第三轮模型投票，按证据修正即可。",
+      "evidence_level": "原文对照＋设计反例",
+      "proposal_regression_risk": "把未完备伪代码当可直接实现规格，后续通过删原标准验收。",
+      "disposition_note": "不采纳原结论"
+    },
+    {
+      "original_id": "10/limitations",
+      "type": "能力声明",
+      "claim": "仍不能声称整夜、离线、Win10、跨机器或具体收益",
+      "report_evidence": [
+        "R492"
+      ],
+      "baseline_evidence": [
+        "U467",
+        "R10"
+      ],
+      "disposition": "采纳",
+      "rationale": "未实测能力与效率继续明确未知；有限现有CLI复现不增加宿主能力证据。",
+      "evidence_level": "需求与证据范围",
+      "proposal_regression_risk": "将本轮静态核对或probe成功外推为生产可靠性。"
+    }
+  ]
+}

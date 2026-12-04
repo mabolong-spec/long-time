@@ -1,0 +1,301 @@
+{
+  "agent": "/root/current_contract",
+  "mode": "read_only_static_review",
+  "no_attachment_code_executed": true,
+  "test_runs": 0,
+  "note": "此助手不承担历史两份外审全文阅读；根审查者统筹。读取清单区分本助手直接读取与继承上下文阅读。",
+  "files": [
+    {
+      "path": "03_SOURCE_SNAPSHOTS/advance-with-evidence/SKILL.md",
+      "read_scope": "全文逐行阅读",
+      "lines": [
+        [
+          1,
+          172
+        ]
+      ],
+      "source": "本助手实际工具读取",
+      "bytes": 23210,
+      "sha256": "52a6ea248887a2e3f5ab925bf97208aa025c0900f070746073fcb38eec99a573"
+    },
+    {
+      "path": "03_SOURCE_SNAPSHOTS/advance-with-evidence/agents/openai.yaml",
+      "read_scope": "全文逐行阅读",
+      "lines": [
+        [
+          1,
+          13
+        ]
+      ],
+      "source": "本助手实际工具读取",
+      "bytes": 490,
+      "sha256": "f8fdbeafa5a3de8dba920fb62749f941dec57723c8a16f9085d416e46d6e7e22"
+    },
+    {
+      "path": "03_SOURCE_SNAPSHOTS/advance-with-evidence/assets/icon.svg",
+      "read_scope": "身份核验，未逐字分析图形",
+      "lines": [],
+      "source": "本助手实际工具读取",
+      "bytes": 667,
+      "sha256": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91"
+    },
+    {
+      "path": "03_SOURCE_SNAPSHOTS/advance-with-evidence/references/codex-compatibility.md",
+      "read_scope": "全文逐行阅读",
+      "lines": [
+        [
+          1,
+          25
+        ]
+      ],
+      "source": "本助手实际工具读取",
+      "bytes": 3491,
+      "sha256": "517bce60e4a0ce41f0d58f4d7d3430dac1f82f81b0635a755938228da3b4c1e6"
+    },
+    {
+      "path": "03_SOURCE_SNAPSHOTS/advance-with-evidence/references/codex-openai.yaml",
+      "read_scope": "全文逐行阅读",
+      "lines": [
+        [
+          1,
+          8
+        ]
+      ],
+      "source": "本助手实际工具读取",
+      "bytes": 452,
+      "sha256": "4bc878ddfef8670400ce0908677615529960dd7d5f5e766c334fa4b1c3c4d5e5"
+    },
+    {
+      "path": "03_SOURCE_SNAPSHOTS/advance-with-evidence/references/cross-domain.md",
+      "read_scope": "全文逐行阅读",
+      "lines": [
+        [
+          1,
+          53
+        ]
+      ],
+      "source": "本助手实际工具读取",
+      "bytes": 6572,
+      "sha256": "e66e4f7219d8b9a4bf18795298bcf092f77c15d3eb95b97e88342179e0656dd1"
+    },
+    {
+      "path": "03_SOURCE_SNAPSHOTS/advance-with-evidence/references/examples.md",
+      "read_scope": "全文逐行阅读",
+      "lines": [
+        [
+          1,
+          124
+        ]
+      ],
+      "source": "本助手实际工具读取",
+      "bytes": 12345,
+      "sha256": "98572b3fc0c274f0e3db1f5b14013b4e26175735fdf0f2f59e4cbf74cf55ad1a"
+    },
+    {
+      "path": "03_SOURCE_SNAPSHOTS/advance-with-evidence/references/goal-execution.md",
+      "read_scope": "全文逐行阅读",
+      "lines": [
+        [
+          1,
+          106
+        ]
+      ],
+      "source": "本助手实际工具读取",
+      "bytes": 11827,
+      "sha256": "324ace9f4274a1da4c0dc68826d190eb810813edabce35045a7a75b9f20bb766"
+    },
+    {
+      "path": "03_SOURCE_SNAPSHOTS/advance-with-evidence/references/method-catalog.md",
+      "read_scope": "全文逐行阅读",
+      "lines": [
+        [
+          1,
+          71
+        ]
+      ],
+      "source": "本助手实际工具读取",
+      "bytes": 7925,
+      "sha256": "b7a11d964fc56900bc087239b08224a0029afc44f8af01b2aea32d4c96056fb5"
+    },
+    {
+      "path": "03_SOURCE_SNAPSHOTS/continue-long-tasks/SKILL.md",
+      "read_scope": "全文逐行阅读",
+      "lines": [
+        [
+          1,
+          80
+        ]
+      ],
+      "source": "本助手实际工具读取",
+      "bytes": 8786,
+      "sha256": "d3a050c1d8bad0fed67dae455136a7876edf91afabf64e0c13b380709b10455f"
+    },
+    {
+      "path": "03_SOURCE_SNAPSHOTS/continue-long-tasks/agents/openai.yaml",
+      "read_scope": "全文逐行阅读",
+      "lines": [
+        [
+          1,
+          13
+        ]
+      ],
+      "source": "本助手实际工具读取",
+      "bytes": 464,
+      "sha256": "df2707aaec92989b9df2fe732939c175848746f4613f269f55f154930ea36b94"
+    },
+    {
+      "path": "03_SOURCE_SNAPSHOTS/continue-long-tasks/assets/icon.svg",
+      "read_scope": "身份核验，未逐字分析图形",
+      "lines": [],
+      "source": "本助手实际工具读取",
+      "bytes": 2922,
+      "sha256": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4"
+    },
+    {
+      "path": "03_SOURCE_SNAPSHOTS/continue-long-tasks/memory/experience.json",
+      "read_scope": "全文逐行阅读",
+      "lines": [
+        [
+          1,
+          37
+        ]
+      ],
+      "source": "本助手实际工具读取",
+      "bytes": 2089,
+      "sha256": "20d4b0f1173e411e5a3d1ccaa77461870a26d38a336a51820cbd632a9353097a"
+    },
+    {
+      "path": "03_SOURCE_SNAPSHOTS/continue-long-tasks/references/learning.md",
+      "read_scope": "全文逐行阅读",
+      "lines": [
+        [
+          1,
+          71
+        ]
+      ],
+      "source": "本助手实际工具读取",
+      "bytes": 6175,
+      "sha256": "828ad3c104739c0c99723aa5b367fc3bc465fcdf881483b660bebe553bc645ab"
+    },
+    {
+      "path": "03_SOURCE_SNAPSHOTS/continue-long-tasks/references/operation.md",
+      "read_scope": "全文逐行阅读",
+      "lines": [
+        [
+          1,
+          104
+        ]
+      ],
+      "source": "本助手实际工具读取",
+      "bytes": 6821,
+      "sha256": "baed029574ee117565c911abaa29367bdbac65948ad48bb16c120e4c52e8012c"
+    },
+    {
+      "path": "03_SOURCE_SNAPSHOTS/continue-long-tasks/scripts/experience.py",
+      "read_scope": "全文逐行阅读",
+      "lines": [
+        [
+          1,
+          313
+        ]
+      ],
+      "source": "本助手实际工具读取",
+      "bytes": 13085,
+      "sha256": "790919f4f1be1718b13567dd32c4ceada3f495c0667830733d548f45b80bf974"
+    },
+    {
+      "path": "03_SOURCE_SNAPSHOTS/continue-long-tasks/scripts/task_state.py",
+      "read_scope": "全文逐行阅读",
+      "lines": [
+        [
+          1,
+          365
+        ]
+      ],
+      "source": "本助手实际工具读取",
+      "bytes": 19231,
+      "sha256": "4df596e54c1f1ba3291547f757a9c2528cf57242e8cc4d6610490bfa5c6692e2"
+    },
+    {
+      "path": "01_CURRENT/统一升级方案_作者修订稿_PLAN-R4_20261203.md",
+      "read_scope": "全文，已在继承父上下文中逐段显示并阅读；不冒称本助手重复取回",
+      "lines": [
+        [
+          1,
+          452
+        ]
+      ],
+      "source": "继承父上下文的完整工具输出"
+    },
+    {
+      "path": "02_REQUIREMENTS/02_用户新增问题与任务边界.md",
+      "read_scope": "全文，已在继承父上下文中逐段显示并阅读；不冒称本助手重复取回",
+      "lines": [
+        [
+          1,
+          28
+        ]
+      ],
+      "source": "继承父上下文的完整工具输出"
+    },
+    {
+      "path": "02_REQUIREMENTS/历史交接时的用户要求整理.md",
+      "read_scope": "全文，已在继承父上下文中逐段显示并阅读；不冒称本助手重复取回",
+      "lines": [
+        [
+          1,
+          46
+        ]
+      ],
+      "source": "继承父上下文的完整工具输出"
+    },
+    {
+      "path": "02_REQUIREMENTS/原用户关键原话摘录.md",
+      "read_scope": "全文，已在继承父上下文中逐段显示并阅读；不冒称本助手重复取回",
+      "lines": [
+        [
+          1,
+          79
+        ]
+      ],
+      "source": "继承父上下文的完整工具输出"
+    },
+    {
+      "path": "04_BASELINE_DOCUMENTS/03_原始需求与1.0源码审查材料.md",
+      "read_scope": "部分：原需求节及首页背景；其余仅标题检索，不将内嵌重复源码算第二次全文阅读",
+      "lines": [
+        [
+          1,
+          42
+        ]
+      ],
+      "source": "本助手实际工具读取"
+    },
+    {
+      "path": "04_BASELINE_DOCUMENTS/01_统一升级方案_核心审查对象.md",
+      "read_scope": "部分：原验收完整10.1—10.3及预算/控制/宿主相邻背景",
+      "lines": [
+        [
+          269,
+          326
+        ],
+        [
+          421,
+          468
+        ]
+      ],
+      "source": "本助手实际工具读取"
+    },
+    {
+      "path": "07_PLAN_R3/统一升级方案_作者修订稿_PLAN-R3_20261203.md",
+      "read_scope": "部分：控制/预算/宿主/经验接口，用于检查新增性",
+      "lines": [
+        [
+          175,
+          265
+        ]
+      ],
+      "source": "本助手实际工具读取"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "new_blockers": 0,
+  "new_issues": 1,
+  "runtime_tests": 0,
+  "issues": [
+    {
+      "review_id": "EXT-R4-01",
+      "id": "R4-GPT-001",
+      "judgment": "成立：来源概括范围过宽",
+      "severity": "low",
+      "blocks_implementation_design": false,
+      "location": {
+        "path": "01_CURRENT/统一升级方案_作者修订稿_PLAN-R4_20261203.md",
+        "section": "13",
+        "line": 444
+      },
+      "historical_ids": [
+        "Opus D3",
+        "Opus M10",
+        "Opus S12",
+        "OSR M10"
+      ],
+      "evidence_type": "primary-source table directly read; no experiment reproduced",
+      "source": "https://arxiv.org/html/2412.16682v1",
+      "source_location": "Table 2",
+      "normal_scope": "Overall versus No Defense is improved or unchanged for reported CU/U",
+      "counterexample": {
+        "model": "GPT-4o-mini",
+        "suite": "Banking",
+        "CU": [
+          50.0,
+          43.75
+        ],
+        "U": [
+          38.19,
+          37.5
+        ]
+      },
+      "minimum_change": "说明相对无防御基线的总体效用提高或持平、个别模型/任务子组下降；计算成本另议，不外推普通长任务监控。",
+      "historical_files_mutated": false,
+      "runtime_cost_added": false,
+      "unverified": [
+        "statistical significance of subgroup differences",
+        "reproduction",
+        "net benefit for this project",
+        "compute costs"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "python": "3.12.14",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "snapshot_sha256": "4df596e54c1f1ba3291547f757a9c2528cf57242e8cc4d6610490bfa5c6692e2",
+  "probe_sha256": "ba2deb4c47df11d4978b12156bc79d9e757959cfa355b0618695679e2a4f3417",
+  "prediction_sha256": "d272ebc0fb1f811f65009ffd9ff72f65613f5b4ce4bfe43aec93960291febe29",
+  "cli_calls": 47,
+  "cases": 7,
+  "scope": "Synthetic local CLI behavior only; no actual host recovery or continuous execution"
+}

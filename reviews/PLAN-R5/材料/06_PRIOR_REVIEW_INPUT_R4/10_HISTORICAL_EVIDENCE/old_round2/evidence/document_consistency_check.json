@@ -1,0 +1,13 @@
+{
+  "check": "bounded_document_consistency_review",
+  "reviewer": "/root/review_opus_short",
+  "scope": "Final PLAN-R2 compared with already-adjudicated OB issues; no new review round or tests",
+  "read_lines_before": 241,
+  "before_sha256": "cfb9f3d863ce09f6daf379e6ef9dd91262747f2f3d91f52a5185049552c8ed8f",
+  "finding": "Already running downstream consumers need explicit action on upstream invalidation; OB H3",
+  "author_disposition": "采纳",
+  "change": "Added affected-running-attempt projection, risk-based stop-or-finish-and-archive, no new work on old inputs and explicit revalidation requirement",
+  "after_sha256": "2c8f96e4e7def71057198fd9a73177cb6d3f0ca9c51c3f76ef2e145b81b0a1db",
+  "other_material_conflicts_found": false,
+  "tests_run": false
+}

@@ -1,0 +1,83 @@
+{
+  "batches": {
+    "B1": {
+      "attempts": [
+        {
+          "claimed_at": "2026-12-02T19:40:55.168845+00:00",
+          "dispatch_key": "f96196d9-20d3-4d4a-88f7-ed27fa09531f",
+          "finished_at": "2026-12-02T19:40:55.287256+00:00",
+          "id": "f96196d9-20d3-4d4a-88f7-ed27fa09531f",
+          "receipt_open": false,
+          "receipts": [
+            {
+              "digest": "9a8f4d0e20871d6aa482882f7a4ad28aa5216121fa34386d32c445cedbec011e",
+              "receipt": {
+                "artifacts": [],
+                "attempt_id": "f96196d9-20d3-4d4a-88f7-ed27fa09531f",
+                "batch_id": "B1",
+                "checks": [],
+                "next_action": "inspect",
+                "side_effects": [],
+                "status": "uncertain",
+                "summary": "synthetic unknown",
+                "task_id": "G-confirm"
+              },
+              "recorded_at": "2026-12-02T19:40:55.287256+00:00"
+            }
+          ],
+          "resolutions": [
+            {
+              "evidence": "synthetic observation for transition only",
+              "outcome": "running",
+              "recorded_at": "2026-12-02T19:40:55.231778+00:00",
+              "worker": "fixture-worker"
+            }
+          ],
+          "retry_evidence": null,
+          "status": "uncertain",
+          "worker": "fixture-worker"
+        }
+      ],
+      "status": "uncertain"
+    }
+  },
+  "created_at": "2026-12-02T19:40:54.625090+00:00",
+  "plan": {
+    "authorization": [
+      "仅本轮隔离记录测试"
+    ],
+    "batches": [
+      {
+        "criteria": [
+          {
+            "id": "C1",
+            "text": "结构检查"
+          }
+        ],
+        "depends_on": [],
+        "id": "B1",
+        "inputs": [],
+        "objective": "记录转换测试",
+        "outputs": [
+          "fixture.txt"
+        ]
+      }
+    ],
+    "budgets": {
+      "max_attempts_per_batch": 3
+    },
+    "constraints": [
+      "只写隔离目录"
+    ],
+    "core_version": "1.0",
+    "goal": "中文目标与输出",
+    "plan_ref": "isolated fixture",
+    "runtime": {
+      "mode": "fixture"
+    },
+    "task_id": "G-confirm"
+  },
+  "revision": 3,
+  "schema_version": 1,
+  "updated_at": "2026-12-02T19:40:55.287314+00:00"
+}

@@ -1,0 +1,111 @@
+{
+  "review_id": "EXT-R4-01",
+  "date": "2026-12-03",
+  "timezone": "Asia/Shanghai",
+  "report": {
+    "name": "PLAN-R4_独立审核报告_GPT_20261203.md",
+    "bytes": 45757,
+    "sha256": "04989e3aaf7605f9eb3d5230bf1896826b07b2831d42fa2b08d3dee69b14954c",
+    "lines": 382
+  },
+  "input_zip": {
+    "bytes": 1450108,
+    "sha256": "454439e0587bae9f9d3f25e236a973749cf1d9c28f0b6e945224346cb2f5b968"
+  },
+  "input_payloads_rechecked_unchanged": 267,
+  "document_checks": {
+    "required_A_to_G_sections_present": true,
+    "issue_ids": [
+      "R4-GPT-001"
+    ],
+    "markdown_tables_consistent": true,
+    "heading_and_list_spacing_checked": true,
+    "read_ranges_within_original_file_bounds": true,
+    "no_placeholder_markers": true
+  },
+  "bounded_peer_review": {
+    "reader": "current_contract",
+    "scope": "full report 1–382 lines",
+    "outcome": "no substantive correction required",
+    "did_not_repeat_primary_web_retrieval": true
+  },
+  "runtime_tests": 0,
+  "note": "仅文档/身份核对，不是附件、候选、宿主或产品运行测试；此记录不哈希自身。",
+  "annex_files": [
+    {
+      "name": "README.md",
+      "bytes": 1696,
+      "sha256": "25633f56b8863f01979e8cc4fa07d48dafac1dcb9a99de04691d5e4f9340bf27"
+    },
+    {
+      "name": "contract_memo.md",
+      "bytes": 14931,
+      "sha256": "6ca129a47ead684c380f69ae7d501a893eb84a08f581014497a480393bc41707"
+    },
+    {
+      "name": "contract_read_log.json",
+      "bytes": 8662,
+      "sha256": "7f7850e136d0b57ab6eb2e55266ebe5c3b2d8d0a05c3b9e29b556862bb15cec4"
+    },
+    {
+      "name": "gemini_integration_memo.md",
+      "bytes": 22148,
+      "sha256": "7d0674ea747e456e48754918f9be65c6c22838f3232138894ee4ad788202b8d0"
+    },
+    {
+      "name": "gemini_read_log.json",
+      "bytes": 38635,
+      "sha256": "3feac93029e747341fae0d3f977440abf2bb8271aaa075b4b54ad5cc14140e90"
+    },
+    {
+      "name": "identity_checks.json",
+      "bytes": 102931,
+      "sha256": "24151c169b8f489f8cd0ddda615755fffbc564e7f136cedc037acf20bde921d3"
+    },
+    {
+      "name": "opus_integration_memo.md",
+      "bytes": 23564,
+      "sha256": "0c662e4840878b1c5af81a0432ee1fc8b74f3be349ca45764c9372b1564adf6d"
+    },
+    {
+      "name": "opus_read_log.json",
+      "bytes": 19219,
+      "sha256": "f4c2a89e6945a14f996763961446dee293b03fdfde49e0b9b3767b334dbae058"
+    },
+    {
+      "name": "prompt_and_diff_checks.json",
+      "bytes": 581,
+      "sha256": "43b5fac4b510636abb58fa664c4d07357412970057bc9cf89c0cba4edb9edb40"
+    },
+    {
+      "name": "root_initial_judgment.md",
+      "bytes": 1060,
+      "sha256": "0408bdab73e72abae2709dbfba25fc3161c8bd440a5777b8e8ff6935779b726a"
+    },
+    {
+      "name": "root_read_log.json",
+      "bytes": 11303,
+      "sha256": "7fd921a83570a82eed8291683d1317db9a19ca38b835f62fc1b8e8ebbb169fcc"
+    },
+    {
+      "name": "一手来源实际读取记录.json",
+      "bytes": 3420,
+      "sha256": "3ecca2ff2643e6e04783323748f1982a87ea7a3db3e2bb5f345b0cccc2d6b27b"
+    },
+    {
+      "name": "全部文件读取与身份登记.json",
+      "bytes": 150211,
+      "sha256": "d9b2fc1b01bb1fa4c33d870c057e0aeb04dd861866a2dfb582cfef29439b2ba8"
+    },
+    {
+      "name": "全部文件读取清单.md",
+      "bytes": 34969,
+      "sha256": "4b28c4e7d55202503c85f68bb67513cbefa6ada43a038addd6b10e78d908f32f"
+    },
+    {
+      "name": "实质问题逐项.json",
+      "bytes": 1463,
+      "sha256": "b0dabb6e8a5be3892d49a773cedb97c0acf983744ff3985aef628a684f460a3f"
+    }
+  ]
+}

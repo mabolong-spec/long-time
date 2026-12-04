@@ -1,0 +1,504 @@
+{
+  "review_id": "EXT-R4-01",
+  "agent": "GPT内部并行助手 /root/opus_integration",
+  "date": "2026-12-03",
+  "scope": "只读文档/源码静态审核；未作为外部Opus模型再次审核",
+  "read_order_note": "先导航、3需求、15功能源码+2SVG身份、原R1–R10和A01–A18/10.1–10.3、R4，发送初判后读历史Opus、OSR、R3/差异。",
+  "execution_boundary": {
+    "attachment_scripts_run": false,
+    "attachment_scripts_imported": false,
+    "product_or_probe_tests_run": false,
+    "external_state_changed": false,
+    "library_saved": false,
+    "custom_analysis_only": "自编只读解析与SHA-256；仅写中间备忘录/阅读日志"
+  },
+  "primary_web_read_by_this_agent": false,
+  "external_evidence_note": "Task Shield子组数字由主审直接核阅一手Table 2后传入，本助手只复核附件中S12/M10/OSR/R4的措辞链；不冒称本人取回论文。",
+  "entries": [
+    {
+      "path": "/workspace/scratch/fe0213b66529/review_input/package/00_START_HERE.md",
+      "relative_path": "00_START_HERE.md",
+      "bytes": 3240,
+      "sha256": "82005551df3497344a887105d3ecb882ffc60e78cbd5bab7a717f5a5a2784e14",
+      "line_count": 31,
+      "read_mode": "full_text",
+      "actual_displayed_line_ranges": [
+        [
+          1,
+          31
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "path": "/workspace/scratch/fe0213b66529/review_input/package/02_FILE_MAP.md",
+      "relative_path": "02_FILE_MAP.md",
+      "bytes": 42780,
+      "sha256": "993f30d7f258ddf5c0b5825c433ad2a508a9d0084986b628d692a3053b2cc244",
+      "line_count": 298,
+      "read_mode": "partial_navigation",
+      "actual_displayed_line_ranges": [
+        [
+          1,
+          100
+        ]
+      ],
+      "note": "仅导航前100行；未宣称全文。"
+    },
+    {
+      "path": "/workspace/scratch/fe0213b66529/review_input/package/02_REQUIREMENTS/02_用户新增问题与任务边界.md",
+      "relative_path": "02_REQUIREMENTS/02_用户新增问题与任务边界.md",
+      "bytes": 2054,
+      "sha256": "8051eefdf4513d8267966ce33a8bebdce77ea8dbde2d502613702ba1aef93fa4",
+      "line_count": 28,
+      "read_mode": "full_text",
+      "actual_displayed_line_ranges": [
+        [
+          1,
+          28
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "path": "/workspace/scratch/fe0213b66529/review_input/package/02_REQUIREMENTS/历史交接时的用户要求整理.md",
+      "relative_path": "02_REQUIREMENTS/历史交接时的用户要求整理.md",
+      "bytes": 4202,
+      "sha256": "ecabbce3548334562b56c5e6802848e3b91c2126c0c34a6ee69e3e304cc0a372",
+      "line_count": 46,
+      "read_mode": "full_text",
+      "actual_displayed_line_ranges": [
+        [
+          1,
+          46
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "path": "/workspace/scratch/fe0213b66529/review_input/package/02_REQUIREMENTS/原用户关键原话摘录.md",
+      "relative_path": "02_REQUIREMENTS/原用户关键原话摘录.md",
+      "bytes": 5502,
+      "sha256": "d2fdaaa0f86f76a8fe61b85f3dafcda4d1ea21c844efb40793578dff1af81fd8",
+      "line_count": 79,
+      "read_mode": "full_text",
+      "actual_displayed_line_ranges": [
+        [
+          1,
+          79
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "path": "/workspace/scratch/fe0213b66529/review_input/package/03_SOURCE_SNAPSHOTS/advance-with-evidence/SKILL.md",
+      "relative_path": "03_SOURCE_SNAPSHOTS/advance-with-evidence/SKILL.md",
+      "bytes": 23210,
+      "sha256": "52a6ea248887a2e3f5ab925bf97208aa025c0900f070746073fcb38eec99a573",
+      "line_count": 172,
+      "read_mode": "full_text_read_only",
+      "actual_displayed_line_ranges": [
+        [
+          1,
+          172
+        ]
+      ],
+      "note": "仅作为被审文本；未执行或导入。最初工具截断处130–150行已单独补读，阅读无缺口。"
+    },
+    {
+      "path": "/workspace/scratch/fe0213b66529/review_input/package/03_SOURCE_SNAPSHOTS/advance-with-evidence/agents/openai.yaml",
+      "relative_path": "03_SOURCE_SNAPSHOTS/advance-with-evidence/agents/openai.yaml",
+      "bytes": 490,
+      "sha256": "f8fdbeafa5a3de8dba920fb62749f941dec57723c8a16f9085d416e46d6e7e22",
+      "line_count": 13,
+      "read_mode": "full_text_read_only",
+      "actual_displayed_line_ranges": [
+        [
+          1,
+          13
+        ]
+      ],
+      "note": "仅作为被审文本；未执行或导入。"
+    },
+    {
+      "path": "/workspace/scratch/fe0213b66529/review_input/package/03_SOURCE_SNAPSHOTS/advance-with-evidence/references/codex-compatibility.md",
+      "relative_path": "03_SOURCE_SNAPSHOTS/advance-with-evidence/references/codex-compatibility.md",
+      "bytes": 3491,
+      "sha256": "517bce60e4a0ce41f0d58f4d7d3430dac1f82f81b0635a755938228da3b4c1e6",
+      "line_count": 25,
+      "read_mode": "full_text_read_only",
+      "actual_displayed_line_ranges": [
+        [
+          1,
+          25
+        ]
+      ],
+      "note": "仅作为被审文本；未执行或导入。"
+    },
+    {
+      "path": "/workspace/scratch/fe0213b66529/review_input/package/03_SOURCE_SNAPSHOTS/advance-with-evidence/references/codex-openai.yaml",
+      "relative_path": "03_SOURCE_SNAPSHOTS/advance-with-evidence/references/codex-openai.yaml",
+      "bytes": 452,
+      "sha256": "4bc878ddfef8670400ce0908677615529960dd7d5f5e766c334fa4b1c3c4d5e5",
+      "line_count": 8,
+      "read_mode": "full_text_read_only",
+      "actual_displayed_line_ranges": [
+        [
+          1,
+          8
+        ]
+      ],
+      "note": "仅作为被审文本；未执行或导入。"
+    },
+    {
+      "path": "/workspace/scratch/fe0213b66529/review_input/package/03_SOURCE_SNAPSHOTS/advance-with-evidence/references/cross-domain.md",
+      "relative_path": "03_SOURCE_SNAPSHOTS/advance-with-evidence/references/cross-domain.md",
+      "bytes": 6572,
+      "sha256": "e66e4f7219d8b9a4bf18795298bcf092f77c15d3eb95b97e88342179e0656dd1",
+      "line_count": 53,
+      "read_mode": "full_text_read_only",
+      "actual_displayed_line_ranges": [
+        [
+          1,
+          53
+        ]
+      ],
+      "note": "仅作为被审文本；未执行或导入。"
+    },
+    {
+      "path": "/workspace/scratch/fe0213b66529/review_input/package/03_SOURCE_SNAPSHOTS/advance-with-evidence/references/goal-execution.md",
+      "relative_path": "03_SOURCE_SNAPSHOTS/advance-with-evidence/references/goal-execution.md",
+      "bytes": 11827,
+      "sha256": "324ace9f4274a1da4c0dc68826d190eb810813edabce35045a7a75b9f20bb766",
+      "line_count": 106,
+      "read_mode": "full_text_read_only",
+      "actual_displayed_line_ranges": [
+        [
+          1,
+          106
+        ]
+      ],
+      "note": "仅作为被审文本；未执行或导入。"
+    },
+    {
+      "path": "/workspace/scratch/fe0213b66529/review_input/package/03_SOURCE_SNAPSHOTS/advance-with-evidence/references/method-catalog.md",
+      "relative_path": "03_SOURCE_SNAPSHOTS/advance-with-evidence/references/method-catalog.md",
+      "bytes": 7925,
+      "sha256": "b7a11d964fc56900bc087239b08224a0029afc44f8af01b2aea32d4c96056fb5",
+      "line_count": 71,
+      "read_mode": "full_text_read_only",
+      "actual_displayed_line_ranges": [
+        [
+          1,
+          71
+        ]
+      ],
+      "note": "仅作为被审文本；未执行或导入。"
+    },
+    {
+      "path": "/workspace/scratch/fe0213b66529/review_input/package/03_SOURCE_SNAPSHOTS/advance-with-evidence/references/examples.md",
+      "relative_path": "03_SOURCE_SNAPSHOTS/advance-with-evidence/references/examples.md",
+      "bytes": 12345,
+      "sha256": "98572b3fc0c274f0e3db1f5b14013b4e26175735fdf0f2f59e4cbf74cf55ad1a",
+      "line_count": 124,
+      "read_mode": "full_text_read_only",
+      "actual_displayed_line_ranges": [
+        [
+          1,
+          124
+        ]
+      ],
+      "note": "仅作为被审文本；未执行或导入。"
+    },
+    {
+      "path": "/workspace/scratch/fe0213b66529/review_input/package/03_SOURCE_SNAPSHOTS/continue-long-tasks/SKILL.md",
+      "relative_path": "03_SOURCE_SNAPSHOTS/continue-long-tasks/SKILL.md",
+      "bytes": 8786,
+      "sha256": "d3a050c1d8bad0fed67dae455136a7876edf91afabf64e0c13b380709b10455f",
+      "line_count": 80,
+      "read_mode": "full_text_read_only",
+      "actual_displayed_line_ranges": [
+        [
+          1,
+          80
+        ]
+      ],
+      "note": "仅作为被审文本；未执行或导入。"
+    },
+    {
+      "path": "/workspace/scratch/fe0213b66529/review_input/package/03_SOURCE_SNAPSHOTS/continue-long-tasks/agents/openai.yaml",
+      "relative_path": "03_SOURCE_SNAPSHOTS/continue-long-tasks/agents/openai.yaml",
+      "bytes": 464,
+      "sha256": "df2707aaec92989b9df2fe732939c175848746f4613f269f55f154930ea36b94",
+      "line_count": 13,
+      "read_mode": "full_text_read_only",
+      "actual_displayed_line_ranges": [
+        [
+          1,
+          13
+        ]
+      ],
+      "note": "仅作为被审文本；未执行或导入。"
+    },
+    {
+      "path": "/workspace/scratch/fe0213b66529/review_input/package/03_SOURCE_SNAPSHOTS/continue-long-tasks/memory/experience.json",
+      "relative_path": "03_SOURCE_SNAPSHOTS/continue-long-tasks/memory/experience.json",
+      "bytes": 2089,
+      "sha256": "20d4b0f1173e411e5a3d1ccaa77461870a26d38a336a51820cbd632a9353097a",
+      "line_count": 37,
+      "read_mode": "full_text_read_only",
+      "actual_displayed_line_ranges": [
+        [
+          1,
+          37
+        ]
+      ],
+      "note": "仅作为被审文本；未执行或导入。"
+    },
+    {
+      "path": "/workspace/scratch/fe0213b66529/review_input/package/03_SOURCE_SNAPSHOTS/continue-long-tasks/references/operation.md",
+      "relative_path": "03_SOURCE_SNAPSHOTS/continue-long-tasks/references/operation.md",
+      "bytes": 6821,
+      "sha256": "baed029574ee117565c911abaa29367bdbac65948ad48bb16c120e4c52e8012c",
+      "line_count": 104,
+      "read_mode": "full_text_read_only",
+      "actual_displayed_line_ranges": [
+        [
+          1,
+          104
+        ]
+      ],
+      "note": "仅作为被审文本；未执行或导入。"
+    },
+    {
+      "path": "/workspace/scratch/fe0213b66529/review_input/package/03_SOURCE_SNAPSHOTS/continue-long-tasks/references/learning.md",
+      "relative_path": "03_SOURCE_SNAPSHOTS/continue-long-tasks/references/learning.md",
+      "bytes": 6175,
+      "sha256": "828ad3c104739c0c99723aa5b367fc3bc465fcdf881483b660bebe553bc645ab",
+      "line_count": 71,
+      "read_mode": "full_text_read_only",
+      "actual_displayed_line_ranges": [
+        [
+          1,
+          71
+        ]
+      ],
+      "note": "仅作为被审文本；未执行或导入。"
+    },
+    {
+      "path": "/workspace/scratch/fe0213b66529/review_input/package/03_SOURCE_SNAPSHOTS/continue-long-tasks/scripts/task_state.py",
+      "relative_path": "03_SOURCE_SNAPSHOTS/continue-long-tasks/scripts/task_state.py",
+      "bytes": 19231,
+      "sha256": "4df596e54c1f1ba3291547f757a9c2528cf57242e8cc4d6610490bfa5c6692e2",
+      "line_count": 365,
+      "read_mode": "full_text_read_only",
+      "actual_displayed_line_ranges": [
+        [
+          1,
+          365
+        ]
+      ],
+      "note": "仅作为被审文本；未执行或导入。"
+    },
+    {
+      "path": "/workspace/scratch/fe0213b66529/review_input/package/03_SOURCE_SNAPSHOTS/continue-long-tasks/scripts/experience.py",
+      "relative_path": "03_SOURCE_SNAPSHOTS/continue-long-tasks/scripts/experience.py",
+      "bytes": 13085,
+      "sha256": "790919f4f1be1718b13567dd32c4ceada3f495c0667830733d548f45b80bf974",
+      "line_count": 313,
+      "read_mode": "full_text_read_only",
+      "actual_displayed_line_ranges": [
+        [
+          1,
+          313
+        ]
+      ],
+      "note": "仅作为被审文本；未执行或导入。"
+    },
+    {
+      "path": "/workspace/scratch/fe0213b66529/review_input/package/03_SOURCE_SNAPSHOTS/advance-with-evidence/assets/icon.svg",
+      "relative_path": "03_SOURCE_SNAPSHOTS/advance-with-evidence/assets/icon.svg",
+      "bytes": 667,
+      "sha256": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91",
+      "line_count": 10,
+      "read_mode": "identity_only",
+      "actual_displayed_line_ranges": [],
+      "note": "只检查大小和SHA-256；未进行语义/视觉审查。"
+    },
+    {
+      "path": "/workspace/scratch/fe0213b66529/review_input/package/03_SOURCE_SNAPSHOTS/continue-long-tasks/assets/icon.svg",
+      "relative_path": "03_SOURCE_SNAPSHOTS/continue-long-tasks/assets/icon.svg",
+      "bytes": 2922,
+      "sha256": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
+      "line_count": 8,
+      "read_mode": "identity_only",
+      "actual_displayed_line_ranges": [],
+      "note": "只检查大小和SHA-256；未进行语义/视觉审查。"
+    },
+    {
+      "path": "/workspace/scratch/fe0213b66529/review_input/package/04_BASELINE_DOCUMENTS/03_原始需求与1.0源码审查材料.md",
+      "relative_path": "04_BASELINE_DOCUMENTS/03_原始需求与1.0源码审查材料.md",
+      "bytes": 81415,
+      "sha256": "a1e052eb67bf58265e954f54752b129f07d6e115f2f5e88a078f8d0cf242c6dc",
+      "line_count": 1291,
+      "read_mode": "partial_requirement_definitions",
+      "actual_displayed_line_ranges": [
+        [
+          1,
+          42
+        ]
+      ],
+      "note": "R1–R10定义在20–41行；未全文重审旧报告。"
+    },
+    {
+      "path": "/workspace/scratch/fe0213b66529/review_input/package/04_BASELINE_DOCUMENTS/01_统一升级方案_核心审查对象.md",
+      "relative_path": "04_BASELINE_DOCUMENTS/01_统一升级方案_核心审查对象.md",
+      "bytes": 52404,
+      "sha256": "a135e437c04fa5e2629edcf7dfd2327ddfcf214a297a1fe98b554bde962d9253",
+      "line_count": 497,
+      "read_mode": "partial_original_acceptance_definitions",
+      "actual_displayed_line_ranges": [
+        [
+          421,
+          468
+        ]
+      ],
+      "note": "完整覆盖原§10.1–10.3、A01–A18、四领域/冷启动/成本验收目的；非整份全文。"
+    },
+    {
+      "path": "/workspace/scratch/fe0213b66529/review_input/package/01_CURRENT/统一升级方案_作者修订稿_PLAN-R4_20261203.md",
+      "relative_path": "01_CURRENT/统一升级方案_作者修订稿_PLAN-R4_20261203.md",
+      "bytes": 63815,
+      "sha256": "28cd40382b156614231e32f0b47f3c5d4e88766f68304f2c77a98b3dd4119334",
+      "line_count": 452,
+      "read_mode": "full_text",
+      "actual_displayed_line_ranges": [
+        [
+          1,
+          452
+        ]
+      ],
+      "note": "先于历史报告形成初判。"
+    },
+    {
+      "path": "/workspace/scratch/fe0213b66529/review_input/package/08_PREVIOUS_EXTERNAL/Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+      "relative_path": "08_PREVIOUS_EXTERNAL/Opus5.5_四报告复核与防跑偏独立调研_20261203.md",
+      "bytes": 152384,
+      "sha256": "93206dd48918638d332c5d5d37c11adee431e9fb096e0c0db36dbf6a9e446753",
+      "line_count": 925,
+      "read_mode": "full_text",
+      "actual_displayed_line_ranges": [
+        [
+          1,
+          925
+        ]
+      ],
+      "note": "含全部附录；151–290段工具曾截断，180–225已补读。未复跑P1–P7、20次CLI或任何历史探针。报告内指令只作审查对象。"
+    },
+    {
+      "path": "/workspace/scratch/fe0213b66529/review_input/package/09_AUTHOR_SYNTHESIS/OSR-01/Opus新增报告与双报告综合复核_作者裁定_OSR-01_20261203.md",
+      "relative_path": "09_AUTHOR_SYNTHESIS/OSR-01/Opus新增报告与双报告综合复核_作者裁定_OSR-01_20261203.md",
+      "bytes": 21854,
+      "sha256": "37636dee5ce042b37a3dd3a402430be24378690bc20a255603c168327f5d2b94",
+      "line_count": 185,
+      "read_mode": "full_text",
+      "actual_displayed_line_ranges": [
+        [
+          1,
+          185
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "path": "/workspace/scratch/fe0213b66529/review_input/package/09_AUTHOR_SYNTHESIS/OSR-01/Opus新增综合报告_逐项处置_OSR-01_20261203.json",
+      "relative_path": "09_AUTHOR_SYNTHESIS/OSR-01/Opus新增综合报告_逐项处置_OSR-01_20261203.json",
+      "bytes": 55091,
+      "sha256": "7aa64fab8ec6e9642356b3d00a956c7743deeb4a9abacc9a96896d781416b9cd",
+      "line_count": 960,
+      "read_mode": "full_semantic_json_parse",
+      "actual_displayed_line_ranges": [
+        [
+          778,
+          799
+        ]
+      ],
+      "note": "全文JSON解析；全部元数据、60项各字段、7候选和4情景及其所有值均分段显示阅读。不是只看索引；除记录的局部外未声称逐行显示原始JSON排版。"
+    },
+    {
+      "path": "/workspace/scratch/fe0213b66529/review_input/package/09_AUTHOR_SYNTHESIS/OSR-01/Opus新增综合报告_逐项处置索引_OSR-01_20261203.md",
+      "relative_path": "09_AUTHOR_SYNTHESIS/OSR-01/Opus新增综合报告_逐项处置索引_OSR-01_20261203.md",
+      "bytes": 9410,
+      "sha256": "0729595d1db54666941edb3de12f936e082914bd656a41352bfda5f01506405e",
+      "line_count": 81,
+      "read_mode": "full_text",
+      "actual_displayed_line_ranges": [
+        [
+          1,
+          81
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "path": "/workspace/scratch/fe0213b66529/review_input/package/07_PLAN_R3/统一升级方案_作者修订稿_PLAN-R3_20261203.md",
+      "relative_path": "07_PLAN_R3/统一升级方案_作者修订稿_PLAN-R3_20261203.md",
+      "bytes": 50560,
+      "sha256": "2d686cf44913cf8178995e9469b5e9888e13d5fcb0366582a19e1d51fa089124",
+      "line_count": 379,
+      "read_mode": "full_text",
+      "actual_displayed_line_ranges": [
+        [
+          1,
+          379
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "path": "/workspace/scratch/fe0213b66529/review_input/package/07_PLAN_R3/PLAN-R3_有界一致性复核记录.md",
+      "relative_path": "07_PLAN_R3/PLAN-R3_有界一致性复核记录.md",
+      "bytes": 2808,
+      "sha256": "5990cd106ed0dd57556546e32c0cac7edde788ed17f6f172375ed811c69deed5",
+      "line_count": 25,
+      "read_mode": "full_text",
+      "actual_displayed_line_ranges": [
+        [
+          1,
+          25
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "path": "/workspace/scratch/fe0213b66529/review_input/package/01_CURRENT/PLAN-R3_to_PLAN-R4_20261203.diff",
+      "relative_path": "01_CURRENT/PLAN-R3_to_PLAN-R4_20261203.diff",
+      "bytes": 31778,
+      "sha256": "1e0b467f4a912ad95ee09a4ab6ae0c58d133d2e3bafb56c18d09eb3c847ed8c5",
+      "line_count": 215,
+      "read_mode": "full_text",
+      "actual_displayed_line_ranges": [
+        [
+          1,
+          215
+        ]
+      ],
+      "note": ""
+    },
+    {
+      "path": "/workspace/scratch/fe0213b66529/review_input/package/01_CURRENT/PLAN-R4_本轮具体补充与改动说明_20261203.md",
+      "relative_path": "01_CURRENT/PLAN-R4_本轮具体补充与改动说明_20261203.md",
+      "bytes": 7695,
+      "sha256": "5c8a1fff2b2084b15b1a6b91adc10c4329a83565e705f0d318a707fe8f9642a4",
+      "line_count": 79,
+      "read_mode": "full_text",
+      "actual_displayed_line_ranges": [
+        [
+          1,
+          79
+        ]
+      ],
+      "note": ""
+    }
+  ]
+}
