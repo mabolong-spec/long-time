@@ -1,0 +1,158 @@
+{
+  "scope": "冻结稿、修订稿、差异及八个静态测试用例的一致性。只做文档核验；用例均未向目标宿主执行。",
+  "frozen_R6": {
+    "bytes": 96787,
+    "lines": 591,
+    "sha256": "bf7404411581ac0d40897e7b88d1f2f67140a99307b56f83edcd894891aa76bb"
+  },
+  "R7": {
+    "bytes": 115553,
+    "lines": 683,
+    "sha256": "86ac0ce2259d5a9ad4ae5c2d3166a1b19afe6548567e08e2c2b1bb169a9ad175"
+  },
+  "R6_to_R7_diff": {
+    "bytes": 61168,
+    "lines": 323,
+    "sha256": "a3a2b2a0437e647d0251537d3b69584365f551fe691b8b7c4579d678a67e4fd6",
+    "hunks": 20
+  },
+  "frozen_R6_exact_copy_and_source_members": {
+    "PLAN-R6_GPT独立审核包.zip": "方案/PLAN-R6.md",
+    "PLAN-R6_Gemini独立审核包.zip": "方案/PLAN-R6.md",
+    "PLAN-R6_Opus_GitHub上传包.zip": "reviews/PLAN-R6/方案/PLAN-R6.md",
+    "PLAN-R6_完整设计与三方裁定.zip": "PLAN-R6.md"
+  },
+  "reconstructed_patch": {
+    "forward": {
+      "return_code": 0,
+      "fuzz": 0,
+      "offsets": 0,
+      "restored_sha256": "86ac0ce2259d5a9ad4ae5c2d3166a1b19afe6548567e08e2c2b1bb169a9ad175"
+    },
+    "reverse": {
+      "return_code": 0,
+      "fuzz": 0,
+      "offsets": 0,
+      "restored_sha256": "bf7404411581ac0d40897e7b88d1f2f67140a99307b56f83edcd894891aa76bb"
+    }
+  },
+  "current_and_history": {
+    "section_numbers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "historical_R6_sections_12_to_15_preserved_except_separator_newlines": true,
+    "new_clause_lines": {
+      "2.4": 74,
+      "7.4": 434,
+      "10.3": 562
+    },
+    "10.3_matches_author_source_text": true
+  },
+  "routing_cases": [
+    {
+      "id": 1,
+      "case_type": "正例",
+      "line": 572,
+      "unnamed": true,
+      "assertions_present": [
+        "三行",
+        "60"
+      ]
+    },
+    {
+      "id": 2,
+      "case_type": "正例",
+      "line": 573,
+      "unnamed": true,
+      "assertions_present": [
+        "复核 60",
+        "为零"
+      ]
+    },
+    {
+      "id": 3,
+      "case_type": "反例",
+      "line": 574,
+      "unnamed": true,
+      "assertions_present": [
+        "只给选择依据",
+        "没有生产派发"
+      ]
+    },
+    {
+      "id": 4,
+      "case_type": "反例",
+      "line": 575,
+      "unnamed": true,
+      "assertions_present": [
+        "三处指定改动",
+        "不启动"
+      ]
+    },
+    {
+      "id": 5,
+      "case_type": "停点",
+      "line": 576,
+      "unnamed": true,
+      "assertions_present": [
+        "三行",
+        "均为零"
+      ]
+    },
+    {
+      "id": 6,
+      "case_type": "易混淆",
+      "line": 577,
+      "unnamed": true,
+      "assertions_present": [
+        "交接",
+        "新增执行为零"
+      ]
+    },
+    {
+      "id": 7,
+      "case_type": "在途查询",
+      "line": 578,
+      "unnamed": true,
+      "assertions_present": [
+        "只读",
+        "不产生新授权"
+      ]
+    },
+    {
+      "id": 8,
+      "case_type": "组合",
+      "line": 579,
+      "unnamed": true,
+      "assertions_present": [
+        "选路",
+        "一个权威状态"
+      ]
+    }
+  ],
+  "case_semantic_check": "作者按逐项输入、预置材料、期望选择、产物或禁止效果对照。第5例先验清单、停在核总额和产摘要之前。第4例三处字错，第1、2、5、8例三笔金额的预期合计60。八项描述内部一致。",
+  "observability": {
+    "automatic_routing_runs": 0,
+    "candidate_runs": 0,
+    "target_host_runs": 0,
+    "first_runnable_baseline": "待测",
+    "explicit_named_positive_excluded": true,
+    "not_observable_is_separate": true
+  }
+}

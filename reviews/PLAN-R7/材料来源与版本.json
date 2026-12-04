@@ -1,0 +1,480 @@
+{
+  "review_round": "EXT-R7-01",
+  "冻结R7_SHA256": "86ac0ce2259d5a9ad4ae5c2d3166a1b19afe6548567e08e2c2b1bb169a9ad175",
+  "R6_Opus固定提交": "615fd25a32552a3a4088bfa7e9535751bde362ba",
+  "范围": "此表列审核依据与其来源，全部分发成员另见根 MANIFEST.json。",
+  "材料数": 48,
+  "材料": [
+    {
+      "路径": "上一轮/PLAN-R6.md",
+      "字节": 96787,
+      "SHA256": "bf7404411581ac0d40897e7b88d1f2f67140a99307b56f83edcd894891aa76bb",
+      "来源": [
+        "PLAN-R6_GPT独立审核包.zip → 方案/PLAN-R6.md",
+        "PLAN-R6_Opus_GitHub上传包.zip → reviews/PLAN-R6/方案/PLAN-R6.md",
+        "PLAN-R6_Gemini独立审核包.zip → 方案/PLAN-R6.md",
+        "PLAN-R7_完整设计与三方裁定.zip → PLAN-R6.md"
+      ]
+    },
+    {
+      "路径": "上一轮/PLAN-R6_to_PLAN-R7.diff",
+      "字节": 61168,
+      "SHA256": "a3a2b2a0437e647d0251537d3b69584365f551fe691b8b7c4579d678a67e4fd6",
+      "来源": [
+        "PLAN-R7_完整设计与三方裁定.zip → PLAN-R6_to_PLAN-R7.diff"
+      ]
+    },
+    {
+      "路径": "上一轮/PLAN-R6_三方作者裁定.md",
+      "字节": 44060,
+      "SHA256": "bbea46b45842060f7807ead58eabaf13998d3e8f549d27209b2f9eb262a38d36",
+      "来源": [
+        "PLAN-R7_完整设计与三方裁定.zip → PLAN-R6_三方作者裁定.md"
+      ]
+    },
+    {
+      "路径": "上一轮/R7文稿验证.json",
+      "字节": 3709,
+      "SHA256": "e77d6edf3f2bfa4857d4e5b97573703bf5190e7da068881957e80ef745753c5e",
+      "来源": [
+        "PLAN-R7_完整设计与三方裁定.zip → R7文稿验证.json"
+      ]
+    },
+    {
+      "路径": "上一轮/三套历史送审包核验索引.json",
+      "字节": 76880,
+      "SHA256": "fd2e9717075d6b22108f9c41ed51d7f965f4eb5c60dd9d89fa0c2895298e65f1",
+      "来源": [
+        "三套 R6 分发 ZIP 的完整成员表及旧根目录小文件原文"
+      ]
+    },
+    {
+      "路径": "上一轮/审核报告/R6_GPT.md",
+      "字节": 70786,
+      "SHA256": "5c65f233ad0563414c09eb682cf0f61b8d48cf6c34e9ea2bd3b0d7c02baa0c4e",
+      "来源": [
+        "PLAN-R7_完整设计与三方裁定.zip → 原始审核报告/长任务PLAN-R6_独立审核报告_GPT_20261204.md"
+      ]
+    },
+    {
+      "路径": "上一轮/审核报告/R6_Gemini.md",
+      "字节": 92340,
+      "SHA256": "daed8e108b776f4509930de4f564fc57174ea5fcd7a746d1950b50473144dff2",
+      "来源": [
+        "PLAN-R7_完整设计与三方裁定.zip → 原始审核报告/长任务PLAN-R6_独立审核报告_Gemini_20261204.md"
+      ]
+    },
+    {
+      "路径": "上一轮/审核报告/R6_Opus.md",
+      "字节": 58811,
+      "SHA256": "0f43cb5f92b9f52cffaf81f3ae519a5601cb289b94a3bad131ffce629f47dd74",
+      "来源": [
+        "PLAN-R7_完整设计与三方裁定.zip → 原始审核报告/长任务PLAN-R6_独立审核报告_Opus_20261204.md"
+      ]
+    },
+    {
+      "路径": "上一轮/输入核验.json",
+      "字节": 9493,
+      "SHA256": "894021de4305829484d795a03f34a68b2ec1b0c4bbbe5d3ca8b37942d895e559",
+      "来源": [
+        "PLAN-R7_完整设计与三方裁定.zip → 输入核验.json"
+      ]
+    },
+    {
+      "路径": "上一轮/逐项处置与验证映射.json",
+      "字节": 21698,
+      "SHA256": "92e8925711c94ed03feda25cfbbfb42e8751c3bdafa616ec6ffc17afdce049e3",
+      "来源": [
+        "PLAN-R7_完整设计与三方裁定.zip → 逐项处置与验证映射.json"
+      ]
+    },
+    {
+      "路径": "固定源码/advance-with-evidence/SKILL.md",
+      "字节": 23210,
+      "SHA256": "52a6ea248887a2e3f5ab925bf97208aa025c0900f070746073fcb38eec99a573",
+      "来源": [
+        "PLAN-R6_GPT独立审核包.zip → 固定源码/advance-with-evidence/SKILL.md",
+        "PLAN-R6_Opus_GitHub上传包.zip → reviews/PLAN-R6/固定源码/advance-with-evidence/SKILL.md",
+        "PLAN-R6_Gemini独立审核包.zip → 固定源码/advance-with-evidence/SKILL.md"
+      ]
+    },
+    {
+      "路径": "固定源码/advance-with-evidence/agents/openai.yaml",
+      "字节": 490,
+      "SHA256": "f8fdbeafa5a3de8dba920fb62749f941dec57723c8a16f9085d416e46d6e7e22",
+      "来源": [
+        "PLAN-R6_GPT独立审核包.zip → 固定源码/advance-with-evidence/agents/openai.yaml",
+        "PLAN-R6_Opus_GitHub上传包.zip → reviews/PLAN-R6/固定源码/advance-with-evidence/agents/openai.yaml",
+        "PLAN-R6_Gemini独立审核包.zip → 固定源码/advance-with-evidence/agents/openai.yaml"
+      ]
+    },
+    {
+      "路径": "固定源码/advance-with-evidence/assets/icon.svg",
+      "字节": 667,
+      "SHA256": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91",
+      "来源": [
+        "PLAN-R6_GPT独立审核包.zip → 固定源码/advance-with-evidence/assets/icon.svg",
+        "PLAN-R6_Opus_GitHub上传包.zip → reviews/PLAN-R6/固定源码/advance-with-evidence/assets/icon.svg",
+        "PLAN-R6_Gemini独立审核包.zip → 固定源码/advance-with-evidence/assets/icon.svg"
+      ]
+    },
+    {
+      "路径": "固定源码/advance-with-evidence/references/codex-compatibility.md",
+      "字节": 3418,
+      "SHA256": "4db7539d0e935744b41cfa67ebe508eeca84f36864166bc67b0b37f02fb67ee0",
+      "来源": [
+        "PLAN-R6_GPT独立审核包.zip → 固定源码/advance-with-evidence/references/codex-compatibility.md",
+        "PLAN-R6_Opus_GitHub上传包.zip → reviews/PLAN-R6/固定源码/advance-with-evidence/references/codex-compatibility.md",
+        "PLAN-R6_Gemini独立审核包.zip → 固定源码/advance-with-evidence/references/codex-compatibility.md"
+      ],
+      "历史隐去项": {
+        "行": 18,
+        "内容类型": "私人资料链接",
+        "未脱敏原件SHA256": "517bce60e4a0ce41f0d58f4d7d3430dac1f82f81b0635a755938228da3b4c1e6",
+        "已分发副本SHA256": "4db7539d0e935744b41cfa67ebe508eeca84f36864166bc67b0b37f02fb67ee0"
+      }
+    },
+    {
+      "路径": "固定源码/advance-with-evidence/references/codex-openai.yaml",
+      "字节": 452,
+      "SHA256": "4bc878ddfef8670400ce0908677615529960dd7d5f5e766c334fa4b1c3c4d5e5",
+      "来源": [
+        "PLAN-R6_GPT独立审核包.zip → 固定源码/advance-with-evidence/references/codex-openai.yaml",
+        "PLAN-R6_Opus_GitHub上传包.zip → reviews/PLAN-R6/固定源码/advance-with-evidence/references/codex-openai.yaml",
+        "PLAN-R6_Gemini独立审核包.zip → 固定源码/advance-with-evidence/references/codex-openai.yaml"
+      ]
+    },
+    {
+      "路径": "固定源码/advance-with-evidence/references/cross-domain.md",
+      "字节": 6572,
+      "SHA256": "e66e4f7219d8b9a4bf18795298bcf092f77c15d3eb95b97e88342179e0656dd1",
+      "来源": [
+        "PLAN-R6_GPT独立审核包.zip → 固定源码/advance-with-evidence/references/cross-domain.md",
+        "PLAN-R6_Opus_GitHub上传包.zip → reviews/PLAN-R6/固定源码/advance-with-evidence/references/cross-domain.md",
+        "PLAN-R6_Gemini独立审核包.zip → 固定源码/advance-with-evidence/references/cross-domain.md"
+      ]
+    },
+    {
+      "路径": "固定源码/advance-with-evidence/references/examples.md",
+      "字节": 12345,
+      "SHA256": "98572b3fc0c274f0e3db1f5b14013b4e26175735fdf0f2f59e4cbf74cf55ad1a",
+      "来源": [
+        "PLAN-R6_GPT独立审核包.zip → 固定源码/advance-with-evidence/references/examples.md",
+        "PLAN-R6_Opus_GitHub上传包.zip → reviews/PLAN-R6/固定源码/advance-with-evidence/references/examples.md",
+        "PLAN-R6_Gemini独立审核包.zip → 固定源码/advance-with-evidence/references/examples.md"
+      ]
+    },
+    {
+      "路径": "固定源码/advance-with-evidence/references/goal-execution.md",
+      "字节": 11827,
+      "SHA256": "324ace9f4274a1da4c0dc68826d190eb810813edabce35045a7a75b9f20bb766",
+      "来源": [
+        "PLAN-R6_GPT独立审核包.zip → 固定源码/advance-with-evidence/references/goal-execution.md",
+        "PLAN-R6_Opus_GitHub上传包.zip → reviews/PLAN-R6/固定源码/advance-with-evidence/references/goal-execution.md",
+        "PLAN-R6_Gemini独立审核包.zip → 固定源码/advance-with-evidence/references/goal-execution.md"
+      ]
+    },
+    {
+      "路径": "固定源码/advance-with-evidence/references/method-catalog.md",
+      "字节": 7925,
+      "SHA256": "b7a11d964fc56900bc087239b08224a0029afc44f8af01b2aea32d4c96056fb5",
+      "来源": [
+        "PLAN-R6_GPT独立审核包.zip → 固定源码/advance-with-evidence/references/method-catalog.md",
+        "PLAN-R6_Opus_GitHub上传包.zip → reviews/PLAN-R6/固定源码/advance-with-evidence/references/method-catalog.md",
+        "PLAN-R6_Gemini独立审核包.zip → 固定源码/advance-with-evidence/references/method-catalog.md"
+      ]
+    },
+    {
+      "路径": "固定源码/continue-long-tasks/SKILL.md",
+      "字节": 8786,
+      "SHA256": "d3a050c1d8bad0fed67dae455136a7876edf91afabf64e0c13b380709b10455f",
+      "来源": [
+        "PLAN-R6_GPT独立审核包.zip → 固定源码/continue-long-tasks/SKILL.md",
+        "PLAN-R6_Opus_GitHub上传包.zip → reviews/PLAN-R6/固定源码/continue-long-tasks/SKILL.md",
+        "PLAN-R6_Gemini独立审核包.zip → 固定源码/continue-long-tasks/SKILL.md"
+      ]
+    },
+    {
+      "路径": "固定源码/continue-long-tasks/agents/openai.yaml",
+      "字节": 464,
+      "SHA256": "df2707aaec92989b9df2fe732939c175848746f4613f269f55f154930ea36b94",
+      "来源": [
+        "PLAN-R6_GPT独立审核包.zip → 固定源码/continue-long-tasks/agents/openai.yaml",
+        "PLAN-R6_Opus_GitHub上传包.zip → reviews/PLAN-R6/固定源码/continue-long-tasks/agents/openai.yaml",
+        "PLAN-R6_Gemini独立审核包.zip → 固定源码/continue-long-tasks/agents/openai.yaml"
+      ]
+    },
+    {
+      "路径": "固定源码/continue-long-tasks/assets/icon.svg",
+      "字节": 2922,
+      "SHA256": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4",
+      "来源": [
+        "PLAN-R6_GPT独立审核包.zip → 固定源码/continue-long-tasks/assets/icon.svg",
+        "PLAN-R6_Opus_GitHub上传包.zip → reviews/PLAN-R6/固定源码/continue-long-tasks/assets/icon.svg",
+        "PLAN-R6_Gemini独立审核包.zip → 固定源码/continue-long-tasks/assets/icon.svg"
+      ]
+    },
+    {
+      "路径": "固定源码/continue-long-tasks/memory/experience.json",
+      "字节": 2089,
+      "SHA256": "20d4b0f1173e411e5a3d1ccaa77461870a26d38a336a51820cbd632a9353097a",
+      "来源": [
+        "PLAN-R6_GPT独立审核包.zip → 固定源码/continue-long-tasks/memory/experience.json",
+        "PLAN-R6_Opus_GitHub上传包.zip → reviews/PLAN-R6/固定源码/continue-long-tasks/memory/experience.json",
+        "PLAN-R6_Gemini独立审核包.zip → 固定源码/continue-long-tasks/memory/experience.json"
+      ]
+    },
+    {
+      "路径": "固定源码/continue-long-tasks/references/learning.md",
+      "字节": 6175,
+      "SHA256": "828ad3c104739c0c99723aa5b367fc3bc465fcdf881483b660bebe553bc645ab",
+      "来源": [
+        "PLAN-R6_GPT独立审核包.zip → 固定源码/continue-long-tasks/references/learning.md",
+        "PLAN-R6_Opus_GitHub上传包.zip → reviews/PLAN-R6/固定源码/continue-long-tasks/references/learning.md",
+        "PLAN-R6_Gemini独立审核包.zip → 固定源码/continue-long-tasks/references/learning.md"
+      ]
+    },
+    {
+      "路径": "固定源码/continue-long-tasks/references/operation.md",
+      "字节": 6821,
+      "SHA256": "baed029574ee117565c911abaa29367bdbac65948ad48bb16c120e4c52e8012c",
+      "来源": [
+        "PLAN-R6_GPT独立审核包.zip → 固定源码/continue-long-tasks/references/operation.md",
+        "PLAN-R6_Opus_GitHub上传包.zip → reviews/PLAN-R6/固定源码/continue-long-tasks/references/operation.md",
+        "PLAN-R6_Gemini独立审核包.zip → 固定源码/continue-long-tasks/references/operation.md"
+      ]
+    },
+    {
+      "路径": "固定源码/continue-long-tasks/scripts/experience.py",
+      "字节": 13085,
+      "SHA256": "790919f4f1be1718b13567dd32c4ceada3f495c0667830733d548f45b80bf974",
+      "来源": [
+        "PLAN-R6_GPT独立审核包.zip → 固定源码/continue-long-tasks/scripts/experience.py",
+        "PLAN-R6_Opus_GitHub上传包.zip → reviews/PLAN-R6/固定源码/continue-long-tasks/scripts/experience.py",
+        "PLAN-R6_Gemini独立审核包.zip → 固定源码/continue-long-tasks/scripts/experience.py"
+      ]
+    },
+    {
+      "路径": "固定源码/continue-long-tasks/scripts/task_state.py",
+      "字节": 19231,
+      "SHA256": "4df596e54c1f1ba3291547f757a9c2528cf57242e8cc4d6610490bfa5c6692e2",
+      "来源": [
+        "PLAN-R6_GPT独立审核包.zip → 固定源码/continue-long-tasks/scripts/task_state.py",
+        "PLAN-R6_Opus_GitHub上传包.zip → reviews/PLAN-R6/固定源码/continue-long-tasks/scripts/task_state.py",
+        "PLAN-R6_Gemini独立审核包.zip → 固定源码/continue-long-tasks/scripts/task_state.py"
+      ]
+    },
+    {
+      "路径": "方案/PLAN-R7.md",
+      "字节": 115553,
+      "SHA256": "86ac0ce2259d5a9ad4ae5c2d3166a1b19afe6548567e08e2c2b1bb169a9ad175",
+      "来源": [
+        "PLAN-R7_完整设计与三方裁定.zip → PLAN-R7.md"
+      ]
+    },
+    {
+      "路径": "方案/PLAN-R7_适用边界与自动调用验收.md",
+      "字节": 10208,
+      "SHA256": "9e50aca90d372fb63e71d40f8b78c999aad647ecb02561e6aa84e90b3bbf0233",
+      "来源": [
+        "PLAN-R7_完整设计与三方裁定.zip → PLAN-R7_适用边界与自动调用验收.md"
+      ]
+    },
+    {
+      "路径": "早期复核/R5/PLAN-R5.md",
+      "字节": 86487,
+      "SHA256": "b35acee49f46accb5a7fc98933295b53797e192b4458d635a39d5337f3f2b183",
+      "来源": [
+        "PLAN-R6_GPT独立审核包.zip → 上一轮/PLAN-R5.md",
+        "PLAN-R6_Opus_GitHub上传包.zip → reviews/PLAN-R6/上一轮/PLAN-R5.md",
+        "PLAN-R6_Gemini独立审核包.zip → 上一轮/PLAN-R5.md"
+      ]
+    },
+    {
+      "路径": "早期复核/R5/PLAN-R5_to_PLAN-R6.diff",
+      "字节": 47626,
+      "SHA256": "b1189641318ce3b2bd6f2088eaf27b5a7176b34b116554d3cf74b9d56c6df0d7",
+      "来源": [
+        "PLAN-R6_GPT独立审核包.zip → 上一轮/PLAN-R5_to_PLAN-R6.diff",
+        "PLAN-R6_Opus_GitHub上传包.zip → reviews/PLAN-R6/上一轮/PLAN-R5_to_PLAN-R6.diff",
+        "PLAN-R6_Gemini独立审核包.zip → 上一轮/PLAN-R5_to_PLAN-R6.diff"
+      ]
+    },
+    {
+      "路径": "早期复核/R5/PLAN-R5_三方作者裁定.md",
+      "字节": 40041,
+      "SHA256": "0c562b5bf53786b5dd0c618068c9d68205d1cb3bbcaf4b7007c1adaeee4973b4",
+      "来源": [
+        "PLAN-R6_GPT独立审核包.zip → 上一轮/PLAN-R5_三方作者裁定.md",
+        "PLAN-R6_Opus_GitHub上传包.zip → reviews/PLAN-R6/上一轮/PLAN-R5_三方作者裁定.md",
+        "PLAN-R6_Gemini独立审核包.zip → 上一轮/PLAN-R5_三方作者裁定.md"
+      ]
+    },
+    {
+      "路径": "早期复核/R5/审核报告/R5_GPT.md",
+      "字节": 43446,
+      "SHA256": "42e0694af450ad3cce047c972a7ad8dc0fd2592ec8599dd7765f856b458cbe83",
+      "来源": [
+        "PLAN-R6_GPT独立审核包.zip → 上一轮/审核报告/R5_GPT.md",
+        "PLAN-R6_Opus_GitHub上传包.zip → reviews/PLAN-R6/上一轮/审核报告/R5_GPT.md",
+        "PLAN-R6_Gemini独立审核包.zip → 上一轮/审核报告/R5_GPT.md"
+      ]
+    },
+    {
+      "路径": "早期复核/R5/审核报告/R5_Gemini.md",
+      "字节": 96837,
+      "SHA256": "fd4e004f49f8ab6b778ee9ef6c3909a5bc1307444de3138b9982ebf41b7af6b3",
+      "来源": [
+        "PLAN-R6_GPT独立审核包.zip → 上一轮/审核报告/R5_Gemini.md",
+        "PLAN-R6_Opus_GitHub上传包.zip → reviews/PLAN-R6/上一轮/审核报告/R5_Gemini.md",
+        "PLAN-R6_Gemini独立审核包.zip → 上一轮/审核报告/R5_Gemini.md"
+      ],
+      "历史隐去项": {
+        "行": 37,
+        "内容类型": "审查会话标识",
+        "未脱敏原件SHA256": "04baa8b86ddba6af3c9296c0d07692cee33a7f3911d1146246f9c2779ac62d34",
+        "已分发副本SHA256": "fd4e004f49f8ab6b778ee9ef6c3909a5bc1307444de3138b9982ebf41b7af6b3"
+      }
+    },
+    {
+      "路径": "早期复核/R5/审核报告/R5_Opus.md",
+      "字节": 68755,
+      "SHA256": "6d27060757258e304459d00208d0fcedb2ac879a93cf46669046b6dd98014c4a",
+      "来源": [
+        "PLAN-R6_GPT独立审核包.zip → 上一轮/审核报告/R5_Opus.md",
+        "PLAN-R6_Opus_GitHub上传包.zip → reviews/PLAN-R6/上一轮/审核报告/R5_Opus.md",
+        "PLAN-R6_Gemini独立审核包.zip → 上一轮/审核报告/R5_Opus.md"
+      ]
+    },
+    {
+      "路径": "早期复核/R5/文件身份核验.json",
+      "字节": 4607,
+      "SHA256": "beb8bf2bee518f876242bfefa223be9a6b2fbed3b85827f85fd7a7c50ee271bb",
+      "来源": [
+        "PLAN-R6_GPT独立审核包.zip → 上一轮/文件身份核验.json",
+        "PLAN-R6_Opus_GitHub上传包.zip → reviews/PLAN-R6/上一轮/文件身份核验.json",
+        "PLAN-R6_Gemini独立审核包.zip → 上一轮/文件身份核验.json"
+      ]
+    },
+    {
+      "路径": "早期复核/R5/索引勘误.json",
+      "字节": 6461,
+      "SHA256": "289e73f43cd62b96926ff78ee00bf5f69052fd06dd6d9c3684a8ae17113f221d",
+      "来源": [
+        "PLAN-R6_GPT独立审核包.zip → 上一轮/索引勘误.json",
+        "PLAN-R6_Opus_GitHub上传包.zip → reviews/PLAN-R6/上一轮/索引勘误.json",
+        "PLAN-R6_Gemini独立审核包.zip → 上一轮/索引勘误.json",
+        "PLAN-R7_完整设计与三方裁定.zip → 索引勘误.json"
+      ]
+    },
+    {
+      "路径": "早期复核/R5/逐项处置与验证映射.json",
+      "字节": 4191,
+      "SHA256": "9502d8e31466f0a6761999f3c125e2be15808700e5c70e68c6e7480571d6e508",
+      "来源": [
+        "PLAN-R6_GPT独立审核包.zip → 上一轮/逐项处置与验证映射.json",
+        "PLAN-R6_Opus_GitHub上传包.zip → reviews/PLAN-R6/上一轮/逐项处置与验证映射.json",
+        "PLAN-R6_Gemini独立审核包.zip → 上一轮/逐项处置与验证映射.json"
+      ]
+    },
+    {
+      "路径": "早期复核/历史依据/01_历史证据定位.md",
+      "字节": 9232,
+      "SHA256": "7cfa20be2f7dff0a395cb19a2cab25e471995114c201602ac75382cb73d0bbf5",
+      "来源": [
+        "PLAN-R6_GPT独立审核包.zip → 历史依据/01_历史证据定位.md",
+        "PLAN-R6_Opus_GitHub上传包.zip → reviews/PLAN-R6/历史依据/01_历史证据定位.md",
+        "PLAN-R6_Gemini独立审核包.zip → 历史依据/01_历史证据定位.md"
+      ]
+    },
+    {
+      "路径": "早期复核/历史依据/02_E.2原字段与原报告.md",
+      "字节": 8290,
+      "SHA256": "2b1e92bb37df2d95726a5d09de2af196188ef2737e9bb38593f55f23579204ec",
+      "来源": [
+        "PLAN-R6_GPT独立审核包.zip → 历史依据/02_E.2原字段与原报告.md",
+        "PLAN-R6_Opus_GitHub上传包.zip → reviews/PLAN-R6/历史依据/02_E.2原字段与原报告.md",
+        "PLAN-R6_Gemini独立审核包.zip → 历史依据/02_E.2原字段与原报告.md"
+      ]
+    },
+    {
+      "路径": "早期复核/历史补充/00_R4_Gemini补件说明.md",
+      "字节": 1547,
+      "SHA256": "1d74632e4c24f947e3045d29dd92c2a8584835b1f8f520b3ebb589b5e8d168fb",
+      "来源": [
+        "PLAN-R6_GPT独立审核包.zip → 历史补充/00_R4_Gemini补件说明.md",
+        "PLAN-R6_Gemini独立审核包.zip → 历史补充/00_R4_Gemini补件说明.md"
+      ]
+    },
+    {
+      "路径": "早期复核/历史补充/PLAN-R4.md",
+      "字节": 63815,
+      "SHA256": "28cd40382b156614231e32f0b47f3c5d4e88766f68304f2c77a98b3dd4119334",
+      "来源": [
+        "PLAN-R6_GPT独立审核包.zip → 历史补充/PLAN-R4.md",
+        "PLAN-R6_Gemini独立审核包.zip → 历史补充/PLAN-R4.md"
+      ]
+    },
+    {
+      "路径": "早期复核/历史补充/PLAN-R4_to_PLAN-R5.diff",
+      "字节": 55811,
+      "SHA256": "bcaf44cc90aa7798e147c0e1639f168748ae1d1fcae417d2d061a68e6fdf4859",
+      "来源": [
+        "PLAN-R6_GPT独立审核包.zip → 历史补充/PLAN-R4_to_PLAN-R5.diff",
+        "PLAN-R6_Gemini独立审核包.zip → 历史补充/PLAN-R4_to_PLAN-R5.diff"
+      ]
+    },
+    {
+      "路径": "早期复核/历史补充/PLAN-R4_只读核验回执_Gemini_20261203.json",
+      "字节": 2911,
+      "SHA256": "0bb1faa16cb611dda1e883d312d41a908cffdf1ed49b43aa54a83ef1483d4a02",
+      "来源": [
+        "PLAN-R6_GPT独立审核包.zip → 历史补充/PLAN-R4_只读核验回执_Gemini_20261203.json",
+        "PLAN-R6_Gemini独立审核包.zip → 历史补充/PLAN-R4_只读核验回执_Gemini_20261203.json"
+      ],
+      "历史隐去项": {
+        "行": 17,
+        "内容类型": "个人本机路径",
+        "未脱敏原件SHA256": "8b861a49ac2b8f51843ea15388bd515a233f054c3a8f05c39357df10b071febb",
+        "已分发副本SHA256": "0bb1faa16cb611dda1e883d312d41a908cffdf1ed49b43aa54a83ef1483d4a02"
+      }
+    },
+    {
+      "路径": "早期复核/历史补充/PLAN-R4_逐项审查记录_Gemini_20261203.json",
+      "字节": 15554,
+      "SHA256": "7c933c22a6fdb5307b289f960b721be3ef53028586e05f968ef11b17a483e6fb",
+      "来源": [
+        "PLAN-R6_GPT独立审核包.zip → 历史补充/PLAN-R4_逐项审查记录_Gemini_20261203.json",
+        "PLAN-R6_Gemini独立审核包.zip → 历史补充/PLAN-R4_逐项审查记录_Gemini_20261203.json"
+      ]
+    },
+    {
+      "路径": "需求/01_原始需求与防跑偏.md",
+      "字节": 6052,
+      "SHA256": "e3f084195ebbdd53998e3c4d76d81aa744d4d8e838709e5ad769126cf3bdf7bf",
+      "来源": [
+        "PLAN-R6_GPT独立审核包.zip → 需求/01_原始需求与防跑偏.md",
+        "PLAN-R6_Opus_GitHub上传包.zip → reviews/PLAN-R6/需求/01_原始需求与防跑偏.md",
+        "PLAN-R6_Gemini独立审核包.zip → 需求/01_原始需求与防跑偏.md"
+      ]
+    },
+    {
+      "路径": "需求/02_验收与预算原文.md",
+      "字节": 9022,
+      "SHA256": "05b2066c7fbb76983d59d421b7fd361e1160e0d1ba9825300e6f55f6d2af1a49",
+      "来源": [
+        "PLAN-R6_GPT独立审核包.zip → 需求/02_验收与预算原文.md",
+        "PLAN-R6_Opus_GitHub上传包.zip → reviews/PLAN-R6/需求/02_验收与预算原文.md",
+        "PLAN-R6_Gemini独立审核包.zip → 需求/02_验收与预算原文.md"
+      ]
+    },
+    {
+      "路径": "需求/03_本轮用户补充.md",
+      "字节": 565,
+      "SHA256": "b11661916ac0c68c30e93d043e9c8c61b2c1fe4c0c3f5ffd2e8dd6f49137aa62",
+      "来源": [
+        "项目所有者随 R6 三份报告提交的原话，复核自原附件裁定映射 user_supplement.text 及专题摘录"
+      ]
+    }
+  ]
+}
