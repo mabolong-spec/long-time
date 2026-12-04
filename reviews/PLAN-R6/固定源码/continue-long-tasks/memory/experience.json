@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "record_id": "creation-2026-12-01-worker-slot-limit",
+      "issue_key": "worker-capacity-exhausted",
+      "task_kind": "skill-development",
+      "environment": "chatgpt-collaboration",
+      "symptom": "创建一个新的独立执行者时，工具返回 agent thread limit reached。",
+      "evidence": [
+        "2026-12-01 本次制作会话：collaboration.spawn_agent(task_name=resume_summary_project) 返回 collab spawn failed: agent thread limit reached。",
+        "此前 state_helper 已结束，但 order_project、其 clean 执行者和经验辅助执行者仍占用运行名额。"
+      ],
+      "cause": {
+        "status": "supported",
+        "text": "当时执行者名额已用满；依据是派发接口的明确限额错误。此结论不涵盖普通超时或未知提交结果。"
+      },
+      "action": "未把其他正在工作的批次当作失败；等经验辅助执行者发出完成结果后，再次提交同一项尚未被接受的派发请求。",
+      "outcome": "随后一次派发成功，获得 /root/resume_summary_project 的真实执行者标识。",
+      "applicability": "同一 collaboration 运行环境在 Skill 制作或验证中明确返回名额用满，且这次派发没有被接受。等待已有执行者结束后可再尝试；其他任务类型可按接口事实另行核对。",
+      "exclusions": "不能用于调用超时、回执丢失或任务是否已创建未知的情形；这些情况必须先查询真实状态。",
+      "proposal": "作为运行经验复用，不需要新增永久核心规则；不要把一个明确未受理的容量错误泛化为所有失败都可重试。",
+      "validation": {
+        "status": "supported",
+        "evidence": [
+          "本次观察顺序：明确容量拒绝 → 已有执行者完成 → 新派发成功；仅验证这一实例，未验证后台或跨环境行为。"
+        ]
+      },
+      "core_version": "1.0",
+      "tags": [
+        "dispatch",
+        "capacity"
+      ],
+      "corrects": ""
+    }
+  ]
+}

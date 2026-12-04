@@ -1,0 +1,13 @@
+interface:
+  display_name: 长任务持续推进
+  short_description: 让多步骤任务按批次持续推进，保存恢复状态，并积累可验证的经验
+  default_prompt: 使用 $continue-long-tasks 推进这个任务，自动接续批次、保存恢复状态，并记录有证据的问题和改进。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

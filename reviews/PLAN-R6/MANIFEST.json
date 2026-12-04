@@ -1,0 +1,194 @@
+{
+  "round": "EXT-R6-01",
+  "recipient": "Claude Opus",
+  "repository": "mabolong-spec/long-time",
+  "repository_directory": "reviews/PLAN-R6/",
+  "scope": "文件路径相对于本清单。清单列出除 MANIFEST.json 自身之外的全部普通文件；SHA-256 按文件原始字节计算。",
+  "review_target": {
+    "path": "方案/PLAN-R6.md",
+    "sha256": "bf7404411581ac0d40897e7b88d1f2f67140a99307b56f83edcd894891aa76bb"
+  },
+  "file_count_excluding_manifest": 36,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 3,
+      "sha256": "b39decba66e79d9a8ab7a89e6e3c7942c0c92f125e9ece55c45020b877170638"
+    },
+    {
+      "path": "00_START_HERE.md",
+      "bytes": 1212,
+      "sha256": "6197d45fafdb014c3a610ceac97ba559b1a27d8643f03cc4fd49f206a0a03134"
+    },
+    {
+      "path": "01_Opus审核提示词.txt",
+      "bytes": 6647,
+      "sha256": "efaa099e285e54c908b943e587196e8af0ff88d231d8537f84b08958666aa5d9"
+    },
+    {
+      "path": "02_材料索引.md",
+      "bytes": 4442,
+      "sha256": "95cf4f2f86f26f1262a4e50e07ba36f90aa35bc7359f05ed4f0ee9f3fa66a7ae"
+    },
+    {
+      "path": "上一轮/PLAN-R5.md",
+      "bytes": 86487,
+      "sha256": "b35acee49f46accb5a7fc98933295b53797e192b4458d635a39d5337f3f2b183"
+    },
+    {
+      "path": "上一轮/PLAN-R5_to_PLAN-R6.diff",
+      "bytes": 47626,
+      "sha256": "b1189641318ce3b2bd6f2088eaf27b5a7176b34b116554d3cf74b9d56c6df0d7"
+    },
+    {
+      "path": "上一轮/PLAN-R5_三方作者裁定.md",
+      "bytes": 40041,
+      "sha256": "0c562b5bf53786b5dd0c618068c9d68205d1cb3bbcaf4b7007c1adaeee4973b4"
+    },
+    {
+      "path": "上一轮/审核报告/R5_GPT.md",
+      "bytes": 43446,
+      "sha256": "42e0694af450ad3cce047c972a7ad8dc0fd2592ec8599dd7765f856b458cbe83"
+    },
+    {
+      "path": "上一轮/审核报告/R5_Gemini.md",
+      "bytes": 96837,
+      "sha256": "fd4e004f49f8ab6b778ee9ef6c3909a5bc1307444de3138b9982ebf41b7af6b3"
+    },
+    {
+      "path": "上一轮/审核报告/R5_Opus.md",
+      "bytes": 68755,
+      "sha256": "6d27060757258e304459d00208d0fcedb2ac879a93cf46669046b6dd98014c4a"
+    },
+    {
+      "path": "上一轮/文件身份核验.json",
+      "bytes": 4607,
+      "sha256": "beb8bf2bee518f876242bfefa223be9a6b2fbed3b85827f85fd7a7c50ee271bb"
+    },
+    {
+      "path": "上一轮/索引勘误.json",
+      "bytes": 6461,
+      "sha256": "289e73f43cd62b96926ff78ee00bf5f69052fd06dd6d9c3684a8ae17113f221d"
+    },
+    {
+      "path": "上一轮/逐项处置与验证映射.json",
+      "bytes": 4191,
+      "sha256": "9502d8e31466f0a6761999f3c125e2be15808700e5c70e68c6e7480571d6e508"
+    },
+    {
+      "path": "历史依据/01_历史证据定位.md",
+      "bytes": 9232,
+      "sha256": "7cfa20be2f7dff0a395cb19a2cab25e471995114c201602ac75382cb73d0bbf5"
+    },
+    {
+      "path": "历史依据/02_E.2原字段与原报告.md",
+      "bytes": 8290,
+      "sha256": "2b1e92bb37df2d95726a5d09de2af196188ef2737e9bb38593f55f23579204ec"
+    },
+    {
+      "path": "固定源码/advance-with-evidence/SKILL.md",
+      "bytes": 23210,
+      "sha256": "52a6ea248887a2e3f5ab925bf97208aa025c0900f070746073fcb38eec99a573"
+    },
+    {
+      "path": "固定源码/advance-with-evidence/agents/openai.yaml",
+      "bytes": 490,
+      "sha256": "f8fdbeafa5a3de8dba920fb62749f941dec57723c8a16f9085d416e46d6e7e22"
+    },
+    {
+      "path": "固定源码/advance-with-evidence/assets/icon.svg",
+      "bytes": 667,
+      "sha256": "9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91"
+    },
+    {
+      "path": "固定源码/advance-with-evidence/references/codex-compatibility.md",
+      "bytes": 3418,
+      "sha256": "4db7539d0e935744b41cfa67ebe508eeca84f36864166bc67b0b37f02fb67ee0"
+    },
+    {
+      "path": "固定源码/advance-with-evidence/references/codex-openai.yaml",
+      "bytes": 452,
+      "sha256": "4bc878ddfef8670400ce0908677615529960dd7d5f5e766c334fa4b1c3c4d5e5"
+    },
+    {
+      "path": "固定源码/advance-with-evidence/references/cross-domain.md",
+      "bytes": 6572,
+      "sha256": "e66e4f7219d8b9a4bf18795298bcf092f77c15d3eb95b97e88342179e0656dd1"
+    },
+    {
+      "path": "固定源码/advance-with-evidence/references/examples.md",
+      "bytes": 12345,
+      "sha256": "98572b3fc0c274f0e3db1f5b14013b4e26175735fdf0f2f59e4cbf74cf55ad1a"
+    },
+    {
+      "path": "固定源码/advance-with-evidence/references/goal-execution.md",
+      "bytes": 11827,
+      "sha256": "324ace9f4274a1da4c0dc68826d190eb810813edabce35045a7a75b9f20bb766"
+    },
+    {
+      "path": "固定源码/advance-with-evidence/references/method-catalog.md",
+      "bytes": 7925,
+      "sha256": "b7a11d964fc56900bc087239b08224a0029afc44f8af01b2aea32d4c96056fb5"
+    },
+    {
+      "path": "固定源码/continue-long-tasks/SKILL.md",
+      "bytes": 8786,
+      "sha256": "d3a050c1d8bad0fed67dae455136a7876edf91afabf64e0c13b380709b10455f"
+    },
+    {
+      "path": "固定源码/continue-long-tasks/agents/openai.yaml",
+      "bytes": 464,
+      "sha256": "df2707aaec92989b9df2fe732939c175848746f4613f269f55f154930ea36b94"
+    },
+    {
+      "path": "固定源码/continue-long-tasks/assets/icon.svg",
+      "bytes": 2922,
+      "sha256": "fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4"
+    },
+    {
+      "path": "固定源码/continue-long-tasks/memory/experience.json",
+      "bytes": 2089,
+      "sha256": "20d4b0f1173e411e5a3d1ccaa77461870a26d38a336a51820cbd632a9353097a"
+    },
+    {
+      "path": "固定源码/continue-long-tasks/references/learning.md",
+      "bytes": 6175,
+      "sha256": "828ad3c104739c0c99723aa5b367fc3bc465fcdf881483b660bebe553bc645ab"
+    },
+    {
+      "path": "固定源码/continue-long-tasks/references/operation.md",
+      "bytes": 6821,
+      "sha256": "baed029574ee117565c911abaa29367bdbac65948ad48bb16c120e4c52e8012c"
+    },
+    {
+      "path": "固定源码/continue-long-tasks/scripts/experience.py",
+      "bytes": 13085,
+      "sha256": "790919f4f1be1718b13567dd32c4ceada3f495c0667830733d548f45b80bf974"
+    },
+    {
+      "path": "固定源码/continue-long-tasks/scripts/task_state.py",
+      "bytes": 19231,
+      "sha256": "4df596e54c1f1ba3291547f757a9c2528cf57242e8cc4d6610490bfa5c6692e2"
+    },
+    {
+      "path": "方案/PLAN-R6.md",
+      "bytes": 96787,
+      "sha256": "bf7404411581ac0d40897e7b88d1f2f67140a99307b56f83edcd894891aa76bb"
+    },
+    {
+      "path": "需求/01_原始需求与防跑偏.md",
+      "bytes": 6052,
+      "sha256": "e3f084195ebbdd53998e3c4d76d81aa744d4d8e838709e5ad769126cf3bdf7bf"
+    },
+    {
+      "path": "需求/02_验收与预算原文.md",
+      "bytes": 9022,
+      "sha256": "05b2066c7fbb76983d59d421b7fd361e1160e0d1ba9825300e6f55f6d2af1a49"
+    }
+  ]
+}
