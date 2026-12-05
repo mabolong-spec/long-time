@@ -1,0 +1,390 @@
+{
+  "用途": "供对照上一轮各渠道实际发送内容。历史入口和提示词仅作为审稿史料。成员的“本包路径”表示可从该路径取回原始字节。按 SHA 查“历史小文件”可取回旧入口、清单和仓库配置。每份均采用原始 UTF-8 和原换行。原 ZIP 容器指纹来自送审实物，并非本 JSON 文件指纹。",
+  "R6_Opus固定提交": "615fd25a32552a3a4088bfa7e9535751bde362ba",
+  "渠道": {
+    "GPT": {
+      "文件名": "PLAN-R6_GPT独立审核包.zip",
+      "原ZIP_SHA256": "bfdcdea68dce78d94c295adc13a62c5a6de5457b564d2528830a686194a5179a",
+      "成员": {
+        "00_START_HERE.md": {
+          "历史小文件内容SHA256": "9226793402e66b778067708bb3d88dad7accfd5dd5dd9f922d1e24ea654109d8"
+        },
+        "01_本渠道审核提示词.txt": {
+          "历史小文件内容SHA256": "938b486f0da61bee840f7d4dcfe2fce2736466b469cba6ec2fbd764940469927"
+        },
+        "02_材料索引.md": {
+          "历史小文件内容SHA256": "3c9556d832837028c90365ffc0e866f7732c2302bc95ba656b52c91147acdf95"
+        },
+        "上一轮/PLAN-R5.md": {
+          "本包路径": "早期复核/R5/PLAN-R5.md"
+        },
+        "上一轮/PLAN-R5_to_PLAN-R6.diff": {
+          "本包路径": "早期复核/R5/PLAN-R5_to_PLAN-R6.diff"
+        },
+        "上一轮/PLAN-R5_三方作者裁定.md": {
+          "本包路径": "早期复核/R5/PLAN-R5_三方作者裁定.md"
+        },
+        "上一轮/审核报告/R5_GPT.md": {
+          "本包路径": "早期复核/R5/审核报告/R5_GPT.md"
+        },
+        "上一轮/审核报告/R5_Gemini.md": {
+          "本包路径": "早期复核/R5/审核报告/R5_Gemini.md"
+        },
+        "上一轮/审核报告/R5_Opus.md": {
+          "本包路径": "早期复核/R5/审核报告/R5_Opus.md"
+        },
+        "上一轮/文件身份核验.json": {
+          "本包路径": "早期复核/R5/文件身份核验.json"
+        },
+        "上一轮/索引勘误.json": {
+          "本包路径": "早期复核/R5/索引勘误.json"
+        },
+        "上一轮/逐项处置与验证映射.json": {
+          "本包路径": "早期复核/R5/逐项处置与验证映射.json"
+        },
+        "历史依据/01_历史证据定位.md": {
+          "本包路径": "早期复核/历史依据/01_历史证据定位.md"
+        },
+        "历史依据/02_E.2原字段与原报告.md": {
+          "本包路径": "早期复核/历史依据/02_E.2原字段与原报告.md"
+        },
+        "固定源码/advance-with-evidence/SKILL.md": {
+          "本包路径": "固定源码/advance-with-evidence/SKILL.md"
+        },
+        "固定源码/advance-with-evidence/agents/openai.yaml": {
+          "本包路径": "固定源码/advance-with-evidence/agents/openai.yaml"
+        },
+        "固定源码/advance-with-evidence/assets/icon.svg": {
+          "本包路径": "固定源码/advance-with-evidence/assets/icon.svg"
+        },
+        "固定源码/advance-with-evidence/references/codex-compatibility.md": {
+          "本包路径": "固定源码/advance-with-evidence/references/codex-compatibility.md"
+        },
+        "固定源码/advance-with-evidence/references/codex-openai.yaml": {
+          "本包路径": "固定源码/advance-with-evidence/references/codex-openai.yaml"
+        },
+        "固定源码/advance-with-evidence/references/cross-domain.md": {
+          "本包路径": "固定源码/advance-with-evidence/references/cross-domain.md"
+        },
+        "固定源码/advance-with-evidence/references/examples.md": {
+          "本包路径": "固定源码/advance-with-evidence/references/examples.md"
+        },
+        "固定源码/advance-with-evidence/references/goal-execution.md": {
+          "本包路径": "固定源码/advance-with-evidence/references/goal-execution.md"
+        },
+        "固定源码/advance-with-evidence/references/method-catalog.md": {
+          "本包路径": "固定源码/advance-with-evidence/references/method-catalog.md"
+        },
+        "固定源码/continue-long-tasks/SKILL.md": {
+          "本包路径": "固定源码/continue-long-tasks/SKILL.md"
+        },
+        "固定源码/continue-long-tasks/agents/openai.yaml": {
+          "本包路径": "固定源码/continue-long-tasks/agents/openai.yaml"
+        },
+        "固定源码/continue-long-tasks/assets/icon.svg": {
+          "本包路径": "固定源码/continue-long-tasks/assets/icon.svg"
+        },
+        "固定源码/continue-long-tasks/memory/experience.json": {
+          "本包路径": "固定源码/continue-long-tasks/memory/experience.json"
+        },
+        "固定源码/continue-long-tasks/references/learning.md": {
+          "本包路径": "固定源码/continue-long-tasks/references/learning.md"
+        },
+        "固定源码/continue-long-tasks/references/operation.md": {
+          "本包路径": "固定源码/continue-long-tasks/references/operation.md"
+        },
+        "固定源码/continue-long-tasks/scripts/experience.py": {
+          "本包路径": "固定源码/continue-long-tasks/scripts/experience.py"
+        },
+        "固定源码/continue-long-tasks/scripts/task_state.py": {
+          "本包路径": "固定源码/continue-long-tasks/scripts/task_state.py"
+        },
+        "方案/PLAN-R6.md": {
+          "本包路径": "上一轮/PLAN-R6.md"
+        },
+        "需求/01_原始需求与防跑偏.md": {
+          "本包路径": "需求/01_原始需求与防跑偏.md"
+        },
+        "需求/02_验收与预算原文.md": {
+          "本包路径": "需求/02_验收与预算原文.md"
+        },
+        "历史补充/00_R4_Gemini补件说明.md": {
+          "本包路径": "早期复核/历史补充/00_R4_Gemini补件说明.md"
+        },
+        "历史补充/PLAN-R4_只读核验回执_Gemini_20261203.json": {
+          "本包路径": "早期复核/历史补充/PLAN-R4_只读核验回执_Gemini_20261203.json"
+        },
+        "历史补充/PLAN-R4_逐项审查记录_Gemini_20261203.json": {
+          "本包路径": "早期复核/历史补充/PLAN-R4_逐项审查记录_Gemini_20261203.json"
+        },
+        "历史补充/PLAN-R4.md": {
+          "本包路径": "早期复核/历史补充/PLAN-R4.md"
+        },
+        "历史补充/PLAN-R4_to_PLAN-R5.diff": {
+          "本包路径": "早期复核/历史补充/PLAN-R4_to_PLAN-R5.diff"
+        },
+        "MANIFEST.json": {
+          "历史小文件内容SHA256": "c3eb8b971a54af1f1014437bcd8527c50c182e6920447245c8d3647d8bbd9511"
+        }
+      }
+    },
+    "Opus": {
+      "文件名": "PLAN-R6_Opus_GitHub上传包.zip",
+      "原ZIP_SHA256": "48217f14f7e459a35abf2ef43895094d0d3531f23c67f6752820614ff02faf14",
+      "成员": {
+        "reviews/PLAN-R6/.gitattributes": {
+          "历史小文件内容SHA256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+        },
+        "reviews/PLAN-R6/.gitignore": {
+          "历史小文件内容SHA256": "b39decba66e79d9a8ab7a89e6e3c7942c0c92f125e9ece55c45020b877170638"
+        },
+        "reviews/PLAN-R6/00_START_HERE.md": {
+          "历史小文件内容SHA256": "6197d45fafdb014c3a610ceac97ba559b1a27d8643f03cc4fd49f206a0a03134"
+        },
+        "reviews/PLAN-R6/01_Opus审核提示词.txt": {
+          "历史小文件内容SHA256": "efaa099e285e54c908b943e587196e8af0ff88d231d8537f84b08958666aa5d9"
+        },
+        "reviews/PLAN-R6/02_材料索引.md": {
+          "历史小文件内容SHA256": "95cf4f2f86f26f1262a4e50e07ba36f90aa35bc7359f05ed4f0ee9f3fa66a7ae"
+        },
+        "reviews/PLAN-R6/MANIFEST.json": {
+          "历史小文件内容SHA256": "7ae7865139d17de48154db5dfa44d589802a9adf95999640cda796bc42929903"
+        },
+        "reviews/PLAN-R6/上一轮/PLAN-R5.md": {
+          "本包路径": "早期复核/R5/PLAN-R5.md"
+        },
+        "reviews/PLAN-R6/上一轮/PLAN-R5_to_PLAN-R6.diff": {
+          "本包路径": "早期复核/R5/PLAN-R5_to_PLAN-R6.diff"
+        },
+        "reviews/PLAN-R6/上一轮/PLAN-R5_三方作者裁定.md": {
+          "本包路径": "早期复核/R5/PLAN-R5_三方作者裁定.md"
+        },
+        "reviews/PLAN-R6/上一轮/审核报告/R5_GPT.md": {
+          "本包路径": "早期复核/R5/审核报告/R5_GPT.md"
+        },
+        "reviews/PLAN-R6/上一轮/审核报告/R5_Gemini.md": {
+          "本包路径": "早期复核/R5/审核报告/R5_Gemini.md"
+        },
+        "reviews/PLAN-R6/上一轮/审核报告/R5_Opus.md": {
+          "本包路径": "早期复核/R5/审核报告/R5_Opus.md"
+        },
+        "reviews/PLAN-R6/上一轮/文件身份核验.json": {
+          "本包路径": "早期复核/R5/文件身份核验.json"
+        },
+        "reviews/PLAN-R6/上一轮/索引勘误.json": {
+          "本包路径": "早期复核/R5/索引勘误.json"
+        },
+        "reviews/PLAN-R6/上一轮/逐项处置与验证映射.json": {
+          "本包路径": "早期复核/R5/逐项处置与验证映射.json"
+        },
+        "reviews/PLAN-R6/历史依据/01_历史证据定位.md": {
+          "本包路径": "早期复核/历史依据/01_历史证据定位.md"
+        },
+        "reviews/PLAN-R6/历史依据/02_E.2原字段与原报告.md": {
+          "本包路径": "早期复核/历史依据/02_E.2原字段与原报告.md"
+        },
+        "reviews/PLAN-R6/固定源码/advance-with-evidence/SKILL.md": {
+          "本包路径": "固定源码/advance-with-evidence/SKILL.md"
+        },
+        "reviews/PLAN-R6/固定源码/advance-with-evidence/agents/openai.yaml": {
+          "本包路径": "固定源码/advance-with-evidence/agents/openai.yaml"
+        },
+        "reviews/PLAN-R6/固定源码/advance-with-evidence/assets/icon.svg": {
+          "本包路径": "固定源码/advance-with-evidence/assets/icon.svg"
+        },
+        "reviews/PLAN-R6/固定源码/advance-with-evidence/references/codex-compatibility.md": {
+          "本包路径": "固定源码/advance-with-evidence/references/codex-compatibility.md"
+        },
+        "reviews/PLAN-R6/固定源码/advance-with-evidence/references/codex-openai.yaml": {
+          "本包路径": "固定源码/advance-with-evidence/references/codex-openai.yaml"
+        },
+        "reviews/PLAN-R6/固定源码/advance-with-evidence/references/cross-domain.md": {
+          "本包路径": "固定源码/advance-with-evidence/references/cross-domain.md"
+        },
+        "reviews/PLAN-R6/固定源码/advance-with-evidence/references/examples.md": {
+          "本包路径": "固定源码/advance-with-evidence/references/examples.md"
+        },
+        "reviews/PLAN-R6/固定源码/advance-with-evidence/references/goal-execution.md": {
+          "本包路径": "固定源码/advance-with-evidence/references/goal-execution.md"
+        },
+        "reviews/PLAN-R6/固定源码/advance-with-evidence/references/method-catalog.md": {
+          "本包路径": "固定源码/advance-with-evidence/references/method-catalog.md"
+        },
+        "reviews/PLAN-R6/固定源码/continue-long-tasks/SKILL.md": {
+          "本包路径": "固定源码/continue-long-tasks/SKILL.md"
+        },
+        "reviews/PLAN-R6/固定源码/continue-long-tasks/agents/openai.yaml": {
+          "本包路径": "固定源码/continue-long-tasks/agents/openai.yaml"
+        },
+        "reviews/PLAN-R6/固定源码/continue-long-tasks/assets/icon.svg": {
+          "本包路径": "固定源码/continue-long-tasks/assets/icon.svg"
+        },
+        "reviews/PLAN-R6/固定源码/continue-long-tasks/memory/experience.json": {
+          "本包路径": "固定源码/continue-long-tasks/memory/experience.json"
+        },
+        "reviews/PLAN-R6/固定源码/continue-long-tasks/references/learning.md": {
+          "本包路径": "固定源码/continue-long-tasks/references/learning.md"
+        },
+        "reviews/PLAN-R6/固定源码/continue-long-tasks/references/operation.md": {
+          "本包路径": "固定源码/continue-long-tasks/references/operation.md"
+        },
+        "reviews/PLAN-R6/固定源码/continue-long-tasks/scripts/experience.py": {
+          "本包路径": "固定源码/continue-long-tasks/scripts/experience.py"
+        },
+        "reviews/PLAN-R6/固定源码/continue-long-tasks/scripts/task_state.py": {
+          "本包路径": "固定源码/continue-long-tasks/scripts/task_state.py"
+        },
+        "reviews/PLAN-R6/方案/PLAN-R6.md": {
+          "本包路径": "上一轮/PLAN-R6.md"
+        },
+        "reviews/PLAN-R6/需求/01_原始需求与防跑偏.md": {
+          "本包路径": "需求/01_原始需求与防跑偏.md"
+        },
+        "reviews/PLAN-R6/需求/02_验收与预算原文.md": {
+          "本包路径": "需求/02_验收与预算原文.md"
+        }
+      }
+    },
+    "Gemini": {
+      "文件名": "PLAN-R6_Gemini独立审核包.zip",
+      "原ZIP_SHA256": "bbd9252069f5c2855c9ee3c18e8ee223727e1033a397803f8c043088e8b99b9e",
+      "成员": {
+        "00_START_HERE.md": {
+          "历史小文件内容SHA256": "96048b7ba9d4467cede149c80dc15b9738b641f6035098877c530ccb42c7d694"
+        },
+        "01_本渠道审核提示词.txt": {
+          "历史小文件内容SHA256": "8067c04d4bf797913e7a50ce32a51106766da01b7da4ce73586c14ac15decbe6"
+        },
+        "02_材料索引.md": {
+          "历史小文件内容SHA256": "3c9556d832837028c90365ffc0e866f7732c2302bc95ba656b52c91147acdf95"
+        },
+        "上一轮/PLAN-R5.md": {
+          "本包路径": "早期复核/R5/PLAN-R5.md"
+        },
+        "上一轮/PLAN-R5_to_PLAN-R6.diff": {
+          "本包路径": "早期复核/R5/PLAN-R5_to_PLAN-R6.diff"
+        },
+        "上一轮/PLAN-R5_三方作者裁定.md": {
+          "本包路径": "早期复核/R5/PLAN-R5_三方作者裁定.md"
+        },
+        "上一轮/审核报告/R5_GPT.md": {
+          "本包路径": "早期复核/R5/审核报告/R5_GPT.md"
+        },
+        "上一轮/审核报告/R5_Gemini.md": {
+          "本包路径": "早期复核/R5/审核报告/R5_Gemini.md"
+        },
+        "上一轮/审核报告/R5_Opus.md": {
+          "本包路径": "早期复核/R5/审核报告/R5_Opus.md"
+        },
+        "上一轮/文件身份核验.json": {
+          "本包路径": "早期复核/R5/文件身份核验.json"
+        },
+        "上一轮/索引勘误.json": {
+          "本包路径": "早期复核/R5/索引勘误.json"
+        },
+        "上一轮/逐项处置与验证映射.json": {
+          "本包路径": "早期复核/R5/逐项处置与验证映射.json"
+        },
+        "历史依据/01_历史证据定位.md": {
+          "本包路径": "早期复核/历史依据/01_历史证据定位.md"
+        },
+        "历史依据/02_E.2原字段与原报告.md": {
+          "本包路径": "早期复核/历史依据/02_E.2原字段与原报告.md"
+        },
+        "固定源码/advance-with-evidence/SKILL.md": {
+          "本包路径": "固定源码/advance-with-evidence/SKILL.md"
+        },
+        "固定源码/advance-with-evidence/agents/openai.yaml": {
+          "本包路径": "固定源码/advance-with-evidence/agents/openai.yaml"
+        },
+        "固定源码/advance-with-evidence/assets/icon.svg": {
+          "本包路径": "固定源码/advance-with-evidence/assets/icon.svg"
+        },
+        "固定源码/advance-with-evidence/references/codex-compatibility.md": {
+          "本包路径": "固定源码/advance-with-evidence/references/codex-compatibility.md"
+        },
+        "固定源码/advance-with-evidence/references/codex-openai.yaml": {
+          "本包路径": "固定源码/advance-with-evidence/references/codex-openai.yaml"
+        },
+        "固定源码/advance-with-evidence/references/cross-domain.md": {
+          "本包路径": "固定源码/advance-with-evidence/references/cross-domain.md"
+        },
+        "固定源码/advance-with-evidence/references/examples.md": {
+          "本包路径": "固定源码/advance-with-evidence/references/examples.md"
+        },
+        "固定源码/advance-with-evidence/references/goal-execution.md": {
+          "本包路径": "固定源码/advance-with-evidence/references/goal-execution.md"
+        },
+        "固定源码/advance-with-evidence/references/method-catalog.md": {
+          "本包路径": "固定源码/advance-with-evidence/references/method-catalog.md"
+        },
+        "固定源码/continue-long-tasks/SKILL.md": {
+          "本包路径": "固定源码/continue-long-tasks/SKILL.md"
+        },
+        "固定源码/continue-long-tasks/agents/openai.yaml": {
+          "本包路径": "固定源码/continue-long-tasks/agents/openai.yaml"
+        },
+        "固定源码/continue-long-tasks/assets/icon.svg": {
+          "本包路径": "固定源码/continue-long-tasks/assets/icon.svg"
+        },
+        "固定源码/continue-long-tasks/memory/experience.json": {
+          "本包路径": "固定源码/continue-long-tasks/memory/experience.json"
+        },
+        "固定源码/continue-long-tasks/references/learning.md": {
+          "本包路径": "固定源码/continue-long-tasks/references/learning.md"
+        },
+        "固定源码/continue-long-tasks/references/operation.md": {
+          "本包路径": "固定源码/continue-long-tasks/references/operation.md"
+        },
+        "固定源码/continue-long-tasks/scripts/experience.py": {
+          "本包路径": "固定源码/continue-long-tasks/scripts/experience.py"
+        },
+        "固定源码/continue-long-tasks/scripts/task_state.py": {
+          "本包路径": "固定源码/continue-long-tasks/scripts/task_state.py"
+        },
+        "方案/PLAN-R6.md": {
+          "本包路径": "上一轮/PLAN-R6.md"
+        },
+        "需求/01_原始需求与防跑偏.md": {
+          "本包路径": "需求/01_原始需求与防跑偏.md"
+        },
+        "需求/02_验收与预算原文.md": {
+          "本包路径": "需求/02_验收与预算原文.md"
+        },
+        "历史补充/00_R4_Gemini补件说明.md": {
+          "本包路径": "早期复核/历史补充/00_R4_Gemini补件说明.md"
+        },
+        "历史补充/PLAN-R4_只读核验回执_Gemini_20261203.json": {
+          "本包路径": "早期复核/历史补充/PLAN-R4_只读核验回执_Gemini_20261203.json"
+        },
+        "历史补充/PLAN-R4_逐项审查记录_Gemini_20261203.json": {
+          "本包路径": "早期复核/历史补充/PLAN-R4_逐项审查记录_Gemini_20261203.json"
+        },
+        "历史补充/PLAN-R4.md": {
+          "本包路径": "早期复核/历史补充/PLAN-R4.md"
+        },
+        "历史补充/PLAN-R4_to_PLAN-R5.diff": {
+          "本包路径": "早期复核/历史补充/PLAN-R4_to_PLAN-R5.diff"
+        },
+        "MANIFEST.json": {
+          "历史小文件内容SHA256": "755fa9a59f6b84035378104b1871d2c344c0fd12626449ab91821b8f6d672475"
+        }
+      }
+    }
+  },
+  "历史小文件": {
+    "9226793402e66b778067708bb3d88dad7accfd5dd5dd9f922d1e24ea654109d8": "# PLAN-R6 · GPT 独立审核入口\n\n请打开 [本渠道完整审核提示词](01_本渠道审核提示词.txt)，按 [材料索引](02_材料索引.md) 阅读。先从需求、[R6 全稿](方案/PLAN-R6.md) 和固定源码形成判断，再核对 R5 原稿、三份旧报告、作者处置、差异和历史依据。本次交付一份独立的中文 Markdown 审核报告。\n\n附件名为 `PLAN-R6_GPT独立审核包.zip`。[MANIFEST.json](MANIFEST.json) 记录除清单自身外的全部文件。正式审核对象为 591 行、96,787 字节的 PLAN-R6 全稿，SHA-256 为 `bf7404411581ac0d40897e7b88d1f2f67140a99307b56f83edcd894891aa76bb`。\n\nR6 的 31 份核心材料与 Opus 仓库送审版按字节一致，固定提交为 `615fd25a32552a3a4088bfa7e9535751bde362ba`。额外提供的 R4 原稿、差异及 Gemini 过程件帮助离线复核。若平台限制 ZIP 读取，可使用同渠道的单文件 TXT 全文副本。[固定提交中的核心材料](https://github.com/mabolong-spec/long-time/tree/615fd25a32552a3a4088bfa7e9535751bde362ba/reviews/PLAN-R6)\n",
+    "938b486f0da61bee840f7d4dcfe2fce2736466b469cba6ec2fbd764940469927": "GPT 独立设计审核委托 · PLAN-R6 · EXT-R6-01\n\n请担任独立审查人。我要判断这份长任务持续推进设计哪些部分可以进入实施，哪些还需修改，有没有更简单、更可靠的方案。审核对象是「方案/PLAN-R6.md」的 §0—15。冻结正文共 591 行、96,787 字节，SHA-256 为 bf7404411581ac0d40897e7b88d1f2f67140a99307b56f83edcd894891aa76bb。正式 Skill 为 1.0，任务和经验格式为 v1，R6 是设计稿。\n\n一、确认材料和读取范围\n\n从「00_START_HERE.md」进入，参照「02_材料索引.md」阅读。具备文件工具时，请逐条核对「MANIFEST.json」列出的路径、字节数和 SHA-256，再核对多余或遗漏的成员。在报告开头记录实际模型、日期、附件名、所读版本、阅读范围和核验结果。若只能看提取后的文本，请写明实际读到的范围及其对判断的影响；不能用清单上印的摘要充当自己的计算结果。必要时可从 GitHub 固定提交 615fd25a32552a3a4088bfa7e9535751bde362ba 的 reviews/PLAN-R6/ 取同版材料。在报告里区分随包阅读与实际访问了仓库。\nhttps://github.com/mabolong-spec/long-time/tree/615fd25a32552a3a4088bfa7e9535751bde362ba/reviews/PLAN-R6\n\n二、独立阅读顺序\n\n1. 先读「需求/」两份文件和 R6 全稿，对照 R1–R10、A01–A18、四类任务及预算要求。再核对「固定源码/」中两个 Skill 的实际入口、脚本、数据和说明；图片可按身份核对。先写下自己的初判，包括设计能解决什么、在哪些条件下失效、是否有更优路线。\n2. 然后阅读「上一轮/」里的 R5、GPT／Opus／Gemini 三份 R5 主报告、作者裁定、逐项映射、差异及勘误。对照回看 R6 实际条款，说明上轮材料让你修正了哪项初判及其依据。R6 正文本身含作者的历史回顾。请在本次新会话独立审阅，以自己的论证形成 R6 结论。\n3. 按争点回读「历史依据/」和「历史补充/」。R4 Gemini 两份 JSON 是旧轮补件。R5 Opus 在报告末表列出的十件过程附件，当前材料只提供有关记载。评价相关结论时区分能直接复核的主张、审查者自述及仍缺的实证。\n\n三、必须回答的审查问题\n\n1. 原始需求与实施边界。R1–R10 与 A01–A18 在 R6 中各由哪条规则、哪个可观测结果承接？可合并列出已覆盖项，对遗漏、间接覆盖及冲突给出精确位置。对照四个验收领域，检查从接收目标、拆分、执行、用户中途修改和阶段验收，到最终交付、恢复、经验入库的全过程。普通任务是否有更短路径？长期任务能否识别「动作在继续，目标已偏移」，纠正后能否凭证据销项？已有路线和取舍仍应接受质疑。\n2. 上轮意见是否真的闭合。逐项覆盖 R5-GPT-001 至 004、R5-OPU-001 至 005、R5-GEM-001 至 005，共 14 项，不因主题重叠而省略任何编号。每项列出原始问题、R6 回应位置、你判断的成立条件或剩余缺口、能区分两者的情景、是否需要修改。可采用「已处理、部分处理、仍成立、原意见不成立、证据不足」等判定。另核对三份主报告中的未编号意见、限定、备选路线、测试与勘误，包括 GPT E.2 的索引和所指原文、Gemini 的材料身份及差异统计。区分定位或统计错误与能改变技术结论的错误。作者表或差异表遗漏的意见也应列出。\n3. 用相反方向的例子检验关键规则。分别检查宿主能看见与看不见控制事件、保有与丢失本地凭据、外部系统有与没有持久查询或去重证据时的处理。取一个恢复期间错过停止或撤回的例子，再取一个相互独立且仍有授权的工作例子，推出具体可继续和须停下的动作。另取一个执行中才确定第二次外部效果的例子，追踪首次提交、回执丢失、恢复和远端证据过期。说明每一步中谁拥有事实、哪一步可以重试、是否可能重复计费或误停。也请检验没有独立唤醒能力的宿主、并存宿主与历史入口、同一稳定入口上的旧写者、锁对象被替换及正常释放等边界，明确哪些结论取决于具体平台。\n4. 比较成本与替代。用至少一个正常例子和一个边界例子核实预算、重试、工作拆合和同一次产物返工的计量；检查更名、轻量复核和真正新开一次尝试会产生怎样的结果。核查普通文件编辑的范围、云端或外部副作用、脱敏后否定或限制条件的保留、重要自主选择的披露及用户实质变更的处理。若存在更简单、可验证或更贴合 1.0 的方案，说明替代掉哪个步骤、代价、适用条件与放弃了什么。同行为的多个表述若可合并，请直接指出。\n5. 验收与实施决策。找出只有原则、缺少预期观察结果的测试，以及缺少直接测试的条件，例如空经验库初始化、从版本化原文恢复被遗漏限制、同次返工与轻量核对、任务改名后预算连续性。检查哪些测试可在实现时验证，哪些需要真实宿主或远端证据；给出最小的决定性补测。区分能着手实施的部分、实施前必须明确的契约，以及需要实测后才能启用的能力。最后给出你的总体结论和最先需要处理的事项。\n\n四、报告和交付\n\n请直接交付完整中文 Markdown 审核报告。支持生成文件时，同时提供可下载的《PLAN-R6_独立审核报告_GPT_YYYYMMDD.md》，日期填实际审核日；仅支持聊天时，直接输出完整正文。若使用了单独的复算表或过程文件支撑结论，一并交付，或将关键原始结果列入报告附录。\n\n报告写清总体裁定、实际材料与能力边界、重要发现、14 项逐项复核、未编号意见及勘误、替代路线和验证优先级。逐项表建议列“R5 编号、R6 位置、你的判定、最小反例或正常对照、后果、修改或保留理由、验收办法”。新发现从 R6-GPT-001 起编号。最后用通俗中文说明能否进入哪一步、最值得先处理什么。没有新增重大问题也请按证据如实写。\n\n这是只读设计审核。可以读取材料、计算哈希、复算文本差异，并在必要时查一手资料。请将建议的产品测试写明为待验证情景。实施、安装、试迁移、读写真实任务或经验库、触发外部业务动作、改仓库和对外发送均超出此次审核范围。\n",
+    "3c9556d832837028c90365ffc0e866f7732c2302bc95ba656b52c91147acdf95": "# PLAN-R6 审核材料索引\n\n下列路径都从本目录起算。开头两组用来形成初判；上轮报告、作者答复和历史对照用于逐项复核。\n\n## 需求与验收依据\n\n- [01_原始需求与防跑偏](需求/01_原始需求与防跑偏.md)\n- [02_验收与预算原文](需求/02_验收与预算原文.md)\n\n## 当前方案与 1.0 基线\n\n[PLAN-R6 全稿](方案/PLAN-R6.md) 是本次裁定对象。§0—11 说明流程、职责和验收，§12—14 保存此前各轮修订记录，§15 对应 R5 外审后的改动。请结合前文条款检查 §15 中每项修订能否成立。\n\n| 固定源码 | 审核用途 |\n|---|---|\n| [advance-with-evidence 主文件](固定源码/advance-with-evidence/SKILL.md) · [方法目录](固定源码/advance-with-evidence/references/method-catalog.md) | 检查目标澄清、方法选择、证据与调整路线的已有能力；同目录保留此 Skill 的 9 个文件。 |\n| [continue-long-tasks 主文件](固定源码/continue-long-tasks/SKILL.md) · [运行说明](固定源码/continue-long-tasks/references/operation.md) · [经验说明](固定源码/continue-long-tasks/references/learning.md) | 对照当前 1.0 工作流、任务恢复和经验使用。此 Skill 的 8 个文件均随包。 |\n| [任务状态脚本](固定源码/continue-long-tasks/scripts/task_state.py) · [经验脚本](固定源码/continue-long-tasks/scripts/experience.py) · [固定经验快照](固定源码/continue-long-tasks/memory/experience.json) | 查命令入口、v1 实际字段与固定样本。真实宿主、远端语义和用户当前数据须以各自的实证判断。 |\n\n## 上一轮的主张与作者答复\n\n| 材料 | 在哪里查什么 |\n|---|---|\n| [冻结 R5 全稿](上一轮/PLAN-R5.md) · [R5→R6 完整差异](上一轮/PLAN-R5_to_PLAN-R6.diff) | 确认提意见时所见的原条款；差异的 18 个修改区块可双向还原两份正文。 |\n| [GPT 审核报告](上一轮/审核报告/R5_GPT.md) | C 节四项意见，E.2 定位旧 Opus 索引错误；D、F、G 节还包含未编号意见。 |\n| [Claude Opus 审核报告](上一轮/审核报告/R5_Opus.md) | C 节五项意见及其依据；原报告末表列有十件过程材料。上轮裁定时仅取得主报告，这十件过程材料未随本包收录。 |\n| [Gemini 审核报告](上一轮/审核报告/R5_Gemini.md) | C 节五项意见；A.2 的渠道清单摘要、E 节的变更量可与核验记录交叉核对。 |\n| [三方作者裁定](上一轮/PLAN-R5_三方作者裁定.md) · [逐项处置与验证映射](上一轮/逐项处置与验证映射.json) | 14 个编号、各家未编号建议、跨渠道分歧、解决办法及其在 R6 的落点。 |\n| [E.2 索引勘误](上一轮/索引勘误.json) · [作者文件身份核验](上一轮/文件身份核验.json) | 三处错指、一处直接出处补充；旧渠道包、主报告和统一差异的原始指纹与计数。两份 JSON 中的历史路径均按各自原包记载。 |\n\n## 旧轮原文与固定提交\n\n- [01_历史证据定位](历史依据/01_历史证据定位.md)\n- [02_E.2原字段与原报告](历史依据/02_E.2原字段与原报告.md)\n\n沿用 R5 当次 Git 提交的目录可回查其余历史资料，共 404 个文件。本次若使用 ZIP，请写明所读附件名及实际核验结果。[R5 固定提交目录](https://github.com/mabolong-spec/long-time/tree/09c9b4a818f5d02f0fa4eca309c68509f4b546ec/reviews/PLAN-R5)\n\n## 两处公开副本处理\n\nR6、R5、统一差异、作者裁定、GPT 和 Opus 报告均按作者交付字节复制。Gemini 报告第 37 行隐去了审查会话标识。源码快照中有一份兼容性说明在第 18 行保留了原报告名称，隐去了私人链接。两处均保留原行号和技术表述。其余 16 份源码文件与冻结快照逐字节一致。上轮文件身份记录使用原件摘要，本次分发摘要见下表及 [MANIFEST.json](MANIFEST.json)。\n\n| 文件 | 行 | 上轮原件 SHA-256 | 本次副本 SHA-256 |\n|---|---:|---|---|\n| [R5_Gemini.md](上一轮/审核报告/R5_Gemini.md) | 37 | `04baa8b86ddba6af3c9296c0d07692cee33a7f3911d1146246f9c2779ac62d34` | `fd4e004f49f8ab6b778ee9ef6c3909a5bc1307444de3138b9982ebf41b7af6b3` |\n| [codex-compatibility.md](固定源码/advance-with-evidence/references/codex-compatibility.md) | 18 | `517bce60e4a0ce41f0d58f4d7d3430dac1f82f81b0635a755938228da3b4c1e6` | `4db7539d0e935744b41cfa67ebe508eeca84f36864166bc67b0b37f02fb67ee0` |\n\n## 随包提供的旧轮原件与离线补充\n\n两家 ZIP 都附有以下材料，来源是上述 R5 历史固定提交。可用它们检查 Gemini 对 R4→R5 的统计、验收项继承范围，以及当年两份补件究竟支持什么结论。\n\n- [R4 冻结稿](历史补充/PLAN-R4.md) 和 [R4→R5 统一差异](历史补充/PLAN-R4_to_PLAN-R5.diff)。两份均按原始字节复制，只缩短了包内文件名。[原 R4 稿](https://github.com/mabolong-spec/long-time/blob/09c9b4a818f5d02f0fa4eca309c68509f4b546ec/reviews/PLAN-R5/材料/06_PRIOR_REVIEW_INPUT_R4/01_CURRENT/统一升级方案_作者修订稿_PLAN-R4_20261203.md) · [原差异](https://github.com/mabolong-spec/long-time/blob/09c9b4a818f5d02f0fa4eca309c68509f4b546ec/reviews/PLAN-R5/材料/01_CURRENT/PLAN-R4_to_PLAN-R5_20261204.diff)\n- [R4 Gemini 补件说明](历史补充/00_R4_Gemini补件说明.md)、[逐项审查记录](历史补充/PLAN-R4_逐项审查记录_Gemini_20261203.json)、[只读核验回执](历史补充/PLAN-R4_只读核验回执_Gemini_20261203.json)。逐项记录保留原字节。回执只隐去一处本机路径，原件和分发副本的指纹见说明。\n",
+    "c3eb8b971a54af1f1014437bcd8527c50c182e6920447245c8d3647d8bbd9511": "{\n  \"round\": \"EXT-R6-01\",\n  \"reviewer\": \"GPT\",\n  \"review_target\": \"方案/PLAN-R6.md\",\n  \"review_target_sha256\": \"bf7404411581ac0d40897e7b88d1f2f67140a99307b56f83edcd894891aa76bb\",\n  \"core_evidence_commit\": \"615fd25a32552a3a4088bfa7e9535751bde362ba\",\n  \"historical_source_commit\": \"09c9b4a818f5d02f0fa4eca309c68509f4b546ec\",\n  \"count_excluding_manifest\": 39,\n  \"scope\": \"路径相对于 ZIP 根目录，按原始字节核算；本清单自排除。\",\n  \"files\": [\n    {\n      \"path\": \"00_START_HERE.md\",\n      \"bytes\": 1069,\n      \"sha256\": \"9226793402e66b778067708bb3d88dad7accfd5dd5dd9f922d1e24ea654109d8\"\n    },\n    {\n      \"path\": \"01_本渠道审核提示词.txt\",\n      \"bytes\": 6548,\n      \"sha256\": \"938b486f0da61bee840f7d4dcfe2fce2736466b469cba6ec2fbd764940469927\"\n    },\n    {\n      \"path\": \"02_材料索引.md\",\n      \"bytes\": 5616,\n      \"sha256\": \"3c9556d832837028c90365ffc0e866f7732c2302bc95ba656b52c91147acdf95\"\n    },\n    {\n      \"path\": \"上一轮/PLAN-R5.md\",\n      \"bytes\": 86487,\n      \"sha256\": \"b35acee49f46accb5a7fc98933295b53797e192b4458d635a39d5337f3f2b183\"\n    },\n    {\n      \"path\": \"上一轮/PLAN-R5_to_PLAN-R6.diff\",\n      \"bytes\": 47626,\n      \"sha256\": \"b1189641318ce3b2bd6f2088eaf27b5a7176b34b116554d3cf74b9d56c6df0d7\"\n    },\n    {\n      \"path\": \"上一轮/PLAN-R5_三方作者裁定.md\",\n      \"bytes\": 40041,\n      \"sha256\": \"0c562b5bf53786b5dd0c618068c9d68205d1cb3bbcaf4b7007c1adaeee4973b4\"\n    },\n    {\n      \"path\": \"上一轮/审核报告/R5_GPT.md\",\n      \"bytes\": 43446,\n      \"sha256\": \"42e0694af450ad3cce047c972a7ad8dc0fd2592ec8599dd7765f856b458cbe83\"\n    },\n    {\n      \"path\": \"上一轮/审核报告/R5_Gemini.md\",\n      \"bytes\": 96837,\n      \"sha256\": \"fd4e004f49f8ab6b778ee9ef6c3909a5bc1307444de3138b9982ebf41b7af6b3\"\n    },\n    {\n      \"path\": \"上一轮/审核报告/R5_Opus.md\",\n      \"bytes\": 68755,\n      \"sha256\": \"6d27060757258e304459d00208d0fcedb2ac879a93cf46669046b6dd98014c4a\"\n    },\n    {\n      \"path\": \"上一轮/文件身份核验.json\",\n      \"bytes\": 4607,\n      \"sha256\": \"beb8bf2bee518f876242bfefa223be9a6b2fbed3b85827f85fd7a7c50ee271bb\"\n    },\n    {\n      \"path\": \"上一轮/索引勘误.json\",\n      \"bytes\": 6461,\n      \"sha256\": \"289e73f43cd62b96926ff78ee00bf5f69052fd06dd6d9c3684a8ae17113f221d\"\n    },\n    {\n      \"path\": \"上一轮/逐项处置与验证映射.json\",\n      \"bytes\": 4191,\n      \"sha256\": \"9502d8e31466f0a6761999f3c125e2be15808700e5c70e68c6e7480571d6e508\"\n    },\n    {\n      \"path\": \"历史依据/01_历史证据定位.md\",\n      \"bytes\": 9232,\n      \"sha256\": \"7cfa20be2f7dff0a395cb19a2cab25e471995114c201602ac75382cb73d0bbf5\"\n    },\n    {\n      \"path\": \"历史依据/02_E.2原字段与原报告.md\",\n      \"bytes\": 8290,\n      \"sha256\": \"2b1e92bb37df2d95726a5d09de2af196188ef2737e9bb38593f55f23579204ec\"\n    },\n    {\n      \"path\": \"固定源码/advance-with-evidence/SKILL.md\",\n      \"bytes\": 23210,\n      \"sha256\": \"52a6ea248887a2e3f5ab925bf97208aa025c0900f070746073fcb38eec99a573\"\n    },\n    {\n      \"path\": \"固定源码/advance-with-evidence/agents/openai.yaml\",\n      \"bytes\": 490,\n      \"sha256\": \"f8fdbeafa5a3de8dba920fb62749f941dec57723c8a16f9085d416e46d6e7e22\"\n    },\n    {\n      \"path\": \"固定源码/advance-with-evidence/assets/icon.svg\",\n      \"bytes\": 667,\n      \"sha256\": \"9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91\"\n    },\n    {\n      \"path\": \"固定源码/advance-with-evidence/references/codex-compatibility.md\",\n      \"bytes\": 3418,\n      \"sha256\": \"4db7539d0e935744b41cfa67ebe508eeca84f36864166bc67b0b37f02fb67ee0\"\n    },\n    {\n      \"path\": \"固定源码/advance-with-evidence/references/codex-openai.yaml\",\n      \"bytes\": 452,\n      \"sha256\": \"4bc878ddfef8670400ce0908677615529960dd7d5f5e766c334fa4b1c3c4d5e5\"\n    },\n    {\n      \"path\": \"固定源码/advance-with-evidence/references/cross-domain.md\",\n      \"bytes\": 6572,\n      \"sha256\": \"e66e4f7219d8b9a4bf18795298bcf092f77c15d3eb95b97e88342179e0656dd1\"\n    },\n    {\n      \"path\": \"固定源码/advance-with-evidence/references/examples.md\",\n      \"bytes\": 12345,\n      \"sha256\": \"98572b3fc0c274f0e3db1f5b14013b4e26175735fdf0f2f59e4cbf74cf55ad1a\"\n    },\n    {\n      \"path\": \"固定源码/advance-with-evidence/references/goal-execution.md\",\n      \"bytes\": 11827,\n      \"sha256\": \"324ace9f4274a1da4c0dc68826d190eb810813edabce35045a7a75b9f20bb766\"\n    },\n    {\n      \"path\": \"固定源码/advance-with-evidence/references/method-catalog.md\",\n      \"bytes\": 7925,\n      \"sha256\": \"b7a11d964fc56900bc087239b08224a0029afc44f8af01b2aea32d4c96056fb5\"\n    },\n    {\n      \"path\": \"固定源码/continue-long-tasks/SKILL.md\",\n      \"bytes\": 8786,\n      \"sha256\": \"d3a050c1d8bad0fed67dae455136a7876edf91afabf64e0c13b380709b10455f\"\n    },\n    {\n      \"path\": \"固定源码/continue-long-tasks/agents/openai.yaml\",\n      \"bytes\": 464,\n      \"sha256\": \"df2707aaec92989b9df2fe732939c175848746f4613f269f55f154930ea36b94\"\n    },\n    {\n      \"path\": \"固定源码/continue-long-tasks/assets/icon.svg\",\n      \"bytes\": 2922,\n      \"sha256\": \"fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4\"\n    },\n    {\n      \"path\": \"固定源码/continue-long-tasks/memory/experience.json\",\n      \"bytes\": 2089,\n      \"sha256\": \"20d4b0f1173e411e5a3d1ccaa77461870a26d38a336a51820cbd632a9353097a\"\n    },\n    {\n      \"path\": \"固定源码/continue-long-tasks/references/learning.md\",\n      \"bytes\": 6175,\n      \"sha256\": \"828ad3c104739c0c99723aa5b367fc3bc465fcdf881483b660bebe553bc645ab\"\n    },\n    {\n      \"path\": \"固定源码/continue-long-tasks/references/operation.md\",\n      \"bytes\": 6821,\n      \"sha256\": \"baed029574ee117565c911abaa29367bdbac65948ad48bb16c120e4c52e8012c\"\n    },\n    {\n      \"path\": \"固定源码/continue-long-tasks/scripts/experience.py\",\n      \"bytes\": 13085,\n      \"sha256\": \"790919f4f1be1718b13567dd32c4ceada3f495c0667830733d548f45b80bf974\"\n    },\n    {\n      \"path\": \"固定源码/continue-long-tasks/scripts/task_state.py\",\n      \"bytes\": 19231,\n      \"sha256\": \"4df596e54c1f1ba3291547f757a9c2528cf57242e8cc4d6610490bfa5c6692e2\"\n    },\n    {\n      \"path\": \"方案/PLAN-R6.md\",\n      \"bytes\": 96787,\n      \"sha256\": \"bf7404411581ac0d40897e7b88d1f2f67140a99307b56f83edcd894891aa76bb\"\n    },\n    {\n      \"path\": \"需求/01_原始需求与防跑偏.md\",\n      \"bytes\": 6052,\n      \"sha256\": \"e3f084195ebbdd53998e3c4d76d81aa744d4d8e838709e5ad769126cf3bdf7bf\"\n    },\n    {\n      \"path\": \"需求/02_验收与预算原文.md\",\n      \"bytes\": 9022,\n      \"sha256\": \"05b2066c7fbb76983d59d421b7fd361e1160e0d1ba9825300e6f55f6d2af1a49\"\n    },\n    {\n      \"path\": \"历史补充/00_R4_Gemini补件说明.md\",\n      \"bytes\": 1547,\n      \"sha256\": \"1d74632e4c24f947e3045d29dd92c2a8584835b1f8f520b3ebb589b5e8d168fb\"\n    },\n    {\n      \"path\": \"历史补充/PLAN-R4_只读核验回执_Gemini_20261203.json\",\n      \"bytes\": 2911,\n      \"sha256\": \"0bb1faa16cb611dda1e883d312d41a908cffdf1ed49b43aa54a83ef1483d4a02\"\n    },\n    {\n      \"path\": \"历史补充/PLAN-R4_逐项审查记录_Gemini_20261203.json\",\n      \"bytes\": 15554,\n      \"sha256\": \"7c933c22a6fdb5307b289f960b721be3ef53028586e05f968ef11b17a483e6fb\"\n    },\n    {\n      \"path\": \"历史补充/PLAN-R4.md\",\n      \"bytes\": 63815,\n      \"sha256\": \"28cd40382b156614231e32f0b47f3c5d4e88766f68304f2c77a98b3dd4119334\"\n    },\n    {\n      \"path\": \"历史补充/PLAN-R4_to_PLAN-R5.diff\",\n      \"bytes\": 55811,\n      \"sha256\": \"bcaf44cc90aa7798e147c0e1639f168748ae1d1fcae417d2d061a68e6fdf4859\"\n    }\n  ]\n}\n",
+    "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da": "* -text\n",
+    "b39decba66e79d9a8ab7a89e6e3c7942c0c92f125e9ece55c45020b877170638": "!*\n",
+    "6197d45fafdb014c3a610ceac97ba559b1a27d8643f03cc4fd49f206a0a03134": "# PLAN-R6 · Claude Opus 独立审核入口\n\n本轮请审查 [PLAN-R6 全稿](方案/PLAN-R6.md)，判断它能否进入实施、哪里还需修改，以及有没有更简单的做法。审查对象共 591 行、96,787 字节，SHA-256 为 `bf7404411581ac0d40897e7b88d1f2f67140a99307b56f83edcd894891aa76bb`。R6 开头所称的“三份本轮主报告”回顾的是 R5 编制历史，这三份意见都早于 R6。\n\n1. 先读 [Opus 审核提示词](01_Opus审核提示词.txt)，从 [材料索引](02_材料索引.md) 进入需求、验收要求、R6 全稿和 1.0 固定源码，先写下自己的判断。\n2. 再按索引核读 R5、三家报告、作者裁定和 R5→R6 差异。索引给出了 GPT E.2 的原始字段和旧轮材料的固定提交链接，可据此验证作者结论。\n3. 在同一个 Git 提交下阅读。可取原始字节时，用 [MANIFEST.json](MANIFEST.json) 核对下载内容；只能看页面时，在报告登记实际读到的版本、材料及证据限制。仓库中的方案和固定脚本均供只读审查。\n\n交付一份中文 Markdown 报告给委托人。请说明审核对象、总体判断、上轮意见逐项复核结果，以及优先修改和验证的事项。\n",
+    "efaa099e285e54c908b943e587196e8af0ff88d231d8537f84b08958666aa5d9": "Claude Opus 独立审核委托 · PLAN-R6\n\n请担任独立技术审查人。用户要决定这份长任务持续推进方案能否进入实施、还有哪些地方需要作者修改。请阅读当前 GitHub 仓库 reviews/PLAN-R6/ 下的材料，自行给出判断。本轮审查对象是「方案/PLAN-R6.md」第 0–15 节。第 15 节、差异文件和上轮作者裁定只用于追溯，结论需要落实到这份方案的具体段落。\n\n一、先确认你实际拿到了什么\n\n先读「00_START_HERE.md」和「02_材料索引.md」。记录仓库、实际读取的提交 SHA（能解析时先固定 main 的完整提交，再以该提交访问全套材料）、方案路径、可验证的文件身份、审核日期和实际模型。若以附件副本审阅，写明副本来源。若平台只提供显示名、无法取得提交号或无法读取原始字节，写明能看到的内容；不得套用旧轮提交或填入假值。按索引交代必读材料中已读、局部可读和缺失的内容，以及缺口影响的具体判断。区分固定源码所示的能力、R6 拟议能力、需要平台支持才能成立的条件。文中列出的测试是待验证情景，只有实际取得的运行证据才能写作通过。\n\n二、按以下顺序形成独立判断\n\n1. 先读「需求/」中原始需求 R1–R10、最初方案中的 A01–A18 与四个验收领域，再从头读「方案/PLAN-R6.md」。先记录自己的缺口、反例和可以保留的设计。重点检查两套 Skill 的职责、普通任务的实际成本、长期运行中的纠偏，以及恢复后是否继续完成用户的原目标。\n2. 读「固定源码/」内与结论有关的 1.0 实装和辅助资料。以实际路径、命令入口、数据字段或代码位置作为依据。分别核实任务数据与经验库 schema、既有脚本的入口和宿主实际能提供的信号。标出仅靠方案文字无法证实的宿主能力。图片等二进制资产可按索引核对身份。\n3. 最后读「上一轮/」内的 R5、三份完整审核意见及作者处置、差异和勘误材料。将自己已记录的判断与修订逐项对照。可以维持、推翻或细化上轮观点；每个结论都请给出本轮依据。遇到行号漂移，同时用版本、节号和短引文定位。\n\n三、必须回答的审查问题\n\n1. 原始需求与实施边界。R1–R10 与 A01–A18 在 R6 中各由哪条规则、哪个可观测结果承接？可合并列出已覆盖项，对遗漏、间接覆盖及冲突给出精确位置。对照四个验收领域，检查从接收目标、拆分、执行、用户中途修改和阶段验收，到最终交付、恢复、经验入库的全过程。普通任务是否有更短路径？长期任务能否识别「动作在继续，目标已偏移」，纠正后能否凭证据销项？已有路线和取舍仍应接受质疑。\n2. 上轮意见是否真的闭合。逐项覆盖 R5-GPT-001 至 004、R5-OPU-001 至 005、R5-GEM-001 至 005，共 14 项，不因主题重叠而省略任何编号。每项列出原始问题、R6 回应位置、你判断的成立条件或剩余缺口、能区分两者的情景、是否需要修改。可采用「已处理、部分处理、仍成立、原意见不成立、证据不足」等判定。另核对三份主报告中的未编号意见、限定、备选路线、测试与勘误，包括 GPT E.2 的索引和所指原文、Gemini 的材料身份及差异统计。区分定位或统计错误与能改变技术结论的错误。作者表或差异表遗漏的意见也应列出。\n3. 用相反方向的例子检验关键规则。分别检查宿主能看见与看不见控制事件、保有与丢失本地凭据、外部系统有与没有持久查询或去重证据时的处理。取一个恢复期间错过停止或撤回的例子，再取一个相互独立且仍有授权的工作例子，推出具体可继续和须停下的动作。另取一个执行中才确定第二次外部效果的例子，追踪首次提交、回执丢失、恢复和远端证据过期。说明每一步中谁拥有事实、哪一步可以重试、是否可能重复计费或误停。也请检验没有独立唤醒能力的宿主、并存宿主与历史入口、同一稳定入口上的旧写者、锁对象被替换及正常释放等边界，明确哪些结论取决于具体平台。\n4. 比较成本与替代。用至少一个正常例子和一个边界例子核实预算、重试、工作拆合和同一次产物返工的计量；检查更名、轻量复核和真正新开一次尝试会产生怎样的结果。核查普通文件编辑的范围、云端或外部副作用、脱敏后否定或限制条件的保留、重要自主选择的披露及用户实质变更的处理。若存在更简单、可验证或更贴合 1.0 的方案，说明替代掉哪个步骤、代价、适用条件与放弃了什么。同行为的多个表述若可合并，请直接指出。\n5. 验收与实施决策。找出只有原则、缺少预期观察结果的测试，以及缺少直接测试的条件，例如空经验库初始化、从版本化原文恢复被遗漏限制、同次返工与轻量核对、任务改名后预算连续性。检查哪些测试可在实现时验证，哪些需要真实宿主或远端证据；给出最小的决定性补测。区分能着手实施的部分、实施前必须明确的契约，以及需要实测后才能启用的能力。最后给出你的总体结论和最先需要处理的事项。\n\n四、证据与交付\n\n每项重要发现请写出「材料位置 → 最小反例或正常场景 → 可见后果 → 修改或保留理由 → 验收办法」。优先列出会导致越过授权、重复效果、错误宣告完成、恢复错误或用户无法继续原任务的问题。平台或标准行为若对结论有决定作用，可查阅可访问的官方一手资料，附确切链接、版本或日期；若无法核实，则写明条件和验证方法。禁止把推断写成实测，也请避免把具体实现偏好升级为需求。\n\n请交付一份可单独阅读的中文 Markdown 报告，建议文件名为 PLAN-R6_独立审核报告_Opus_YYYYMMDD.md，日期使用实际审核日。报告包含总体裁定、材料与能力边界、按严重性排列的发现、14 项逐项复核、未编号意见与勘误、可选改进及验证优先级。同一发现可交叉引用。新发现可编号 R6-OPU-001 起。报告回交给委托人即可。此次授权是只读方案审核；请勿实施方案、运行迁移或验收演练、操作真实任务或经验库、触发对外服务、提交仓库改动、开公开议题或向第三方发送材料。\n",
+    "95cf4f2f86f26f1262a4e50e07ba36f90aa35bc7359f05ed4f0ee9f3fa66a7ae": "# PLAN-R6 审核材料索引\n\n下列路径都从本目录起算。开头两组用来形成初判；上轮报告、作者答复和历史对照用于逐项复核。\n\n## 需求与验收依据\n\n- [01_原始需求与防跑偏](需求/01_原始需求与防跑偏.md)\n- [02_验收与预算原文](需求/02_验收与预算原文.md)\n\n## 当前方案与 1.0 基线\n\n[PLAN-R6 全稿](方案/PLAN-R6.md) 是本次裁定对象。§0—11 说明流程、职责和验收，§12—14 保存此前各轮修订记录，§15 对应 R5 外审后的改动。请结合前文条款检查 §15 中每项修订能否成立。\n\n| 固定源码 | 审核用途 |\n|---|---|\n| [advance-with-evidence 主文件](固定源码/advance-with-evidence/SKILL.md) · [方法目录](固定源码/advance-with-evidence/references/method-catalog.md) | 检查目标澄清、方法选择、证据与调整路线的已有能力；同目录保留此 Skill 的 9 个文件。 |\n| [continue-long-tasks 主文件](固定源码/continue-long-tasks/SKILL.md) · [运行说明](固定源码/continue-long-tasks/references/operation.md) · [经验说明](固定源码/continue-long-tasks/references/learning.md) | 对照当前 1.0 工作流、任务恢复和经验使用。此 Skill 的 8 个文件均随包。 |\n| [任务状态脚本](固定源码/continue-long-tasks/scripts/task_state.py) · [经验脚本](固定源码/continue-long-tasks/scripts/experience.py) · [固定经验快照](固定源码/continue-long-tasks/memory/experience.json) | 查命令入口、v1 实际字段与固定样本。真实宿主、远端语义和用户当前数据须以各自的实证判断。 |\n\n## 上一轮的主张与作者答复\n\n| 材料 | 在哪里查什么 |\n|---|---|\n| [冻结 R5 全稿](上一轮/PLAN-R5.md) · [R5→R6 完整差异](上一轮/PLAN-R5_to_PLAN-R6.diff) | 确认提意见时所见的原条款；差异的 18 个修改区块可双向还原两份正文。 |\n| [GPT 审核报告](上一轮/审核报告/R5_GPT.md) | C 节四项意见，E.2 定位旧 Opus 索引错误；D、F、G 节还包含未编号意见。 |\n| [Claude Opus 审核报告](上一轮/审核报告/R5_Opus.md) | C 节五项意见及其依据；原报告末表列有十件过程材料。上轮裁定时仅取得主报告，这十件过程材料未随本包收录。 |\n| [Gemini 审核报告](上一轮/审核报告/R5_Gemini.md) | C 节五项意见；A.2 的渠道清单摘要、E 节的变更量可与核验记录交叉核对。 |\n| [三方作者裁定](上一轮/PLAN-R5_三方作者裁定.md) · [逐项处置与验证映射](上一轮/逐项处置与验证映射.json) | 14 个编号、各家未编号建议、跨渠道分歧、解决办法及其在 R6 的落点。 |\n| [E.2 索引勘误](上一轮/索引勘误.json) · [作者文件身份核验](上一轮/文件身份核验.json) | 三处错指、一处直接出处补充；旧渠道包、主报告和统一差异的原始指纹与计数。两份 JSON 中的历史路径均按各自原包记载。 |\n\n## 旧轮原文与固定提交\n\n- [01_历史证据定位](历史依据/01_历史证据定位.md)\n- [02_E.2原字段与原报告](历史依据/02_E.2原字段与原报告.md)\n\n沿用 R5 当次 Git 提交的目录可回查其余历史资料，共 404 个文件。R6 的审核报告请另记本次实际读取的提交。[R5 固定提交目录](https://github.com/mabolong-spec/long-time/tree/09c9b4a818f5d02f0fa4eca309c68509f4b546ec/reviews/PLAN-R5)\n\n## 两处公开副本处理\n\nR6、R5、统一差异、作者裁定、GPT 和 Opus 报告均按作者交付字节复制。Gemini 报告第 37 行隐去了审查会话标识。源码快照中有一份兼容性说明在第 18 行保留了原报告名称，隐去了私人链接。两处均保留原行号和技术表述。其余 16 份源码文件与冻结快照逐字节一致。上轮文件身份记录使用原件摘要，本次分发摘要见下表及 [MANIFEST.json](MANIFEST.json)。\n\n| 文件 | 行 | 上轮原件 SHA-256 | 本次副本 SHA-256 |\n|---|---:|---|---|\n| [R5_Gemini.md](上一轮/审核报告/R5_Gemini.md) | 37 | `04baa8b86ddba6af3c9296c0d07692cee33a7f3911d1146246f9c2779ac62d34` | `fd4e004f49f8ab6b778ee9ef6c3909a5bc1307444de3138b9982ebf41b7af6b3` |\n| [codex-compatibility.md](固定源码/advance-with-evidence/references/codex-compatibility.md) | 18 | `517bce60e4a0ce41f0d58f4d7d3430dac1f82f81b0635a755938228da3b4c1e6` | `4db7539d0e935744b41cfa67ebe508eeca84f36864166bc67b0b37f02fb67ee0` |\n",
+    "7ae7865139d17de48154db5dfa44d589802a9adf95999640cda796bc42929903": "{\n  \"round\": \"EXT-R6-01\",\n  \"recipient\": \"Claude Opus\",\n  \"repository\": \"mabolong-spec/long-time\",\n  \"repository_directory\": \"reviews/PLAN-R6/\",\n  \"scope\": \"文件路径相对于本清单。清单列出除 MANIFEST.json 自身之外的全部普通文件；SHA-256 按文件原始字节计算。\",\n  \"review_target\": {\n    \"path\": \"方案/PLAN-R6.md\",\n    \"sha256\": \"bf7404411581ac0d40897e7b88d1f2f67140a99307b56f83edcd894891aa76bb\"\n  },\n  \"file_count_excluding_manifest\": 36,\n  \"files\": [\n    {\n      \"path\": \".gitattributes\",\n      \"bytes\": 8,\n      \"sha256\": \"705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da\"\n    },\n    {\n      \"path\": \".gitignore\",\n      \"bytes\": 3,\n      \"sha256\": \"b39decba66e79d9a8ab7a89e6e3c7942c0c92f125e9ece55c45020b877170638\"\n    },\n    {\n      \"path\": \"00_START_HERE.md\",\n      \"bytes\": 1212,\n      \"sha256\": \"6197d45fafdb014c3a610ceac97ba559b1a27d8643f03cc4fd49f206a0a03134\"\n    },\n    {\n      \"path\": \"01_Opus审核提示词.txt\",\n      \"bytes\": 6647,\n      \"sha256\": \"efaa099e285e54c908b943e587196e8af0ff88d231d8537f84b08958666aa5d9\"\n    },\n    {\n      \"path\": \"02_材料索引.md\",\n      \"bytes\": 4442,\n      \"sha256\": \"95cf4f2f86f26f1262a4e50e07ba36f90aa35bc7359f05ed4f0ee9f3fa66a7ae\"\n    },\n    {\n      \"path\": \"上一轮/PLAN-R5.md\",\n      \"bytes\": 86487,\n      \"sha256\": \"b35acee49f46accb5a7fc98933295b53797e192b4458d635a39d5337f3f2b183\"\n    },\n    {\n      \"path\": \"上一轮/PLAN-R5_to_PLAN-R6.diff\",\n      \"bytes\": 47626,\n      \"sha256\": \"b1189641318ce3b2bd6f2088eaf27b5a7176b34b116554d3cf74b9d56c6df0d7\"\n    },\n    {\n      \"path\": \"上一轮/PLAN-R5_三方作者裁定.md\",\n      \"bytes\": 40041,\n      \"sha256\": \"0c562b5bf53786b5dd0c618068c9d68205d1cb3bbcaf4b7007c1adaeee4973b4\"\n    },\n    {\n      \"path\": \"上一轮/审核报告/R5_GPT.md\",\n      \"bytes\": 43446,\n      \"sha256\": \"42e0694af450ad3cce047c972a7ad8dc0fd2592ec8599dd7765f856b458cbe83\"\n    },\n    {\n      \"path\": \"上一轮/审核报告/R5_Gemini.md\",\n      \"bytes\": 96837,\n      \"sha256\": \"fd4e004f49f8ab6b778ee9ef6c3909a5bc1307444de3138b9982ebf41b7af6b3\"\n    },\n    {\n      \"path\": \"上一轮/审核报告/R5_Opus.md\",\n      \"bytes\": 68755,\n      \"sha256\": \"6d27060757258e304459d00208d0fcedb2ac879a93cf46669046b6dd98014c4a\"\n    },\n    {\n      \"path\": \"上一轮/文件身份核验.json\",\n      \"bytes\": 4607,\n      \"sha256\": \"beb8bf2bee518f876242bfefa223be9a6b2fbed3b85827f85fd7a7c50ee271bb\"\n    },\n    {\n      \"path\": \"上一轮/索引勘误.json\",\n      \"bytes\": 6461,\n      \"sha256\": \"289e73f43cd62b96926ff78ee00bf5f69052fd06dd6d9c3684a8ae17113f221d\"\n    },\n    {\n      \"path\": \"上一轮/逐项处置与验证映射.json\",\n      \"bytes\": 4191,\n      \"sha256\": \"9502d8e31466f0a6761999f3c125e2be15808700e5c70e68c6e7480571d6e508\"\n    },\n    {\n      \"path\": \"历史依据/01_历史证据定位.md\",\n      \"bytes\": 9232,\n      \"sha256\": \"7cfa20be2f7dff0a395cb19a2cab25e471995114c201602ac75382cb73d0bbf5\"\n    },\n    {\n      \"path\": \"历史依据/02_E.2原字段与原报告.md\",\n      \"bytes\": 8290,\n      \"sha256\": \"2b1e92bb37df2d95726a5d09de2af196188ef2737e9bb38593f55f23579204ec\"\n    },\n    {\n      \"path\": \"固定源码/advance-with-evidence/SKILL.md\",\n      \"bytes\": 23210,\n      \"sha256\": \"52a6ea248887a2e3f5ab925bf97208aa025c0900f070746073fcb38eec99a573\"\n    },\n    {\n      \"path\": \"固定源码/advance-with-evidence/agents/openai.yaml\",\n      \"bytes\": 490,\n      \"sha256\": \"f8fdbeafa5a3de8dba920fb62749f941dec57723c8a16f9085d416e46d6e7e22\"\n    },\n    {\n      \"path\": \"固定源码/advance-with-evidence/assets/icon.svg\",\n      \"bytes\": 667,\n      \"sha256\": \"9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91\"\n    },\n    {\n      \"path\": \"固定源码/advance-with-evidence/references/codex-compatibility.md\",\n      \"bytes\": 3418,\n      \"sha256\": \"4db7539d0e935744b41cfa67ebe508eeca84f36864166bc67b0b37f02fb67ee0\"\n    },\n    {\n      \"path\": \"固定源码/advance-with-evidence/references/codex-openai.yaml\",\n      \"bytes\": 452,\n      \"sha256\": \"4bc878ddfef8670400ce0908677615529960dd7d5f5e766c334fa4b1c3c4d5e5\"\n    },\n    {\n      \"path\": \"固定源码/advance-with-evidence/references/cross-domain.md\",\n      \"bytes\": 6572,\n      \"sha256\": \"e66e4f7219d8b9a4bf18795298bcf092f77c15d3eb95b97e88342179e0656dd1\"\n    },\n    {\n      \"path\": \"固定源码/advance-with-evidence/references/examples.md\",\n      \"bytes\": 12345,\n      \"sha256\": \"98572b3fc0c274f0e3db1f5b14013b4e26175735fdf0f2f59e4cbf74cf55ad1a\"\n    },\n    {\n      \"path\": \"固定源码/advance-with-evidence/references/goal-execution.md\",\n      \"bytes\": 11827,\n      \"sha256\": \"324ace9f4274a1da4c0dc68826d190eb810813edabce35045a7a75b9f20bb766\"\n    },\n    {\n      \"path\": \"固定源码/advance-with-evidence/references/method-catalog.md\",\n      \"bytes\": 7925,\n      \"sha256\": \"b7a11d964fc56900bc087239b08224a0029afc44f8af01b2aea32d4c96056fb5\"\n    },\n    {\n      \"path\": \"固定源码/continue-long-tasks/SKILL.md\",\n      \"bytes\": 8786,\n      \"sha256\": \"d3a050c1d8bad0fed67dae455136a7876edf91afabf64e0c13b380709b10455f\"\n    },\n    {\n      \"path\": \"固定源码/continue-long-tasks/agents/openai.yaml\",\n      \"bytes\": 464,\n      \"sha256\": \"df2707aaec92989b9df2fe732939c175848746f4613f269f55f154930ea36b94\"\n    },\n    {\n      \"path\": \"固定源码/continue-long-tasks/assets/icon.svg\",\n      \"bytes\": 2922,\n      \"sha256\": \"fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4\"\n    },\n    {\n      \"path\": \"固定源码/continue-long-tasks/memory/experience.json\",\n      \"bytes\": 2089,\n      \"sha256\": \"20d4b0f1173e411e5a3d1ccaa77461870a26d38a336a51820cbd632a9353097a\"\n    },\n    {\n      \"path\": \"固定源码/continue-long-tasks/references/learning.md\",\n      \"bytes\": 6175,\n      \"sha256\": \"828ad3c104739c0c99723aa5b367fc3bc465fcdf881483b660bebe553bc645ab\"\n    },\n    {\n      \"path\": \"固定源码/continue-long-tasks/references/operation.md\",\n      \"bytes\": 6821,\n      \"sha256\": \"baed029574ee117565c911abaa29367bdbac65948ad48bb16c120e4c52e8012c\"\n    },\n    {\n      \"path\": \"固定源码/continue-long-tasks/scripts/experience.py\",\n      \"bytes\": 13085,\n      \"sha256\": \"790919f4f1be1718b13567dd32c4ceada3f495c0667830733d548f45b80bf974\"\n    },\n    {\n      \"path\": \"固定源码/continue-long-tasks/scripts/task_state.py\",\n      \"bytes\": 19231,\n      \"sha256\": \"4df596e54c1f1ba3291547f757a9c2528cf57242e8cc4d6610490bfa5c6692e2\"\n    },\n    {\n      \"path\": \"方案/PLAN-R6.md\",\n      \"bytes\": 96787,\n      \"sha256\": \"bf7404411581ac0d40897e7b88d1f2f67140a99307b56f83edcd894891aa76bb\"\n    },\n    {\n      \"path\": \"需求/01_原始需求与防跑偏.md\",\n      \"bytes\": 6052,\n      \"sha256\": \"e3f084195ebbdd53998e3c4d76d81aa744d4d8e838709e5ad769126cf3bdf7bf\"\n    },\n    {\n      \"path\": \"需求/02_验收与预算原文.md\",\n      \"bytes\": 9022,\n      \"sha256\": \"05b2066c7fbb76983d59d421b7fd361e1160e0d1ba9825300e6f55f6d2af1a49\"\n    }\n  ]\n}\n",
+    "96048b7ba9d4467cede149c80dc15b9738b641f6035098877c530ccb42c7d694": "# PLAN-R6 · Gemini 独立审核入口\n\n请打开 [本渠道完整审核提示词](01_本渠道审核提示词.txt)，按 [材料索引](02_材料索引.md) 阅读。先从需求、[R6 全稿](方案/PLAN-R6.md) 和固定源码形成判断，再核对 R5 原稿、三份旧报告、作者处置、差异和历史依据。本次交付一份独立的中文 Markdown 审核报告。\n\n附件名为 `PLAN-R6_Gemini独立审核包.zip`。[MANIFEST.json](MANIFEST.json) 记录除清单自身外的全部文件。正式审核对象为 591 行、96,787 字节的 PLAN-R6 全稿，SHA-256 为 `bf7404411581ac0d40897e7b88d1f2f67140a99307b56f83edcd894891aa76bb`。\n\nR6 的 31 份核心材料与 Opus 仓库送审版按字节一致，固定提交为 `615fd25a32552a3a4088bfa7e9535751bde362ba`。额外提供的 R4 原稿、差异及 Gemini 过程件帮助离线复核。若平台限制 ZIP 读取，可使用同渠道的单文件 TXT 全文副本。[固定提交中的核心材料](https://github.com/mabolong-spec/long-time/tree/615fd25a32552a3a4088bfa7e9535751bde362ba/reviews/PLAN-R6)\n",
+    "8067c04d4bf797913e7a50ce32a51106766da01b7da4ce73586c14ac15decbe6": "Gemini 独立设计审核委托 · PLAN-R6 · EXT-R6-01\n\n请担任独立审查人。我要判断这份长任务持续推进设计哪些部分可以进入实施，哪些还需修改，有没有更简单、更可靠的方案。审核对象是「方案/PLAN-R6.md」的 §0—15。冻结正文共 591 行、96,787 字节，SHA-256 为 bf7404411581ac0d40897e7b88d1f2f67140a99307b56f83edcd894891aa76bb。正式 Skill 为 1.0，任务和经验格式为 v1，R6 是设计稿。\n\n一、确认材料和读取范围\n\n从「00_START_HERE.md」进入，参照「02_材料索引.md」阅读。具备文件工具时，请逐条核对「MANIFEST.json」列出的路径、字节数和 SHA-256，再核对多余或遗漏的成员。在报告开头记录实际模型、日期、附件名、所读版本、阅读范围和核验结果。若只能看提取后的文本，请写明实际读到的范围及其对判断的影响；不能用清单上印的摘要充当自己的计算结果。必要时可从 GitHub 固定提交 615fd25a32552a3a4088bfa7e9535751bde362ba 的 reviews/PLAN-R6/ 取同版材料。在报告里区分随包阅读与实际访问了仓库。\nhttps://github.com/mabolong-spec/long-time/tree/615fd25a32552a3a4088bfa7e9535751bde362ba/reviews/PLAN-R6\n\n二、独立阅读顺序\n\n1. 先读「需求/」两份文件和 R6 全稿，对照 R1–R10、A01–A18、四类任务及预算要求。再核对「固定源码/」中两个 Skill 的实际入口、脚本、数据和说明；图片可按身份核对。先写下自己的初判，包括设计能解决什么、在哪些条件下失效、是否有更优路线。\n2. 然后阅读「上一轮/」里的 R5、GPT／Opus／Gemini 三份 R5 主报告、作者裁定、逐项映射、差异及勘误。对照回看 R6 实际条款，说明上轮材料让你修正了哪项初判及其依据。R6 正文本身含作者的历史回顾。请在本次新会话独立审阅，以自己的论证形成 R6 结论。\n3. 按争点回读「历史依据/」和「历史补充/」。R4 Gemini 两份 JSON 是旧轮补件。R5 Opus 在报告末表列出的十件过程附件，当前材料只提供有关记载。评价相关结论时区分能直接复核的主张、审查者自述及仍缺的实证。\n\n三、必须回答的审查问题\n\n1. 原始需求与实施边界。R1–R10 与 A01–A18 在 R6 中各由哪条规则、哪个可观测结果承接？可合并列出已覆盖项，对遗漏、间接覆盖及冲突给出精确位置。对照四个验收领域，检查从接收目标、拆分、执行、用户中途修改和阶段验收，到最终交付、恢复、经验入库的全过程。普通任务是否有更短路径？长期任务能否识别「动作在继续，目标已偏移」，纠正后能否凭证据销项？已有路线和取舍仍应接受质疑。\n2. 上轮意见是否真的闭合。逐项覆盖 R5-GPT-001 至 004、R5-OPU-001 至 005、R5-GEM-001 至 005，共 14 项，不因主题重叠而省略任何编号。每项列出原始问题、R6 回应位置、你判断的成立条件或剩余缺口、能区分两者的情景、是否需要修改。可采用「已处理、部分处理、仍成立、原意见不成立、证据不足」等判定。另核对三份主报告中的未编号意见、限定、备选路线、测试与勘误，包括 GPT E.2 的索引和所指原文、Gemini 的材料身份及差异统计。区分定位或统计错误与能改变技术结论的错误。作者表或差异表遗漏的意见也应列出。\n3. 用相反方向的例子检验关键规则。分别检查宿主能看见与看不见控制事件、保有与丢失本地凭据、外部系统有与没有持久查询或去重证据时的处理。取一个恢复期间错过停止或撤回的例子，再取一个相互独立且仍有授权的工作例子，推出具体可继续和须停下的动作。另取一个执行中才确定第二次外部效果的例子，追踪首次提交、回执丢失、恢复和远端证据过期。说明每一步中谁拥有事实、哪一步可以重试、是否可能重复计费或误停。也请检验没有独立唤醒能力的宿主、并存宿主与历史入口、同一稳定入口上的旧写者、锁对象被替换及正常释放等边界，明确哪些结论取决于具体平台。\n4. 比较成本与替代。用至少一个正常例子和一个边界例子核实预算、重试、工作拆合和同一次产物返工的计量；检查更名、轻量复核和真正新开一次尝试会产生怎样的结果。核查普通文件编辑的范围、云端或外部副作用、脱敏后否定或限制条件的保留、重要自主选择的披露及用户实质变更的处理。若存在更简单、可验证或更贴合 1.0 的方案，说明替代掉哪个步骤、代价、适用条件与放弃了什么。同行为的多个表述若可合并，请直接指出。\n5. 验收与实施决策。找出只有原则、缺少预期观察结果的测试，以及缺少直接测试的条件，例如空经验库初始化、从版本化原文恢复被遗漏限制、同次返工与轻量核对、任务改名后预算连续性。检查哪些测试可在实现时验证，哪些需要真实宿主或远端证据；给出最小的决定性补测。区分能着手实施的部分、实施前必须明确的契约，以及需要实测后才能启用的能力。最后给出你的总体结论和最先需要处理的事项。\n\n四、报告和交付\n\n请直接交付完整中文 Markdown 审核报告。支持生成文件时，同时提供可下载的《PLAN-R6_独立审核报告_Gemini_YYYYMMDD.md》，日期填实际审核日；仅支持聊天时，直接输出完整正文。若使用了单独的复算表或过程文件支撑结论，一并交付，或将关键原始结果列入报告附录。\n\n报告写清总体裁定、实际材料与能力边界、重要发现、14 项逐项复核、未编号意见及勘误、替代路线和验证优先级。逐项表建议列“R5 编号、R6 位置、你的判定、最小反例或正常对照、后果、修改或保留理由、验收办法”。新发现从 R6-GEM-001 起编号。最后用通俗中文说明能否进入哪一步、最值得先处理什么。没有新增重大问题也请按证据如实写。\n\n这是只读设计审核。可以读取材料、计算哈希、复算文本差异，并在必要时查一手资料。请将建议的产品测试写明为待验证情景。实施、安装、试迁移、读写真实任务或经验库、触发外部业务动作、改仓库和对外发送均超出此次审核范围。\n",
+    "755fa9a59f6b84035378104b1871d2c344c0fd12626449ab91821b8f6d672475": "{\n  \"round\": \"EXT-R6-01\",\n  \"reviewer\": \"Gemini\",\n  \"review_target\": \"方案/PLAN-R6.md\",\n  \"review_target_sha256\": \"bf7404411581ac0d40897e7b88d1f2f67140a99307b56f83edcd894891aa76bb\",\n  \"core_evidence_commit\": \"615fd25a32552a3a4088bfa7e9535751bde362ba\",\n  \"historical_source_commit\": \"09c9b4a818f5d02f0fa4eca309c68509f4b546ec\",\n  \"count_excluding_manifest\": 39,\n  \"scope\": \"路径相对于 ZIP 根目录，按原始字节核算；本清单自排除。\",\n  \"files\": [\n    {\n      \"path\": \"00_START_HERE.md\",\n      \"bytes\": 1075,\n      \"sha256\": \"96048b7ba9d4467cede149c80dc15b9738b641f6035098877c530ccb42c7d694\"\n    },\n    {\n      \"path\": \"01_本渠道审核提示词.txt\",\n      \"bytes\": 6554,\n      \"sha256\": \"8067c04d4bf797913e7a50ce32a51106766da01b7da4ce73586c14ac15decbe6\"\n    },\n    {\n      \"path\": \"02_材料索引.md\",\n      \"bytes\": 5616,\n      \"sha256\": \"3c9556d832837028c90365ffc0e866f7732c2302bc95ba656b52c91147acdf95\"\n    },\n    {\n      \"path\": \"上一轮/PLAN-R5.md\",\n      \"bytes\": 86487,\n      \"sha256\": \"b35acee49f46accb5a7fc98933295b53797e192b4458d635a39d5337f3f2b183\"\n    },\n    {\n      \"path\": \"上一轮/PLAN-R5_to_PLAN-R6.diff\",\n      \"bytes\": 47626,\n      \"sha256\": \"b1189641318ce3b2bd6f2088eaf27b5a7176b34b116554d3cf74b9d56c6df0d7\"\n    },\n    {\n      \"path\": \"上一轮/PLAN-R5_三方作者裁定.md\",\n      \"bytes\": 40041,\n      \"sha256\": \"0c562b5bf53786b5dd0c618068c9d68205d1cb3bbcaf4b7007c1adaeee4973b4\"\n    },\n    {\n      \"path\": \"上一轮/审核报告/R5_GPT.md\",\n      \"bytes\": 43446,\n      \"sha256\": \"42e0694af450ad3cce047c972a7ad8dc0fd2592ec8599dd7765f856b458cbe83\"\n    },\n    {\n      \"path\": \"上一轮/审核报告/R5_Gemini.md\",\n      \"bytes\": 96837,\n      \"sha256\": \"fd4e004f49f8ab6b778ee9ef6c3909a5bc1307444de3138b9982ebf41b7af6b3\"\n    },\n    {\n      \"path\": \"上一轮/审核报告/R5_Opus.md\",\n      \"bytes\": 68755,\n      \"sha256\": \"6d27060757258e304459d00208d0fcedb2ac879a93cf46669046b6dd98014c4a\"\n    },\n    {\n      \"path\": \"上一轮/文件身份核验.json\",\n      \"bytes\": 4607,\n      \"sha256\": \"beb8bf2bee518f876242bfefa223be9a6b2fbed3b85827f85fd7a7c50ee271bb\"\n    },\n    {\n      \"path\": \"上一轮/索引勘误.json\",\n      \"bytes\": 6461,\n      \"sha256\": \"289e73f43cd62b96926ff78ee00bf5f69052fd06dd6d9c3684a8ae17113f221d\"\n    },\n    {\n      \"path\": \"上一轮/逐项处置与验证映射.json\",\n      \"bytes\": 4191,\n      \"sha256\": \"9502d8e31466f0a6761999f3c125e2be15808700e5c70e68c6e7480571d6e508\"\n    },\n    {\n      \"path\": \"历史依据/01_历史证据定位.md\",\n      \"bytes\": 9232,\n      \"sha256\": \"7cfa20be2f7dff0a395cb19a2cab25e471995114c201602ac75382cb73d0bbf5\"\n    },\n    {\n      \"path\": \"历史依据/02_E.2原字段与原报告.md\",\n      \"bytes\": 8290,\n      \"sha256\": \"2b1e92bb37df2d95726a5d09de2af196188ef2737e9bb38593f55f23579204ec\"\n    },\n    {\n      \"path\": \"固定源码/advance-with-evidence/SKILL.md\",\n      \"bytes\": 23210,\n      \"sha256\": \"52a6ea248887a2e3f5ab925bf97208aa025c0900f070746073fcb38eec99a573\"\n    },\n    {\n      \"path\": \"固定源码/advance-with-evidence/agents/openai.yaml\",\n      \"bytes\": 490,\n      \"sha256\": \"f8fdbeafa5a3de8dba920fb62749f941dec57723c8a16f9085d416e46d6e7e22\"\n    },\n    {\n      \"path\": \"固定源码/advance-with-evidence/assets/icon.svg\",\n      \"bytes\": 667,\n      \"sha256\": \"9be88f8dd4c5e658961515c71389eafd45142ffa68bcae58e8dcff57d178ed91\"\n    },\n    {\n      \"path\": \"固定源码/advance-with-evidence/references/codex-compatibility.md\",\n      \"bytes\": 3418,\n      \"sha256\": \"4db7539d0e935744b41cfa67ebe508eeca84f36864166bc67b0b37f02fb67ee0\"\n    },\n    {\n      \"path\": \"固定源码/advance-with-evidence/references/codex-openai.yaml\",\n      \"bytes\": 452,\n      \"sha256\": \"4bc878ddfef8670400ce0908677615529960dd7d5f5e766c334fa4b1c3c4d5e5\"\n    },\n    {\n      \"path\": \"固定源码/advance-with-evidence/references/cross-domain.md\",\n      \"bytes\": 6572,\n      \"sha256\": \"e66e4f7219d8b9a4bf18795298bcf092f77c15d3eb95b97e88342179e0656dd1\"\n    },\n    {\n      \"path\": \"固定源码/advance-with-evidence/references/examples.md\",\n      \"bytes\": 12345,\n      \"sha256\": \"98572b3fc0c274f0e3db1f5b14013b4e26175735fdf0f2f59e4cbf74cf55ad1a\"\n    },\n    {\n      \"path\": \"固定源码/advance-with-evidence/references/goal-execution.md\",\n      \"bytes\": 11827,\n      \"sha256\": \"324ace9f4274a1da4c0dc68826d190eb810813edabce35045a7a75b9f20bb766\"\n    },\n    {\n      \"path\": \"固定源码/advance-with-evidence/references/method-catalog.md\",\n      \"bytes\": 7925,\n      \"sha256\": \"b7a11d964fc56900bc087239b08224a0029afc44f8af01b2aea32d4c96056fb5\"\n    },\n    {\n      \"path\": \"固定源码/continue-long-tasks/SKILL.md\",\n      \"bytes\": 8786,\n      \"sha256\": \"d3a050c1d8bad0fed67dae455136a7876edf91afabf64e0c13b380709b10455f\"\n    },\n    {\n      \"path\": \"固定源码/continue-long-tasks/agents/openai.yaml\",\n      \"bytes\": 464,\n      \"sha256\": \"df2707aaec92989b9df2fe732939c175848746f4613f269f55f154930ea36b94\"\n    },\n    {\n      \"path\": \"固定源码/continue-long-tasks/assets/icon.svg\",\n      \"bytes\": 2922,\n      \"sha256\": \"fbb6c7314886573cd56c3f86884a65afe3b5f4ce4bf1ee6baeeeb1fa50aea7a4\"\n    },\n    {\n      \"path\": \"固定源码/continue-long-tasks/memory/experience.json\",\n      \"bytes\": 2089,\n      \"sha256\": \"20d4b0f1173e411e5a3d1ccaa77461870a26d38a336a51820cbd632a9353097a\"\n    },\n    {\n      \"path\": \"固定源码/continue-long-tasks/references/learning.md\",\n      \"bytes\": 6175,\n      \"sha256\": \"828ad3c104739c0c99723aa5b367fc3bc465fcdf881483b660bebe553bc645ab\"\n    },\n    {\n      \"path\": \"固定源码/continue-long-tasks/references/operation.md\",\n      \"bytes\": 6821,\n      \"sha256\": \"baed029574ee117565c911abaa29367bdbac65948ad48bb16c120e4c52e8012c\"\n    },\n    {\n      \"path\": \"固定源码/continue-long-tasks/scripts/experience.py\",\n      \"bytes\": 13085,\n      \"sha256\": \"790919f4f1be1718b13567dd32c4ceada3f495c0667830733d548f45b80bf974\"\n    },\n    {\n      \"path\": \"固定源码/continue-long-tasks/scripts/task_state.py\",\n      \"bytes\": 19231,\n      \"sha256\": \"4df596e54c1f1ba3291547f757a9c2528cf57242e8cc4d6610490bfa5c6692e2\"\n    },\n    {\n      \"path\": \"方案/PLAN-R6.md\",\n      \"bytes\": 96787,\n      \"sha256\": \"bf7404411581ac0d40897e7b88d1f2f67140a99307b56f83edcd894891aa76bb\"\n    },\n    {\n      \"path\": \"需求/01_原始需求与防跑偏.md\",\n      \"bytes\": 6052,\n      \"sha256\": \"e3f084195ebbdd53998e3c4d76d81aa744d4d8e838709e5ad769126cf3bdf7bf\"\n    },\n    {\n      \"path\": \"需求/02_验收与预算原文.md\",\n      \"bytes\": 9022,\n      \"sha256\": \"05b2066c7fbb76983d59d421b7fd361e1160e0d1ba9825300e6f55f6d2af1a49\"\n    },\n    {\n      \"path\": \"历史补充/00_R4_Gemini补件说明.md\",\n      \"bytes\": 1547,\n      \"sha256\": \"1d74632e4c24f947e3045d29dd92c2a8584835b1f8f520b3ebb589b5e8d168fb\"\n    },\n    {\n      \"path\": \"历史补充/PLAN-R4_只读核验回执_Gemini_20261203.json\",\n      \"bytes\": 2911,\n      \"sha256\": \"0bb1faa16cb611dda1e883d312d41a908cffdf1ed49b43aa54a83ef1483d4a02\"\n    },\n    {\n      \"path\": \"历史补充/PLAN-R4_逐项审查记录_Gemini_20261203.json\",\n      \"bytes\": 15554,\n      \"sha256\": \"7c933c22a6fdb5307b289f960b721be3ef53028586e05f968ef11b17a483e6fb\"\n    },\n    {\n      \"path\": \"历史补充/PLAN-R4.md\",\n      \"bytes\": 63815,\n      \"sha256\": \"28cd40382b156614231e32f0b47f3c5d4e88766f68304f2c77a98b3dd4119334\"\n    },\n    {\n      \"path\": \"历史补充/PLAN-R4_to_PLAN-R5.diff\",\n      \"bytes\": 55811,\n      \"sha256\": \"bcaf44cc90aa7798e147c0e1639f168748ae1d1fcae417d2d061a68e6fdf4859\"\n    }\n  ]\n}\n"
+  }
+}

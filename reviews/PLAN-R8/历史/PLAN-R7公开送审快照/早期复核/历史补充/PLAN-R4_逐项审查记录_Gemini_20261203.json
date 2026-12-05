@@ -1,0 +1,156 @@
+{
+  "review_round": "EXT-R4-01",
+  "report_filename": "PLAN-R4_独立审核报告_Gemini_20261203.md",
+  "reviewer_channel": "Gemini",
+  "reviewer_model": "Gemini 4 Carbon (High)",
+  "date_context": "2026-12-03 package / verified 2026-12-04 Asia/Shanghai",
+  "target_file": {
+    "path": "01_CURRENT/统一升级方案_作者修订稿_PLAN-R4_20261203.md",
+    "bytes": 63815,
+    "sha256": "28cd40382b156614231e32f0b47f3c5d4e88766f68304f2c77a98b3dd4119334"
+  },
+  "overall_judgment": {
+    "ready_as_implementation_design": true,
+    "blocking_design_defects_count": 0,
+    "implementation_specification_refinements_count": 5,
+    "runtime_tests_executed_this_round": 0,
+    "authorization_created_by_this_report": false,
+    "summary": "PLAN-R4 无阻断进入 U1 实施的架构级缺陷；相对 PLAN-R3 及上一轮两份新增外审的吸收、拒绝与边界限定总体准确且无关键语义回退。本轮识别出 5 项非阻断但在 U1—U4 编码与落盘时需明确闭合的具体契约/平台细节（R4-GEM-001 至 R4-GEM-005），并提出面向减少协调层 CLI 与填表摩擦的收敛合并建议。"
+  },
+  "findings": [
+    {
+      "id": "R4-GEM-001",
+      "title": "非文件态用户要求的“出处可回读”在宿主上下文压缩与跨会话交接下易退化为悬空引用",
+      "blocking_implementation": false,
+      "category": "实施契约细化（原要求保真与恢复）",
+      "r4_locations": [
+        "§3.3 L90, L92, L100",
+        "§3.6 L142, L144",
+        "§6.2 L254"
+      ],
+      "related_sources": [
+        "02_REQUIREMENTS/02_用户新增问题与任务边界.md 问题4",
+        "04_BASELINE_DOCUMENTS/03_原始需求与1.0源码审查材料.md R1, R4, R9"
+      ],
+      "claim": "R4 要求保留用户原要求及中途有效变更的可读取出处，并在改范围、恢复与 final 验收时回查原文以防漏译或摘要覆盖；但当用户仅在对话流中口述要求（无独立需求文件）且宿主在自动压缩后或新会话中不提供按轮次直读原始消息的接口时，仅存轮次标识会导致原文不可取回，退化为用早期 AI 摘要核对晚期 AI 摘要。",
+      "judgment": "成立",
+      "evidence_type": "静态契约推演 + 宿主压缩/跨会话隔离普遍边界",
+      "precondition_and_counterexample": "用户未附外部需求文档，第 1 轮口述目标与 3 项硬约束，第 15 轮口述调整阈值；协调者仅存归纳后的 goal 与 source='chat:turn-1'/'chat:turn-15'。第 22 轮宿主触发自动上下文压缩（或换新窗口冷启动），第 1、15 轮原始逐字文本不可再读；至 §4.4 final 需按 §3.3 L100 核对首版标准是否漏译原话时无原文可依。",
+      "normal_control": "用户要求原本位于版本化文件（如固定 Git blob 的 SPEC.md），存路径+版本即可跨压缩与跨会话无损回读。",
+      "consequence": "长会话压缩或跨会话恢复后丧失纠正初始 AI 误译/漏译的原文基线。",
+      "existing_r4_coverage": "§3.3 L90/L92 规定保留可读取出处、摘要不作改写依据，§6.2 L254 要求恢复入口能读到关键原文，但默认出处天然外部可读，未规定纯聊天指令在无宿主转录 URI 时的当轮逐字固化动作。",
+      "minimal_revision": "在 U1/U2 明确：当用户初始目标、约束、授权或中途实质变更来自无持久直读 URI 的聊天消息时，协调者须在收到消息的当轮（压缩发生前）将关键原话逐字摘录（与 ai_interpretation 严格分列）随 init/amend/control 追加固化到状态目录；已有版本化外部文件时只存路径与版本指纹。",
+      "revision_cost": "每次实质用户指令增加数百字节只读文本，零额外 CLI 调用与用户负担。",
+      "unverified_boundary": "无宿主签名转录时，当轮摘录仍依赖协调者按规逐字复制而非改写，需在 U5（GD-06/GD-16）观察遵守度。"
+    },
+    {
+      "id": "R4-GEM-002",
+      "title": "未知写者局部放行（A08/不变量7）与 1.0 全局单活跃批次守卫（active<=1）之间的状态机阻断谓词未闭合",
+      "blocking_implementation": false,
+      "category": "实施契约细化（并发隔离与 claim 守卫）",
+      "r4_locations": [
+        "§1 不变量7 L27",
+        "§3 事实表 L61",
+        "§3.2 L86",
+        "§4.3 L184",
+        "§5.1 L214",
+        "§6.2 L262",
+        "§6.3 L270",
+        "§10 L340, L347"
+      ],
+      "related_sources": [
+        "03_SOURCE_SNAPSHOTS/continue-long-tasks/scripts/task_state.py L142, L230",
+        "04_BASELINE_DOCUMENTS/01_统一升级方案_核心审查对象.md §10.1 A08"
+      ],
+      "claim": "1.0 task_state.py 全局限制 active<=1，导致任一批次进入 uncertain 即锁死全图；R4 明确保留不变量 7 与 A08（旧写者已静止且有隔离依据时独立批次可继续），同时在 §3.2/§6.3 要求共享可变资源串行且无实证隔离禁止并发访问，但未在 §3 规格表与 §5.1 claim 守卫中给出替代 active<=1 的机械判定条件。",
+      "judgment": "成立",
+      "evidence_type": "1.0 源码机制对照 + R4 跨章节契约静态推演",
+      "precondition_and_counterexample": "反例 A：B1 外部回执未知但本地写者已静止（uncertain），独立只写 docs/ 的 B2 若撞上保留的全局 active<=1 则被误锁（A08 失败）。反例 B：B1 与 B2 在 DAG 上互不依赖但均写 src/，B1 失联且写者未确认静止，若仅按 DAG 无依赖放开 claim，则 B2 并发改写 src/ 违反 §6.3。",
+      "normal_control": "线性依赖链 B1->B2 中 B1 处于 uncertain 时由 depends_on 直接阻断 B2，无歧义。",
+      "consequence": "U1 编码 claim/next 时易在“误拦 A08 独立推进”与“漏拦 DAG 无依赖但共享写域冲突”两极之间踩空。",
+      "existing_r4_coverage": "§3.2 L86 提出动作前识别共享资源，§4.3 L184 在验收环节区分了已授权可写范围 writable_scope，但尚未将 writable_scope/外部目标域前移接入 §3 批次规格与 §5.1 claim 阻断谓词。",
+      "minimal_revision": "在 U1 明确 1.1 默认守卫：生产运行态（dispatching/running）默认全局 <=1；当其他批次处于 uncertain 或局部路径用户停点时，仅当（1）该受阻尝试已记录本地写者静止（writer_quiescent=true）或具备实证宿主强隔离，且（2）待认领批次声明的 writable_scope 与未决外部目标域同受阻批次零交集时，claim 与 next 才放行。",
+      "revision_cost": "复用 §4.3 同一 writable_scope 字段，约 15—20 行集合交集校验代码。",
+      "unverified_boundary": "协调者声明 writable_scope 的完整性及宿主隔离真实效力待 U1/U5 验证。"
+    },
+    {
+      "id": "R4-GEM-003",
+      "title": "单一“每逻辑工作默认3次派发”口径下，独立委派核验（补验）与 1 对 N 拆分/合并的配额算术未定义",
+      "blocking_implementation": false,
+      "category": "实施契约细化（预算归集与拆并算术）",
+      "r4_locations": [
+        "§3.1 L76",
+        "§4.3 L190",
+        "§5.2 L220-224",
+        "§10 L349"
+      ],
+      "related_sources": [
+        "03_SOURCE_SNAPSHOTS/continue-long-tasks/scripts/task_state.py L114, L234",
+        "03_SOURCE_SNAPSHOTS/continue-long-tasks/memory/experience.json L9"
+      ],
+      "claim": "R4 §5.2 维持每逻辑工作默认 3 次派发尝试，同时要求分列 7 类计数（含补验）、支持委派独立真实验证（§4.3 L190）及拆分/合并继承逻辑投入（§3.1/§5.2），但未定义：（1）独立验证/补验派发是否扣减该批次的 3 次生产上限；（2）已耗 2/3 的过大批次拆分为 B1a+B1b（或各耗 2/3 的两批合并）时子批次配额如何计算。",
+      "judgment": "成立",
+      "evidence_type": "预算状态机算术推演",
+      "precondition_and_counterexample": "反例 A：B1 第 3 次尝试（已用 3/3）产出大型成果后按 §4.3 委派独立验证 worker（或因上游更新做 A04 补验），若计入同一 3 次上限则无法派发核验；若完全无上限则可无限补验。反例 B：B1 失败 2 次（2/3）后缩小范围拆为 B1a、B1b，若共享剩余池 3-2=1，则 B1a 一次成功后 B1b 剩 0 次必然锁死；若两批各用 2/3 后合并按求和算为 4/3 则合并即超限。",
+      "normal_control": "同一 batch_id 原位升 spec_version 或 1 对 1 改名替换，直接继承原已用计数 k<=3。",
+      "consequence": "合法拆批排障或第 3 次成果独立验收时易被预算守卫意外卡死，触发不必要的调额 amend。",
+      "existing_r4_coverage": "§4.3 排除了“已有有效验收不能生产 claim”的误挡，§5.2 确立了“不能清零逻辑投入”的负向约束，但未给独立核验限额与 1 对 N 拆并的正向算式。",
+      "minimal_revision": "在 U1 明确：（1）生产派发（默认 3）与独立验证/补验派发（如每批默认上限 2，均计入任务总投入）分账限额；（2）1 对 1 改名/替换严格等额继承，1 对 N 拆分或 N 对 1 合并将历史消耗记入任务总账且子批继承父批最大已用值 max(parents.used)（或由拆批 amend 在原总投入上限内显式分配）。另建议在进入 U1 时由作者/用户显式确认是否将宿主明确容量拒绝（not-started）拆入独立有限重试池。",
+      "revision_cost": "仅明确计数器表达式，无新增命令。",
+      "unverified_boundary": "具体默认上限在四类任务中的实际触发率待 U5 观察。"
+    },
+    {
+      "id": "R4-GEM-004",
+      "title": "提交后输出失败恢复（§9）与 init/通用写入口请求查询未完全对齐，且 Windows 锁释放与 os.replace 存在底层竞态细节",
+      "blocking_implementation": false,
+      "category": "工程落地与跨平台细节（Windows / I/O 边界）",
+      "r4_locations": [
+        "§3 事实表 L58-69",
+        "§4.1 L166",
+        "§5.3 L230",
+        "§6.2 L258",
+        "§9 L320-326"
+      ],
+      "related_sources": [
+        "03_SOURCE_SNAPSHOTS/continue-long-tasks/scripts/experience.py L132-171",
+        "03_SOURCE_SNAPSHOTS/continue-long-tasks/scripts/task_state.py L150-185, L343-358"
+      ],
+      "claim": "（1）§9 要求提交后输出失败按稳定请求身份读回真源，但 §3 事实表未纳入通用变更回执记录，且 init 若在落盘后丢输出，重送会触发“已存在拒绝覆盖”而非幂等返回；（2）1.0 experience.py 在写完锁文件后即关闭 fd（早于 yield），人工 rm 孤锁后重用同一 inode 或在 st_ino==0 的 Windows 卷上 samestat 会误判并误删新锁；Windows 只读打开不含 FILE_SHARE_DELETE 时并发 show/杀毒扫描会令 os.replace 抛瞬时 WinError 5。",
+      "judgment": "成立",
+      "evidence_type": "1.0 源码逐行核查 + Python 标准库 / Windows 文件系统确定性机制",
+      "precondition_and_counterexample": "反例 A：init 写盘成功后 stdout 管道中断退出非零，重送同参数 init 因文件已存在报错退出 2。反例 B：进程 1 在 yield 期间卡住（fd 已关），人工删除 .lock 后进程 2 建锁分得同一 inode（或 exFAT 卷 st_ino=0），进程 1 退出时 samestat==True 误删进程 2 活动锁。反例 C：Windows 下 show 正在读 state.json 的几毫秒内另一命令执行 os.replace 抛 PermissionError。",
+      "normal_control": "旧锁被 rename 移走保持原 inode 占用且在本地 NTFS/POSIX 无并发读句柄时表现正常。",
+      "consequence": "Windows 实机偶发瞬时原子写失败、极端恢复误删新锁、init/amend/control 丢确认后缺少统一幂等查证路径。",
+      "existing_r4_coverage": "§9 已准确区分提交前拒绝与提交后确认丢失并要求只删同一锁对象，但尚未点破 experience.py 现有 samestat 写法的提前关 fd / st_ino=0 漏洞及 init 幂等与 Windows os.replace 共享冲突。",
+      "minimal_revision": "在 U1 共用底层模块中：（1）所有写命令统一接受 --request-id 并保留最近有界变更回执摘要，init 在 revision==0 且 plan 摘要相同时幂等返回；（2）锁文件写入随机 lock_nonce，释放时校验 lock_nonce 一致；（3）Windows 下 os.replace 对瞬时 PermissionError 加入 3—5 次微退避重试（总计 <150ms）。",
+      "revision_cost": "约 25—35 行标准库代码，两脚本共用。",
+      "unverified_boundary": "用户实际 Windows 环境文件盘类型与并发扫描行为待 U1 前置核实与 U5 实测。"
+    },
+    {
+      "id": "R4-GEM-005",
+      "title": "受保护验收依据（§4.3）未将“只读原始输入材料”与“可修正测试/脚本”分层，且缺无人值守修改既有基准的最终披露要求",
+      "blocking_implementation": false,
+      "category": "实施契约细化（四领域验收安全与透明度）",
+      "r4_locations": [
+        "§3.3 L98, L100",
+        "§4.3 L186",
+        "§4.4 L194-200",
+        "§10.2 GD-15 L388"
+      ],
+      "related_sources": [
+        "04_BASELINE_DOCUMENTS/01_统一升级方案_核心审查对象.md §10.2 资料处理/研究验收要求",
+        "PLAN-R4 §13 METR 公开观察边界 L443"
+      ],
+      "claim": "§4.3 L186 将“测试、评分脚本、基准数据、原始材料、模板与评价标准”合并适用“原依据确有错误时可按原要求和独立证据说明修订依据”规则：（1）研究与资料处理中的原始输入材料（raw inputs）即使含脏数据也不应原地修改原件；（2）无人值守期间协调者自主认定“既有测试/基准有误”并修订后，§4.4 最终交付未要求向用户单列披露该标尺变动。",
+      "judgment": "部分成立",
+      "evidence_type": "四领域语义对照 + 前沿模型奖励投机行为边界推演",
+      "precondition_and_counterexample": "反例 A：资料清洗任务发现 raw/jan.csv 某行录入异常，援引 §4.3 直接改写原始 CSV 而非在清洗规则与异常表中处理，破坏原始材料可追溯性。反例 B：多批开发中协调者自主修改仓库既有回归测试断言并附技术理由，收尾报告仅称“全部测试通过”，未提示既有测试曾被改动。",
+      "normal_control": "AI 在前序批次自拟的新增测试存在笔误，核对用户原要求后修正，无需中途打扰用户。",
+      "consequence": "原始资料存在被原地覆写风险；既有测试/评分基准在长程自动执行中被模型合理化微调时缺乏最终人工可见性。",
+      "existing_r4_coverage": "§3.3 L98 与 §4.3 L186 已明确禁止仅凭理由降低标准并要求保留版本，但未区分“只读原始材料”与“可修正测试脚本”，也未将“既有基准被修改”列为最终交付必报摘要项。",
+      "minimal_revision": "在 §4.3/§4.4 补充：原始输入材料默认只读不可变（源数据异常通过下游规则与异常记录处理）；无人值守期间凡修改过项目既有或用户提供的测试/评分/基准资产，不新增中途审批，但须在 final 与向用户的交付摘要中单列改动位置及依据。",
+      "revision_cost": "零中途人工打断、零新命令，仅增加交付摘要的一项条件披露。",
+      "unverified_boundary": "模型区分既有基准与自拟中间检查的准确度待 U4/U5 四领域案例实测。"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "review_round": "EXT-R4-01",
+  "reviewer_channel": "Gemini",
+  "verified_at": "2026-12-04T01:02:58.3449799+08:00",
+  "host_os": "Windows (win32) / PowerShell (pwsh)",
+  "package_scripts_or_product_code_executed": false,
+  "verification_method": "Self-authored read-only PowerShell (.NET SHA256 & in-memory unified diff verifier)",
+  "primary_input_zip": {
+    "filename": "PLAN-R4_三方独立审核完整输入包_EXT-R4-01_20261203.zip",
+    "declared_bytes": 1450108,
+    "computed_bytes": 1450108,
+    "declared_sha256": "454439e0587bae9f9d3f25e236a973749cf1d9c28f0b6e945224346cb2f5b968",
+    "computed_sha256": "454439e0587bae9f9d3f25e236a973749cf1d9c28f0b6e945224346cb2f5b968",
+    "exact_match": true
+  },
+  "outer_sending_kit_uploaded_zip": {
+    "path": "已隐去本机路径",
+    "bytes": 2636447,
+    "sha256": "72cb672013f542e837ea74630c774ac6ac5b5f8fec6817a75b79beeee1f97fd6",
+    "entry_count": 20
+  },
+  "reviewed_target_file": {
+    "path": "01_CURRENT/统一升级方案_作者修订稿_PLAN-R4_20261203.md",
+    "declared_bytes": 63815,
+    "computed_bytes": 63815,
+    "declared_sha256": "28cd40382b156614231e32f0b47f3c5d4e88766f68304f2c77a98b3dd4119334",
+    "computed_sha256": "28cd40382b156614231e32f0b47f3c5d4e88766f68304f2c77a98b3dd4119334",
+    "lines": 452,
+    "exact_match": true
+  },
+  "common_review_body": {
+    "declared_sha256": "ffb88bb1a9dc3fec6833985e91b6ad32fecf9f5b8f5c14bf8cc9b1baabf25880",
+    "computed_bytes_lf": 8297,
+    "computed_sha256_lf": "ffb88bb1a9dc3fec6833985e91b6ad32fecf9f5b8f5c14bf8cc9b1baabf25880",
+    "matches_03_common_review_instructions_md": true
+  },
+  "manifest_verification": {
+    "manifest_bytes": 86746,
+    "manifest_sha256": "0bd8939fe3aae3d64c536dab482ff8d314b7b7ce62933a42e63e462188a22171",
+    "declared_payload_count": 267,
+    "matched_payload_count": 267,
+    "missing_count": 0,
+    "mismatch_count": 0,
+    "unlisted_extra_files": 0
+  },
+  "source_path_map_verification": {
+    "path": "11_PROVENANCE/SOURCE_PATH_MAP.json",
+    "bytes": 239097,
+    "sha256": "ee71199bfeb94d4c228496aacfb92cf05daefac6144c101cca2687dd74602277",
+    "total_entries": 284,
+    "included_mapped_entries": 278,
+    "excluded_obsolete_entries": 6,
+    "hash_or_byte_mismatches_against_manifest": 0
+  },
+  "diff_reconstruction_verification": {
+    "base_file": "07_PLAN_R3/统一升级方案_作者修订稿_PLAN-R3_20261203.md",
+    "base_bytes": 50560,
+    "base_sha256": "2d686cf44913cf8178995e9469b5e9888e13d5fcb0366582a19e1d51fa089124",
+    "diff_file": "01_CURRENT/PLAN-R3_to_PLAN-R4_20261203.diff",
+    "diff_bytes": 31778,
+    "diff_sha256": "1e0b467f4a912ad95ee09a4ab6ae0c58d133d2e3bafb56c18d09eb3c847ed8c5",
+    "reconstructed_bytes": 63815,
+    "reconstructed_sha256": "28cd40382b156614231e32f0b47f3c5d4e88766f68304f2c77a98b3dd4119334",
+    "matches_plan_r4_exact": true
+  }
+}

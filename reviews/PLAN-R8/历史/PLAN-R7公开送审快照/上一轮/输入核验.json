@@ -1,0 +1,299 @@
+{
+  "basis": "作者侧仅使用原始上传报告、此前交付的 ZIP 及固定历史材料，按 SHA-256 核对字节。报告原文未改。",
+  "new_reports": {
+    "GPT": {
+      "filename": "长任务PLAN-R6_独立审核报告_GPT_20261204.md",
+      "bytes": 70786,
+      "sha256": "5c65f233ad0563414c09eb682cf0f61b8d48cf6c34e9ea2bd3b0d7c02baa0c4e",
+      "lines": 336
+    },
+    "Opus": {
+      "filename": "长任务PLAN-R6_独立审核报告_Opus_20261204.md",
+      "bytes": 58811,
+      "sha256": "0f43cb5f92b9f52cffaf81f3ae519a5601cb289b94a3bad131ffce629f47dd74",
+      "lines": 549
+    },
+    "Gemini": {
+      "filename": "长任务PLAN-R6_独立审核报告_Gemini_20261204.md",
+      "bytes": 92340,
+      "sha256": "daed8e108b776f4509930de4f564fc57174ea5fcd7a746d1950b50473144dff2",
+      "lines": 442
+    }
+  },
+  "distinct_main_reports": 3,
+  "identical_prior_GPT_copy_counted_once": true,
+  "reviewer_distribution": {
+    "GPT": {
+      "filename": "PLAN-R6_GPT独立审核包.zip",
+      "bytes": 364976,
+      "sha256": "bfdcdea68dce78d94c295adc13a62c5a6de5457b564d2528830a686194a5179a",
+      "total_regular_files": 40,
+      "verified_manifest_payloads": 39,
+      "manifest": {
+        "bytes": 7426,
+        "sha256": "c3eb8b971a54af1f1014437bcd8527c50c182e6920447245c8d3647d8bbd9511"
+      },
+      "frozen_R6": {
+        "bytes": 96787,
+        "sha256": "bf7404411581ac0d40897e7b88d1f2f67140a99307b56f83edcd894891aa76bb",
+        "lines": 591
+      }
+    },
+    "Opus": {
+      "filename": "PLAN-R6_Opus_GitHub上传包.zip",
+      "bytes": 303647,
+      "sha256": "48217f14f7e459a35abf2ef43895094d0d3531f23c67f6752820614ff02faf14",
+      "total_regular_files": 37,
+      "verified_manifest_payloads": 36,
+      "manifest": {
+        "bytes": 6837,
+        "sha256": "7ae7865139d17de48154db5dfa44d589802a9adf95999640cda796bc42929903"
+      },
+      "frozen_R6": {
+        "bytes": 96787,
+        "sha256": "bf7404411581ac0d40897e7b88d1f2f67140a99307b56f83edcd894891aa76bb",
+        "lines": 591
+      }
+    },
+    "Gemini": {
+      "filename": "PLAN-R6_Gemini独立审核包.zip",
+      "bytes": 364980,
+      "sha256": "bbd9252069f5c2855c9ee3c18e8ee223727e1033a397803f8c043088e8b99b9e",
+      "total_regular_files": 40,
+      "verified_manifest_payloads": 39,
+      "manifest": {
+        "bytes": 7429,
+        "sha256": "755fa9a59f6b84035378104b1871d2c344c0fd12626449ab91821b8f6d672475"
+      },
+      "frozen_R6": {
+        "bytes": 96787,
+        "sha256": "bf7404411581ac0d40897e7b88d1f2f67140a99307b56f83edcd894891aa76bb",
+        "lines": 591
+      }
+    }
+  },
+  "outer_GPT_Gemini_kit": {
+    "filename": "PLAN-R6_GPT与Gemini审核发送套件.zip",
+    "bytes": 1391447,
+    "sha256": "6a7669d4abf843b6341d103001c2d6126f0f8b3202abdaff0cc1982cb3832da8",
+    "files": 5,
+    "two_embedded_channel_zips_match": true
+  },
+  "shared_frozen_evidence_files": 31,
+  "opus_repository": {
+    "repository": "mabolong-spec/long-time",
+    "pinned_R6_commit": "615fd25a32552a3a4088bfa7e9535751bde362ba",
+    "R6_subtree_from_local_verified_bytes": "1d168666239652b46cde3b401790e5dd7d565a4b",
+    "previous_R5_commit": "09c9b4a818f5d02f0fa4eca309c68509f4b546ec",
+    "scope": "上轮已在远端核验固定提交；本轮按固定分发实物复算子树，未宣称查询最新 main。"
+  },
+  "diff_verification": {
+    "R4_to_R5": {
+      "diff": {
+        "bytes": 55811,
+        "sha256": "bcaf44cc90aa7798e147c0e1639f168748ae1d1fcae417d2d061a68e6fdf4859"
+      },
+      "source": {
+        "bytes": 63815,
+        "sha256": "28cd40382b156614231e32f0b47f3c5d4e88766f68304f2c77a98b3dd4119334",
+        "lines": 452
+      },
+      "target": {
+        "bytes": 86487,
+        "sha256": "b35acee49f46accb5a7fc98933295b53797e192b4458d635a39d5337f3f2b183",
+        "lines": 551
+      },
+      "hunks": 23,
+      "removed_lines": 25,
+      "removed_bytes_with_line_endings": 5549,
+      "added_lines": 124,
+      "added_bytes_with_line_endings": 28221,
+      "net_bytes": 22672,
+      "forward": {
+        "output_sha256": "b35acee49f46accb5a7fc98933295b53797e192b4458d635a39d5337f3f2b183",
+        "exact_byte_match": true
+      },
+      "reverse": {
+        "output_sha256": "28cd40382b156614231e32f0b47f3c5d4e88766f68304f2c77a98b3dd4119334",
+        "exact_byte_match": true
+      }
+    },
+    "R5_to_R6": {
+      "diff": {
+        "bytes": 47626,
+        "sha256": "b1189641318ce3b2bd6f2088eaf27b5a7176b34b116554d3cf74b9d56c6df0d7"
+      },
+      "source": {
+        "bytes": 86487,
+        "sha256": "b35acee49f46accb5a7fc98933295b53797e192b4458d635a39d5337f3f2b183",
+        "lines": 551
+      },
+      "target": {
+        "bytes": 96787,
+        "sha256": "bf7404411581ac0d40897e7b88d1f2f67140a99307b56f83edcd894891aa76bb",
+        "lines": 591
+      },
+      "hunks": 18,
+      "removed_lines": 30,
+      "removed_bytes_with_line_endings": 8073,
+      "added_lines": 70,
+      "added_bytes_with_line_endings": 18373,
+      "net_bytes": 10300,
+      "forward": {
+        "output_sha256": "bf7404411581ac0d40897e7b88d1f2f67140a99307b56f83edcd894891aa76bb",
+        "exact_byte_match": true
+      },
+      "reverse": {
+        "output_sha256": "b35acee49f46accb5a7fc98933295b53797e192b4458d635a39d5337f3f2b183",
+        "exact_byte_match": true
+      }
+    }
+  },
+  "E2_index_verification": {
+    "r4_original_opus": {
+      "bytes": 54157,
+      "sha256": "e786abc0d0edea7cd3bde4ea510a7b0a1245c18299079cfb0331a639cdb11cba",
+      "lines": 432
+    },
+    "checked_original_F_table_lines": [
+      378,
+      379,
+      380,
+      381,
+      382,
+      383,
+      384,
+      385,
+      386
+    ],
+    "original_indices": {
+      "GPO": {
+        "filename": "PLAN-R4_EXT-R4-01_作者逐项处置_GPO-01_20261204.json",
+        "bytes": 23551,
+        "sha256": "2337401a304381073ef6e7d1eca5f59b2e39dc182729f83986273c5976fd54ed"
+      },
+      "TGR": {
+        "filename": "PLAN-R5_三方意见处置与验证映射_TGR-01_20261204.json",
+        "bytes": 61367,
+        "sha256": "e9c3c743f96355846a17db253b9ca66144b5726f8ddf64049c808d578bf74d4f"
+      }
+    },
+    "four_entries_eight_original_fields": [
+      {
+        "id": "R4-OPU-002",
+        "kind": "错指",
+        "old_value": "Opus C.2/F3",
+        "corrected": "Opus C.2/F2",
+        "opus_original_lines": [
+          379
+        ],
+        "checks": [
+          {
+            "source": "GPO",
+            "pointer": "/numbered_items/2/source_anchors/5",
+            "line": 163,
+            "value": "Opus C.2/F3"
+          },
+          {
+            "source": "TGR",
+            "pointer": "/numbered_items/2/source_anchors/5",
+            "line": 204,
+            "value": "Opus C.2/F3"
+          }
+        ]
+      },
+      {
+        "id": "R4-OPU-004",
+        "kind": "错指",
+        "old_value": "Opus C.4/F5",
+        "corrected": "Opus C.4/F7",
+        "opus_original_lines": [
+          384
+        ],
+        "checks": [
+          {
+            "source": "GPO",
+            "pointer": "/numbered_items/4/source_anchors/2",
+            "line": 243,
+            "value": "Opus C.4/F5"
+          },
+          {
+            "source": "TGR",
+            "pointer": "/numbered_items/4/source_anchors/2",
+            "line": 299,
+            "value": "Opus C.4/F5"
+          }
+        ]
+      },
+      {
+        "id": "SUP-SHORT-ARM",
+        "kind": "错指",
+        "old_value": "Opus D.5/F6",
+        "corrected": "Opus D.5/F3",
+        "opus_original_lines": [
+          380
+        ],
+        "checks": [
+          {
+            "source": "GPO",
+            "pointer": "/supplemental_dispositions/10/source",
+            "line": 431,
+            "value": "Opus D.5/F6"
+          },
+          {
+            "source": "TGR",
+            "pointer": "/supplemental_dispositions/10/source",
+            "line": 892,
+            "value": "Opus D.5/F6"
+          }
+        ]
+      },
+      {
+        "id": "R4-OPU-001",
+        "kind": "补充直接出处",
+        "old_value": "Opus C.1/D.5/F1/F6",
+        "corrected": "Opus C.1/D.5/F1/F3/F6",
+        "opus_original_lines": [
+          378,
+          380,
+          383
+        ],
+        "checks": [
+          {
+            "source": "GPO",
+            "pointer": "/numbered_items/1/source_anchors/4",
+            "line": 116,
+            "value": "Opus C.1/D.5/F1/F6"
+          },
+          {
+            "source": "TGR",
+            "pointer": "/numbered_items/1/source_anchors/4",
+            "line": 150,
+            "value": "Opus C.1/D.5/F1/F6"
+          }
+        ]
+      }
+    ]
+  },
+  "Gemini_appendix_verification": {
+    "appendix_II_rows": 39,
+    "all_paths_bytes_sha256_match": true,
+    "numeric_line_counts_match_where_listed": true,
+    "summary_status_tallies": {
+      "已处理": 8,
+      "部分": 6
+    },
+    "detailed_table_status_tallies": {
+      "已处理": 9,
+      "部分处理": 5
+    },
+    "inconsistent_row": "R5-GEM-003",
+    "section_3_3_through_3_7_bytes": 14889
+  },
+  "limits": [
+    "各渠道自述的模型、读件顺序、环境与命令轨迹不由相同文件摘要证明。",
+    "Opus 报告自述运行两段独立 JSON 行为小样；本次作者侧复算针对归档和文稿，不代表验证候选/正式产品或用户宿主。",
+    "三份新报告是对 R6 的设计审核。R5 的十份 Opus 过程附件与本次 R6 主报告分属不同轮次。",
+    "首个可运行版本的真实自动选用、执行表现与基线仍须在获准实施后用独立项目取证。"
+  ]
+}

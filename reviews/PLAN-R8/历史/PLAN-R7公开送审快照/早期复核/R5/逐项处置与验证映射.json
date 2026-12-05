@@ -1,0 +1,137 @@
+{
+  "round": "EXT-R5-01",
+  "reviewed": "PLAN-R5",
+  "design": "PLAN-R6",
+  "design_sha256": "bf7404411581ac0d40897e7b88d1f2f67140a99307b56f83edcd894891aa76bb",
+  "numbered_items": [
+    {
+      "id": "R5-GPT-001",
+      "decision": "采纳",
+      "subject": "恢复前证明控制输入覆盖",
+      "clauses": "§3.3、6.2、10",
+      "R6_line": 340,
+      "acceptance": "U1/U2；A06/A11，GD-06/09/16",
+      "runtime": "待运行"
+    },
+    {
+      "id": "R5-GPT-002",
+      "decision": "采纳",
+      "subject": "每笔不可安全重复的动作先可恢复再发",
+      "clauses": "§6.3、10",
+      "R6_line": 362,
+      "acceptance": "U2；A07/A08/A10/A11，GD-13",
+      "runtime": "待运行"
+    },
+    {
+      "id": "R5-GPT-003",
+      "decision": "采纳",
+      "subject": "下一任务从稳定入口发现待同步修订",
+      "clauses": "§7.3、10",
+      "R6_line": 392,
+      "acceptance": "U3 发现与补写，U5 实际使用；A13—A18",
+      "runtime": "待运行"
+    },
+    {
+      "id": "R5-GPT-004",
+      "decision": "采纳",
+      "subject": "按宿主证据分别验直接接续与新上下文",
+      "clauses": "§10",
+      "R6_line": 435,
+      "acceptance": "U2/U4/U5；GD-14",
+      "runtime": "待运行"
+    },
+    {
+      "id": "R5-OPU-001",
+      "decision": "部分采纳",
+      "subject": "正常释放、异常保护，优先比较句柄锁",
+      "clauses": "§9、10",
+      "R6_line": 420,
+      "acceptance": "U1；A11/A18，机器接口",
+      "runtime": "待运行"
+    },
+    {
+      "id": "R5-OPU-002",
+      "decision": "部分采纳",
+      "subject": "随交付披露会改变完成判断的解释",
+      "clauses": "§4.4、10",
+      "R6_line": 244,
+      "acceptance": "U4/U5；GD-01/02/11/15",
+      "runtime": "待运行"
+    },
+    {
+      "id": "R5-OPU-003",
+      "decision": "部分采纳；驳回未隔离重派",
+      "subject": "仅真隔离的新交付可续做",
+      "clauses": "§5.1、6.2、10",
+      "R6_line": 354,
+      "acceptance": "U2；A07/A08，宿主与效果",
+      "runtime": "待运行"
+    },
+    {
+      "id": "R5-OPU-004",
+      "decision": "采纳",
+      "subject": "补回两处收窄情景与两处间接覆盖",
+      "clauses": "§10、GD-06",
+      "R6_line": 447,
+      "acceptance": "U1/U2/U3/U5；A09/A18、GD-06",
+      "runtime": "待运行"
+    },
+    {
+      "id": "R5-OPU-005",
+      "decision": "部分采纳",
+      "subject": "验证投入事前估计、限额、裁剪及未测结论",
+      "clauses": "§10、10.1",
+      "R6_line": 428,
+      "acceptance": "U1 计划及 U5 结算",
+      "runtime": "待运行"
+    },
+    {
+      "id": "R5-GEM-001",
+      "decision": "部分采纳",
+      "subject": "同一锁对象内正常释放及目标环境检验",
+      "clauses": "§9、10",
+      "R6_line": 420,
+      "acceptance": "同 OPU-001，一组锁测试",
+      "runtime": "待运行"
+    },
+    {
+      "id": "R5-GEM-002",
+      "decision": "部分采纳",
+      "subject": "预留四步闭环，保留来源与全有全无约束",
+      "clauses": "§5.2、10",
+      "R6_line": 284,
+      "acceptance": "U1/U2；A02/A09/A10，投入",
+      "runtime": "待运行"
+    },
+    {
+      "id": "R5-GEM-003",
+      "decision": "部分采纳",
+      "subject": "单任务保留原请求，有限期后端另验退役",
+      "clauses": "§5.3、10",
+      "R6_line": 308,
+      "acceptance": "U1/U3；A11/A18，机器接口",
+      "runtime": "待运行"
+    },
+    {
+      "id": "R5-GEM-004",
+      "decision": "部分采纳",
+      "subject": "按环境核实际足迹、分清脚本与宿主责任",
+      "clauses": "§4.3、5.1、10",
+      "R6_line": 222,
+      "acceptance": "U1/U4/U5；A08，GD-15/18",
+      "runtime": "待运行"
+    },
+    {
+      "id": "R5-GEM-005",
+      "decision": "采纳",
+      "subject": "凭据和无关隐私不进入摘录，标注脱敏",
+      "clauses": "§3.3、10",
+      "R6_line": 122,
+      "acceptance": "U2/U5；GD-06/16",
+      "runtime": "待运行"
+    }
+  ],
+  "errata": "索引勘误.json",
+  "unnumbered": "PLAN-R5_三方作者裁定.md：各渠道未编号建议与综合分歧",
+  "candidate_runs": 0
+}

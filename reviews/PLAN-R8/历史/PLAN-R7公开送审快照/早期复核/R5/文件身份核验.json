@@ -1,0 +1,140 @@
+{
+  "handoff_zip": {
+    "bytes": 124469820,
+    "sha256": "cf98686aaf6d6fcb024f7086cae55b57c5784a29394ddadf19d364e12c0417a9"
+  },
+  "handoff_manifest": {
+    "members": 57,
+    "verified": 56,
+    "scope": "成员集合、无重名、逐文件字节与SHA-256；不含自排除清单自身"
+  },
+  "author_state_at_intake": {
+    "version": 17,
+    "bytes": 260436,
+    "sha256": "481500e893c65a178ce3c91de94e5f606b1115b3aaa69c0bc73340a7172f8eae",
+    "equal_to_root_STATE": true
+  },
+  "frozen_R5": {
+    "bytes": 86487,
+    "sha256": "b35acee49f46accb5a7fc98933295b53797e192b4458d635a39d5337f3f2b183"
+  },
+  "reviewers": {
+    "GPT": {
+      "distribution_file": "01_发给GPT.zip",
+      "bytes": 7976850,
+      "sha256": "c7d607bb371e18641faccba7432c78fbecc4a6625a48a884b1a5ff9f06ff0d74",
+      "members": 401,
+      "manifests": {
+        "MANIFEST.json": {
+          "bytes": 89381,
+          "sha256": "53062f13c94ace7a179550683ab5cd91b491a535230fa2b7ce41f608524b2d81",
+          "matched_payloads": 398
+        },
+        "CHANNEL_MANIFEST.json": {
+          "bytes": 89744,
+          "sha256": "6a1cf8fe469ef0960f8ea86e12350e8da34e6f85667d117be1102cee6475b67d",
+          "matched_payloads": 400
+        }
+      },
+      "frozen_plan_equal": true
+    },
+    "Opus": {
+      "distribution_file": "02_发给Claude.zip",
+      "bytes": 7976851,
+      "sha256": "a5f8c6323b7012b34182f80e3d84a1f240e1035b8119433c965fd099bb621962",
+      "members": 401,
+      "manifests": {
+        "MANIFEST.json": {
+          "bytes": 89381,
+          "sha256": "53062f13c94ace7a179550683ab5cd91b491a535230fa2b7ce41f608524b2d81",
+          "matched_payloads": 398
+        },
+        "CHANNEL_MANIFEST.json": {
+          "bytes": 89747,
+          "sha256": "298f9d889face55d718998e32cf89d7976c3caf0a58f5f5c0c1a1d47eac854e1",
+          "matched_payloads": 400
+        }
+      },
+      "frozen_plan_equal": true
+    },
+    "Gemini": {
+      "distribution_file": "03_发给Gemini.zip",
+      "bytes": 7976849,
+      "sha256": "844e60b59cdfab4305ae859d7b6f278a489db7b222dc3869541499490b9ba5db",
+      "members": 401,
+      "manifests": {
+        "MANIFEST.json": {
+          "bytes": 89381,
+          "sha256": "53062f13c94ace7a179550683ab5cd91b491a535230fa2b7ce41f608524b2d81",
+          "matched_payloads": 398
+        },
+        "CHANNEL_MANIFEST.json": {
+          "bytes": 89747,
+          "sha256": "c472544f9ba0f8fa6d3e24dc820e55b1a2242432d6186c084eb4e84cb42f33d8",
+          "matched_payloads": 400
+        }
+      },
+      "frozen_plan_equal": true
+    }
+  },
+  "source_scope": "作者核对可得分发字节与存档回执。未重演外审者操作，未查询现时远端分支。",
+  "distribution": {
+    "bytes": 39314196,
+    "sha256": "89b65bacd39107c114260dc4ea111e7b3308002035236a2007e22389ba644a11"
+  },
+  "historical_R4_kit": {
+    "bytes": 2636447,
+    "sha256": "72cb672013f542e837ea74630c774ac6ac5b5f8fec6817a75b79beeee1f97fd6",
+    "members": 20
+  },
+  "fixed_sources": {
+    "count": 17,
+    "total_bytes": 126552
+  },
+  "opus_archive_tree": {
+    "files": 404,
+    "channel_members_equal": 401,
+    "git_tree": "cf1c4850ecdd4cd85394e5275d997ce2f833632f",
+    "commit_from_preserved_receipt": "09c9b4a818f5d02f0fa4eca309c68509f4b546ec"
+  },
+  "review_files": {
+    "长任务PLAN-R5 GPT完整中文审核报告.md": {
+      "bytes": 43446,
+      "sha256": "42e0694af450ad3cce047c972a7ad8dc0fd2592ec8599dd7765f856b458cbe83"
+    },
+    "长任务PLAN-R5 Opus完整中文审核报告.md": {
+      "bytes": 68755,
+      "sha256": "6d27060757258e304459d00208d0fcedb2ac879a93cf46669046b6dd98014c4a"
+    },
+    "长任务PLAN-R5 gemini完整中文审核报告.md": {
+      "bytes": 96846,
+      "sha256": "04baa8b86ddba6af3c9296c0d07692cee33a7f3911d1146246f9c2779ac62d34"
+    }
+  },
+  "duplicate_GPT_same_bytes": true,
+  "R5_sections_3_3_to_3_7": {
+    "range": "从 ### 3.3 标题首字节到 ## 4 标题前，保留换行",
+    "bytes": 14383
+  },
+  "Gemini_manifest_transcription": {
+    "as_printed": "c472544f9ba0f8fa6d3e24dc820e55b1a233f054c3a8f05c39357df10b071febb",
+    "correct": "c472544f9ba0f8fa6d3e24dc820e55b1a2242432d6186c084eb4e84cb42f33d8"
+  },
+  "runtime_checks": {
+    "candidate": 0,
+    "product": 0,
+    "target_host": 0
+  },
+  "R6": {
+    "bytes": 96787,
+    "sha256": "bf7404411581ac0d40897e7b88d1f2f67140a99307b56f83edcd894891aa76bb",
+    "lines": 591
+  },
+  "R5_to_R6_diff": {
+    "bytes": 47626,
+    "sha256": "b1189641318ce3b2bd6f2088eaf27b5a7176b34b116554d3cf74b9d56c6df0d7",
+    "hunks": 18,
+    "applied_forward_equal_R6": true,
+    "applied_reverse_equal_R5": true
+  }
+}
